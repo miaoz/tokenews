@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-29",
-  "baselineCommit": "cce3f28a1e022440964e0d2a51c2d38d38418331",
+  "checkedAt": "2026-11-30",
+  "baselineCommit": "1ec80e4ed9de3ffa432ed8e23463f3d5bdf310da",
   "note": "Source audit is separate from publication. Unverified sources are never reported as unchanged. Identity-review rows may be aliases, historical models, or new releases. Scores across changed versions must not be mixed.",
   "results": [
     {
@@ -12,7 +12,7 @@
       "currentVersion": "5.0.2",
       "versionChanged": true,
       "baselineConfigurations": 82,
-      "observedConfigurations": 127,
+      "observedConfigurations": 129,
       "sourceUpdatedAt": null,
       "coverage": "Current non-deprecated configurations in the public page payload with a non-null score; not all historical releases.",
       "configurationReviewRequired": true,
@@ -62,7 +62,9 @@
       ],
       "unresolvedIdentities": [
         "ERNIE 5.5 Flash Preview",
+        "Step 5",
         "Quasar 1.2 358B",
+        "Mi:dm K 3.0 Pro",
         "Ling-3.2-air"
       ],
       "rows": [
@@ -260,6 +262,21 @@
           "source": "https://artificialanalysis.ai/models/releases/solar-pro-4",
           "model": "solar-pro-4",
           "status": "missing-from-board"
+        },
+        {
+          "identity": "Step 5",
+          "sourceId": "local:aa-configuration:[\"step-5\",\"Step 5\"]",
+          "sourceIdKind": "local-release-name-key",
+          "label": "Step 5",
+          "score": 40.3986490634184,
+          "fallbackEnabled": false,
+          "maker": "StepFun",
+          "releaseDate": "2026-11-30",
+          "releaseSlug": "step-5",
+          "effort": null,
+          "source": "https://artificialanalysis.ai/models/releases/step-5",
+          "model": null,
+          "status": "identity-review"
         },
         {
           "identity": "Quasar 1.2 358B",
@@ -1070,6 +1087,21 @@
           "source": "https://artificialanalysis.ai/models/releases/deepseek-v4-pro",
           "model": "deepseek-v4-pro-0813",
           "status": "missing-from-board"
+        },
+        {
+          "identity": "Mi:dm K 3.0 Pro",
+          "sourceId": "local:aa-configuration:[\"midm-k-3-0-pro\",\"Mi:dm K 3.0 Pro\"]",
+          "sourceIdKind": "local-release-name-key",
+          "label": "Mi:dm K 3.0 Pro",
+          "score": 10.5827920201779,
+          "fallbackEnabled": false,
+          "maker": "Korea Telecom",
+          "releaseDate": "2026-11-29",
+          "releaseSlug": "midm-k-3-0-pro",
+          "effort": null,
+          "source": "https://artificialanalysis.ai/models/releases/midm-k-3-0-pro",
+          "model": null,
+          "status": "identity-review"
         },
         {
           "identity": "Gemini 4 Hydrogen",
@@ -3643,7 +3675,7 @@
       "currentVersion": "4.1",
       "versionChanged": true,
       "baselineConfigurations": 87,
-      "observedConfigurations": 161,
+      "observedConfigurations": 163,
       "sourceUpdatedAt": null,
       "coverage": "Current non-deprecated configurations in the public page payload with a non-null score; not all historical releases.",
       "configurationReviewRequired": true,
@@ -3724,7 +3756,9 @@
       ],
       "unresolvedIdentities": [
         "ERNIE 5.5 Flash Preview",
+        "Step 5",
         "Quasar 1.2 358B",
+        "Mi:dm K 3.0 Pro",
         "Ling-3.2-air"
       ],
       "rows": [
@@ -3967,6 +4001,21 @@
           "source": "https://artificialanalysis.ai/models/releases/solar-pro-4",
           "model": "solar-pro-4",
           "status": "missing-from-board"
+        },
+        {
+          "identity": "Step 5",
+          "sourceId": "local:aa-configuration:[\"step-5\",\"Step 5\"]",
+          "sourceIdKind": "local-release-name-key",
+          "label": "Step 5",
+          "score": 44.4444444444444,
+          "fallbackEnabled": false,
+          "maker": "StepFun",
+          "releaseDate": "2026-11-30",
+          "releaseSlug": "step-5",
+          "effort": null,
+          "source": "https://artificialanalysis.ai/models/releases/step-5",
+          "model": null,
+          "status": "identity-review"
         },
         {
           "identity": "Quasar 1.2 358B",
@@ -5017,6 +5066,21 @@
           "source": "https://artificialanalysis.ai/models/releases/deepseek-v4-pro",
           "model": "deepseek-v4-pro-0813",
           "status": "missing-from-board"
+        },
+        {
+          "identity": "Mi:dm K 3.0 Pro",
+          "sourceId": "local:aa-configuration:[\"midm-k-3-0-pro\",\"Mi:dm K 3.0 Pro\"]",
+          "sourceIdKind": "local-release-name-key",
+          "label": "Mi:dm K 3.0 Pro",
+          "score": 2.02020202020202,
+          "fallbackEnabled": false,
+          "maker": "Korea Telecom",
+          "releaseDate": "2026-11-29",
+          "releaseSlug": "midm-k-3-0-pro",
+          "effort": null,
+          "source": "https://artificialanalysis.ai/models/releases/midm-k-3-0-pro",
+          "model": null,
+          "status": "identity-review"
         },
         {
           "identity": "Qwen3.6 35B A3B",
@@ -12652,6 +12716,16 @@
   "releaseSince": "2026-11-21",
   "recentReleases": [
     {
+      "name": "Step 5",
+      "slug": "step-5",
+      "maker": "StepFun",
+      "releaseDate": "2026-11-30",
+      "source": "https://artificialanalysis.ai/models/releases/step-5",
+      "catalogModel": null,
+      "inUpstreamDirectory": false,
+      "inUpstreamBenchmarks": false
+    },
+    {
       "name": "ERNIE 5.5 Flash Preview",
       "slug": "ernie-5-5-flash",
       "maker": "Baidu",
@@ -12677,6 +12751,16 @@
       "maker": "InclusionAI",
       "releaseDate": "2026-11-22",
       "source": "https://artificialanalysis.ai/models/releases/lingsante-3-1-flash-1119",
+      "catalogModel": null,
+      "inUpstreamDirectory": false,
+      "inUpstreamBenchmarks": false
+    },
+    {
+      "name": "Mi:dm K 3.0 Pro",
+      "slug": "midm-k-3-0-pro",
+      "maker": "Korea Telecom",
+      "releaseDate": "2026-11-29",
+      "source": "https://artificialanalysis.ai/models/releases/midm-k-3-0-pro",
       "catalogModel": null,
       "inUpstreamDirectory": false,
       "inUpstreamBenchmarks": false
