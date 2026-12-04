@@ -1344,6 +1344,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import Modal from './Modal';
 import Method from './Method';
+import { SiteHeader } from './SiteChrome';
 test('Detail and methodology keep estimate and fallback qualifications visible in both languages', () => {
   const point = {...data.points[0],quota_is_estimated:true,confidence:'low'};
   const mapping = {...data.mappings[0],mapping_kind:'primary_model_configuration_reference',fallback_enabled:true,fallback_observed:null};
@@ -1355,5 +1356,21 @@ test('Detail and methodology keep estimate and fallback qualifications visible i
     assert.match(method,lang==='zh'?/一次性重置和另行领取的 Console API credits 不加到本订阅额度估算中/:lang==='ja'?/単発のリセットや別途付与の Console API クレジットは本推計に含めません/:/One-time resets and separate Console API credits are not added/);
     assert.match(method,/50%/);
     assert.match(method,lang==='zh'?/参考前沿/:lang==='ja'?/参考フロンティア/:/reference frontier/);
+  }
+});
+
+test('SiteHeader renders a compact language dropdown across explorer and static-page modes', () => {
+  const hrefs = { en: '/models/', zh: '/zh/models/', ja: '/ja/models/' };
+  for (const [lang, short] of [['en', 'EN'], ['zh', '中文'], ['ja', '日本語']] as const) {
+    const explorerHtml = renderToStaticMarkup(createElement(SiteHeader, { lang, current: 'explore' }));
+    assert.match(explorerHtml, /<details class="language-menu">/);
+    assert.match(explorerHtml, new RegExp(`<span class="language-trigger-label">${short}</span>`));
+    assert.equal((explorerHtml.match(/class="language-option"/g) ?? []).length, 3);
+    assert.match(explorerHtml, new RegExp(`aria-pressed="true"`));
+
+    const staticHtml = renderToStaticMarkup(createElement(SiteHeader, { lang, current: 'models', languageHrefs: hrefs }));
+    assert.match(staticHtml, /<details class="language-menu">/);
+    assert.equal((staticHtml.match(/class="language-option"/g) ?? []).length, 3);
+    assert.match(staticHtml, new RegExp(`href="${hrefs[lang]}"[^>]*aria-current="true"`));
   }
 });

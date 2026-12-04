@@ -385,45 +385,113 @@ a.nav-link {
   align-items: center;
   gap: 8px;
 }
-.site-header .icon-button,
-.language-switch {
+.site-header .icon-button {
   border-color: var(--line-2);
   background: var(--surface);
 }
-.language-switch {
-  height: 34px;
-  padding: 2px;
-  border: 1px solid var(--line-2);
+.language-menu {
+  position: relative;
 }
-.language-switch > button,
-.language-switch > a {
+.language-trigger {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-height: 28px;
-  padding: 3px 8px;
-  border: 1px solid transparent;
-  border-radius: calc(var(--radius-s) - 2px);
-  background: transparent;
-  color: var(--muted);
-  font-size: 12px;
+  gap: 6px;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 12.5px;
   font-weight: 500;
   line-height: 1;
+  cursor: pointer;
+  user-select: none;
+  list-style: none;
   white-space: nowrap;
-  transition: color 0.15s var(--ease), background 0.15s var(--ease);
+  transition:
+    background-color 0.15s var(--ease),
+    border-color 0.15s var(--ease),
+    color 0.15s var(--ease);
 }
-.language-switch > button:hover,
-.language-switch > a:hover {
-  text-decoration: none;
-  color: var(--ink);
-  background: color-mix(in srgb, var(--surface-3) 75%, transparent);
+.language-trigger::-webkit-details-marker {
+  display: none;
 }
-.language-switch > button[aria-pressed="true"],
-.language-switch > a[aria-current="true"] {
+.language-trigger:hover,
+.language-menu[open] > .language-trigger {
   background: var(--surface-3);
-  border-color: var(--line-2);
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+.language-caret {
+  color: var(--faint);
+  transition: transform 0.15s var(--ease);
+}
+.language-menu[open] .language-caret {
+  transform: rotate(180deg);
+}
+.language-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: var(--z-toast);
+  min-width: 144px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  box-shadow: var(--shadow-2);
+  animation: lang-menu-in 0.14s var(--ease);
+}
+@keyframes lang-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.98);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .language-popover {
+    animation: none;
+  }
+}
+.language-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 32px;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: var(--radius-s);
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 450;
+  text-align: left;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.language-option:hover {
+  background: var(--surface-3);
+  color: var(--ink);
+  text-decoration: none;
+}
+.language-option[aria-current="true"],
+.language-option[aria-pressed="true"] {
   color: var(--ink);
   font-weight: 600;
+  background: color-mix(in srgb, var(--surface-3) 65%, transparent);
+}
+button.language-option:active:not(:disabled) {
+  transform: none;
+}
+.language-check {
+  flex-shrink: 0;
+  color: var(--accent);
 }
 /* The toggle shows the theme it switches to; CSS picks the icon so static
    pages need no script to render it. */

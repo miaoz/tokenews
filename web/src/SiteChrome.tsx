@@ -1,8 +1,8 @@
 // The site header and footer. The explorer renders them live; build-pages.mjs
 // renders the same components to static HTML for the provider and model
 // pages, so every page shares one navigation and one footer.
-import type { MouseEvent } from "react";
-import { ArrowUpRight, Moon, Sun } from "@phosphor-icons/react";
+import { useEffect, useRef, type MouseEvent } from "react";
+import { ArrowUpRight, CaretDown, Check, Globe, Moon, Sun } from "@phosphor-icons/react";
 import BrandIcon from "./BrandIcon";
 import { htmlLang, tr } from "./domain";
 import { compareIndexPath, explorerPath, methodologyPath } from "./pageLinks";
@@ -32,10 +32,10 @@ const follow = (go: Go) =>
     : undefined;
 
 const homePath = (lang: Lang) => explorerPath(lang);
-const LANG_SWITCH: { code: Lang; label: string; title: string }[] = [
-  { code: "en", label: "EN", title: "English" },
-  { code: "zh", label: "中文", title: "中文" },
-  { code: "ja", label: "日本語", title: "日本語" },
+const LANG_SWITCH: { code: Lang; short: string; label: string }[] = [
+  { code: "en", short: "EN", label: "English" },
+  { code: "zh", short: "中文", label: "中文" },
+  { code: "ja", short: "日本語", label: "日本語" },
 ];
 
 export function SiteHeader({
@@ -56,6 +56,27 @@ export function SiteHeader({
   languageHrefs?: Record<Lang, string>;
 }) {
   const t = (en: string, cn: string, ja: string) => tr(lang, en, cn, ja);
+  const menuRef = useRef<HTMLDetailsElement>(null);
+  const activeLang = LANG_SWITCH.find((l) => l.code === lang) ?? LANG_SWITCH[0];
+  useEffect(() => {
+    const onPointerDown = (e: PointerEvent) => {
+      const el = menuRef.current;
+      if (el?.open && !el.contains(e.target as Node)) el.open = false;
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      const el = menuRef.current;
+      if (e.key === "Escape" && el?.open) {
+        el.open = false;
+        el.querySelector("summary")?.focus();
+      }
+    };
+    document.addEventListener("pointerdown", onPointerDown, true);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown, true);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, []);
   const prefix = lang === "en" ? "" : `/${lang}`;
   const nav: [NavKey, string, string, Go][] = [
     ["explore", homePath(lang), t("Explore", "数据探索", "探索"), onExplore],
@@ -96,38 +117,61 @@ export function SiteHeader({
             <Moon size={17} className="theme-icon-moon" />
             <Sun size={17} className="theme-icon-sun" />
           </button>
-          <div
-            className="segmented language-switch"
-            role="group"
-            aria-label={t("Language", "语言", "言語")}
-          >
-            {LANG_SWITCH.map(({ code, label, title }) =>
-              languageHrefs ? (
-                <a
-                  key={code}
-                  href={languageHrefs[code]}
-                  hrefLang={htmlLang(code)}
-                  lang={htmlLang(code)}
-                  data-lang={code}
-                  aria-current={lang === code ? "true" : undefined}
-                  title={title}
-                >
-                  {label}
-                </a>
-              ) : (
-                <button
-                  key={code}
-                  type="button"
-                  lang={htmlLang(code)}
-                  aria-pressed={lang === code}
-                  onClick={() => onLanguage?.(code)}
-                  title={title}
-                >
-                  {label}
-                </button>
-              ),
-            )}
-          </div>
+          <details className="language-menu" ref={menuRef}>
+            <summary
+              className="language-trigger"
+              aria-label={t("Language", "语言", "言語")}
+              title={t("Language", "语言", "言語")}
+            >
+              <Globe size={16} aria-hidden="true" />
+              <span className="language-trigger-label">{activeLang.short}</span>
+              <CaretDown size={12} className="language-caret" aria-hidden="true" />
+            </summary>
+            <div
+              className="language-popover"
+              role="group"
+              aria-label={t("Language", "语言", "言語")}
+            >
+              {LANG_SWITCH.map(({ code, label }) =>
+                languageHrefs ? (
+                  <a
+                    key={code}
+                    className="language-option"
+                    href={languageHrefs[code]}
+                    hrefLang={htmlLang(code)}
+                    lang={htmlLang(code)}
+                    data-lang={code}
+                    aria-current={lang === code ? "true" : undefined}
+                    onClick={() => {
+                      if (menuRef.current) menuRef.current.open = false;
+                    }}
+                  >
+                    <span>{label}</span>
+                    {lang === code && (
+                      <Check size={14} weight="bold" className="language-check" aria-hidden="true" />
+                    )}
+                  </a>
+                ) : (
+                  <button
+                    key={code}
+                    type="button"
+                    className="language-option"
+                    lang={htmlLang(code)}
+                    aria-pressed={lang === code}
+                    onClick={() => {
+                      if (menuRef.current) menuRef.current.open = false;
+                      onLanguage?.(code);
+                    }}
+                  >
+                    <span>{label}</span>
+                    {lang === code && (
+                      <Check size={14} weight="bold" className="language-check" aria-hidden="true" />
+                    )}
+                  </button>
+                ),
+              )}
+            </div>
+          </details>
         </div>
       </div>
     </header>
