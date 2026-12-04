@@ -14,6 +14,7 @@ import {
   manufacturer,
   price,
   tableRows,
+  tr,
 } from "./domain";
 
 /** Chosen points grouped into one card per plan, in the order plans were added. */
@@ -45,7 +46,8 @@ export default function AllowanceCards({
   onChange: (ids: string[]) => void;
   onSelect: (rows: Row[]) => void;
 }) {
-  const zh = state.lang === "zh";
+  const lang = state.lang;
+  const t = (en: string, cn: string, ja: string) => tr(lang, en, cn, ja);
   const dark = useTheme() === "dark";
   const scrollRef = useRef<HTMLDivElement>(null);
   const [plan, setPlan] = useState("");
@@ -60,9 +62,11 @@ export default function AllowanceCards({
   ]);
   const groups = cardGroups(chosen);
   const decades = Math.round(Math.log10(axis.high / axis.low));
-  const caption = zh
-    ? "由多到少 · 对数刻度 · 每格 10 倍"
-    : "Largest first · log scale · 10× per tick";
+  const caption = t(
+    "Largest first · log scale · 10× per tick",
+    "由多到少 · 对数刻度 · 每格 10 倍",
+    "多い順 · 対数目盛 · 1目盛あたり10倍",
+  );
   const rowFor = (p: Point): Row =>
     rows.find((r) => r.point.id === p.id) ?? { key: p.id, point: p, mapping: null, score: null };
   // A card appears only once both a plan and a model have been picked.
@@ -224,21 +228,21 @@ export default function AllowanceCards({
   }, [focusGrip, state.cards]);
 
   return (
-    <section className="web-ranking" aria-label={zh ? "月额度卡片" : "Monthly allowance cards"}>
+    <section className="web-ranking" aria-label={t("Monthly allowance cards", "月额度卡片", "月間上限カード")}>
       <div className="card-picker">
-        <span className="card-picker-label">{zh ? "添加卡片" : "Add a card"}</span>
+        <span className="card-picker-label">{t("Add a card", "添加卡片", "カードを追加")}</span>
         <PlanModelPicker
           options={options}
           plan={plan}
           model=""
-          zh={zh}
+          lang={lang}
           allowAll
           onPlan={setPlan}
           onModel={add}
         />
         {chosen.length > 0 && (
           <button className="card-picker-clear" onClick={() => onChange([])}>
-            {zh ? "清空卡片" : "Clear cards"}
+            {t("Clear cards", "清空卡片", "カードをクリア")}
           </button>
         )}
       </div>
@@ -247,7 +251,7 @@ export default function AllowanceCards({
         ref={scrollRef}
         tabIndex={0}
         role="region"
-        aria-label={zh ? "按套餐分组的月额度卡片，可滚动" : "Allowance cards by plan, scrollable"}
+        aria-label={t("Allowance cards by plan, scrollable", "按套餐分组的月额度卡片，可滚动", "プラン別の月間上限カード（スクロール可能）")}
       >
         {groups.length ? (
           <div className="plan-cards" ref={gridRef}>
@@ -269,17 +273,17 @@ export default function AllowanceCards({
                     <h3>{displayPlan(p.plan, state.lang)}</h3>
                     <p className="plan-card-fee">
                       {price(p.price_usd)}
-                      {zh ? "/月" : "/mo"}
+                      {t("/mo", "/月", "/月")}
                       {p.local_price && <small> · {p.local_price}</small>}
                     </p>
                     <button
                       className="icon-button plan-card-grip"
-                      aria-label={
-                        zh
-                          ? `拖动排序 ${displayPlan(p.plan, state.lang)}，方向键移动`
-                          : `Reorder ${displayPlan(p.plan, state.lang)}; arrow keys move it`
-                      }
-                      title={zh ? "拖动排序" : "Drag to reorder"}
+                      aria-label={t(
+                        `Reorder ${displayPlan(p.plan, state.lang)}; arrow keys move it`,
+                        `拖动排序 ${displayPlan(p.plan, state.lang)}，方向键移动`,
+                        `${displayPlan(p.plan, state.lang)} を並べ替え（矢印キーで移動）`,
+                      )}
+                      title={t("Drag to reorder", "拖动排序", "ドラッグで並べ替え")}
                       onKeyDown={(e) => {
                         const by =
                           e.key === "ArrowLeft" || e.key === "ArrowUp"
@@ -296,8 +300,12 @@ export default function AllowanceCards({
                     </button>
                     <button
                       className="icon-button plan-card-remove"
-                      aria-label={zh ? `移除 ${displayPlan(p.plan, state.lang)} 卡片` : `Remove the ${displayPlan(p.plan, state.lang)} card`}
-                      title={zh ? "移除卡片" : "Remove card"}
+                      aria-label={t(
+                        `Remove the ${displayPlan(p.plan, state.lang)} card`,
+                        `移除 ${displayPlan(p.plan, state.lang)} 卡片`,
+                        `${displayPlan(p.plan, state.lang)} のカードを削除`,
+                      )}
+                      title={t("Remove card", "移除卡片", "カードを削除")}
                       onClick={() => remove(models.map((m) => m.id))}
                     >
                       <X size={15} />
@@ -330,7 +338,7 @@ export default function AllowanceCards({
                         </button>
                         <button
                           className="icon-button plan-card-row-remove"
-                          aria-label={zh ? `移除 ${m.model_display}` : `Remove ${m.model_display}`}
+                          aria-label={t(`Remove ${m.model_display}`, `移除 ${m.model_display}`, `${m.model_display} を削除`)}
                           onClick={() => remove([m.id])}
                         >
                           <X size={13} />
@@ -344,18 +352,20 @@ export default function AllowanceCards({
           </div>
         ) : (
           <div className="empty picker-empty">
-            <h3>{zh ? "还没有卡片" : "No cards yet"}</h3>
+            <h3>{t("No cards yet", "还没有卡片", "カードがまだありません")}</h3>
             <p>
-              {zh
-                ? "在上方先选套餐，再选模型，选好后显示卡片。"
-                : "Choose a plan, then a model above to show its card."}
+              {t(
+                "Choose a plan, then a model above to show its card.",
+                "在上方先选套餐，再选模型，选好后显示卡片。",
+                "上でプランとモデルを順に選ぶとカードが表示されます。",
+              )}
             </p>
           </div>
         )}
       </div>
       <ResizeHandle
         target={scrollRef}
-        label={zh ? "拖动调整列表高度，双击恢复" : "Drag to resize the list · double-click to reset"}
+        label={t("Drag to resize the list · double-click to reset", "拖动调整列表高度，双击恢复", "ドラッグでリストの高さを調整・ダブルクリックでリセット")}
       />
     </section>
   );

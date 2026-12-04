@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef } from "react";
 import { X } from "@phosphor-icons/react";
-import { referenceTags } from "./domain";
+import { referenceTags, tr } from "./domain";
 import type { Row } from "./types";
 export default function Modal({
   title,
@@ -70,7 +70,7 @@ export default function Modal({
       <div className="modal-body">
         {referenceTags(evidenceRows, lang).length > 0 && <div className="reference-qualifiers detail-qualifiers">
           {referenceTags(evidenceRows, lang).map(tag => <span key={tag}>{tag}</span>)}
-          <p>{lang === "zh" ? "价格与评测配置仅作参考关联，并非该套餐的联合实测。" : "Price and benchmark configurations are references, not a joint measurement of this plan."}</p>
+          <p>{tr(lang, "Price and benchmark configurations are references, not a joint measurement of this plan.", "价格与评测配置仅作参考关联，并非该套餐的联合实测。", "価格とベンチマーク設定は参考対応であり、このプランの共同実測結果ではありません。")}</p>
         </div>}
         {children}
       </div>

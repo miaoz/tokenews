@@ -18,8 +18,9 @@ export function validatePriceFile(value, file, today = new Date().toISOString().
     if (typeof v !== "string" || !v.trim() || v !== v.trim()) fail(at, "expected non-empty trimmed text");
   };
   const bilingual = (v, at) => {
-    object(v, at, ["en", "zh"]);
+    object(v, at, ["en", "zh"], ["ja"]);
     for (const lang of ["en", "zh"]) text(v[lang], `${at}.${lang}`);
+    if (v.ja !== undefined) text(v.ja, `${at}.ja`);
   };
   const amount = (v, at) => {
     if (typeof v !== "number" || !Number.isFinite(v) || v < 0) fail(at, "expected a non-negative finite number");

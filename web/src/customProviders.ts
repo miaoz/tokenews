@@ -180,6 +180,9 @@ export function mergeCustomProviders(
       const sourceEn = url
         ? `Custom provider "${provider.name}" pricing (user-local entry, not publicly verified): ${url}`
         : `Custom provider "${provider.name}" pricing (user-local entry, not publicly verified)`;
+      const sourceJa = url
+        ? `カスタムプロバイダー「${provider.name}」の料金（ローカル入力・未検証）：${url}`
+        : `カスタムプロバイダー「${provider.name}」の料金（ローカル入力・未検証）`;
       points.push({
         id,
         // One plan per provider: its models group together (chart plan search,
@@ -218,6 +221,7 @@ export function mergeCustomProviders(
         note: "",
         decision_note: "",
         source_en: sourceEn,
+        source_ja: sourceJa,
         note_en: "",
         decision_note_en: "",
         evidence: url ? [{ label: url, url }] : [],

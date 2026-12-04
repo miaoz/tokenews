@@ -203,7 +203,7 @@ export function scoreTicks(v: View, b: Box, lang = "en"): Tick[] {
     Math.abs(Math.round(step * 10 ** digits) - step * 10 ** digits) >= 1e-9
   )
     digits++;
-  const fmt = new Intl.NumberFormat(lang === "zh" ? "zh-CN" : "en-US", {
+  const fmt = new Intl.NumberFormat(lang === "zh" ? "zh-CN" : lang === "ja" ? "ja-JP" : "en-US", {
     maximumFractionDigits: digits,
   });
   const out: Tick[] = [];

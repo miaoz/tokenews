@@ -1,5 +1,5 @@
 // Static, crawlable pages for every model maker (厂商), every provider (供应商)
-// with its plan tiers, and every model, in English and Chinese, plus the
+// with its plan tiers, and every model, in English, Chinese and Japanese, plus the
 // sitemap, llms.txt and the homepage structured data. Runs after `vite build`
 // and writes into dist/. It reads the same validated public/data/site.json the
 // explorer loads and formats it with the explorer's own helpers, so the pages
@@ -39,6 +39,8 @@ import {
   displayPlan,
   effortLabel,
   firstUrl,
+  htmlLang,
+  intlLocale,
   listPriceLine,
   manufacturer,
   mappingNoteLabel,
@@ -47,6 +49,7 @@ import {
   priceExact,
   referenceTags,
   safeUrl,
+  tr,
   unmeteredNote,
   variantLabel,
   workloadLine,
@@ -61,11 +64,14 @@ const dist = path.join(root, "dist");
 const DEFAULT_SITE = "https://tokenews.xyz";
 const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/+$/, "");
 if (!/^https:\/\/[^/]+$/.test(SITE)) throw new Error(`SITE_URL must be an https origin, got: ${SITE}`);
-// One brand name in both languages, as for makers and providers.
-const NAME = { en: SITE_NAME, zh: SITE_NAME };
+// One brand name in all languages, as for makers and providers.
+const LANGS = ["en", "zh", "ja"];
+const OG_LOCALE = { en: "en_US", zh: "zh_CN", ja: "ja_JP" };
+const NAME = { en: SITE_NAME, zh: SITE_NAME, ja: SITE_NAME };
 const OG = {
   en: { path: "/og/pareto-en.png", src: "charts/en/pareto/pareto-aa-intelligence.png" },
   zh: { path: "/og/pareto-zh.png", src: "charts/zh/pareto/帕累托_AA智力榜.png" },
+  ja: { path: "/og/pareto-en.png", src: "charts/en/pareto/pareto-aa-intelligence.png" },
 };
 
 const data = JSON.parse(
@@ -99,7 +105,7 @@ const FONT_PRELOAD = `<link rel="preload" href="/assets/${latinFont}" as="font" 
 // Static pages have no React. One inline script drives the shared theme
 // toggle, opens a collapsed evidence block when a link targets it, and marks
 // the section in view in an article's contents list.
-const PAGE_SCRIPT = `<script>document.querySelector(".theme-toggle").addEventListener("click",function(){var d=document.documentElement,t=d.dataset.theme==="dark"?"light":"dark";d.dataset.theme=t;try{localStorage.setItem("pricing-theme",t)}catch(e){}});function openTarget(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e&&e.tagName==="DETAILS"){e.open=true;e.scrollIntoView()}}addEventListener("hashchange",openTarget);openTarget();var toc=document.querySelectorAll(".toc a");if(toc.length){var hs=[].map.call(toc,function(a){return document.getElementById(a.hash.slice(1))}),spy=function(){var c=null;hs.forEach(function(h){if(h&&h.getBoundingClientRect().top<innerHeight*0.3)c=h});toc.forEach(function(a,i){a.setAttribute("aria-current",hs[i]===c)})};addEventListener("scroll",spy,{passive:true});spy()}</script>`;
+const PAGE_SCRIPT = `<script>document.querySelector(".theme-toggle").addEventListener("click",function(){var d=document.documentElement,t=d.dataset.theme==="dark"?"light":"dark";d.dataset.theme=t;try{localStorage.setItem("pricing-theme",t)}catch(e){}});document.querySelectorAll(".language-switch a[data-lang]").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem("pricing-language",a.dataset.lang)}catch(e){}})});function openTarget(){var e=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e&&e.tagName==="DETAILS"){e.open=true;e.scrollIntoView()}}addEventListener("hashchange",openTarget);openTarget();var toc=document.querySelectorAll(".toc a");if(toc.length){var hs=[].map.call(toc,function(a){return document.getElementById(a.hash.slice(1))}),spy=function(){var c=null;hs.forEach(function(h){if(h&&h.getBoundingClientRect().top<innerHeight*0.3)c=h});toc.forEach(function(a,i){a.setAttribute("aria-current",hs[i]===c)})};addEventListener("scroll",spy,{passive:true});spy()}</script>`;
 const configById = new Map(data.configurations.map((c) => [c.configuration_id, c]));
 
 // ---------------------------------------------------------------------------
@@ -164,7 +170,9 @@ const tokens = (p, lang) =>
     ? "—"
     : lang === "zh"
       ? `${fmt(p.monthly_yi, lang)} 亿`
-      : `${fmt(p.monthly_yi / 10, lang)}B`;
+      : lang === "ja"
+        ? `${fmt(p.monthly_yi, lang)} 億`
+        : `${fmt(p.monthly_yi / 10, lang)}B`;
 const fee = (p) =>
   p.price_usd == null ? null : usd(p.price_usd) + (p.local_price ? ` (${p.local_price})` : "");
 const feeRange = (ps) => {
@@ -177,14 +185,14 @@ const clip = (s, lang) => {
   const max = 160;
   if (s.length <= max) return s;
   let cut = s.slice(0, max - 1);
-  if (lang === "zh") {
+  if (lang === "zh" || lang === "ja") {
     if (/[A-Za-z0-9.$]/.test(s[max - 1]) && /[A-Za-z0-9.$]/.test(cut.at(-1) ?? ""))
       cut = cut.replace(/[A-Za-z0-9.$]+$/, "");
   } else {
     const space = cut.lastIndexOf(" ");
     if (space > 0) cut = cut.slice(0, space);
   }
-  return cut.replace(/[\s,;:.，；。：（(、—–-]+$/, "") + "…";
+  return cut.replace(/[\s,;:.，；。：（(、・—–-「『【]+$/, "") + "…";
 };
 const plural = (n, word, words = word + "s") => `${n} ${n === 1 ? word : words}`;
 const unmetered = (p) => p.unmetered || p.real_usd_per_mtok === 0;
@@ -193,6 +201,19 @@ const planName = (p, lang) => {
   if (plan.startsWith("GLM "))
     plan = plan.replaceAll("老客", "v2").replaceAll("新客", "v3");
   if (lang === "zh") return displayPlan(plan, lang);
+  if (lang === "ja") {
+    if (p.plan_en) {
+      return p.plan_en
+        .replaceAll(" (Night 0.8x)", "（夜間 0.8×）")
+        .replaceAll(" (Day)", "（昼間）")
+        .replaceAll("(CN)", "(中国版)")
+        .replace(/\bOff-peak\b/gi, "オフピーク")
+        .replace(/\bPeak\b/g, "ピーク")
+        .replaceAll("promo until ", "キャンペーン期間 ")
+        .replaceAll("introductory price until ", "導入価格期間 ");
+    }
+    return displayPlan(plan, "ja");
+  }
   if (p.plan_en) return p.plan_en;
   const words = {
     "Kimi 会员 49": "Kimi Andante (CN)",
@@ -221,8 +242,8 @@ const listPrice = (lp) => {
   const f = (n) => formatApiAmount(n, lp.currency);
   return { cached: f(lp.cached), input: f(lp.input), output: f(lp.output) };
 };
-const CONF = { high: ["High", "高"], medium: ["Medium", "中"], low: ["Low", "低"] };
-const conf = (c, lang) => CONF[c]?.[lang === "zh" ? 1 : 0] ?? c;
+const CONF = { high: ["High", "高", "高"], medium: ["Medium", "中", "中"], low: ["Low", "低", "低"] };
+const conf = (c, lang) => CONF[c]?.[lang === "zh" ? 1 : lang === "ja" ? 2 : 0] ?? c;
 const BOARD_ZH = {
   aa_intelligence_index_v5_0_2: "AA 智力指数榜 v5.0.2",
   aa_intelligence_index_v5_0_1: "AA 智力指数榜 v5.0.1",
@@ -242,6 +263,26 @@ const BOARD_ZH = {
   deepswe_v1_1: "DeepSWE v1.1",
   deepswe_1_1: "DeepSWE v1.1",
 };
+const BOARD_JA = {
+  aa_intelligence_index_v5_0_2: "AA 知能指数 v5.0.2",
+  aa_intelligence_index_v5_0_1: "AA 知能指数 v5.0.1",
+  aa_intelligence_index: "AA 知能指数",
+  terminal_bench_v4_1: "Terminal-Bench 4.1",
+  terminal_bench_4: "Terminal-Bench 4.0",
+  aa_terminal_bench_v4_1: "Terminal-Bench 4.1（AA）",
+  aa_terminal_bench_4: "Terminal-Bench 4.1（AA）",
+  arena_code_current: "Code Arena ウェブ開発",
+  arena_code: "Code Arena ウェブ開発",
+  arena_agent_mode_current: "Agent Arena",
+  arena_agent_mode: "Agent Arena",
+  aa_coding_agent_index_v2_1: "AA コーディング Agent 指数 v2.1",
+  aa_coding_agent_index: "AA コーディング Agent 指数",
+  open_design_arena_current: "OpenDesign デザイン",
+  open_design_arena: "OpenDesign デザイン",
+  deepswe_v1_1: "DeepSWE v1.1",
+  deepswe_1_1: "DeepSWE v1.1",
+  crusader_bench_v1_7: "Crusader Bench v1.7",
+};
 const METRIC_ZH = {
   "Intelligence Index": "智力指数",
   "Resolution Rate %": "解决率 %",
@@ -251,11 +292,24 @@ const METRIC_ZH = {
   "Average task score": "平均任务分",
   "Pass@1 %": "Pass@1 %",
 };
+const METRIC_JA = {
+  "Intelligence Index": "知能指数",
+  "Resolution Rate %": "解決率 %",
+  "Arena Score": "Arena スコア",
+  "Net Improvement %": "純改善率 %",
+  "Coding Agent Index": "コーディング Agent 指数",
+  "Average task score": "平均タスクスコア",
+  "Pass@1 %": "Pass@1 %",
+};
 const boardName = (b, lang) =>
-  lang === "zh" && BOARD_ZH[b] ? BOARD_ZH[b] + (data.boards[b].current === false ? `（历史快照 ${data.boards[b].snapshot}）` : "") : data.boards[b].name;
+  lang === "zh" && BOARD_ZH[b]
+    ? BOARD_ZH[b] + (data.boards[b].current === false ? `（历史快照 ${data.boards[b].snapshot}）` : "")
+    : lang === "ja" && BOARD_JA[b]
+      ? BOARD_JA[b] + (data.boards[b].current === false ? `（過去スナップショット ${data.boards[b].snapshot}）` : "")
+      : data.boards[b].name;
 const metricName = (b, lang) => {
   const m = data.boards[b].metric;
-  return lang === "zh" ? METRIC_ZH[m] ?? m : m;
+  return lang === "zh" ? METRIC_ZH[m] ?? m : lang === "ja" ? METRIC_JA[m] ?? m : m;
 };
 const BOARD_ORDER = Object.keys(data.boards);
 const evidenceId = (p) => `ev-${slug(p.id)}`;
@@ -426,7 +480,7 @@ const makerList = [...makers.values()].sort(
 );
 const providerList = [...providers.values()].sort((a, b) => b.points.length - a.points.length || a.name.localeCompare(b.name));
 const modelList = [...models.values()].sort((a, b) => a.maker.localeCompare(b.maker) || a.name.localeCompare(b.name));
-const makerLabel = (v, lang) => (v.name !== "Other" ? v.name : lang === "zh" ? "其他厂商" : "Other makers");
+const makerLabel = (v, lang) => (v.name !== "Other" ? v.name : tr(lang, "Other makers", "其他厂商", "その他の開発元"));
 
 const comparisons = buildComparisons(models);
 const comparisonsOf = (m) => comparisons.filter((c) => c.a === m || c.b === m);
@@ -465,15 +519,15 @@ const siteUpdated = latest(
 );
 const kindLabel = (pr, lang) =>
   ({
-    official: ["Official (own models only)", "官方（仅自家模型）"],
-    reseller: ["Third-party (other makers' models)", "第三方（其他厂商的模型）"],
-    mixed: ["Own and other makers' models", "自家与其他厂商的模型"],
-  })[pr.kind][lang === "zh" ? 1 : 0];
+    official: ["Official (own models only)", "官方（仅自家模型）", "公式（自社モデルのみ）"],
+    reseller: ["Third-party (other makers' models)", "第三方（其他厂商的模型）", "サードパーティ（他社モデルを提供）"],
+    mixed: ["Own and other makers' models", "自家与其他厂商的模型", "自社および他社モデル"],
+  })[pr.kind][lang === "zh" ? 1 : lang === "ja" ? 2 : 0];
 
 // ---------------------------------------------------------------------------
 // URLs.
 // ---------------------------------------------------------------------------
-const prefix = (lang) => (lang === "zh" ? "/zh" : "");
+const prefix = (lang) => (lang === "en" ? "" : `/${lang}`);
 const U = {
   home: (lang) => explorerPath(lang),
   makers: (lang) => `${prefix(lang)}/makers/`,
@@ -509,7 +563,7 @@ const providerLink = (name, lang) => link(providerPagePath(name, lang), name);
 const modelLink = (m, lang) => link(U.model(m, lang), m.name);
 const compareName = (c) => `${c.a.name} vs ${c.b.name}`;
 const compareLink = (c, lang) => link(U.compare(c, lang), compareName(c));
-const join = (items, lang) => items.join(lang === "zh" ? "、" : ", ");
+const join = (items, lang) => items.join(lang === "en" ? ", " : "、");
 
 // ---------------------------------------------------------------------------
 // Page shell: full metadata on every page.
@@ -531,7 +585,7 @@ const WEBSITE = {
   name: SITE_NAME,
   description: TAGLINE.en,
   url: `${SITE}/`,
-  inLanguage: ["en", "zh-CN"],
+  inLanguage: ["en", "zh-CN", "ja"],
   publisher: { "@id": `${SITE}/#organization` },
 };
 const breadcrumbs = (items) => ({
@@ -543,14 +597,13 @@ const breadcrumbs = (items) => ({
     item: abs(url),
   })),
 });
-// `alt` is the same page in the other language, or null for English-only
+// `alts` is `{ en, zh, ja }` for localized pages, or null for English-only
 // pages (news). `byline` replaces the data-updated line under the lead;
 // `published` and `tags` add article metadata; `image` ({url, width, height,
 // type, alt}) replaces the default Pareto chart as the social image.
 // `bare` pages render their own heading block after the breadcrumb.
-function page({ lang, section, path: urlPath, alt, title, description, keywords, h1, kicker, lead, body, crumbs, graph, ogType = "website", byline, published, tags = [], image, bare = false, fingerprint }) {
-  const zh = lang === "zh";
-  const t = (en, cn) => (zh ? cn : en);
+function page({ lang, section, path: urlPath, alts, title, description, keywords, h1, kicker, lead, body, crumbs, graph, ogType = "website", byline, published, tags = [], image, bare = false, fingerprint }) {
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
   const url = abs(urlPath);
   pageUpdates.set(urlPath, graph.modified ?? updated);
   if (fingerprint !== undefined) pageFingerprints.set(urlPath, hashFingerprint(fingerprint));
@@ -559,7 +612,11 @@ function page({ lang, section, path: urlPath, alt, title, description, keywords,
     width: 2880,
     height: 1928,
     type: "image/png",
-    alt: t("Price–capability Pareto chart of AI subscriptions", "AI 订阅价格–能力帕累托图"),
+    alt: t(
+      "Price–capability Pareto chart of AI subscriptions",
+      "AI 订阅价格–能力帕累托图",
+      "AIサブスクリプションの価格対性能パレート図",
+    ),
   };
   const fullTitle = `${title} | ${NAME[lang]}`;
   const dedupedKeywords = [...new Set(keywords.filter(Boolean))];
@@ -580,7 +637,7 @@ function page({ lang, section, path: urlPath, alt, title, description, keywords,
         name: title,
         headline: h1,
         description,
-        inLanguage: zh ? "zh-CN" : "en",
+        inLanguage: htmlLang(lang),
         isPartOf: { "@id": `${SITE}/#website` },
         publisher: { "@id": `${SITE}/#organization` },
         dateModified: graph.modified ?? updated,
@@ -594,8 +651,20 @@ function page({ lang, section, path: urlPath, alt, title, description, keywords,
       ...(graph.extra ?? []),
     ],
   };
+  const hreflangTags = alts
+    ? `<link rel="alternate" hreflang="en" href="${abs(alts.en)}" />
+<link rel="alternate" hreflang="zh-CN" href="${abs(alts.zh)}" />
+<link rel="alternate" hreflang="ja" href="${abs(alts.ja)}" />
+<link rel="alternate" hreflang="x-default" href="${abs(alts.en)}" />`
+    : `<link rel="alternate" hreflang="${htmlLang(lang)}" href="${url}" />
+<link rel="alternate" hreflang="x-default" href="${url}" />`;
+  const ogAltLocales = alts
+    ? LANGS.filter((l) => l !== lang)
+        .map((l) => `<meta property="og:locale:alternate" content="${OG_LOCALE[l]}" />\n`)
+        .join("")
+    : "";
   return `<!doctype html>
-<html lang="${zh ? "zh-CN" : "en"}">
+<html lang="${htmlLang(lang)}">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -609,14 +678,7 @@ function page({ lang, section, path: urlPath, alt, title, description, keywords,
 <meta name="theme-color" content="#0f1113" media="(prefers-color-scheme: dark)" />
 <link rel="canonical" href="${url}" />
 <link rel="alternate" type="text/markdown" href="${urlPath}index.md" title="Markdown" />
-${
-  alt
-    ? `<link rel="alternate" hreflang="${zh ? "zh-CN" : "en"}" href="${url}" />
-<link rel="alternate" hreflang="${zh ? "en" : "zh-CN"}" href="${abs(alt)}" />
-<link rel="alternate" hreflang="x-default" href="${abs(zh ? alt : urlPath)}" />`
-    : `<link rel="alternate" hreflang="${zh ? "zh-CN" : "en"}" href="${url}" />
-<link rel="alternate" hreflang="x-default" href="${url}" />`
-}
+${hreflangTags}
 ${news.length ? `<link rel="alternate" type="application/rss+xml" title="${SITE_NAME} news" href="${abs(U.feed())}" />\n` : ""}
 <link rel="alternate" type="text/plain" title="llms.txt" href="${SITE}/llms.txt" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -628,9 +690,8 @@ ${FONT_PRELOAD}
 <meta property="og:title" content="${esc(title)}" />
 <meta property="og:description" content="${esc(description)}" />
 <meta property="og:url" content="${url}" />
-<meta property="og:locale" content="${zh ? "zh_CN" : "en_US"}" />
-${alt ? `<meta property="og:locale:alternate" content="${zh ? "en_US" : "zh_CN"}" />\n` : ""}
-<meta property="og:image" content="${esc(og.url)}" />
+<meta property="og:locale" content="${OG_LOCALE[lang]}" />
+${ogAltLocales}<meta property="og:image" content="${esc(og.url)}" />
 ${og.type ? `<meta property="og:image:type" content="${og.type}" />\n` : ""}${og.width ? `<meta property="og:image:width" content="${og.width}" />\n<meta property="og:image:height" content="${og.height}" />\n` : ""}<meta property="og:image:alt" content="${esc(og.alt)}" />
 ${published ? `<meta property="article:published_time" content="${published}" />\n` : ""}${ogType === "article" ? `<meta property="article:modified_time" content="${graph.modified ?? updated}" />\n` : ""}${tags.map((x) => `<meta property="article:tag" content="${esc(x)}" />\n`).join("")}<meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="${esc(title)}" />
@@ -641,10 +702,10 @@ ${published ? `<meta property="article:published_time" content="${published}" />
 ${jsonLd(ld)}
 </head>
 <body>
-<a class="skip-link" href="#main">${t("Skip to content", "跳到正文")}</a>
-${renderToStaticMarkup(createElement(SiteHeader, { lang, current: section, languageHref: alt ?? U.home(zh ? "en" : "zh") }))}
+<a class="skip-link" href="#main">${t("Skip to content", "跳到正文", "本文へスキップ")}</a>
+${renderToStaticMarkup(createElement(SiteHeader, { lang, current: section, languageHrefs: alts ?? { en: urlPath, zh: U.home("zh"), ja: U.home("ja") } }))}
 <main id="main" class="page static-page" data-section="${esc(section ?? "")}">
-<nav class="crumbs" aria-label="${t("Breadcrumb", "面包屑")}"><ol>${crumbs
+<nav class="crumbs" aria-label="${t("Breadcrumb", "面包屑", "パンくずリスト")}"><ol>${crumbs
     .map(([n, h], i) => (i === crumbs.length - 1 ? `<li aria-current="page">${esc(n)}</li>` : `<li><a href="${h}">${esc(n)}</a></li>`))
     .join("")}</ol></nav>
 ${
@@ -652,7 +713,7 @@ ${
       ? ""
       : `${kicker ? `<p class="kicker">${kicker}</p>\n` : ""}<h1>${esc(h1)}</h1>
 <p class="lead">${lead}</p>
-<p class="updated">${byline ?? `${t("Plan & benchmark data snapshot", "套餐与榜单数据快照")} <time datetime="${updated}">${updated}</time> · <a href="${U.method(lang)}">${t("How real prices are computed", "真实单价的计算方法")}</a>`}</p>
+<p class="updated">${byline ?? `${t("Plan & benchmark data snapshot", "套餐与榜单数据快照", "プラン・ベンチマークデータスナップショット")} <time datetime="${updated}">${updated}</time> · <a href="${U.method(lang)}">${t("How real prices are computed", "真实单价的计算方法", "実質単価の算出方法")}</a>`}</p>
 `
   }${body}
 </main>
@@ -668,7 +729,7 @@ ${PAGE_SCRIPT}${body.includes("data-sortable") ? '\n<script src="/table-sort.js"
 // ---------------------------------------------------------------------------
 // A column whose cells are all bare figures ($0.0012, 31.5B, 13.3×, #1 / 60,
 // $20/mo, —) is right-aligned so the numbers line up.
-const FIGURE = /^(?:—|(?:≈|#)?[$¥€]?\d[\d.,]*(?:\s*[%×KMBT亿万])?(?:\/\S+)?(?:\s*\/\s*\d+)?)$/;
+const FIGURE = /^(?:—|(?:≈|#)?[$¥€]?\d[\d.,]*(?:\s*[%×KMBT亿億万])?(?:\/\S+)?(?:\s*\/\s*\d+)?)$/;
 const isFigure = (cell) => FIGURE.test(String(cell).replace(/<[^>]+>/g, "").trim());
 const table = (caption, head, rows, sorting) => {
   const num = head.map((_, i) => i > 0 && rows.length > 0 && rows.every((r) => isFigure(r[i])) && rows.some((r) => String(r[i]).replace(/<[^>]+>/g, "").trim() !== "—"));
@@ -722,31 +783,38 @@ const vsList = (p) => {
   return ratio == null ? "—" : `${fmt(ratio, "en", 1)}×`;
 };
 const billingLabel = (p, lang) =>
-  p.billing === "metered" ? (lang === "zh" ? "按量 API" : "Metered API") : lang === "zh" ? "订阅" : "Subscription";
+  p.billing === "metered"
+    ? tr(lang, "Metered API", "按量 API", "従量課金 API")
+    : tr(lang, "Subscription", "订阅", "サブスクリプション");
 const feeCell = (p, lang) =>
-  fee(p) ? `<span class="nw">${esc(fee(p))}${lang === "zh" ? "/月" : "/mo"}</span>` : "—";
+  fee(p) ? `<span class="nw">${esc(fee(p))}${tr(lang, "/mo", "/月", "/月")}</span>` : "—";
 const lockLink = (m, lang) => U.explorer(lang, `&lock=${encodeURIComponent(`model:${m.id}`)}`);
 const planLink = (p, lang) => link(U.plan(p, lang), planName(p, lang));
 
 // The dialog's real-price formula, word for word.
 function formula(p, lang) {
-  const t = (en, cn) => (lang === "zh" ? cn : en);
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
   if (p.billing === "metered")
     return p.workload === "anthropic"
       ? t(
           "Metered API · public token prices weighted by the Anthropic workload (input share at the 5-minute cache-write rate).",
           "按量 API · 三段公开标价按 Anthropic 统一负载加权（普通输入份额按 5 分钟缓存写价计）。",
+          "従量課金 API · 公開単価を Anthropic ワークロード比率で加重（入力分は5分キャッシュ書込レート適用）。",
         )
-      : t("Metered API · public token prices weighted by the stated comparison workload.", "按量 API · 公开标价按注明的比较负载加权。");
+      : t(
+          "Metered API · public token prices weighted by the stated comparison workload.",
+          "按量 API · 公开标价按注明的比较负载加权。",
+          "従量課金 API · 公開単価を明記された比較ワークロードで加重計算。",
+        );
   if (unmetered(p))
-    return `${price(p.price_usd)} ${t("/ month", "/ 月")} ÷ ${t("unbounded usage", "无界可用量")} → ≈$0 / MTok · ${unmeteredNote(p, lang)} · ${t("promotional price, not a permanent allowance", "促销价，非永久口径")}`;
-  return `${price(p.price_usd)} ${t("/ month", "/ 月")}${p.currency === "CNY" ? ` (¥${p.original_price})` : ""} ÷ ${number(p.monthly_tokens, lang, 0)} tokens × 1,000,000 ≈ ${priceExact(p.real_usd_per_mtok)} / MTok`;
+    return `${price(p.price_usd)} ${t("/ month", "/ 月", "/ 月")} ÷ ${t("unbounded usage", "无界可用量", "上限なしの利用枠")} → ≈$0 / MTok · ${unmeteredNote(p, lang)} · ${t("promotional price, not a permanent allowance", "促销价，非永久口径", "キャンペーン価格（恒久枠ではありません）")}`;
+  return `${price(p.price_usd)} ${t("/ month", "/ 月", "/ 月")}${p.currency === "CNY" ? ` (¥${p.original_price})` : ""} ÷ ${number(p.monthly_tokens, lang, 0)} tokens × 1,000,000 ≈ ${priceExact(p.real_usd_per_mtok)} / MTok`;
 }
 
 // Everything the "Behind the number" dialog shows for one plan × model point.
 function evidenceBlock(p, lang) {
   const zh = lang === "zh";
-  const t = (en, cn) => (zh ? cn : en);
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
   const basis =
     p.billing === "subscription" && !unmetered(p)
       ? [
@@ -754,7 +822,11 @@ function evidenceBlock(p, lang) {
           p.list_price
             ? listPriceLine(p, lang) +
               (p.list_blended_usd_per_mtok != null
-                ? t(` · comparison-load blended ≈ ${price(p.list_blended_usd_per_mtok)}/MTok`, `；比较负载加权 ≈ ${price(p.list_blended_usd_per_mtok)}/MTok`)
+                ? t(
+                    ` · comparison-load blended ≈ ${price(p.list_blended_usd_per_mtok)}/MTok`,
+                    `；比较负载加权 ≈ ${price(p.list_blended_usd_per_mtok)}/MTok`,
+                    `・比較ワークロード加重 ≈ ${price(p.list_blended_usd_per_mtok)}/MTok`,
+                  )
                 : "")
             : "",
         ]
@@ -764,45 +836,52 @@ function evidenceBlock(p, lang) {
       : "";
   const maps = (mappingsByPoint.get(p.id) ?? []).sort((a, b) => BOARD_ORDER.indexOf(a.board) - BOARD_ORDER.indexOf(b.board));
   const qualifications = referenceTags(maps.length ? maps.map(mapping=>({point:p,mapping})) : [{point:p,mapping:null}], lang);
+  const pickNote = (zhVal, enVal, jaVal) =>
+    zh ? zhVal : lang === "ja" ? (jaVal ?? enVal ?? zhVal) : (enVal ?? zhVal);
   const texts = [
-    zh ? p.source : p.source_en ?? p.source,
-    p.decision_note ? (zh ? p.decision_note : p.decision_note_en ?? p.decision_note) : "",
-    p.note && p.note !== p.decision_note ? (zh ? p.note : p.note_en ?? p.note) : "",
+    pickNote(p.source, p.source_en, p.source_ja),
+    p.decision_note ? pickNote(p.decision_note, p.decision_note_en, p.decision_note_ja) : "",
+    p.note && p.note !== p.decision_note ? pickNote(p.note, p.note_en, p.note_ja) : "",
   ].filter(Boolean);
   const links = [
     ...p.evidence.map((e) => (safeUrl(e.url) ? ext(e.url, e.label) : "")).filter(Boolean),
     ext(
       `${REPO}/tree/main/data/research`,
-      t("Browse the public evidence archive", "浏览公开证据存档"),
-      t(`Browse public evidence archive for ${planName(p, lang)} on ${models.get(p.model).name}`, `浏览 ${models.get(p.model).name}（${planName(p, lang)}）的公开证据存档`),
+      t("Browse the public evidence archive", "浏览公开证据存档", "公開エビデンスアーカイブを閲覧"),
+      t(
+        `Browse public evidence archive for ${planName(p, lang)} on ${models.get(p.model).name}`,
+        `浏览 ${models.get(p.model).name}（${planName(p, lang)}）的公开证据存档`,
+        `${models.get(p.model).name}（${planName(p, lang)}）の公開エビデンスアーカイブを閲覧`,
+      ),
     ),
   ];
+  const hasJaText = Boolean(p.note_ja || p.decision_note_ja || p.source_ja);
   return `<details class="evidence" id="${evidenceId(p)}"><summary><span class="ev-plan">${esc(planName(p, lang))}</span><span class="ev-channel">${esc(p.channel)}</span><span class="ev-price">${unmetered(p) ? "≈$0" : priceExact(p.real_usd_per_mtok)}<small>/MTok</small></span></summary>
 <div class="ev-body">
 ${qualifications.length ? `<p class="note">${qualifications.map(esc).join(' · ')}</p>` : ''}
 ${kv([
-  [t("Plan", "套餐"), `${planLink(p, lang)} · ${providerLink(p.channel, lang)}`],
-  [t("Data date", "数据日期"), esc(dataDateLine(p, lang)) || null],
-  [t("Real price / MTok", "真实单价 / MTok"), unmetered(p) ? "≈$0" : priceExact(p.real_usd_per_mtok)],
-  [t("Monthly tokens", "月 token"), p.monthly_tokens == null ? null : `${number(p.monthly_tokens, lang, 0)} <small>(${tokens(p, lang)})</small>`],
-  [t("Quota confidence", "额度置信度"), conf(p.confidence, lang)],
-  [t("Calculation", "计算"), `<span class="formula-inline">${esc(formula(p, lang))}</span>`],
-  [t("Quota basis", "额度口径"), basis || null],
+  [t("Plan", "套餐", "プラン"), `${planLink(p, lang)} · ${providerLink(p.channel, lang)}`],
+  [t("Data date", "数据日期", "データ日付"), esc(dataDateLine(p, lang)) || null],
+  [t("Real price / MTok", "真实单价 / MTok", "実質単価 / MTok"), unmetered(p) ? "≈$0" : priceExact(p.real_usd_per_mtok)],
+  [t("Monthly tokens", "月 token", "月間トークン数"), p.monthly_tokens == null ? null : `${number(p.monthly_tokens, lang, 0)} <small>(${tokens(p, lang)})</small>`],
+  [t("Quota confidence", "额度置信度", "上限信頼度"), conf(p.confidence, lang)],
+  [t("Calculation", "计算", "計算式"), `<span class="formula-inline">${esc(formula(p, lang))}</span>`],
+  [t("Quota basis", "额度口径", "上限基準"), basis || null],
   [
-    t("Benchmark mapping", "评测映射"),
+    t("Benchmark mapping", "评测映射", "ベンチマーク対応"),
     maps.length
       ? // One line per board: a point maps to every archived configuration of its model.
         BOARD_ORDER.filter((b) => maps.some((x) => x.board === b))
           .map((b) => {
             const own = maps.filter((x) => x.board === b);
             const levels = [...new Set(own.map((x) => conf(x.mapping_confidence, lang)))].join(" / ");
-            return `${esc(boardName(b, lang))}: ${levels} <small>(${zh ? `${own.length} 个配置` : plural(own.length, "configuration")})</small>`;
+            return `${esc(boardName(b, lang))}: ${levels} <small>(${zh ? `${own.length} 个配置` : lang === "ja" ? `${own.length} 件の設定` : plural(own.length, "configuration")})</small>`;
           })
-          .join("<br />") + `<small class="block">${t("Mapping confidence: how directly each score refers to the model served here.", "映射置信度：分数与此处所服务模型的对应程度。")}</small>`
+          .join("<br />") + `<small class="block">${t("Mapping confidence: how directly each score refers to the model served here.", "映射置信度：分数与此处所服务模型的对应程度。", "対応信頼度：各スコアが提供モデルにどれだけ直接対応しているかを示します。")}</small>`
       : null,
   ],
 ])}
-<h3>${t("Adoption evidence · source and rationale", "采用依据 · 原始来源文字")}${zh ? "" : ` <small>(${t("translated from the Chinese record", "")})</small>`}</h3>
+<h3>${t("Adoption evidence · source and rationale", "采用依据 · 原始来源文字", "採用根拠・出典と理由")}${zh ? "" : lang === "ja" ? (hasJaText ? "" : " <small>（中国語の原記録からの英訳）</small>") : " <small>(translated from the Chinese record)</small>"}</h3>
 ${texts.map((x) => `<p class="original-text">${esc(x)}</p>`).join("")}
 <p class="source-links">${links.join(" · ")}</p>
 </div></details>`;
@@ -810,40 +889,52 @@ ${texts.map((x) => `<p class="original-text">${esc(x)}</p>`).join("")}
 
 // One leaderboard's archived configurations for a model, as the dialog shows them.
 const currentScoreFlags = (c, lang) =>
-  (c.score_is_preliminary ? `<small>${lang === 'zh' ? '初步成绩' : 'Preliminary'}</small>` : '');
+  (c.score_is_preliminary ? `<small>${tr(lang, "Preliminary", "初步成绩", "暫定スコア")}</small>` : "");
 function configTable(b, lang) {
   const zh = lang === "zh";
-  const t = (en, cn) => (zh ? cn : en);
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
   const bName = boardName(b.board, lang);
   const rows = b.configs.map((c) => {
     const median = c.median_cost_usd_per_task ?? c.median_cost_per_task_usd ?? null;
-    const src = firstUrl(zh ? c.source : c.source_en ?? c.source) ?? firstUrl(c.source);
-    const note = zh ? c.record_note_zh : c.record_note_en;
+    const src = firstUrl(zh ? c.source : lang === "ja" ? (c.source_ja ?? c.source_en ?? c.source) : (c.source_en ?? c.source)) ?? firstUrl(c.source);
+    const note = zh ? c.record_note_zh : lang === "ja" ? (c.record_note_ja ?? c.record_note_en) : c.record_note_en;
     const vLabel = variantLabel(c.variant, lang);
     return [
       `${esc(vLabel)}${c.board_label && c.board_label !== c.variant ? `<small>${esc(c.board_label)}</small>` : ""}${note ? `<small class="original-text">${esc(note)}</small>` : ""}`,
-      `<strong>${fmt(c.score, lang, 4)}</strong>${c.score_is_estimated ? ` <small>${t("AA estimate", "AA 估计值")}</small>` : ""}${c.score_is_self_reported ? ` <small>${t("vendor self-report", "厂商自报")}</small>` : ""}${currentScoreFlags(c, lang)}`,
+      `<strong>${fmt(c.score, lang, 4)}</strong>${c.score_is_estimated ? ` <small>${t("AA estimate", "AA 估计值", "AA 推計値")}</small>` : ""}${c.score_is_self_reported ? ` <small>${t("vendor self-report", "厂商自报", "自己申告")}</small>` : ""}${currentScoreFlags(c, lang)}`,
       c.score_low == null && c.score_high == null ? "—" : `${fmt(c.score_low, lang)} – ${fmt(c.score_high, lang)}`,
       `${esc(c.agent_harness ?? "—")} / ${esc(effortLabel(c.reasoning_effort, lang) ?? "—")} / ${esc(c.service_mode ?? "—")}`,
       `${c.mean_cost_usd_per_task == null ? "—" : price(c.mean_cost_usd_per_task)} / ${median == null ? "—" : price(median)}`,
       esc(c.checked_at ?? "—"),
       [
-        src && safeUrl(src) ? ext(src, t("Source", "来源"), t(`${bName} source for ${vLabel}`, `${vLabel} 在 ${bName} 的来源`)) : "",
-        c.archive_url ? ext(c.archive_url, t("Archive", "存档"), t(`${bName} archive for ${vLabel}`, `${vLabel} 在 ${bName} 的存档`)) : "",
+        src && safeUrl(src) ? ext(src, t("Source", "来源", "出典"), t(`${bName} source for ${vLabel}`, `${vLabel} 在 ${bName} 的来源`, `${bName} における ${vLabel} の出典`)) : "",
+        c.archive_url ? ext(c.archive_url, t("Archive", "存档", "アーカイブ"), t(`${bName} archive for ${vLabel}`, `${vLabel} 在 ${bName} 的存档`, `${bName} における ${vLabel} のアーカイブ`)) : "",
       ].filter(Boolean).join(" · ") || "—",
     ];
   });
-  return `<details class="configs"><summary>${esc(boardName(b.board, lang))} <small>${zh ? `${b.configs.length} 个配置` : plural(b.configs.length, "configuration")}</small></summary>
+  return `<details class="configs"><summary>${esc(boardName(b.board, lang))} <small>${zh ? `${b.configs.length} 个配置` : lang === "ja" ? `${b.configs.length} 件の設定` : plural(b.configs.length, "configuration")}</small></summary>
 ${table(
-  t(`${boardName(b.board, lang)}: every archived configuration (${data.boards[b.board].metric})`, `${boardName(b.board, lang)}：全部存档配置（${metricName(b.board, lang)}）`),
-  [t("Configuration", "配置"), t("Score", "分数"), t("Score interval", "分数区间"), t("Harness / effort / mode", "框架 / 强度 / 模式"), t("Source task cost (mean / median)", "来源任务成本（均值 / 中位数）"), t("Checked", "核对日期"), t("Links", "链接")],
+  t(
+    `${boardName(b.board, lang)}: every archived configuration (${data.boards[b.board].metric})`,
+    `${boardName(b.board, lang)}：全部存档配置（${metricName(b.board, lang)}）`,
+    `${boardName(b.board, lang)}：全アーカイブ設定（${metricName(b.board, lang)}）`,
+  ),
+  [
+    t("Configuration", "配置", "設定"),
+    t("Score", "分数", "スコア"),
+    t("Score interval", "分数区间", "スコア区間"),
+    t("Harness / effort / mode", "框架 / 强度 / 模式", "ハーネス / 強度 / モード"),
+    t("Source task cost (mean / median)", "来源任务成本（均值 / 中位数）", "出典タスクコスト（平均 / 中央値）"),
+    t("Checked", "核对日期", "確認日"),
+    t("Links", "链接", "リンク"),
+  ],
   rows,
 )}</details>`;
 }
 
 // News lists: the newest articles first, with date, title and summary.
 const formatDay = (d, lang) =>
-  new Intl.DateTimeFormat(lang === "zh" ? "zh-CN" : "en-US", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
+  new Intl.DateTimeFormat(intlLocale(lang), { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
 const newsItems = (articles, lang) =>
   `<ul class="news-list">${articles
     .map(
@@ -853,15 +944,15 @@ const newsItems = (articles, lang) =>
     .join("")}</ul>`;
 const relatedNews = (articles, lang) =>
   articles.length
-    ? `<section aria-labelledby="news"><h2 id="news">${lang === "zh" ? "相关资讯" : "Related news"}</h2>${lang === "zh" ? '<p class="note">资讯目前只有英文版。</p>' : ""}${newsItems(articles.slice(0, 8), lang)}${
-        articles.length > 8 ? moreLink(U.news(), lang === "zh" ? "全部资讯" : "All news") : ""
+    ? `<section aria-labelledby="news"><h2 id="news">${tr(lang, "Related news", "相关资讯", "関連ニュース")}</h2>${lang === "zh" ? '<p class="note">资讯目前只有英文版。</p>' : lang === "ja" ? '<p class="note">ニュース記事は現在英語版のみです。</p>' : ""}${newsItems(articles.slice(0, 8), lang)}${
+        articles.length > 8 ? moreLink(U.news(), tr(lang, "All news", "全部资讯", "すべてのニュース")) : ""
       }</section>`
     : "";
 
 function codingPlanReviews(reviews, lang) {
   if (!reviews.length) return "";
-  const zh = lang === "zh";
-  return `<section aria-labelledby="coding-plan-reviews"><h2 id="coding-plan-reviews">${zh ? "渠道可用性与待核实项" : "Channel availability and pending verification"}</h2><p>${zh ? "已确认的型号、费率和额度会进入上方价格表；以下记录说明其他可用渠道及暂未计算价格的原因。" : "Verified model, rate and quota combinations appear in the price tables above. These records explain other channels and why a price has not been calculated."}</p>${table(zh ? "第三方套餐核实记录" : "Third-party plan review", [zh ? "供应商" : "Provider", zh ? "模型" : "Models", zh ? "核实日期" : "Checked", zh ? "状态与依据" : "Status and evidence"], reviews.map(r => [providerLink(r.channel, lang), join(r.models.map(id=>modelLink(models.get(id), lang)), lang), esc(r.checkedAt), `${esc(r.note[lang])} ${(r.relatedModels ?? []).map(id=>modelLink(models.get(id), lang)).join(" · ")} ${ext(r.source, zh ? "官方来源" : "Official source")}`]))}</section>`;
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
+  return `<section aria-labelledby="coding-plan-reviews"><h2 id="coding-plan-reviews">${t("Channel availability and pending verification", "渠道可用性与待核实项", "チャネル対応状況と検証待ち項目")}</h2><p>${t("Verified model, rate and quota combinations appear in the price tables above. These records explain other channels and why a price has not been calculated.", "已确认的型号、费率和额度会进入上方价格表；以下记录说明其他可用渠道及暂未计算价格的原因。", "確認済みのモデル・料金・利用枠の組み合わせは上の料金表に含まれます。以下の記録は、その他の対応チャネルと実質単価を未算出としている理由を示しています。")}</p>${table(t("Third-party plan review", "第三方套餐核实记录", "サードパーティプラン検証記録"), [t("Provider", "供应商", "プロバイダー"), t("Models", "模型", "モデル"), t("Checked", "核实日期", "確認日"), t("Status and evidence", "状态与依据", "状況と根拠")], reviews.map(r => [providerLink(r.channel, lang), join(r.models.map(id=>modelLink(models.get(id), lang)), lang), esc(r.checkedAt), `${esc(r.note[lang] ?? r.note.en)} ${(r.relatedModels ?? []).map(id=>modelLink(models.get(id), lang)).join(" · ")} ${ext(r.source, t("Official source", "官方来源", "公式情報源"))}`]))}</section>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -869,7 +960,8 @@ function codingPlanReviews(reviews, lang) {
 // ---------------------------------------------------------------------------
 function modelPage(m, lang) {
   const zh = lang === "zh";
-  const t = (en, cn) => (zh ? cn : en);
+  const ja = lang === "ja";
+  const t = (en, cn, jp) => tr(lang, en, cn, jp);
   const v = makers.get(m.maker);
   const vName = makerLabel(v, lang);
   const lp = listPrice(m.apiReference?.prices);
@@ -882,45 +974,67 @@ function modelPage(m, lang) {
   const benchSentence = topBench
     ? zh
       ? `${m.name} 收录了 ${m.benchmarks.length} 个榜单快照的成绩，最好的一项是 ${boardName(topBench.board, lang)} 上的 ${fmt(topBench.best.score, lang, 2)}（${metricName(topBench.board, lang)}），在${topBench.best.source_rank_scope === "comparison-group" ? "来源对比组" : topBench.sourceRank ? "来源榜单" : "本站收录"}的 ${topBench.of} 个${topBench.sourceRank ? "条目" : "模型"}中排第 ${topBench.rank}。`
-      : `On independent leaderboards, ${m.name}'s strongest placement is ${fmt(topBench.best.score, lang, 2)} (${metricName(topBench.board, lang)}) on ${boardName(topBench.board, lang)}, #${topBench.rank} of ${topBench.of} ${topBench.sourceRank ? "entries" : "models"} ${topBench.best.source_rank_scope === "comparison-group" ? "in the source comparison group" : topBench.sourceRank ? "on the source leaderboard" : "tracked"}.`
+      : ja
+        ? `独立リーダーボードでは、${m.benchmarks.length} 件のスナップショットに収録されており、最良成績は ${boardName(topBench.board, lang)} の ${fmt(topBench.best.score, lang, 2)}（${metricName(topBench.board, lang)}）で、${topBench.best.source_rank_scope === "comparison-group" ? "出典比較グループ内" : topBench.sourceRank ? "出典リーダーボード内" : "本データセット収録"} ${topBench.of} ${topBench.sourceRank ? "件" : "モデル"}中 ${topBench.rank} 位です。`
+        : `On independent leaderboards, ${m.name}'s strongest placement is ${fmt(topBench.best.score, lang, 2)} (${metricName(topBench.board, lang)}) on ${boardName(topBench.board, lang)}, #${topBench.rank} of ${topBench.of} ${topBench.sourceRank ? "entries" : "models"} ${topBench.best.source_rank_scope === "comparison-group" ? "in the source comparison group" : topBench.sourceRank ? "on the source leaderboard" : "tracked"}.`
     : "";
 
   const answer = !m.points.length
-    ? t(`As of ${m.modified}, ${m.name} is listed in our model directory. Subscription allowances and real token costs have not yet been recorded.`, `截至 ${m.modified}，${m.name} 已收录到模型目录；订阅额度与真实 token 成本尚未收录。`)
+    ? t(
+        `As of ${m.modified}, ${m.name} is listed in our model directory. Subscription allowances and real token costs have not yet been recorded.`,
+        `截至 ${m.modified}，${m.name} 已收录到模型目录；订阅额度与真实 token 成本尚未收录。`,
+        `${m.modified} 時点で ${m.name} はモデルディレクトリに収録済みです。サブスクリプション上限枠および実質トークン単価は未収録です。`,
+      )
     : c
     ? zh
       ? `截至 ${priceUpdated}，使用 ${m.name} 最便宜的方式是「${planName(c, lang)}」，${estimateNote(c,lang) ? "估算" : "真实"}单价约 ${usd(c.real_usd_per_mtok)} / 百万 token${c.price_usd != null ? `（月费 ${fee(c)}，每月约 ${tokens(c, lang)} token）` : ""}。本站共收录 ${m.points.length} 个可使用 ${m.name} 的套餐或 API 渠道。`
-      : `As of ${priceUpdated}, the cheapest way to use ${m.name} is ${planName(c, lang)} at ${estimateNote(c,lang) ? "an estimated" : "a real"} cost of about ${usd(c.real_usd_per_mtok)} per million tokens${c.price_usd != null ? ` (${fee(c)}/month for roughly ${tokens(c, lang)} tokens a month)` : ""}. We track ${plural(m.points.length, "plan")} and API channels that serve ${m.name}.`
+      : ja
+        ? `${priceUpdated} 時点で ${m.name} を最も安く利用できるのは「${planName(c, lang)}」で、${estimateNote(c, lang) ? "推計" : "実質"}単価は約 ${usd(c.real_usd_per_mtok)} / 100万トークン${c.price_usd != null ? `（月額 ${fee(c)}、月間約 ${tokens(c, lang)} トークン）` : ""}です。${m.name} に対応する ${m.points.length} 件のプランおよび API チャネルを収録しています。`
+        : `As of ${priceUpdated}, the cheapest way to use ${m.name} is ${planName(c, lang)} at ${estimateNote(c,lang) ? "an estimated" : "a real"} cost of about ${usd(c.real_usd_per_mtok)} per million tokens${c.price_usd != null ? ` (${fee(c)}/month for roughly ${tokens(c, lang)} tokens a month)` : ""}. We track ${plural(m.points.length, "plan")} and API channels that serve ${m.name}.`
     : zh
       ? `截至 ${priceUpdated}，${m.name} 在本站收录的渠道中不计额度（真实单价 ≈$0）。`
-      : `As of ${priceUpdated}, ${m.name} is unmetered on every channel we track (real cost ≈$0).`;
+      : ja
+        ? `${priceUpdated} 時点で、${m.name} は収録されているすべてのチャネルで上限なし（実質単価 ≈$0）です。`
+        : `As of ${priceUpdated}, ${m.name} is unmetered on every channel we track (real cost ≈$0).`;
   const listSentence = lp
     ? zh
       ? `官方 API 标价（每百万 token）：缓存读 ${lp.cached} / 输入 ${lp.input} / 输出 ${lp.output}${m.listBlended != null ? `；按参考负载折合约 ${usd(m.listBlended)} / 百万 token` : ""}。${m.apiReference.checkedAt ? `适用：${apiPriceScope(m.apiReference.variant, lang)}；价格核实于 ${m.apiReference.checkedAt}。` : ""}`
-      : `Official API list price per million tokens: ${lp.cached} cached input, ${lp.input} input, ${lp.output} output${m.listBlended != null ? ` — about ${usd(m.listBlended)} per million tokens on a comparison workload mix` : ""}.${m.apiReference.checkedAt ? ` ${apiPriceScope(m.apiReference.variant, lang)}; prices checked ${m.apiReference.checkedAt}.` : ""}`
+      : ja
+        ? `公式 API 定価（100万トークンあたり）：キャッシュ読込 ${lp.cached} / 入力 ${lp.input} / 出力 ${lp.output}${m.listBlended != null ? `（比較ワークロード換算 約 ${usd(m.listBlended)} / MTok）` : ""}。${m.apiReference.checkedAt ? `条件：${apiPriceScope(m.apiReference.variant, lang)}（${m.apiReference.checkedAt} 確認）。` : ""}`
+        : `Official API list price per million tokens: ${lp.cached} cached input, ${lp.input} input, ${lp.output} output${m.listBlended != null ? ` — about ${usd(m.listBlended)} per million tokens on a comparison workload mix` : ""}.${m.apiReference.checkedAt ? ` ${apiPriceScope(m.apiReference.variant, lang)}; prices checked ${m.apiReference.checkedAt}.` : ""}`
     : "";
 
   const title = !m.points.length
-    ? t(`${m.name}: Benchmarks & Info`, `${m.name} 榜单与资料`)
+    ? t(`${m.name}: Benchmarks & Info`, `${m.name} 榜单与资料`, `${m.name} ベンチマーク・仕様`)
     : zh
       ? `${m.name} 价格与额度（${vName}）`
-      : `${m.name} Pricing & Token Cost`;
+      : ja
+        ? `${m.name} 料金・実質単価`
+        : `${m.name} Pricing & Token Cost`;
   const description = clip(
     c
       ? zh
         ? `${m.name}（${vName}）${estimateNote(c, lang) ? "估算" : "真实"}单价低至 ${usd(c.real_usd_per_mtok)}/百万 token（${planName(c, lang)}）。对比 ${m.channels.length} 家供应商、${m.points.length} 个订阅套餐与按量 API 的月费、实际可用 token 额度、官方 API 标价${m.listBlended != null ? `（参考负载 ${usd(m.listBlended)}/百万 token）` : ""}${topBench ? `及 ${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等 ${m.benchmarks.length} 个独立榜单成绩` : "与独立榜单成绩"}，所有数据均附计算公式、置信度分级、采样日期与可追溯原始来源。`
-        : `${m.name} (${vName}) ${estimateNote(c, lang) ? "estimated" : "real"} cost from ${usd(c.real_usd_per_mtok)}/MTok via ${planName(c, lang)}. Compare ${plural(m.points.length, "plan")} across ${plural(m.channels.length, "provider")}: monthly fees, usable token limits, official API list prices${topBench ? `, and ${boardName(topBench.board, lang)} scores` : ", and independent benchmarks"}, with sources.`
+        : ja
+          ? `${m.name}（${vName}）の${estimateNote(c, lang) ? "推計" : "実質"}単価は最安 ${usd(c.real_usd_per_mtok)}/100万トークン（${planName(c, lang)}）。${m.channels.length}社のプロバイダー・${m.points.length}件のサブスクリプションと従量課金 API の月額料金、月間利用可能トークン枠、公式 API 定価${topBench ? `、${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等の独立ベンチマーク成績` : "および独立ベンチマーク成績"}を計算根拠・出典付きで比較。`
+          : `${m.name} (${vName}) ${estimateNote(c, lang) ? "estimated" : "real"} cost from ${usd(c.real_usd_per_mtok)}/MTok via ${planName(c, lang)}. Compare ${plural(m.points.length, "plan")} across ${plural(m.channels.length, "provider")}: monthly fees, usable token limits, official API list prices${topBench ? `, and ${boardName(topBench.board, lang)} scores` : ", and independent benchmarks"}, with sources.`
       : m.free.length
         ? zh
           ? `${m.name}（${vName}）在本站收录的 ${m.free.length} 个渠道中不计额度（真实单价约 $0/百万 token）。在 Tokenews 查看对应套餐使用条件、官方 API 标价${m.listBlended != null ? `（参考负载 ${usd(m.listBlended)}/百万 token）` : ""}${topBench ? `以及 ${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等 ${m.benchmarks.length} 个独立榜单成绩` : "与独立榜单成绩"}，所有记录均附采样日期、置信度说明与可追溯原始来源。`
-          : `${m.name} by ${vName} is unmetered (≈$0/MTok) across ${plural(m.free.length, "tracked channel")}. Inspect plan terms, official API list prices${topBench ? `, ${boardName(topBench.board, lang)} scores (${fmt(topBench.best.score, lang, 2)})` : ", and independent benchmark scores"}, sample dates, and traceable sources on Tokenews.`
+          : ja
+            ? `${m.name}（${vName}）は収録 ${m.free.length} チャネルで上限なし（実質単価 約$0/100万トークン）。Tokenews で対象プランの利用条件、公式 API 定価${m.listBlended != null ? `（比較負荷 ${usd(m.listBlended)}/MTok）` : ""}${topBench ? `、${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）など ${m.benchmarks.length} 件の独立ベンチマーク成績` : "と独立ベンチマーク成績"}、サンプル日・出典を確認できます。`
+            : `${m.name} by ${vName} is unmetered (≈$0/MTok) across ${plural(m.free.length, "tracked channel")}. Inspect plan terms, official API list prices${topBench ? `, ${boardName(topBench.board, lang)} scores (${fmt(topBench.best.score, lang, 2)})` : ", and independent benchmark scores"}, sample dates, and traceable sources on Tokenews.`
         : topBench
           ? zh
             ? `${m.name}（${vName}）AI 模型资料与独立榜单成绩：已收录 ${m.benchmarks.length} 个独立榜单快照，代表成绩为 ${boardName(topBench.board, lang)} ${fmt(topBench.best.score, lang, 2)}（第 ${topBench.rank}/${topBench.of} 名）${m.listBlended != null ? `，官方 API 参考标价 ${usd(m.listBlended)}/百万 token` : "，订阅真实单价暂未收录"}；在 Tokenews 查看全部存档评测配置、推理强度、核对日期与可追溯原始来源。`
-            : `${m.name} by ${vName}: ${fmt(topBench.best.score, lang, 2)} on ${boardName(topBench.board, lang)} (#${topBench.rank} of ${topBench.of}) across ${plural(m.benchmarks.length, "independent leaderboard")}${m.listBlended != null ? `, official API list ${usd(m.listBlended)}/MTok` : ""}. View archived benchmark configurations, release metadata and traceable sources on Tokenews.`
+            : ja
+              ? `${m.name}（${vName}）の AI モデル仕様と独立ベンチマーク成績：${m.benchmarks.length} 件のリーダーボードに収録され、最高順位は ${boardName(topBench.board, lang)} の ${fmt(topBench.best.score, lang, 2)}（${topBench.of} 件中 ${topBench.rank} 位）${m.listBlended != null ? `、公式 API 参考定価 ${usd(m.listBlended)}/MTok` : "、サブスク実質単価は未収録"}。評価設定や検証日・出典を Tokenews で確認できます。`
+              : `${m.name} by ${vName}: ${fmt(topBench.best.score, lang, 2)} on ${boardName(topBench.board, lang)} (#${topBench.rank} of ${topBench.of}) across ${plural(m.benchmarks.length, "independent leaderboard")}${m.listBlended != null ? `, official API list ${usd(m.listBlended)}/MTok` : ""}. View archived benchmark configurations, release metadata and traceable sources on Tokenews.`
           : zh
             ? `${m.name}（${vName}）AI 模型目录与价格追踪详情页：归属 ${vName} 模型家族${m.releaseDate ? `（发布日期 ${m.releaseDate}）` : ""}${m.listBlended != null ? `，官方 API 参考标价约 ${usd(m.listBlended)}/百万 token` : "，当前暂未收录订阅套餐额度与独立榜单成绩"}。欢迎在 Tokenews 查看完整模型 ID、官方资料来源、数据核对日期，以及同厂商其他模型的真实每百万 token 单价与评测对比。`
-            : `${m.name} by ${vName} in the Tokenews AI model directory${m.releaseDate ? ` (released ${m.releaseDate})` : ""}${m.listBlended != null ? `, with official API list pricing around ${usd(m.listBlended)}/MTok` : ""}. Check model metadata, official source links, sibling ${vName} model prices, and future benchmark or subscription updates.`,
+            : ja
+              ? `${m.name}（${vName}）の AI モデルディレクトリ・価格追跡ページ：${vName} のモデルラインナップ${m.releaseDate ? `（公開日 ${m.releaseDate}）` : ""}${m.listBlended != null ? `、公式 API 参考定価 約${usd(m.listBlended)}/100万トークン` : "、現在のサブスク上限枠および独立ベンチマーク成績は未収録"}。モデル ID・公式出典・検証日や同開発元の他モデルの実質トークン単価を Tokenews で比較できます。`
+              : `${m.name} by ${vName} in the Tokenews AI model directory${m.releaseDate ? ` (released ${m.releaseDate})` : ""}${m.listBlended != null ? `, with official API list pricing around ${usd(m.listBlended)}/MTok` : ""}. Check model metadata, official source links, sibling ${vName} model prices, and future benchmark or subscription updates.`,
     lang,
   );
 
@@ -934,13 +1048,13 @@ function modelPage(m, lang) {
     vsList(p),
     conf(p.confidence, lang),
     renderDate(p.data_date),
-    `<a href="#${evidenceId(p)}" aria-label="${esc(t(`Evidence for ${planName(p, lang)} on ${m.name}`, `${m.name} 在 ${planName(p, lang)} 的依据`))}">${t("Evidence", "依据")} ↓</a>`,
+    `<a href="#${evidenceId(p)}" aria-label="${esc(t(`Evidence for ${planName(p, lang)} on ${m.name}`, `${m.name} 在 ${planName(p, lang)} 的依据`, `${planName(p, lang)} における ${m.name} の根拠`))}">${t("Evidence", "依据", "根拠")} ↓</a>`,
   ]);
   const benchRows = m.benchmarks.map(({ board, best, configs, rank, of, sourceRank }) => [
     ext(data.boards[board].url, boardName(board, lang)),
     esc(metricName(board, lang)),
-    `<strong>${fmt(best.score, lang, 2)}</strong>${best.score_is_self_reported ? ` <small>${t("self-reported", "厂商自报")}</small>` : ""}${best.score_is_estimated ? ` <small>${t("estimate", "估计值")}</small>` : ""}${currentScoreFlags(best, lang)}`,
-    `#${rank} / ${of} <small>${best.source_rank_scope === "comparison-group" ? t("source group", "来源对比组") : sourceRank ? t("source", "来源榜单") : t("tracked", "本站收录")}</small>`,
+    `<strong>${fmt(best.score, lang, 2)}</strong>${best.score_is_self_reported ? ` <small>${t("self-reported", "厂商自报", "自己申告")}</small>` : ""}${best.score_is_estimated ? ` <small>${t("estimate", "估计值", "推計値")}</small>` : ""}${currentScoreFlags(best, lang)}`,
+    `#${rank} / ${of} <small>${best.source_rank_scope === "comparison-group" ? t("source group", "来源对比组", "出典比較グループ") : sourceRank ? t("source", "来源榜单", "出典ランキング") : t("tracked", "本站收录", "本サイト収録")}</small>`,
     esc(variantLabel(best.board_label ?? best.variant, lang)),
     esc(effortLabel(best.reasoning_effort, lang) ?? "—"),
     esc(best.agent_harness ?? "—"),
@@ -1026,7 +1140,7 @@ function modelPage(m, lang) {
   const dataset = {
     "@type": "Dataset",
     "@id": `${abs(U.model(m, lang))}#dataset`,
-    name: zh ? `${m.name} 模型与评测数据` : `${m.name} model and benchmark data`,
+    name: t(`${m.name} model and benchmark data`, `${m.name} 模型与评测数据`, `${m.name} モデル・ベンチマークデータ`),
     // Google requires 50–5000 characters for a Dataset description; the meta
     // description alone can be shorter (short Chinese names), so add the answer.
     description: [description, answer, listSentence, benchSentence].filter(Boolean).join(" "),
@@ -1037,6 +1151,7 @@ function modelPage(m, lang) {
     measurementTechnique: t(
       "Monthly subscription fee divided by measured or estimated usable monthly tokens under normalized workloads; independent leaderboard scores retain original evaluation configurations.",
       "按月费除以归一化负载下实测或估算的每月可用 token 数计算真实单价；独立榜单分数保留原始评测配置语境。",
+      "正規化ワークロード下における実測または推計の月間利用可能トークン数で月額料金を割って実質単価を算出し、独立リーダーボードスコアは元の評価設定を保持します。",
     ),
     isAccessibleForFree: true,
     url: abs(U.model(m, lang)),
@@ -1050,33 +1165,33 @@ function modelPage(m, lang) {
   const body = `
 <p class="answer">${esc(answer)}${listSentence ? " " + esc(listSentence) : ""}${benchSentence ? " " + esc(benchSentence) : ""}</p>
 ${overview(
-  t("Overview", "概览"),
+  t("Overview", "概览", "概要"),
   !m.points.length ? [
-    [t("Benchmark score", "榜单成绩"), topBench ? fmt(topBench.best.score, lang, 2) : null, topBench ? esc(boardName(topBench.board, lang)) : t("Not yet recorded", "尚未收录")],
-    [t("Leaderboard rank", "榜单名次"), topBench ? `#${topBench.rank} / ${topBench.of}` : null, topBench?.best.source_rank_scope === "comparison-group" ? t("source comparison group", "来源对比组") : topBench?.sourceRank ? t("source leaderboard", "来源榜单") : t("tracked models", "本站收录模型")],
-    [t("Leaderboards", "榜单数"), String(m.benchmarks.length), t("independent evaluations", "独立评测")],
-    [t("API list price", "API 标价"), m.listBlended != null ? `${usd(m.listBlended)}<span class="unit">/MTok</span>` : null, m.listBlended != null ? t("comparison workload mix", "参考负载") : t("Not yet recorded", "尚未收录")],
+    [t("Benchmark score", "榜单成绩", "ベンチマークスコア"), topBench ? fmt(topBench.best.score, lang, 2) : null, topBench ? esc(boardName(topBench.board, lang)) : t("Not yet recorded", "尚未收录", "未収録")],
+    [t("Leaderboard rank", "榜单名次", "順位"), topBench ? `#${topBench.rank} / ${topBench.of}` : null, topBench?.best.source_rank_scope === "comparison-group" ? t("source comparison group", "来源对比组", "出典比較グループ") : topBench?.sourceRank ? t("source leaderboard", "来源榜单", "出典ランキング") : t("tracked models", "本站收录模型", "収録モデル")],
+    [t("Leaderboards", "榜单数", "リーダーボード数"), String(m.benchmarks.length), t("independent evaluations", "独立评测", "独立評価")],
+    [t("API list price", "API 标价", "API 定価"), m.listBlended != null ? `${usd(m.listBlended)}<span class="unit">/MTok</span>` : null, m.listBlended != null ? t("comparison workload mix", "参考负载", "比較ワークロード") : t("Not yet recorded", "尚未收录", "未収録")],
   ] : [
-    [t("Lowest real price", "最低真实单价"), c ? `${usd(c.real_usd_per_mtok)}<span class="unit">/MTok</span>` : m.free.length ? "≈$0" : null, c ? esc([planName(c, lang),estimateNote(c,lang)].filter(Boolean).join(" · ")) : m.free.length ? t("unmetered on every channel", "所有渠道均不计额度") : t("Not yet recorded", "尚未收录")],
-    [t("API list price", "API 标价"), m.listBlended != null ? `${usd(m.listBlended)}<span class="unit">/MTok</span>` : null, t("comparison workload mix", "参考负载")],
-    [t("Most monthly tokens", "最多月额度"), m.mostTokens ? tokens(m.mostTokens, lang) : null, m.mostTokens && esc([planName(m.mostTokens, lang),estimateNote(m.mostTokens,lang)].filter(Boolean).join(" · "))],
-    [t("Plans & APIs", "套餐与 API"), String(m.points.length), zh ? `${nPlans} 个订阅 · ${m.api.length} 个按量 API` : `${plural(nPlans, "subscription")} · ${plural(m.api.length, "metered API")}`],
+    [t("Lowest real price", "最低真实单价", "最安実質単価"), c ? `${usd(c.real_usd_per_mtok)}<span class="unit">/MTok</span>` : m.free.length ? "≈$0" : null, c ? esc([planName(c, lang),estimateNote(c,lang)].filter(Boolean).join(" · ")) : m.free.length ? t("unmetered on every channel", "所有渠道均不计额度", "すべてのチャネルで上限なし") : t("Not yet recorded", "尚未收录", "未収録")],
+    [t("API list price", "API 标价", "API 定価"), m.listBlended != null ? `${usd(m.listBlended)}<span class="unit">/MTok</span>` : null, t("comparison workload mix", "参考负载", "比較ワークロード")],
+    [t("Most monthly tokens", "最多月额度", "最大月間枠"), m.mostTokens ? tokens(m.mostTokens, lang) : null, m.mostTokens && esc([planName(m.mostTokens, lang),estimateNote(m.mostTokens,lang)].filter(Boolean).join(" · "))],
+    [t("Plans & APIs", "套餐与 API", "プラン・API数"), String(m.points.length), zh ? `${nPlans} 个订阅 · ${m.api.length} 个按量 API` : ja ? `サブスク ${nPlans} · 従量 API ${m.api.length}` : `${plural(nPlans, "subscription")} · ${plural(m.api.length, "metered API")}`],
   ],
   [
-    [t("Maker", "厂商"), makerLink(v, lang)],
-    [t("Model ID", "模型 ID"), `<code>${esc(m.id)}</code>`],
-    [t("Release date", "发布时间"), m.releaseDate ? `<time datetime="${esc(m.releaseDate)}">${esc(m.releaseDate)}</time>` : null],
-    [t("Model source", "模型来源"), m.source ? ext(m.source, t("Source", "来源")) : null],
-    [t("Providers", "供应商"), join(m.channels.map((ch) => providerLink(ch, lang)), lang)],
-    [t("Leaderboards", "榜单"), m.benchmarks.length ? `<a href="#bench">${join(m.benchmarks.map((b) => esc(boardName(b.board, lang))), lang)}</a>` : null],
+    [t("Maker", "厂商", "開発元"), makerLink(v, lang)],
+    [t("Model ID", "模型 ID", "モデル ID"), `<code>${esc(m.id)}</code>`],
+    [t("Release date", "发布时间", "公開日"), m.releaseDate ? `<time datetime="${esc(m.releaseDate)}">${esc(m.releaseDate)}</time>` : null],
+    [t("Model source", "模型来源", "モデル出典"), m.source ? ext(m.source, t("Source", "来源", "出典")) : null],
+    [t("Providers", "供应商", "プロバイダー"), join(m.channels.map((ch) => providerLink(ch, lang)), lang)],
+    [t("Leaderboards", "榜单", "リーダーボード"), m.benchmarks.length ? `<a href="#bench">${join(m.benchmarks.map((b) => esc(boardName(b.board, lang))), lang)}</a>` : null],
   ],
 )}
-${m.points.length ? `<p><a class="button" href="${lockLink(m, lang)}">${t(`Plot ${m.name} on the price–capability chart`, `在价格–能力图中查看 ${m.name}`)}<span class="arrow" aria-hidden="true">→</span></a></p>
-<section aria-labelledby="plans"><h2 id="plans">${t(`${m.name} plans and real prices`, `${m.name} 套餐与真实单价`)}</h2>
-<p>${t("Real price = monthly fee ÷ tokens you can actually use in a month. “vs API” shows how many times cheaper than the official API list price (comparison workload mix) the plan is. “Evidence” opens the full calculation and sources for that row.", "真实单价 = 月费 ÷ 每月实际可用 token。「对比 API」表示该套餐比官方 API 标价（参考负载）便宜多少倍。「依据」展开该行的完整计算与来源。")}</p>
+${m.points.length ? `<p><a class="button" href="${lockLink(m, lang)}">${t(`Plot ${m.name} on the price–capability chart`, `在价格–能力图中查看 ${m.name}`, `価格対性能チャートで ${m.name} を表示`)}<span class="arrow" aria-hidden="true">→</span></a></p>
+<section aria-labelledby="plans"><h2 id="plans">${t(`${m.name} plans and real prices`, `${m.name} 套餐与真实单价`, `${m.name} のプランと実質単価`)}</h2>
+<p>${t("Real price = monthly fee ÷ tokens you can actually use in a month. “vs API” shows how many times cheaper than the official API list price (comparison workload mix) the plan is. “Evidence” opens the full calculation and sources for that row.", "真实单价 = 月费 ÷ 每月实际可用 token。「对比 API」表示该套餐比官方 API 标价（参考负载）便宜多少倍。「依据」展开该行的完整计算与来源。", "実質単価 ＝ 月額料金 ÷ 月間に実質利用できるトークン数。「API 比較」は公式 API 定価（比較ワークロード基準）に対する割安倍率を示します。「根拠」で行ごとの計算詳細と出典を確認できます。")}</p>
 ${table(
-  t(`Every tracked way to use ${m.name}, cheapest first`, `所有可使用 ${m.name} 的套餐，按真实单价从低到高`),
-  [t("Plan", "套餐"), t("Provider", "供应商"), t("Billing", "计费"), t("Monthly fee", "月费"), t("Monthly tokens", "月额度"), t("Real $/MTok", "真实单价 $/MTok"), t("vs API", "对比 API"), t("Confidence", "置信度"), t("Data date", "数据日期"), t("Evidence", "依据")],
+  t(`Every tracked way to use ${m.name}, cheapest first`, `所有可使用 ${m.name} 的套餐，按真实单价从低到高`, `${m.name} を利用できる全プラン（実質単価の安い順）`),
+  [t("Plan", "套餐", "プラン"), t("Provider", "供应商", "プロバイダー"), t("Billing", "计费", "課金方式"), t("Monthly fee", "月费", "月額料金"), t("Monthly tokens", "月额度", "月間トークン数"), t("Real $/MTok", "真实单价 $/MTok", "実質単価 $/MTok"), t("vs API", "对比 API", "API 比較"), t("Confidence", "置信度", "信頼度"), t("Data date", "数据日期", "データ日付"), t("Evidence", "依据", "根拠")],
   planRows,
   {
     column: 5, direction: "ascending",
@@ -1096,24 +1211,25 @@ ${table(
     ]),
   },
 )}</section>
-<section aria-labelledby="evidence"><h2 id="evidence">${t("Behind each number", "每个数字背后的依据")}</h2>
-<p>${t("For every plan: the data date, the exact calculation, the quota basis, how leaderboard scores were mapped, and the original adoption evidence with its sources.", "每个套餐的数据日期、精确计算、额度口径、榜单分数的映射方式，以及原始采用依据与来源。")}</p>
+<section aria-labelledby="evidence"><h2 id="evidence">${t("Behind each number", "每个数字背后的依据", "各数値の根拠と詳細")}</h2>
+<p>${t("For every plan: the data date, the exact calculation, the quota basis, how leaderboard scores were mapped, and the original adoption evidence with its sources.", "每个套餐的数据日期、精确计算、额度口径、榜单分数的映射方式，以及原始采用依据与来源。", "各プランのデータ日付、詳細な計算式、利用枠の算出基準、リーダーボードスコアの対応方法、および一次出典と根拠記録を確認できます。")}</p>
 ${m.points.map((p) => evidenceBlock(p, lang)).join("\n")}
-</section>` : `<p class="note">${t("Pricing has not yet been recorded. This model is not included in the price–capability chart.", "价格尚未收录，暂不参与价格–能力图比较。")}</p>`}
+</section>` : `<p class="note">${t("Pricing has not yet been recorded. This model is not included in the price–capability chart.", "价格尚未收录，暂不参与价格–能力图比较。", "料金データは未収録のため、価格対性能チャートには含まれていません。")}</p>`}
 ${
   m.benchmarks.length
-    ? `<section aria-labelledby="bench"><h2 id="bench">${t(`${m.name} benchmark scores`, `${m.name} 榜单成绩`)}</h2>
-<p>${t("Highest archived configuration per leaderboard; ranks marked “source” are reported by that leaderboard; “tracked” ranks cover models archived in this dataset. AA model-page ranks refer to its comparison group, not the global leaderboard. Scores are never mixed across boards.", "每个榜单取已归档的最高配置；标注「来源榜单」的是来源公布的排名；「本站收录」是本数据集所收录模型内的名次。AA 模型页名次属于其来源对比组，并非全榜排名。不同榜单的分数不混算。")}</p>
+    ? `<section aria-labelledby="bench"><h2 id="bench">${t(`${m.name} benchmark scores`, `${m.name} 榜单成绩`, `${m.name} ベンチマーク成績`)}</h2>
+<p>${t("Highest archived configuration per leaderboard; ranks marked “source” are reported by that leaderboard; “tracked” ranks cover models archived in this dataset. AA model-page ranks refer to its comparison group, not the global leaderboard. Scores are never mixed across boards.", "每个榜单取已归档的最高配置；标注「来源榜单」的是来源公布的排名；「本站收录」是本数据集所收录模型内的名次。AA 模型页名次属于其来源对比组，并非全榜排名。不同榜单的分数不混算。", "各リーダーボードにおける収録済みの最高設定を表示しています。「出典ランキング」は各ベンチマーク元の公式順位、「本サイト収録」は本データセット内の順位です。AA モデルページの順位は比較グループ内のもので全体順位ではありません。異なるリーダーボード間でスコアは合算しません。")}</p>
 ${table(
-  t(`${m.name} on independent leaderboards`, `${m.name} 在独立榜单上的成绩`),
-  [t("Leaderboard", "榜单"), t("Metric", "指标"), t("Score", "分数"), t("Rank", "排名"), t("Configuration", "配置"), t("Effort", "推理强度"), t("Harness", "框架"), t("Configs", "配置数"), t("Snapshot", "快照")],
+  t(`${m.name} on independent leaderboards`, `${m.name} 在独立榜单上的成绩`, `${m.name} の独立リーダーボード成績`),
+  [t("Leaderboard", "榜单", "リーダーボード"), t("Metric", "指标", "指標"), t("Score", "分数", "スコア"), t("Rank", "排名", "順位"), t("Configuration", "配置", "設定"), t("Effort", "推理强度", "推論強度"), t("Harness", "框架", "ハーネス"), t("Configs", "配置数", "設定数"), t("Snapshot", "快照", "スナップショット")],
   benchRows,
 )}
-<h3>${t("Every archived configuration", "全部存档配置")}</h3>
+<h3>${t("Every archived configuration", "全部存档配置", "収録済みの全評価設定")}</h3>
 ${m.benchmarks.map((b) => configTable(b, lang)).join("\n")}
 <p class="note">${t(
   "These are reference mappings, not benchmarks of a subscription or API channel. Harness and quota-measurement effort alignment are unverified. Source task costs are not subscription task costs.",
   "这是参考映射，并非订阅或 API 渠道的评测。产品框架和额度实测推理强度的对应关系未经验证。来源任务成本不等于订阅任务成本。",
+  "これらは参考対応であり、サブスクリプションや API チャネル自体の実測ベンチマークではありません。製品ハーネスや上限実測時の推論強度との一致は未検証です。出典のタスクコストはサブスクリプションの実タスクコストとは異なります。",
 )}</p>
 <ul class="note">${m.mappingNotes.map((n) => `<li>${esc(mappingNoteLabel(n, lang))}</li>`).join("")}</ul>
 </section>`
@@ -1121,16 +1237,16 @@ ${m.benchmarks.map((b) => configTable(b, lang)).join("\n")}
 }
 ${
   lp
-    ? `<section aria-labelledby="list"><h2 id="list">${t(`${m.name} official API pricing`, `${m.name} 官方 API 定价`)}</h2>
+    ? `<section aria-labelledby="list"><h2 id="list">${t(`${m.name} official API pricing`, `${m.name} 官方 API 定价`, `${m.name} 公式 API 定価`)}</h2>
 ${renderToStaticMarkup(createElement(ApiPriceDetails, { reference: m.apiReference, lang }))}</section>`
     : ""
 }
 ${
   comparisonsOf(m).length
-    ? `<section aria-labelledby="compare"><h2 id="compare">${t(`${m.name} compared`, `${m.name} 对比`)}</h2>
+    ? `<section aria-labelledby="compare"><h2 id="compare">${t(`${m.name} compared`, `${m.name} 对比`, `${m.name} の比較`)}</h2>
 ${table(
-  t(`${m.name} against other models, plan by plan and board by board`, `${m.name} 与其他模型逐个套餐、逐个榜单对比`),
-  [t("Comparison", "对比"), t("Shared subscriptions", "共同订阅"), t("Matching workloads", "同口径套餐"), t(`${m.name}: lower token cost`, `${m.name}：单价较低`), t(`${m.name}: higher archived score`, `${m.name}：存档成绩较高`)],
+  t(`${m.name} against other models, plan by plan and board by board`, `${m.name} 与其他模型逐个套餐、逐个榜单对比`, `${m.name} と他モデルのプラン別・ベンチマーク別比較`),
+  [t("Comparison", "对比", "比較"), t("Shared subscriptions", "共同订阅", "共通サブスク"), t("Matching workloads", "同口径套餐", "同一ワークロード"), t(`${m.name}: lower token cost`, `${m.name}：单价较低`, `${m.name} が割安`), t(`${m.name}: higher archived score`, `${m.name}：存档成绩较高`, `${m.name} が高スコア`)],
   comparisonsOf(m).map((c) => {
     const own = c.a === m ? "a" : "b";
     return [
@@ -1148,10 +1264,10 @@ ${codingPlanReviews((data.codingPlanReviews ?? []).filter(r=>r.models.includes(m
 ${relatedNews(newsFor.model(m), lang)}
 ${
   siblings.length
-    ? `<section aria-labelledby="more"><h2 id="more">${t(`More ${vName} models`, `${vName} 的其他模型`)}</h2>
+    ? `<section aria-labelledby="more"><h2 id="more">${t(`More ${vName} models`, `${vName} 的其他模型`, `${vName} の他のモデル`)}</h2>
 ${table(
-  t(`Other ${vName} models by lowest real price`, `${vName} 的其他模型，按最低真实单价排序`),
-  [t("Model", "模型"), t("Lowest real $/MTok", "最低真实单价 $/MTok"), t("Cheapest plan", "最便宜的套餐"), t("Plans", "套餐数")],
+  t(`Other ${vName} models by lowest real price`, `${vName} 的其他模型，按最低真实单价排序`, `${vName} の他モデル（最安実質単価順）`),
+  [t("Model", "模型", "モデル"), t("Lowest real $/MTok", "最低真实单价 $/MTok", "最安実質単価 $/MTok"), t("Cheapest plan", "最便宜的套餐", "最安プラン"), t("Plans", "套餐数", "プラン数")],
   siblings.map((s) => [
     modelLink(s, lang),
     s.cheapest ? `<strong>${usd(s.cheapest.real_usd_per_mtok)}</strong>` : s.free.length ? "≈$0" : "—",
@@ -1172,31 +1288,45 @@ ${table(
 )}</section>`
     : ""
 }`;
-  const h1 = !m.points.length ? t(`${m.name}: benchmarks and model information`, `${m.name} 榜单成绩与模型资料`) : zh ? `${m.name} 真实价格与额度` : `${m.name} pricing: real cost per million tokens`;
+  const h1 = !m.points.length
+    ? t(`${m.name}: benchmarks and model information`, `${m.name} 榜单成绩与模型资料`, `${m.name}：ベンチマーク成績とモデル情報`)
+    : zh
+      ? `${m.name} 真实价格与额度`
+      : ja
+        ? `${m.name} の実質料金と利用上限`
+        : `${m.name} pricing: real cost per million tokens`;
   return page({
     section: "models",
     lang,
     path: U.model(m, lang),
-    alt: U.model(m, zh ? "en" : "zh"),
+    alts: { en: U.model(m, "en"), zh: U.model(m, "zh"), ja: U.model(m, "ja") },
     title,
     description,
-    keywords: [m.name, m.id, `${m.name} ${t("pricing", "价格")}`, `${m.name} API ${t("price", "价格")}`, `${m.name} ${t("subscription", "订阅")}`, vName, ...m.channels, t("cost per million tokens", "每百万 token 价格"), t("AI coding plan", "AI 编程套餐")],
-    kicker: `${t("Model", "模型")} · ${makerLink(v, lang)}`,
+    keywords: [m.name, m.id, `${m.name} ${t("pricing", "价格", "料金")}`, `${m.name} API ${t("price", "价格", "価格")}`, `${m.name} ${t("subscription", "订阅", "サブスクリプション")}`, vName, ...m.channels, t("cost per million tokens", "每百万 token 价格", "100万トークン単価"), t("AI coding plan", "AI 编程套餐", "AIコーディングプラン")],
+    kicker: `${t("Model", "模型", "モデル")} · ${makerLink(v, lang)}`,
     h1,
     lead: esc(
-      !m.points.length ? t(`${m.name} by ${vName}: independently sourced benchmark results and model information.`, `${vName} 的 ${m.name}：来自独立来源的榜单成绩与模型资料。`) : zh
-        ? `${vName} 的 ${m.name} 在 ${m.channels.length} 个供应商、${m.points.length} 个套餐中的月费、实际可用额度与真实单价，并对照官方 API 标价和独立榜单成绩。`
-        : `What ${vName}'s ${m.name} really costs across ${plural(m.points.length, "plan")} from ${plural(m.channels.length, "provider")}: monthly fees, usable allowances and real per-token prices, against the official API list price and independent leaderboards.`,
+      !m.points.length
+        ? t(
+            `${m.name} by ${vName}: independently sourced benchmark results and model information.`,
+            `${vName} 的 ${m.name}：来自独立来源的榜单成绩与模型资料。`,
+            `${vName} の ${m.name}：独立評価ソースによるベンチマーク成績とモデル情報。`,
+          )
+        : zh
+          ? `${vName} 的 ${m.name} 在 ${m.channels.length} 个供应商、${m.points.length} 个套餐中的月费、实际可用额度与真实单价，并对照官方 API 标价和独立榜单成绩。`
+          : ja
+            ? `${vName} の ${m.name} について、${m.channels.length} 社のプロバイダー・${m.points.length} 件のプランにおける月額料金、月間利用可能トークン枠、実質単価を公式 API 定価および独立リーダーボードと照合して掲載しています。`
+            : `What ${vName}'s ${m.name} really costs across ${plural(m.points.length, "plan")} from ${plural(m.channels.length, "provider")}: monthly fees, usable allowances and real per-token prices, against the official API list price and independent leaderboards.`,
     ),
     body,
     ogType: "article",
     crumbs: [
       [NAME[lang], U.home(lang)],
-      [t("Makers", "厂商"), U.makers(lang)],
+      [t("Makers", "厂商", "開発元"), U.makers(lang)],
       [vName, U.maker(v, lang)],
       [m.name, U.model(m, lang)],
     ],
-    byline: `${t("Model data updated", "模型资料更新")} <time datetime="${m.modified}">${m.modified}</time>${m.points.length ? ` · ${t("Upstream plan snapshot", "上游套餐快照")} <time datetime="${updated}">${updated}</time>` : ""}`,
+    byline: `${t("Model data updated", "模型资料更新", "モデルデータ更新")} <time datetime="${m.modified}">${m.modified}</time>${m.points.length ? ` · ${t("Upstream plan snapshot", "上游套餐快照", "上流プランデータ")} <time datetime="${updated}">${updated}</time>` : ""}`,
     graph: { modified: m.modified, about: { "@id": product["@id"] }, mainEntity: { "@id": product["@id"] }, extra: [product, dataset] },
     fingerprint: {
       title,
@@ -1208,7 +1338,7 @@ ${table(
       api: m.apiReference ? [m.apiReference.checkedAt, m.apiReference.blended, m.apiReference.prices] : null,
       benchmarks: m.benchmarks.map((b) => [b.board, b.rank, b.of, b.configs.map((cfg) => [cfg.configuration_id, cfg.score, cfg.score_low, cfg.score_high, cfg.variant, cfg.reasoning_effort, cfg.agent_harness])]),
       comparisons: comparisonsOf(m).map((cmp) => U.compare(cmp, lang)),
-      reviews: (data.codingPlanReviews ?? []).filter((r) => r.models.includes(m.id)).map((r) => [r.channel, r.checkedAt, r.note[lang]]),
+      reviews: (data.codingPlanReviews ?? []).filter((r) => r.models.includes(m.id)).map((r) => [r.channel, r.checkedAt, r.note[lang] ?? r.note.en]),
       news: newsFor.model(m).map((a) => [a.slug, a.updated]),
     },
   });
@@ -1219,20 +1349,23 @@ ${table(
 // ---------------------------------------------------------------------------
 function makerPage(v, lang) {
   const zh = lang === "zh";
-  const t = (en, cn) => (zh ? cn : en);
+  const ja = lang === "ja";
+  const t = (en, cn, jp) => tr(lang, en, cn, jp);
   const vName = makerLabel(v, lang);
   const best = v.models.find((m) => m.cheapest);
   const n = v.models.length;
   const isOther = v.name === "Other";
-  const title = isOther
-    ? n === 1
-      ? t(`Other AI Model Pricing: ${v.models[0].name}`, `其他厂商 AI 模型价格（1 个）`)
-      : t(`Other AI Models: Pricing (${n} Models)`, `其他厂商 AI 模型价格（${n} 个）`)
-    : zh
-      ? `${vName} AI 模型价格（${n} 个）`
-      : n === 1
-        ? `${v.name}${v.name.endsWith("AI") ? "" : " AI"} Model Pricing: ${v.models[0].name}`
-        : `${v.name.endsWith("AI") ? v.name : `${v.name} AI`} Models: Pricing (${n} Models)`;
+  const title = ja
+    ? `${vName} AIモデル料金（${n}件）`
+    : isOther
+      ? n === 1
+        ? t(`Other AI Model Pricing: ${v.models[0].name}`, `其他厂商 AI 模型价格（1 个）`, "")
+        : t(`Other AI Models: Pricing (${n} Models)`, `其他厂商 AI 模型价格（${n} 个）`, "")
+      : zh
+        ? `${vName} AI 模型价格（${n} 个）`
+        : n === 1
+          ? `${v.name}${v.name.endsWith("AI") ? "" : " AI"} Model Pricing: ${v.models[0].name}`
+          : `${v.name.endsWith("AI") ? v.name : `${v.name} AI`} Models: Pricing (${n} Models)`;
   const modelNames = v.models.map((m) => m.name);
   const names = (sep, more) => modelNames.slice(0, 3).join(sep) + (n > 3 ? more : "");
   const scored = v.models.filter((m) => m.benchmarks.length).length;
@@ -1248,19 +1381,27 @@ function makerPage(v, lang) {
     v.points.length > 0
       ? zh
         ? `${vName}${v.zhName ? `（${v.zhName}）` : ""}全部 ${n} 个 AI 模型（${names("、", " 等")}）价格与榜单目录${best ? `，真实单价低至 ${usd(best.cheapest.real_usd_per_mtok)}/百万 token` : v.points.some(unmetered) ? "，收录渠道当前均不计额度（真实单价约 $0/百万 token）" : ""}。对比 ${v.channels.length} 家供应商、${v.plans.length} 个订阅套餐与按量 API 的月费、每月可用 token 额度、官方 API 标价及独立榜单成绩，附完整计算依据与原始来源。`
-        : `${isOther ? "Other AI makers" : v.name} model lineup: ${plural(n, "tracked model")} (${names(", ", "…")})${best ? ` from ${usd(best.cheapest.real_usd_per_mtok)}/MTok real cost` : v.points.some(unmetered) ? " with unmetered access (≈$0/MTok)" : ""}. Compare ${plural(v.plans.length, "subscription and API plan", "subscriptions and APIs")} across ${plural(v.channels.length, "provider")} with fees, token limits, list prices and benchmarks.`
+        : ja
+          ? `${vName} の全 ${n} AI モデル（${names("、", " ほか")}）の料金・ベンチマーク一覧${best ? `。実質単価は最安 ${usd(best.cheapest.real_usd_per_mtok)}/100万トークン` : v.points.some(unmetered) ? "（収録チャネルは上限なし・実質約$0/MTok）" : ""}。${v.channels.length}社のプロバイダー・${v.plans.length}件のサブスクリプションと従量課金 API の月額料金、月間利用可能トークン数、公式 API 定価、独立リーダーボード成績を出典付きで比較。`
+          : `${isOther ? "Other AI makers" : v.name} model lineup: ${plural(n, "tracked model")} (${names(", ", "…")})${best ? ` from ${usd(best.cheapest.real_usd_per_mtok)}/MTok real cost` : v.points.some(unmetered) ? " with unmetered access (≈$0/MTok)" : ""}. Compare ${plural(v.plans.length, "subscription and API plan", "subscriptions and APIs")} across ${plural(v.channels.length, "provider")} with fees, token limits, list prices and benchmarks.`
       : zh
         ? `${vName}${v.zhName ? `（${v.zhName}）` : ""}AI 模型目录与价格追踪详情页：共收录 ${n} 个模型（${names("、", " 等")}）${scored ? `，其中 ${scored} 个已有独立榜单成绩` : "，当前订阅套餐额度与真实单价暂未收录"}。欢迎在 Tokenews 查看 ${vName} 旗下各模型的独立评测分数、榜单排名、官方 API 参考标价、模型发布日期与可追溯原始来源，持续追踪后续每百万 token 单价更新。`
-        : `${isOther ? "Other AI makers" : v.name} AI model directory on Tokenews: ${plural(n, "tracked model")} (${names(", ", "…")})${scored ? `, including ${scored} with independent leaderboard scores` : ""}. Browse model details, official API list prices, benchmark records and traceable sources as pricing coverage expands.`,
+        : ja
+          ? `${vName} の AI モデルディレクトリ・価格追跡ページ：全 ${n} モデル（${names("、", " ほか")}）を収録${scored ? `（うち ${scored} モデルに独立ベンチマーク成績あり）` : "（サブスクリプション上限枠と実質単価は未収録）"}。Tokenews で ${vName} 各モデルの評価スコア・順位、公式 API 参考定価、リリース日、検証可能な一次出典を確認し、今後のトークン単価更新を追跡できます。`
+          : `${isOther ? "Other AI makers" : v.name} AI model directory on Tokenews: ${plural(n, "tracked model")} (${names(", ", "…")})${scored ? `, including ${scored} with independent leaderboard scores` : ""}. Browse model details, official API list prices, benchmark records and traceable sources as pricing coverage expands.`,
     lang,
   );
   const answer = best
     ? zh
       ? `截至 ${updated}，本站收录 ${vName} 的 ${n} 个模型、${v.points.length} 个套餐/渠道组合。真实单价最低的是 ${best.name}，通过「${planName(best.cheapest, lang)}」约 ${usd(best.cheapest.real_usd_per_mtok)} / 百万 token。`
-      : `As of ${updated}, we track ${n} ${isOther ? "" : `${v.name} `}model${n === 1 ? "" : "s"} across ${plural(v.points.length, "plan/channel combination")}. The lowest real price is ${best.name} via ${planName(best.cheapest, lang)} at about ${usd(best.cheapest.real_usd_per_mtok)} per million tokens.`
+      : ja
+        ? `${updated} 時点で、${vName} の ${n} モデル・${v.points.length} 件のプラン／チャネルを収録しています。実質単価が最も安いのは ${best.name}（「${planName(best.cheapest, lang)}」）で約 ${usd(best.cheapest.real_usd_per_mtok)} / 100万トークンです。`
+        : `As of ${updated}, we track ${n} ${isOther ? "" : `${v.name} `}model${n === 1 ? "" : "s"} across ${plural(v.points.length, "plan/channel combination")}. The lowest real price is ${best.name} via ${planName(best.cheapest, lang)} at about ${usd(best.cheapest.real_usd_per_mtok)} per million tokens.`
     : zh
       ? `截至 ${updated}，本站收录 ${vName} 的 ${n} 个模型${scored ? `，其中 ${scored} 个有独立榜单成绩（代表成绩：${topBenchEntry.m.name} 在 ${boardName(topBenchEntry.b.board, lang)} 取得 ${fmt(topBenchEntry.b.best.score, lang, 2)}，第 ${topBenchEntry.b.rank}/${topBenchEntry.b.of} 名）` : ""}${withApiRef ? `，${withApiRef} 个模型收录了官方 API 参考标价` : ""}。${v.points.some(unmetered) ? "当前收录渠道均不计额度（≈$0/MTok）。" : "订阅额度与真实单价尚未收录。"}`
-      : `As of ${updated}, we track ${plural(n, `${isOther ? "" : v.name + " "}model`)}${scored ? `, including ${scored} with independent leaderboard scores (strongest placement: ${topBenchEntry.m.name} at ${fmt(topBenchEntry.b.best.score, lang, 2)} on ${boardName(topBenchEntry.b.board, lang)}, #${topBenchEntry.b.rank} of ${topBenchEntry.b.of})` : ""}${withApiRef ? `; ${plural(withApiRef, "model")} ${withApiRef === 1 ? "has" : "have"} official API list price references` : ""}. ${v.points.some(unmetered) ? "Tracked channels are currently unmetered (≈$0/MTok)." : "Subscription allowances and real per-token prices have not yet been recorded."}`;
+      : ja
+        ? `${updated} 時点で、${vName} の ${n} モデルを収録しています${scored ? `（うち ${scored} モデルに独立ベンチマーク成績があり、最高実績は ${topBenchEntry.m.name} の ${boardName(topBenchEntry.b.board, lang)} ${fmt(topBenchEntry.b.best.score, lang, 2)}、${topBenchEntry.b.of} 件中 ${topBenchEntry.b.rank} 位）` : ""}${withApiRef ? `。${withApiRef} モデルで公式 API 参考定価を収録しています` : ""}。${v.points.some(unmetered) ? "収録中のチャネルは現在すべて上限なし（≈$0/MTok）です。" : "サブスクリプションの上限枠と実質単価は未収録です。"}`
+        : `As of ${updated}, we track ${plural(n, `${isOther ? "" : v.name + " "}model`)}${scored ? `, including ${scored} with independent leaderboard scores (strongest placement: ${topBenchEntry.m.name} at ${fmt(topBenchEntry.b.best.score, lang, 2)} on ${boardName(topBenchEntry.b.board, lang)}, #${topBenchEntry.b.rank} of ${topBenchEntry.b.of})` : ""}${withApiRef ? `; ${plural(withApiRef, "model")} ${withApiRef === 1 ? "has" : "have"} official API list price references` : ""}. ${v.points.some(unmetered) ? "Tracked channels are currently unmetered (≈$0/MTok)." : "Subscription allowances and real per-token prices have not yet been recorded."}`;
   const rows = v.models.map((m) => {
     const lp = listPrice(m.apiReference?.prices);
     const top = m.benchmarks.find((b) => b.board === "aa_intelligence_index_v5_0_1") ?? m.benchmarks[0];
@@ -1293,41 +1434,46 @@ function makerPage(v, lang) {
   const list = {
     "@type": "ItemList",
     "@id": `${abs(U.maker(v, lang))}#models`,
-    name: zh ? `${vName} 模型` : `${v.name} models`,
+    name: t(`${v.name} models`, `${vName} 模型`, `${vName} モデル`),
     numberOfItems: n,
     itemListElement: v.models.map((m, i) => ({ "@type": "ListItem", position: i + 1, url: abs(U.model(m, lang)), name: m.name })),
   };
   const subs = v.plans.filter((p) => p.billing !== "metered").length;
   const official = v.points.some(firstParty);
   const resellers = v.channels.length - (official ? 1 : 0);
-  const channelNote = !v.points.length ? t("Not yet recorded", "尚未收录") : !resellers
-    ? t("official only", "仅官方")
-    : zh
-      ? `${official ? "官方 + " : ""}${resellers} 个第三方`
-      : `${official ? "official + " : ""}${plural(resellers, "reseller")}`;
+  const channelNote = !v.points.length
+    ? t("Not yet recorded", "尚未收录", "未収録")
+    : !resellers
+      ? t("official only", "仅官方", "公式のみ")
+      : zh
+        ? `${official ? "官方 + " : ""}${resellers} 个第三方`
+        : ja
+          ? `${official ? "公式 + " : ""}サードパーティ ${resellers} 社`
+          : `${official ? "official + " : ""}${plural(resellers, "reseller")}`;
   const body = `
 ${answer ? `<p class="answer">${esc(answer)}</p>` : ""}
 ${overview(
-  t("Overview", "概览"),
+  t("Overview", "概览", "概要"),
   [
-    [t("Lowest real price", "最低真实单价"), best ? `${usd(best.cheapest.real_usd_per_mtok)}<span class="unit">/MTok</span>` : v.points.some(unmetered) ? "≈$0" : null, best ? esc(best.name) : v.points.some(unmetered) ? t("unmetered", "不计额度") : t("Not yet recorded", "尚未收录")],
-    [t("Models", "模型数"), String(n), zh ? `${scored} 个有榜单成绩` : `${scored} with leaderboard scores`],
-    [t("Plans & APIs", "套餐与 API"), String(v.plans.length), zh ? `${subs} 个订阅 · ${v.plans.length - subs} 个按量 API` : `${plural(subs, "subscription")} · ${plural(v.plans.length - subs, "metered API")}`],
-    [t("Providers", "供应商数"), String(v.channels.length), channelNote],
+    [t("Lowest real price", "最低真实单价", "最安実質単価"), best ? `${usd(best.cheapest.real_usd_per_mtok)}<span class="unit">/MTok</span>` : v.points.some(unmetered) ? "≈$0" : null, best ? esc(best.name) : v.points.some(unmetered) ? t("unmetered", "不计额度", "上限なし") : t("Not yet recorded", "尚未收录", "未収録")],
+    [t("Models", "模型数", "モデル数"), String(n), t(`${scored} with leaderboard scores`, `${scored} 个有榜单成绩`, `${scored} 件にベンチマーク成績`)],
+    [t("Plans & APIs", "套餐与 API", "プラン・API数"), String(v.plans.length), zh ? `${subs} 个订阅 · ${v.plans.length - subs} 个按量 API` : ja ? `サブスク ${subs} · 従量 API ${v.plans.length - subs}` : `${plural(subs, "subscription")} · ${plural(v.plans.length - subs, "metered API")}`],
+    [t("Providers", "供应商数", "プロバイダー数"), String(v.channels.length), channelNote],
   ],
   [
     ...(zh && v.zhName ? [["中文名", esc(v.zhName)]] : []),
-    [t("Website", "官网"), v.url ? ext(v.url, v.url.replace(/^https?:\/\//, "")) : null],
-    [t("Providers", "供应商"), join(v.channels.map((ch) => providerLink(ch, lang)), lang)],
+    [t("Website", "官网", "公式サイト"), v.url ? ext(v.url, v.url.replace(/^https?:\/\//, "")) : null],
+    [t("Providers", "供应商", "プロバイダー"), join(v.channels.map((ch) => providerLink(ch, lang)), lang)],
   ],
 )}
-<section aria-labelledby="models"><h2 id="models">${t(n === 1 ? `${isOther ? "The" : v.name} model` : `All ${isOther ? "" : v.name + " "}models`, n === 1 ? `${vName} 模型` : `${vName} 全部模型`)}</h2>
+<section aria-labelledby="models"><h2 id="models">${t(n === 1 ? `${isOther ? "The" : v.name} model` : `All ${isOther ? "" : v.name + " "}models`, n === 1 ? `${vName} 模型` : `${vName} 全部模型`, `${vName} の全モデル`)}</h2>
 ${table(
   t(
     n === 1 ? `${isOther ? "Model" : v.name + " model"} by lowest real price` : `${isOther ? "Models" : v.name + " models"} by lowest real price`,
     `${vName} 模型，按最低真实单价排序`,
+    `${vName} のモデル（最安実質単価順）`,
   ),
-  [t("Model", "模型"), t("Lowest real $/MTok", "最低真实单价 $/MTok"), t("Cheapest plan", "最便宜的套餐"), t("API list (reference mix)", "API 标价（参考负载）"), t("API in / out per MTok", "API 输入 / 输出（每 MTok）"), t("Most monthly tokens", "最多月额度"), t("Plans", "套餐数"), t("Score", "分数")],
+  [t("Model", "模型", "モデル"), t("Lowest real $/MTok", "最低真实单价 $/MTok", "最安実質単価 $/MTok"), t("Cheapest plan", "最便宜的套餐", "最安プラン"), t("API list (reference mix)", "API 标价（参考负载）", "API 定価（比較ワークロード）"), t("API in / out per MTok", "API 输入 / 输出（每 MTok）", "API 入力 / 出力（$/MTok）"), t("Most monthly tokens", "最多月额度", "最大月間枠"), t("Plans", "套餐数", "プラン数"), t("Score", "分数", "スコア")],
   rows,
   {
     column: 1, direction: "ascending",
@@ -1346,10 +1492,10 @@ ${table(
   },
 )}
 </section>
-${v.points.length ? `<section aria-labelledby="plans"><h2 id="plans">${t(`Plans that include ${isOther ? (n === 1 ? "this model" : "these models") : `${v.name} ${n === 1 ? "model" : "models"}`}`, `包含 ${vName} 模型的套餐`)}</h2>
+${v.points.length ? `<section aria-labelledby="plans"><h2 id="plans">${t(`Plans that include ${isOther ? (n === 1 ? "this model" : "these models") : `${v.name} ${n === 1 ? "model" : "models"}`}`, `包含 ${vName} 模型的套餐`, `${vName} のモデルを含むプラン`)}</h2>
 ${table(
-  t("Subscriptions and APIs, by monthly fee", "订阅与 API，按月费排序"),
-  [t("Plan", "套餐"), t("Provider", "供应商"), t("Billing", "计费"), t("Monthly fee", "月费"), t("Models", "模型")],
+  t("Subscriptions and APIs, by monthly fee", "订阅与 API，按月费排序", "サブスクリプションと API（月額料金順）"),
+  [t("Plan", "套餐", "プラン"), t("Provider", "供应商", "プロバイダー"), t("Billing", "计费", "課金方式"), t("Monthly fee", "月费", "月額料金"), t("Models", "模型", "モデル")],
   planRows,
   {
     column: 3, direction: "ascending",
@@ -1357,44 +1503,50 @@ ${table(
     defaultDirections: ["ascending", "ascending", "ascending", "ascending", null],
     values: sortedPlans.map((p) => [planName(p, lang), p.channel, billingLabel(p, lang), p.price_usd, null]),
   },
-)}</section>` : `<p class="note">${t("Subscription pricing has not yet been recorded.", "订阅价格尚未收录。")}</p>`}
-${makerComparisons.length ? `<section aria-labelledby="compare"><h2 id="compare">${t("Related comparisons", "相关对比")}</h2>${chips(makerComparisons.map((c) => compareLink(c, lang)))}${moreLink(U.compares(lang), t("All comparisons", "全部对比"))}</section>` : ""}
+)}</section>` : `<p class="note">${t("Subscription pricing has not yet been recorded.", "订阅价格尚未收录。", "サブスクリプション料金は未収録です。")}</p>`}
+${makerComparisons.length ? `<section aria-labelledby="compare"><h2 id="compare">${t("Related comparisons", "相关对比", "関連モデル比較")}</h2>${chips(makerComparisons.map((c) => compareLink(c, lang)))}${moreLink(U.compares(lang), t("All comparisons", "全部对比", "すべての比較"))}</section>` : ""}
 ${relatedNews(newsFor.maker(v), lang)}
 ${v.points.length ? `<p><a class="button" href="${
   // The explorer filters by the raw vendor field, which lumps some makers under "other".
   v.models.length === 1 || new Set(v.points.map((p) => p.vendor)).has("other")
     ? lockLink(v.models[0], lang)
     : U.explorer(lang, `&vendors=${encodeURIComponent(v.points[0].vendor)}`)
-}">${t("Open in the interactive explorer", "在交互式图表中查看")}<span class="arrow" aria-hidden="true">→</span></a></p>` : ""}`;
+}">${t("Open in the interactive explorer", "在交互式图表中查看", "インタラクティブチャートで表示")}<span class="arrow" aria-hidden="true">→</span></a></p>` : ""}`;
   const h1 = isOther
-    ? t("Other model makers: models & real pricing", "其他厂商：模型与真实价格")
+    ? t("Other model makers: models & real pricing", "其他厂商：模型与真实价格", "その他の開発元：モデルと実質料金")
     : zh
       ? `${vName}：模型与真实价格`
-      : `${v.name} ${n === 1 ? "model" : "models"} & real pricing`;
+      : ja
+        ? `${vName}：モデルと実質料金`
+        : `${v.name} ${n === 1 ? "model" : "models"} & real pricing`;
   const makerModified = latest(...v.models.map((m) => m.modified), ...newsFor.maker(v).map((a) => isoDay(a.updated)));
   return page({
     section: "makers",
     lang,
     path: U.maker(v, lang),
-    alt: U.maker(v, zh ? "en" : "zh"),
+    alts: { en: U.maker(v, "en"), zh: U.maker(v, "zh"), ja: U.maker(v, "ja") },
     title,
     description,
-    keywords: [vName, ...(v.zhName ? [v.zhName] : []), ...(v.alt ?? []), `${vName} ${t("pricing", "价格")}`, `${vName} API ${t("price", "价格")}`, ...modelNames, t("AI subscription", "AI 订阅"), t("cost per million tokens", "每百万 token 价格")],
-    kicker: `${t("Maker", "厂商")} · ${zh ? `${n} 个模型` : plural(n, "model")}`,
+    keywords: [vName, ...(v.zhName ? [v.zhName] : []), ...(v.alt ?? []), `${vName} ${t("pricing", "价格", "料金")}`, `${vName} API ${t("price", "价格", "価格")}`, ...modelNames, t("AI subscription", "AI 订阅", "AIサブスクリプション"), t("cost per million tokens", "每百万 token 价格", "100万トークン単価")],
+    kicker: `${t("Maker", "厂商", "開発元")} · ${t(plural(n, "model"), `${n} 个模型`, `${n} モデル`)}`,
     h1,
     lead: esc(
       n === 1
         ? zh
           ? `${vName}${v.zhName ? `（${v.zhName}）` : ""}的 ${v.models[0].name} 模型：在各订阅与 API 中的真实单价、月额度与官方标价。`
-          : `The ${isOther ? "" : v.name + " "}model we track — ${v.models[0].name} — with its real per-token price across subscriptions and APIs, monthly allowance and official list price.`
+          : ja
+            ? `${vName} の ${v.models[0].name} モデルについて、各サブスクリプションと API の実質単価・月間利用枠・公式定価を掲載しています。`
+            : `The ${isOther ? "" : v.name + " "}model we track — ${v.models[0].name} — with its real per-token price across subscriptions and APIs, monthly allowance and official list price.`
         : zh
           ? `${vName}${v.zhName ? `（${v.zhName}）` : ""}的全部 ${n} 个模型：每个模型在各订阅与 API 中的真实单价、月额度与官方标价。`
-          : `Every ${isOther ? "" : v.name + " "}model we track — ${n} in total — with its real per-token price across subscriptions and APIs, monthly allowance and official list price.`,
+          : ja
+            ? `${vName} の全 ${n} モデルについて、各サブスクリプションと API における実質トークン単価・月間利用枠・公式定価を一覧できます。`
+            : `Every ${isOther ? "" : v.name + " "}model we track — ${n} in total — with its real per-token price across subscriptions and APIs, monthly allowance and official list price.`,
     ),
     body,
     crumbs: [
       [NAME[lang], U.home(lang)],
-      [t("Makers", "厂商"), U.makers(lang)],
+      [t("Makers", "厂商", "開発元"), U.makers(lang)],
       [vName, U.maker(v, lang)],
     ],
     graph: { modified: makerModified, about: { "@id": org["@id"] }, mainEntity: { "@id": list["@id"] }, extra: [org, list] },
@@ -1415,13 +1567,14 @@ ${v.points.length ? `<p><a class="button" href="${
 // ---------------------------------------------------------------------------
 function providerPage(pr, lang) {
   const zh = lang === "zh";
+  const ja = lang === "ja";
   const priceUpdated = latest(...pr.points.map((p) => isoDay(p.data_date)));
   const providerModified = latest(
     priceUpdated,
     ...(data.codingPlanReviews ?? []).filter((r) => r.channel === pr.name).map((r) => isoDay(r.checkedAt)),
     ...newsFor.provider(pr).map((a) => isoDay(a.updated)),
   );
-  const t = (en, cn) => (zh ? cn : en);
+  const t = (en, cn, jp) => tr(lang, en, cn, jp);
   const nTiers = pr.tierList.length;
   const nModels = pr.models.length;
   const subs = pr.tierList.filter((x) => x.billing !== "metered");
@@ -1429,15 +1582,21 @@ function providerPage(pr, lang) {
   const c = pr.cheapest;
   const answer = zh
     ? `截至 ${priceUpdated}，${pr.name} 共有 ${nTiers} 个套餐${fees ? `（月费 ${fees}）` : ""}，包含 ${pr.makers.length} 家厂商的 ${nModels} 个模型。${c ? `真实单价最低的是「${planName(c, lang)}」中的 ${models.get(c.model).name}，约 ${usd(c.real_usd_per_mtok)} / 百万 token。` : ""}`
-    : `As of ${priceUpdated}, ${pr.name} offers ${plural(nTiers, "plan")}${fees ? ` (${fees} a month)` : ""} covering ${plural(nModels, "model")} from ${plural(pr.makers.length, "maker")}.${c ? ` The lowest real price is ${models.get(c.model).name} on ${planName(c, lang)} at about ${usd(c.real_usd_per_mtok)} per million tokens.` : ""}`;
-  const title = zh
-    ? `${pr.name} 套餐与真实单价`
-    : `${pr.name} Plans & Real Cost per Token`;
+    : ja
+      ? `${priceUpdated} 時点で、${pr.name} は ${nTiers} 種類のプラン${fees ? `（月額 ${fees}）` : ""}を提供しており、${pr.makers.length} 社の開発元による ${nModels} モデルに対応しています。${c ? `最安の実質単価は「${planName(c, lang)}」の ${models.get(c.model).name} で約 ${usd(c.real_usd_per_mtok)} / 100万トークンです。` : ""}`
+      : `As of ${priceUpdated}, ${pr.name} offers ${plural(nTiers, "plan")}${fees ? ` (${fees} a month)` : ""} covering ${plural(nModels, "model")} from ${plural(pr.makers.length, "maker")}.${c ? ` The lowest real price is ${models.get(c.model).name} on ${planName(c, lang)} at about ${usd(c.real_usd_per_mtok)} per million tokens.` : ""}`;
+  const title = t(
+    `${pr.name} Plans & Real Cost per Token`,
+    `${pr.name} 套餐与真实单价`,
+    `${pr.name} プラン・実質トークン単価`,
+  );
   const providerComparisons = comparisons.filter((c) => c.plans.some((r) => r.a.channel === pr.name));
   const description = clip(
     zh
       ? `对比 ${pr.name} 全部 ${nTiers} 个套餐与 API 档位${fees ? `（月费 ${fees}）` : ""}，覆盖 ${pr.makers.length} 家厂商的 ${nModels} 个 AI 模型${c ? `，真实单价低至 ${usd(c.real_usd_per_mtok)}/百万 token` : ""}。在 Tokenews 逐档查看各套餐包含的模型、每月实际可用 token 额度、官方 API 标价对比、数据日期、置信度与可追溯原始计算依据。`
-      : `Compare all ${plural(nTiers, "plan")} from ${pr.name}${fees ? ` (${fees}/mo)` : ""} covering ${plural(nModels, "AI model")} across ${plural(pr.makers.length, "maker")}${c ? `, with real costs from ${usd(c.real_usd_per_mtok)}/MTok` : ""}. Inspect included models, monthly token limits, official API price ratios, data dates and sources.`,
+      : ja
+        ? `${pr.name} の全 ${nTiers} プラン・API ティアを徹底比較：${pr.makers.length} 社の開発元による ${nModels} 個の AI モデルに対応${c ? `し、実質単価は最安 ${usd(c.real_usd_per_mtok)}/100万トークン` : ""}。Tokenews で各プランの対象モデル、月額料金、月間利用可能トークン枠、公式 API 定価との倍率、データ取得日・信頼度と計算根拠を確認できます。`
+        : `Compare all ${plural(nTiers, "plan")} from ${pr.name}${fees ? ` (${fees}/mo)` : ""} covering ${plural(nModels, "AI model")} across ${plural(pr.makers.length, "maker")}${c ? `, with real costs from ${usd(c.real_usd_per_mtok)}/MTok` : ""}. Inspect included models, monthly token limits, official API price ratios, data dates and sources.`,
     lang,
   );
   const overviewRows = pr.tierList.map((tier) => {
@@ -1464,14 +1623,14 @@ function providerPage(pr, lang) {
           vsList(p),
           conf(p.confidence, lang),
           renderDate(p.data_date),
-          `<a class="action" href="${U.evidence(p, lang)}" aria-label="${esc(t(`Evidence for ${m.name} on ${name}`, `${m.name} 在 ${name} 的依据`))}">${t("Evidence", "依据")}<span class="arrow" aria-hidden="true">→</span></a>`,
+          `<a class="action" href="${U.evidence(p, lang)}" aria-label="${esc(t(`Evidence for ${m.name} on ${name}`, `${m.name} 在 ${name} 的依据`, `${name} における ${m.name} の根拠`))}">${t("Evidence", "依据", "根拠")}<span class="arrow" aria-hidden="true">→</span></a>`,
         ];
       });
       const aliasSpans = tier.aliasIds.map((aid) => `<span id="${planAnchor(aid)}"></span>`).join("");
-      return `<section class="plan" id="${planAnchor(tier.id)}" aria-labelledby="${planAnchor(tier.id)}-h">${aliasSpans}<h3 id="${planAnchor(tier.id)}-h">${esc(name)} <span class="plan-fee">${tier.feePoint.price_usd != null ? `${esc(fee(tier.feePoint))}${t("/mo", "/月")}` : billingLabel(tier.feePoint, lang)}</span></h3>
+      return `<section class="plan" id="${planAnchor(tier.id)}" aria-labelledby="${planAnchor(tier.id)}-h">${aliasSpans}<h3 id="${planAnchor(tier.id)}-h">${esc(name)} <span class="plan-fee">${tier.feePoint.price_usd != null ? `${esc(fee(tier.feePoint))}${t("/mo", "/月", "/月")}` : billingLabel(tier.feePoint, lang)}</span></h3>
 ${table(
-  t(`Models included in ${name}, cheapest first`, `「${name}」包含的模型，按真实单价从低到高`),
-  [t("Model", "模型"), t("Maker", "厂商"), t("Monthly tokens", "月额度"), t("Real $/MTok", "真实单价 $/MTok"), t("vs API", "对比 API"), t("Confidence", "置信度"), t("Data date", "数据日期"), t("Evidence", "依据")],
+  t(`Models included in ${name}, cheapest first`, `「${name}」包含的模型，按真实单价从低到高`, `「${name}」の対象モデル（実質単価の安い順）`),
+  [t("Model", "模型", "モデル"), t("Maker", "厂商", "開発元"), t("Monthly tokens", "月额度", "月間トークン数"), t("Real $/MTok", "真实单价 $/MTok", "実質単価 $/MTok"), t("vs API", "对比 API", "API 比較"), t("Confidence", "置信度", "信頼度"), t("Data date", "数据日期", "データ日付"), t("Evidence", "依据", "根拠")],
   rows,
   {
     column: 3, direction: "ascending",
@@ -1501,7 +1660,7 @@ ${table(
     ...(pr.url ? { url: pr.url, sameAs: [pr.url] } : {}),
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: zh ? `${pr.name} 套餐` : `${pr.name} plans`,
+      name: t(`${pr.name} plans`, `${pr.name} 套餐`, `${pr.name} プラン`),
       itemListElement: pr.tierList.map((tier) => ({
         "@type": "Offer",
         name: tier.name(lang),
@@ -1514,23 +1673,23 @@ ${table(
   const body = `
 <p class="answer">${esc(answer)}</p>
 ${overview(
-  t("Overview", "概览"),
+  t("Overview", "概览", "概要"),
   [
-    [t("Plans", "套餐数"), String(nTiers), zh ? `${subs.length} 个订阅 · ${nTiers - subs.length} 个按量 API` : `${plural(subs.length, "subscription")} · ${plural(nTiers - subs.length, "metered API")}`],
-    [t("Models", "模型数"), String(nModels), zh ? `来自 ${pr.makers.length} 家厂商` : `from ${plural(pr.makers.length, "maker")}`],
-    [t("Monthly fee", "月费"), fees, subs.length ? t("subscriptions", "订阅") : null],
-    [t("Lowest real price", "最低真实单价"), c ? `${usd(c.real_usd_per_mtok)}<span class="unit">/MTok</span>` : pr.points.some(unmetered) ? "≈$0" : null, c ? esc(models.get(c.model).name) : t("unmetered", "不计额度")],
+    [t("Plans", "套餐数", "プラン数"), String(nTiers), zh ? `${subs.length} 个订阅 · ${nTiers - subs.length} 个按量 API` : ja ? `サブスク ${subs.length} · 従量 API ${nTiers - subs.length}` : `${plural(subs.length, "subscription")} · ${plural(nTiers - subs.length, "metered API")}`],
+    [t("Models", "模型数", "モデル数"), String(nModels), zh ? `来自 ${pr.makers.length} 家厂商` : ja ? `${pr.makers.length} 社の開発元` : `from ${plural(pr.makers.length, "maker")}`],
+    [t("Monthly fee", "月费", "月額料金"), fees, subs.length ? t("subscriptions", "订阅", "サブスクリプション") : null],
+    [t("Lowest real price", "最低真实单价", "最安実質単価"), c ? `${usd(c.real_usd_per_mtok)}<span class="unit">/MTok</span>` : pr.points.some(unmetered) ? "≈$0" : null, c ? esc(models.get(c.model).name) : t("unmetered", "不计额度", "上限なし")],
   ],
   [
-    [t("Type", "类型"), kindLabel(pr, lang)],
-    [t("Makers", "厂商"), join(pr.makers.map((v) => makerLink(v, lang)), lang)],
-    [t("Website", "官网"), pr.url ? ext(pr.url, pr.url.replace(/^https?:\/\//, "")) : null],
+    [t("Type", "类型", "種別"), kindLabel(pr, lang)],
+    [t("Makers", "厂商", "開発元"), join(pr.makers.map((v) => makerLink(v, lang)), lang)],
+    [t("Website", "官网", "公式サイト"), pr.url ? ext(pr.url, pr.url.replace(/^https?:\/\//, "")) : null],
   ],
 )}
-<section aria-labelledby="tiers"><h2 id="tiers">${t(`${pr.name} plans at a glance`, `${pr.name} 套餐一览`)}</h2>
+<section aria-labelledby="tiers"><h2 id="tiers">${t(`${pr.name} plans at a glance`, `${pr.name} 套餐一览`, `${pr.name} のプラン一覧`)}</h2>
 ${table(
-  t("Plans by monthly fee", "套餐，按月费排序"),
-  [t("Plan", "套餐"), t("Billing", "计费"), t("Monthly fee", "月费"), t("Models", "模型数"), t("Lowest real $/MTok", "最低真实单价 $/MTok")],
+  t("Plans by monthly fee", "套餐，按月费排序", "プラン一覧（月額料金順）"),
+  [t("Plan", "套餐", "プラン"), t("Billing", "计费", "課金方式"), t("Monthly fee", "月费", "月額料金"), t("Models", "模型数", "モデル数"), t("Lowest real $/MTok", "最低真实单价 $/MTok", "最安実質単価 $/MTok")],
   overviewRows,
   {
     column: null, direction: "ascending",
@@ -1546,35 +1705,41 @@ ${table(
   },
 )}
 </section>
-<section aria-labelledby="included"><h2 id="included">${t("What each plan includes", "各套餐包含的模型")}</h2>
-<p>${t("Real price = monthly fee ÷ tokens you can actually use in a month, per model. Allowances of different models in one plan are alternatives and must not be added up.", "真实单价 = 月费 ÷ 该模型每月实际可用 token。同一套餐内不同模型的额度为替代关系，不可相加。")}</p>
+<section aria-labelledby="included"><h2 id="included">${t("What each plan includes", "各套餐包含的模型", "各プランの対象モデル")}</h2>
+<p>${t("Real price = monthly fee ÷ tokens you can actually use in a month, per model. Allowances of different models in one plan are alternatives and must not be added up.", "真实单价 = 月费 ÷ 该模型每月实际可用 token。同一套餐内不同模型的额度为替代关系，不可相加。", "実質単価 ＝ 月額料金 ÷ 各モデルの月間利用可能トークン数。同一プラン内の各モデルの利用枠は排他的（共有枠）であり、合算できません。")}</p>
 ${tierSections}
 </section>
 ${codingPlanReviews((data.codingPlanReviews ?? []).filter(r=>r.channel===pr.name), lang)}
 ${renderToStaticMarkup(createElement(CodingPlanWatch, {data,lang,channel:pr.name}))}
-${providerComparisons.length ? `<section aria-labelledby="compare"><h2 id="compare">${t("Related comparisons", "相关对比")}</h2>${chips(providerComparisons.map((c) => compareLink(c, lang)))}${moreLink(U.compares(lang), t("All comparisons", "全部对比"))}</section>` : ""}
+${providerComparisons.length ? `<section aria-labelledby="compare"><h2 id="compare">${t("Related comparisons", "相关对比", "関連モデル比較")}</h2>${chips(providerComparisons.map((c) => compareLink(c, lang)))}${moreLink(U.compares(lang), t("All comparisons", "全部对比", "すべての比較"))}</section>` : ""}
 ${relatedNews(newsFor.provider(pr), lang)}
-<p><a class="button" href="${U.explorer(lang, `&channels=${encodeURIComponent(pr.name)}`)}">${t("Open in the interactive explorer", "在交互式图表中查看")}<span class="arrow" aria-hidden="true">→</span></a></p>`;
-  const h1 = zh ? `${pr.name}：套餐与包含的模型` : `${pr.name} plans & included models`;
+<p><a class="button" href="${U.explorer(lang, `&channels=${encodeURIComponent(pr.name)}`)}">${t("Open in the interactive explorer", "在交互式图表中查看", "インタラクティブチャートで表示")}<span class="arrow" aria-hidden="true">→</span></a></p>`;
+  const h1 = t(
+    `${pr.name} plans & included models`,
+    `${pr.name}：套餐与包含的模型`,
+    `${pr.name}：プランと対応モデル`,
+  );
   return page({
     section: "providers",
     lang,
     path: U.provider(pr, lang),
-    alt: U.provider(pr, zh ? "en" : "zh"),
+    alts: { en: U.provider(pr, "en"), zh: U.provider(pr, "zh"), ja: U.provider(pr, "ja") },
     title,
     description,
-    keywords: [pr.name, `${pr.name} ${t("pricing", "价格")}`, `${pr.name} ${t("plans", "套餐")}`, ...subs.map((x) => x.name(lang)), ...pr.models.slice(0, 10).map((m) => m.name), t("AI coding plan", "AI 编程套餐"), t("cost per million tokens", "每百万 token 价格")],
-    kicker: `${t("Provider", "供应商")} · ${zh ? `${nTiers} 个套餐` : plural(nTiers, "plan")}`,
+    keywords: [pr.name, `${pr.name} ${t("pricing", "价格", "料金")}`, `${pr.name} ${t("plans", "套餐", "プラン")}`, ...subs.map((x) => x.name(lang)), ...pr.models.slice(0, 10).map((m) => m.name), t("AI coding plan", "AI 编程套餐", "AIコーディングプラン"), t("cost per million tokens", "每百万 token 价格", "100万トークン単価")],
+    kicker: `${t("Provider", "供应商", "プロバイダー")} · ${t(plural(nTiers, "plan"), `${nTiers} 个套餐`, `${nTiers} プラン`)}`,
     h1,
     lead: esc(
       zh
         ? `${pr.name} 的 ${nTiers} 个套餐分别包含哪些模型，每个模型每月能用多少 token、真实单价多少。`
-        : `Every ${pr.name} plan, the models each one includes, and how many tokens of each model a month really buys.`,
+        : ja
+          ? `${pr.name} の ${nTiers} プランそれぞれに含まれるモデル、月間利用可能トークン枠、実質単価をまとめて確認できます。`
+          : `Every ${pr.name} plan, the models each one includes, and how many tokens of each model a month really buys.`,
     ),
     body,
     crumbs: [
       [NAME[lang], U.home(lang)],
-      [t("Providers", "供应商"), U.providers(lang)],
+      [t("Providers", "供应商", "プロバイダー"), U.providers(lang)],
       [pr.name, U.provider(pr, lang)],
     ],
     graph: { modified: providerModified, about: { "@id": org["@id"] }, mainEntity: { "@id": org["@id"] }, extra: [org] },
@@ -1583,7 +1748,7 @@ ${relatedNews(newsFor.provider(pr), lang)}
       description,
       h1,
       tiers: pr.tierList.map((tier) => [tier.id, tier.feePoint.price_usd, tier.points.map((p) => [p.id, p.model, p.monthly_tokens, p.real_usd_per_mtok, p.data_date])]),
-      reviews: (data.codingPlanReviews ?? []).filter((r) => r.channel === pr.name).map((r) => [r.checkedAt, r.note[lang]]),
+      reviews: (data.codingPlanReviews ?? []).filter((r) => r.channel === pr.name).map((r) => [r.checkedAt, r.note[lang] ?? r.note.en]),
       comparisons: providerComparisons.map((c) => U.compare(c, lang)),
       news: newsFor.provider(pr).map((a) => [a.slug, a.updated]),
     },
@@ -1598,16 +1763,17 @@ const times = (r, lang) => r < 1.01 ? "&lt;1.01×" : `${fmt(r, lang, r >= 10 ? 1
 const realLink = (p, lang) => `<a href="${U.evidence(p, lang)}">${unmetered(p) ? "≈$0" : `<strong>${usd(p.real_usd_per_mtok)}</strong>`}</a>`;
 const selectLink = (ms, lang) => U.explorer(lang, ms.flatMap((m) => m.points).map((p) => `sel=${encodeURIComponent(p.id)}`).join("&"));
 const workloadName = (p, lang) => ({
-  standard: ["Standard workload", "标准负载"],
-  anthropic: ["Anthropic workload", "Anthropic 负载"],
-  lowCache: ["Low-cache workload", "低缓存负载"],
-  gemini: ["Gemini workload", "Gemini 负载"],
-  cacheWrite: ["Cache-write workload", "缓存写入负载"],
-}[p.workload]?.[lang === "zh" ? 1 : 0] ?? (lang === "zh" ? "未归一化" : "Not normalized"));
+  standard: ["Standard workload", "标准负载", "標準ワークロード"],
+  anthropic: ["Anthropic workload", "Anthropic 负载", "Anthropic ワークロード"],
+  lowCache: ["Low-cache workload", "低缓存负载", "低キャッシュワークロード"],
+  gemini: ["Gemini workload", "Gemini 负载", "Gemini ワークロード"],
+  cacheWrite: ["Cache-write workload", "缓存写入负载", "キャッシュ書込ワークロード"],
+}[p.workload]?.[lang === "zh" ? 1 : lang === "ja" ? 2 : 0] ?? tr(lang, "Not normalized", "未归一化", "未正規化"));
 
 function comparePage(c, lang) {
   const zh = lang === "zh";
-  const t = (en, cn) => (zh ? cn : en);
+  const ja = lang === "ja";
+  const t = (en, cn, jp) => tr(lang, en, cn, jp);
   const { a, b, plans, boards } = c;
   const side = (s) => (s === "a" ? a : b);
   const [va, vb] = [makers.get(a.maker), makers.get(b.maker)];
@@ -1619,35 +1785,41 @@ function comparePage(c, lang) {
   const ties = q - c.plansWon.a - c.plansWon.b;
   const priceSentence = zh
     ? `截至 ${updated}，${n} 个共同订阅套餐中有 ${q} 个使用相同的已归一化负载：${a.name} 的记录单价在 ${c.plansWon.a} 个中较低，${b.name} 在 ${c.plansWon.b} 个中较低，${ties} 个持平。`
-    : `As of ${updated}, ${q} of ${n} shared subscriptions use matching normalized workloads: ${a.name} has a lower recorded token cost on ${c.plansWon.a}, ${b.name} on ${c.plansWon.b}, with ${ties} tied.`;
+    : ja
+      ? `${updated} 時点で、${n} 件の共通サブスクリプションのうち ${q} 件が同一の正規化ワークロードを採用しています。記録実質単価が低いのは ${a.name} が ${c.plansWon.a} 件、${b.name} が ${c.plansWon.b} 件、同率が ${ties} 件です。`
+      : `As of ${updated}, ${q} of ${n} shared subscriptions use matching normalized workloads: ${a.name} has a lower recorded token cost on ${c.plansWon.a}, ${b.name} on ${c.plansWon.b}, with ${ties} tied.`;
   // The broadest leaderboard both are on, as one citable head-to-head figure.
   const lead = boards.find((r) => r.board === "aa_intelligence_index_v5_0_1") ?? boards[0];
   const boardSentence = zh
     ? `${boardName(lead.board, lang)}上两者最高存档配置的成绩分别为 ${fmt(lead.a.best.score, lang, 2)} 和 ${fmt(lead.b.best.score, lang, 2)}；下表保留全部 ${k} 个共同榜单的配置与来源。`
-    : `Their highest archived configurations score ${fmt(lead.a.best.score, lang, 2)} and ${fmt(lead.b.best.score, lang, 2)} on ${boardName(lead.board, lang)}; all ${k} shared leaderboard snapshots, configurations and sources appear below.`;
+    : ja
+      ? `${boardName(lead.board, lang)} における両モデルの最高評価設定スコアは ${fmt(lead.a.best.score, lang, 2)} と ${fmt(lead.b.best.score, lang, 2)} で、下表に全 ${k} 件の共通リーダーボード設定と出典を掲載しています。`
+      : `Their highest archived configurations score ${fmt(lead.a.best.score, lang, 2)} and ${fmt(lead.b.best.score, lang, 2)} on ${boardName(lead.board, lang)}; all ${k} shared leaderboard snapshots, configurations and sources appear below.`;
 
-  const title = zh ? `${name} 价格与榜单对比` : `${name}: Price & Benchmarks`;
+  const title = t(`${name}: Price & Benchmarks`, `${name} 价格与榜单对比`, `${name} 価格・性能比較`);
   const description = clip(
     zh
       ? `${name} 深度对比：覆盖 ${n} 个同时包含两者的共同订阅套餐（其中 ${q} 个负载口径一致，可直接比较真实每百万 token 单价）以及 ${k} 个共同独立榜单快照。在 Tokenews 逐项查看套餐月费、可用额度、官方 API 标价、最高存档评测配置、采样日期与原始证据来源。`
-      : `${name}: head-to-head across ${plural(n, "shared subscription")} (${q} with matching workloads) and ${k} shared leaderboards. Compare real per-token costs, monthly allowances, official API list prices, archived benchmark configs and evidence.`,
+      : ja
+        ? `${name} を徹底比較：両モデルを利用できる共通サブスクリプション ${n} 件（うち同一正規化負荷 ${q} 件で実質100万トークン単価を直接比較）と共通独立リーダーボード ${k} 件を収録。月額料金、利用可能トークン枠、公式 API 定価、最高評価設定と一次出典を Tokenews で並べて検証できます。`
+        : `${name}: head-to-head across ${plural(n, "shared subscription")} (${q} with matching workloads) and ${k} shared leaderboards. Compare real per-token costs, monthly allowances, official API list prices, archived benchmark configs and evidence.`,
     lang,
   );
 
   const priceCell = (p) => `${realLink(p, lang)}<small> /MTok</small>
-<small class="block">${tokens(p, lang)} ${t("tokens/month", "token/月")}</small>
+<small class="block">${tokens(p, lang)} ${t("tokens/month", "token/月", "トークン/月")}</small>
 <small class="block"><a href="#basis">${workloadName(p, lang)}</a>${unmetered(p) ? ` · ${esc(unmeteredNote(p, lang))}` : ""}</small>
-<small class="block">${esc(dataDateLine(p, lang) || t("Date unavailable", "日期未提供"))} · ${t("confidence", "置信度")} ${esc(conf(p.confidence, lang))}${p.quota_is_estimated ? ` · ${t("estimate", "估算")}` : ""}</small>`;
+<small class="block">${esc(dataDateLine(p, lang) || t("Date unavailable", "日期未提供", "日付不明"))} · ${t("confidence", "置信度", "信頼度")} ${esc(conf(p.confidence, lang))}${p.quota_is_estimated ? ` · ${t("estimate", "估算", "推計")}` : ""}</small>`;
   const priceResult = (win) => {
     if (win.reason !== "comparable") return ({
-      raw: t("Unnormalized records", "未归一化记录"),
-      workload: t("Different workloads", "负载口径不同"),
-      unmetered: t("Unmetered access; no token ratio", "含不计额度渠道，不计算倍数"),
-      invalid: t("No comparable token price", "缺少可比单价"),
+      raw: t("Unnormalized records", "未归一化记录", "未正規化レコード"),
+      workload: t("Different workloads", "负载口径不同", "ワークロード基準が異なる"),
+      unmetered: t("Unmetered access; no token ratio", "含不计额度渠道，不计算倍数", "上限なしチャネルを含むため倍率算出なし"),
+      invalid: t("No comparable token price", "缺少可比单价", "比較可能な単価なし"),
     })[win.reason];
     return win.side
-      ? `${esc(side(win.side).name)} ${t("lower", "较低")}<small class="block">${times(win.ratio, lang)} ${t("price ratio (higher/lower)", "单价比（高/低）")}</small>`
-      : t("Equal recorded cost", "记录单价相同");
+      ? `${esc(side(win.side).name)} ${t("lower", "较低", "が割安")}<small class="block">${times(win.ratio, lang)} ${t("price ratio (higher/lower)", "单价比（高/低）", "価格比（高÷低）")}</small>`
+      : t("Equal recorded cost", "记录单价相同", "記録単価は同率");
   };
   const canonicalPlanPoint = (pa, pb) => (pa.quota_is_estimated && !pb.quota_is_estimated ? pb : pa);
   const planRows = plans.map(({ a: pa, b: pb, win }) => {
@@ -1663,18 +1835,18 @@ function comparePage(c, lang) {
   const scoreCell = (x) => {
     const v = x.best;
     const source = safeUrl(v.archive_url ?? "") ?? safeUrl(firstUrl(v.source) ?? "");
-    return `<strong>${fmt(v.score, lang, 2)}</strong>${v.score_is_self_reported ? ` <small>${t("self-reported", "厂商自报")}</small>` : ""}${v.score_is_estimated ? ` <small>${t("estimate", "估计值")}</small>` : ""}${currentScoreFlags(v, lang)}
+    return `<strong>${fmt(v.score, lang, 2)}</strong>${v.score_is_self_reported ? ` <small>${t("self-reported", "厂商自报", "自己申告")}</small>` : ""}${v.score_is_estimated ? ` <small>${t("estimate", "估计值", "推計値")}</small>` : ""}${currentScoreFlags(v, lang)}
 <small class="block">#${x.rank} / ${x.of} · ${esc(variantLabel(v.board_label ?? v.variant, lang))}</small>
-<small class="block">${esc([v.agent_harness, effortLabel(v.reasoning_effort, lang), v.service_mode].filter(Boolean).join(" · ")) || t("Configuration details unavailable", "配置细节未提供")}</small>
-${v.score_low != null && v.score_high != null ? `<small class="block">${t("Reported interval", "来源分数区间")} ${fmt(v.score_low, lang, 2)}–${fmt(v.score_high, lang, 2)}</small>` : ""}
-<small class="block">${esc(v.checked_at ?? data.boards[v.board].snapshot)}${source ? ` · ${ext(source, t("Record", "存档依据"))}` : ""}</small>`;
+<small class="block">${esc([v.agent_harness, effortLabel(v.reasoning_effort, lang), v.service_mode].filter(Boolean).join(" · ")) || t("Configuration details unavailable", "配置细节未提供", "設定詳細なし")}</small>
+${v.score_low != null && v.score_high != null ? `<small class="block">${t("Reported interval", "来源分数区间", "出典スコア区間")} ${fmt(v.score_low, lang, 2)}–${fmt(v.score_high, lang, 2)}</small>` : ""}
+<small class="block">${esc(v.checked_at ?? data.boards[v.board].snapshot)}${source ? ` · ${ext(source, t("Record", "存档依据", "アーカイブ出典"))}` : ""}</small>`;
   };
   const boardRows = boards.map((r) => [
     ext(data.boards[r.board].url, boardName(r.board, lang)),
     esc(metricName(r.board, lang)),
     scoreCell(r.a),
     scoreCell(r.b),
-    r.win.side ? `${esc(side(r.win.side).name)}<small class="block">${r.win.diff < 0.01 ? "&lt;0.01" : `+${fmt(r.win.diff, lang, 2)}`}</small>` : t("Equal score", "分数相同"),
+    r.win.side ? `${esc(side(r.win.side).name)}<small class="block">${r.win.diff < 0.01 ? "&lt;0.01" : `+${fmt(r.win.diff, lang, 2)}`}</small>` : t("Equal score", "分数相同", "同スコア"),
   ]);
   const lists = [a, b];
   const pricedModels = lists.filter((m) => m.apiReference).length;
@@ -1684,29 +1856,30 @@ ${v.score_low != null && v.score_high != null ? `<small class="block">${t("Repor
   const body = `
 <p class="answer">${esc(priceSentence)} ${esc(boardSentence)}</p>
 ${overview(
-  t("Overview", "概览"),
+  t("Overview", "概览", "概要"),
   [
-    [t("Shared subscriptions", "共同订阅套餐"), String(n), t("Both models available", "两者均可使用")],
-    [t("Comparable workloads", "同口径套餐"), String(q), t("Used for price ratios", "仅这些记录计算单价比")],
-    [t("Shared leaderboards", "共同榜单"), String(k), t("Highest archived configurations", "各取最高存档配置")],
-    [t("Official API prices", "官方 API 标价"), `${pricedModels} <span class="unit">/ 2</span>`, t("Models with list prices", "有标价的模型数")],
+    [t("Shared subscriptions", "共同订阅套餐", "共通サブスクリプション"), String(n), t("Both models available", "两者均可使用", "両モデル利用可能")],
+    [t("Comparable workloads", "同口径套餐", "同一ワークロード"), String(q), t("Used for price ratios", "仅这些记录计算单价比", "価格比の算出対象")],
+    [t("Shared leaderboards", "共同榜单", "共通リーダーボード"), String(k), t("Highest archived configurations", "各取最高存档配置", "収録済みの最高評価設定")],
+    [t("Official API prices", "官方 API 标价", "公式 API 定価"), `${pricedModels} <span class="unit">/ 2</span>`, t("Models with list prices", "有标价的模型数", "定価収録モデル数")],
   ],
   [
-    [t("Makers", "厂商"), va === vb ? makerLink(va, lang) : `${makerLink(va, lang)} · ${makerLink(vb, lang)}`],
-    [t("Model pages", "模型页面"), `${modelLink(a, lang)} · ${modelLink(b, lang)}`],
-    [t("Model IDs", "模型 ID"), `<code>${esc(a.id)}</code> · <code>${esc(b.id)}</code>`],
-    [t("Comparison method", "比较方法"), link("#basis", t("Workloads, shared quotas and benchmark limits", "负载、共享额度与评测限制"))],
+    [t("Makers", "厂商", "開発元"), va === vb ? makerLink(va, lang) : `${makerLink(va, lang)} · ${makerLink(vb, lang)}`],
+    [t("Model pages", "模型页面", "モデルページ"), `${modelLink(a, lang)} · ${modelLink(b, lang)}`],
+    [t("Model IDs", "模型 ID", "モデル ID"), `<code>${esc(a.id)}</code> · <code>${esc(b.id)}</code>`],
+    [t("Comparison method", "比较方法", "比較方法"), link("#basis", t("Workloads, shared quotas and benchmark limits", "负载、共享额度与评测限制", "ワークロード・共有枠・評価上の注意"))],
   ],
 )}
-<p><a class="button" href="${selectLink([a, b], lang)}">${t(`Plot both on the price–capability chart`, `在价格–能力图中查看两者`)}<span class="arrow" aria-hidden="true">→</span></a></p>
-<section aria-labelledby="plans"><h2 id="plans">${t("Same plan, side by side", "同一套餐，逐个对比")}</h2>
+<p><a class="button" href="${selectLink([a, b], lang)}">${t(`Plot both on the price–capability chart`, `在价格–能力图中查看两者`, `価格対性能チャートで両モデルを表示`)}<span class="arrow" aria-hidden="true">→</span></a></p>
+<section aria-labelledby="plans"><h2 id="plans">${t("Same plan, side by side", "同一套餐，逐个对比", "同一プランでの直接比較")}</h2>
 <p>${t(
   "Each row is a subscription that includes both models at the same fee. Real cost = monthly fee ÷ the recorded monthly allowance. Each model's allowance assumes using the plan for that model; the columns cannot be added together. Click a price for its calculation and sources. Ratios use only matching normalized workloads.",
   "每行是以相同月费提供两个模型的订阅套餐。真实单价 = 月费 ÷ 记录的月额度。两列额度分别按使用对应模型估算，不能相加；实际共享额度与限流以套餐规则为准。点击单价查看计算与来源。仅负载口径一致的归一化记录计算单价比。",
+  "各行は同一の月額料金で両モデルを提供するサブスクリプションです。実質単価 ＝ 月額料金 ÷ 記録された月間利用枠。各列のトークン枠は該当モデルを単独利用した場合の換算値であり、両列を合算することはできません。単価をクリックすると計算式と出典を表示します。価格比は同一の正規化ワークロード記録のみで算出しています。",
 )}</p>
 ${table(
-  t(`Plans that include both ${a.name} and ${b.name}`, `同时包含 ${a.name} 和 ${b.name} 的套餐`),
-  [t("Plan / provider", "套餐 / 供应商"), t("Monthly fee", "月费"), esc(a.name), esc(b.name), t("Recorded token cost", "记录单价对比")],
+  t(`Plans that include both ${a.name} and ${b.name}`, `同时包含 ${a.name} 和 ${b.name} 的套餐`, `${a.name} と ${b.name} の両方を含むプラン`),
+  [t("Plan / provider", "套餐 / 供应商", "プラン / プロバイダー"), t("Monthly fee", "月费", "月額料金"), esc(a.name), esc(b.name), t("Recorded token cost", "记录单价对比", "記録単価比較")],
   planRows,
   {
     column: 1, direction: "ascending",
@@ -1724,65 +1897,73 @@ ${table(
     }),
   },
 )}</section>
-<section aria-labelledby="bench"><h2 id="bench">${t("Leaderboards head to head", "榜单成绩对比")}</h2>
+<section aria-labelledby="bench"><h2 id="bench">${t("Leaderboards head to head", "榜单成绩对比", "リーダーボード直接比較")}</h2>
 <p>${t(
   "Each model's highest archived configuration on each shared leaderboard snapshot, ranked among the models archived in this dataset. Harness, reasoning effort and service mode can differ; self-reported and estimated results are marked. These reference configurations are not measurements of the subscriptions above. Overlapping leaderboards do not form an overall ability rating.",
   "每个共同榜单快照中，各取已归档的最高配置；排名范围是本数据集在该榜单存档的模型。框架、推理强度与服务模式可能不同，自报和估计值会单独标注。这些参考配置并非上方订阅套餐的实测结果；相互重叠的榜单不能合成整体能力评分。",
+  "共通の各リーダーボードスナップショットについて、本データセットに収録された最高設定のスコアを比較しています（順位は各ボード収録モデル内）。ハーネス・推論強度・提供形態は異なる場合があり、自己申告や推計値には注記があります。これらは参考設定であり上記サブスクリプションの実測値ではありません。また、評価領域が重なるリーダーボードを合算して総合スコアを作ることはできません。",
 )}</p>
 ${table(
-  t(`${name} on independent leaderboards`, `${name} 在独立榜单上的成绩`),
-  [t("Leaderboard", "榜单"), t("Metric", "指标"), esc(a.name), esc(b.name), t("Higher archived score", "较高存档成绩")],
+  t(`${name} on independent leaderboards`, `${name} 在独立榜单上的成绩`, `${name} の独立リーダーボード比較`),
+  [t("Leaderboard", "榜单", "リーダーボード"), t("Metric", "指标", "指標"), esc(a.name), esc(b.name), t("Higher archived score", "较高存档成绩", "高い収録スコア")],
   boardRows,
 )}</section>
-<section aria-labelledby="list"><h2 id="list">${t("Official API pricing", "官方 API 定价")}</h2>
-<p>${t("Each row uses its listed pricing conditions. Cache writes are shown separately; subscription costs above retain their recorded quota basis. An em dash means that rate is not recorded.", "各行价格适用于该行列明的条件。缓存写入费单独展示；上方订阅成本沿用其记录的额度口径。— 表示该项价格尚未收录。")}</p>
+<section aria-labelledby="list"><h2 id="list">${t("Official API pricing", "官方 API 定价", "公式 API 定価")}</h2>
+<p>${t("Each row uses its listed pricing conditions. Cache writes are shown separately; subscription costs above retain their recorded quota basis. An em dash means that rate is not recorded.", "各行价格适用于该行列明的条件。缓存写入费单独展示；上方订阅成本沿用其记录的额度口径。— 表示该项价格尚未收录。", "各行は記載の料金条件に対応しています。キャッシュ書込料金は別列に分離し、上のサブスクリプション費用は記録時の利用枠基準を維持しています。「—」は未収録を示します。")}</p>
 ${table(
-  t("List price per million tokens", "每百万 token 标价"),
-  [t("Model / pricing conditions", "模型 / 定价条件"), t("Cached input", "缓存读"), t("Input", "输入"), t("Cache write", "缓存写"), t("Output", "输出")],
+  t("List price per million tokens", "每百万 token 标价", "100万トークンあたりの定価"),
+  [t("Model / pricing conditions", "模型 / 定价条件", "モデル / 料金条件"), t("Cached input", "缓存读", "キャッシュ読込"), t("Input", "输入", "入力"), t("Cache write", "缓存写", "キャッシュ書込"), t("Output", "输出", "出力")],
   lists.map((m) => {
     const ref = m.apiReference;
     const lp = listPrice(ref?.prices);
     const evidence = ref?.source
-      ? `${ext(ref.source, t("Official source", "官方来源"))} · ${t("Checked", "核实于")} <time class="nw" datetime="${esc(ref.checkedAt)}">${esc(ref.checkedAt)}</time>`
-      : lp ? link(U.evidence(m.listPoint, lang), t("Upstream price reference", "上游价格参考"))
-        : t("Official API list price not recorded", "当前数据未收录官方 API 标价");
-    return [`${modelLink(m, lang)}${ref ? `<small class="block">${esc(apiPriceScope(ref.variant, lang))}</small>` : ""}<small class="block">${evidence}</small>${ref?.origin === "maintained" ? `<small class="block">${link(`${U.model(m, lang)}#list`, t("All pricing tiers", "全部价格档位"))}</small>` : ""}`, lp?.cached ?? "—", lp?.input ?? "—", ref ? formatApiAmount(ref.variant.rates.cacheWrite, ref.variant.currency) : "—", lp?.output ?? "—"];
+      ? `${ext(ref.source, t("Official source", "官方来源", "公式出典"))} · ${t("Checked", "核实于", "確認日")} <time class="nw" datetime="${esc(ref.checkedAt)}">${esc(ref.checkedAt)}</time>`
+      : lp ? link(U.evidence(m.listPoint, lang), t("Upstream price reference", "上游价格参考", "上流価格参照"))
+        : t("Official API list price not recorded", "当前数据未收录官方 API 标价", "公式 API 定価は未収録");
+    return [`${modelLink(m, lang)}${ref ? `<small class="block">${esc(apiPriceScope(ref.variant, lang))}</small>` : ""}<small class="block">${evidence}</small>${ref?.origin === "maintained" ? `<small class="block">${link(`${U.model(m, lang)}#list`, t("All pricing tiers", "全部价格档位", "すべての価格帯"))}</small>` : ""}`, lp?.cached ?? "—", lp?.input ?? "—", ref ? formatApiAmount(ref.variant.rates.cacheWrite, ref.variant.currency) : "—", lp?.output ?? "—"];
   }),
 )}</section>
-<section aria-labelledby="basis"><h2 id="basis">${t("How to read this comparison", "如何理解这些对比")}</h2>
+<section aria-labelledby="basis"><h2 id="basis">${t("How to read this comparison", "如何理解这些对比", "この比較データの見方")}</h2>
 <p>${t(
   "Price ratios compare recorded USD/MTok under the same known workload. Raw measured totals, different workloads and unmetered access remain visible but are excluded from the lower-cost counts. Recorded allowances assume using the quota; your effective cost depends on utilization, cache mix, output mix and plan limits. Qualitative confidence is not an error bar.",
   "单价比仅比较相同已知负载下记录的 USD/MTok。原始实测总量、不同负载和不计额度渠道仍展示，但不计入单价较低的套餐数。额度折算假设使用相应额度；实际成本取决于使用率、缓存与输出比例及套餐限制。定性置信度不等于数值误差条。",
+  "価格比は同一の既知ワークロード下で記録された USD/MTok 同士のみを比較しています。生の実測総量・異なるワークロード・上限なしチャネルは表示されますが、割安件数には算入しません。記録された利用枠は枠を使い切る前提であり、実際の単価は稼働率・キャッシュ比率・出力比率・各種制限によって変動します。定性信頼度は統計誤差幅ではありません。",
 )}</p>
 <ul class="note">${[...new Map(plans.flatMap((r) => [r.a, r.b]).map((p) => [p.workload ?? "", p])).values()].map((p) => `<li>${esc(workloadLine(p, data.conventions, lang))}</li>`).join("")}</ul>
-${moreLink(U.method(lang), t("Methodology and sources", "方法与来源"))}</section>
+${moreLink(U.method(lang), t("Methodology and sources", "方法与来源", "算出方法と出典"))}</section>
 ${relatedNews(cmpNews, lang)}
 ${
   others.length
-    ? `<section aria-labelledby="more"><h2 id="more">${t("More comparisons", "更多对比")}</h2>${chips(others.map((x) => compareLink(x, lang)))}${moreLink(U.compares(lang), t("All comparisons", "全部对比"))}</section>`
+    ? `<section aria-labelledby="more"><h2 id="more">${t("More comparisons", "更多对比", "その他のモデル比較")}</h2>${chips(others.map((x) => compareLink(x, lang)))}${moreLink(U.compares(lang), t("All comparisons", "全部对比", "すべての比較"))}</section>`
     : ""
 }`;
-  const h1 = zh ? `${name}：价格、额度与榜单对比` : `${name}: pricing, allowances and benchmarks`;
+  const h1 = t(
+    `${name}: pricing, allowances and benchmarks`,
+    `${name}：价格、额度与榜单对比`,
+    `${name}：料金・利用枠・ベンチマーク比較`,
+  );
   return page({
     section: "compare",
     lang,
     path: U.compare(c, lang),
-    alt: U.compare(c, zh ? "en" : "zh"),
+    alts: { en: U.compare(c, "en"), zh: U.compare(c, "zh"), ja: U.compare(c, "ja") },
     title,
     description,
-    keywords: [name, `${b.name} vs ${a.name}`, a.name, b.name, a.id, b.id, t(`${a.name} or ${b.name}`, `${a.name} 和 ${b.name} 哪个好`), t("AI model comparison", "AI 模型对比"), t("cost per million tokens", "每百万 token 价格")],
-    kicker: `${t("Comparison", "对比")} · ${va === vb ? makerLink(va, lang) : `${makerLink(va, lang)} vs ${makerLink(vb, lang)}`}`,
+    keywords: [name, `${b.name} vs ${a.name}`, a.name, b.name, a.id, b.id, t(`${a.name} or ${b.name}`, `${a.name} 和 ${b.name} 哪个好`, `${a.name} と ${b.name} の比較`), t("AI model comparison", "AI 模型对比", "AIモデル比較"), t("cost per million tokens", "每百万 token 价格", "100万トークン単価")],
+    kicker: `${t("Comparison", "对比", "比較")} · ${va === vb ? makerLink(va, lang) : `${makerLink(va, lang)} vs ${makerLink(vb, lang)}`}`,
     h1,
     lead: esc(
       zh
         ? `${a.name}（${makerLabel(va, lang)}）与 ${b.name}（${makerLabel(vb, lang)}）的 ${n} 个共同订阅套餐和 ${k} 个共同榜单快照，保留负载口径、采样日期与评测配置。`
-        : `${a.name} (${makerLabel(va, lang)}) and ${b.name} (${makerLabel(vb, lang)}): ${plural(n, "shared subscription")} and ${plural(k, "shared leaderboard snapshot")}, with workloads, sample dates and benchmark configurations.`,
+        : ja
+          ? `${a.name}（${makerLabel(va, lang)}）と ${b.name}（${makerLabel(vb, lang)}）の共通サブスクリプション ${n} 件および共通リーダーボードスナップショット ${k} 件を、ワークロード基準・サンプル日・評価設定とともに掲載しています。`
+          : `${a.name} (${makerLabel(va, lang)}) and ${b.name} (${makerLabel(vb, lang)}): ${plural(n, "shared subscription")} and ${plural(k, "shared leaderboard snapshot")}, with workloads, sample dates and benchmark configurations.`,
     ),
     body,
     ogType: "article",
     crumbs: [
       [NAME[lang], U.home(lang)],
-      [t("Comparisons", "模型对比"), U.compares(lang)],
+      [t("Comparisons", "模型对比", "モデル比較"), U.compares(lang)],
       [name, U.compare(c, lang)],
     ],
     graph: { modified: latest(a.modified, b.modified, ...cmpNews.map((x) => isoDay(x.updated))), about: [a, b].map((m) => ({ "@id": `${abs(U.model(m, "en"))}#model` })) },
@@ -1842,7 +2023,7 @@ function newsIndex() {
     lang,
     section: "news",
     path: U.news(),
-    alt: null,
+    alts: null,
     title: "AI News: Models, Makers and Products",
     description,
     keywords: ["AI news", "LLM news", "AI model releases", "AI pricing news", "coding plan news", SITE_NAME],
@@ -1941,7 +2122,7 @@ ${others.length ? `<section aria-labelledby="more"><h2 id="more">More news</h2>$
     lang,
     section: "news",
     path: U.article(a),
-    alt: null,
+    alts: null,
     title: a.title,
     description,
     keywords: [...a.tags, ...a.makers, ...a.models.map((id) => models.get(id).name), ...a.providers, "AI news"],
@@ -2013,10 +2194,8 @@ ${a.image?.bytes ? `<enclosure url="${esc(a.image.url)}" length="${a.image.bytes
 // ---------------------------------------------------------------------------
 // Index pages.
 // ---------------------------------------------------------------------------
-function indexPage({ lang, section, path: [en, zh], title, description, keywords, kicker, h1, lead, caption, head, rows, items, sorting, modified }) {
-  const isZh = lang === "zh";
-  const t = (a, b) => (isZh ? b : a);
-  const urlPath = isZh ? zh : en;
+function indexPage({ lang, section, paths, title, description, keywords, kicker, h1, lead, caption, head, rows, items, sorting, modified }) {
+  const urlPath = paths[lang];
   const list = {
     "@type": "ItemList",
     "@id": `${abs(urlPath)}#list`,
@@ -2027,11 +2206,11 @@ function indexPage({ lang, section, path: [en, zh], title, description, keywords
     section,
     lang,
     path: urlPath,
-    alt: isZh ? en : zh,
+    alts: paths,
     title,
     description,
     keywords,
-    kicker: `${t("Directory", "目录")} · ${esc(kicker)}`,
+    kicker: `${tr(lang, "Directory", "目录", "ディレクトリ")} · ${esc(kicker)}`,
     h1,
     lead: esc(lead),
     body: table(caption, head, rows, sorting),
@@ -2045,28 +2224,37 @@ function indexPage({ lang, section, path: [en, zh], title, description, keywords
 }
 
 const makersIndex = (lang) => {
-  const t = (en, cn) => (lang === "zh" ? cn : en);
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
   const sorted = [...makerList].sort(
     (a, b) => (a.name === "Other") - (b.name === "Other") || b.plans.length - a.plans.length || b.models.length - a.models.length || a.name.localeCompare(b.name),
   );
   return indexPage({
     lang,
     section: "makers",
-    path: [U.makers("en"), U.makers("zh")],
-    title: t(`AI Model Makers: Real Pricing (${sorted.length})`, `AI 模型厂商真实价格（${sorted.length} 家）`),
+    paths: { en: U.makers("en"), zh: U.makers("zh"), ja: U.makers("ja") },
+    title: t(
+      `AI Model Makers: Real Pricing (${sorted.length})`,
+      `AI 模型厂商真实价格（${sorted.length} 家）`,
+      `AIモデル開発元・実質料金（${sorted.length}社）`,
+    ),
     description: clip(
       t(
         `Compare ${sorted.length} AI model makers — OpenAI, Anthropic, Google, DeepSeek, Qwen, Kimi, GLM and more — by real per-token cost across ${data.points.length} plans and APIs.`,
         `对比 OpenAI、Anthropic、Google、DeepSeek、通义千问、Kimi、智谱等 ${sorted.length} 家 AI 模型厂商，覆盖 ${modelList.length} 个模型与 ${data.points.length} 个订阅及 API 组合的真实每百万 token 单价、月额度与官方标价，支持按列排序筛选。`,
+        `OpenAI、Anthropic、Google、DeepSeek、Qwen、Kimi、GLM など全 ${sorted.length} 社の AI モデル開発元を比較：${modelList.length} モデル・${data.points.length} 件のサブスクリプションと API における実質100万トークン単価、月間利用上限、公式定価を一覧・並べ替えで確認できます。`,
       ),
       lang,
     ),
-    keywords: [t("AI model makers", "AI 模型厂商"), t("LLM pricing comparison", "大模型价格对比"), ...sorted.map((v) => makerLabel(v, lang))],
-    kicker: t(plural(makers.size, "maker"), `${makers.size} 家厂商`),
-    h1: t("AI model makers", "AI 模型厂商"),
-    lead: t(`${sorted.length} model makers, ${modelList.length} models and ${data.points.length} plan/model combinations, each priced as monthly fee ÷ tokens you can actually use. Click a column heading to sort.`, `${sorted.length} 家厂商、${modelList.length} 个模型、${data.points.length} 个套餐/模型组合，均按「月费 ÷ 实际可用 token」计算真实单价；点击表头可切换排序。`),
-    caption: t("Makers · click a column heading to sort", "厂商 · 点击表头切换排序"),
-    head: [t("Maker", "厂商"), t("Models", "模型数"), t("Model list", "模型"), t("Lowest real $/MTok", "最低真实单价 $/MTok"), t("Plans", "套餐数")],
+    keywords: [t("AI model makers", "AI 模型厂商", "AIモデル開発元"), t("LLM pricing comparison", "大模型价格对比", "LLM料金比較"), ...sorted.map((v) => makerLabel(v, lang))],
+    kicker: t(plural(makers.size, "maker"), `${makers.size} 家厂商`, `${makers.size} 社`),
+    h1: t("AI model makers", "AI 模型厂商", "AIモデル開発元"),
+    lead: t(
+      `${sorted.length} model makers, ${modelList.length} models and ${data.points.length} plan/model combinations, each priced as monthly fee ÷ tokens you can actually use. Click a column heading to sort.`,
+      `${sorted.length} 家厂商、${modelList.length} 个模型、${data.points.length} 个套餐/模型组合，均按「月费 ÷ 实际可用 token」计算真实单价；点击表头可切换排序。`,
+      `${sorted.length} 社の開発元、${modelList.length} モデル、${data.points.length} 件のプラン／モデル組み合わせについて「月額料金 ÷ 実質利用可能トークン数」で単価を算出しています。見出しクリックで並べ替え可能です。`,
+    ),
+    caption: t("Makers · click a column heading to sort", "厂商 · 点击表头切换排序", "開発元 · 見出しクリックで並べ替え"),
+    head: [t("Maker", "厂商", "開発元"), t("Models", "模型数", "モデル数"), t("Model list", "模型", "モデル一覧"), t("Lowest real $/MTok", "最低真实单价 $/MTok", "最安実質単価 $/MTok"), t("Plans", "套餐数", "プラン数")],
     rows: sorted.map((v) => {
       const best = v.models.find((m) => m.cheapest);
       return [
@@ -2092,26 +2280,36 @@ const makersIndex = (lang) => {
 };
 
 const providersIndex = (lang) => {
-  const t = (en, cn) => (lang === "zh" ? cn : en);
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
   const sorted = [...providerList].sort((a, b) => b.models.length - a.models.length || b.tierList.length - a.tierList.length || a.name.localeCompare(b.name));
+  const totalTiers = [...providers.values()].reduce((n, p) => n + p.tierList.length, 0);
   return indexPage({
     lang,
     section: "providers",
-    path: [U.providers("en"), U.providers("zh")],
-    title: t(`AI Coding Plans & Providers (${sorted.length})`, `AI 编程套餐与供应商（${sorted.length} 家）`),
+    paths: { en: U.providers("en"), zh: U.providers("zh"), ja: U.providers("ja") },
+    title: t(
+      `AI Coding Plans & Providers (${sorted.length})`,
+      `AI 编程套餐与供应商（${sorted.length} 家）`,
+      `AIコーディングプラン・プロバイダー（${sorted.length}社）`,
+    ),
     description: clip(
       t(
         `Compare AI coding plans and subscriptions from ${sorted.length} providers — Cursor, Claude, ChatGPT, OpenCode, GLM and more: fees, included models and real token costs.`,
         `对比 OpenCode、Command Code、Cursor、Claude、ChatGPT、GLM 等 ${sorted.length} 家 AI 供应商的订阅套餐与按量 API：查看各档月费、包含的模型、每月实际可用 token 额度与真实每百万 token 单价，支持点击表头排序对比。`,
+        `OpenCode、Command Code、Cursor、Claude、ChatGPT、GLM など ${sorted.length} 社の AI プロバイダーのサブスクリプション・従量課金 API を比較：各プランの月額料金、対象モデル、月間利用可能トークン枠と実質100万トークン単価を並べ替えて検証できます。`,
       ),
       lang,
     ),
-    keywords: [t("AI coding plan", "AI 编程套餐"), t("AI subscription comparison", "AI 订阅对比"), ...sorted.map((p) => p.name)],
-    kicker: t(plural(providers.size, "provider"), `${providers.size} 个供应商`),
-    h1: t("AI providers & plans", "AI 供应商与套餐"),
-    lead: t(`${sorted.length} providers sell access to these models through ${[...providers.values()].reduce((n, p) => n + p.tierList.length, 0)} plans and APIs. Each provider page lists its plan tiers and the models every tier includes. Click a column heading to sort.`, `${sorted.length} 家供应商通过 ${[...providers.values()].reduce((n, p) => n + p.tierList.length, 0)} 个套餐与 API 提供这些模型。每个供应商页面列出其各档套餐及每档包含的模型；点击表头可切换排序。`),
-    caption: t("Providers · click a column heading to sort", "供应商 · 点击表头切换排序"),
-    head: [t("Provider", "供应商"), t("Type", "类型"), t("Plans", "套餐数"), t("Models", "模型数"), t("Monthly fee", "月费"), t("Lowest real $/MTok", "最低真实单价 $/MTok")],
+    keywords: [t("AI coding plan", "AI 编程套餐", "AIコーディングプラン"), t("AI subscription comparison", "AI 订阅对比", "AIサブスクリプション比較"), ...sorted.map((p) => p.name)],
+    kicker: t(plural(providers.size, "provider"), `${providers.size} 个供应商`, `${providers.size} 社`),
+    h1: t("AI providers & plans", "AI 供应商与套餐", "AIプロバイダーとプラン"),
+    lead: t(
+      `${sorted.length} providers sell access to these models through ${totalTiers} plans and APIs. Each provider page lists its plan tiers and the models every tier includes. Click a column heading to sort.`,
+      `${sorted.length} 家供应商通过 ${totalTiers} 个套餐与 API 提供这些模型。每个供应商页面列出其各档套餐及每档包含的模型；点击表头可切换排序。`,
+      `${sorted.length} 社のプロバイダーが ${totalTiers} 件のプランおよび API を通じてモデルを提供しています。各プロバイダーページでは料金ティアと対応モデルの一覧を確認できます。`,
+    ),
+    caption: t("Providers · click a column heading to sort", "供应商 · 点击表头切换排序", "プロバイダー · 見出しクリックで並べ替え"),
+    head: [t("Provider", "供应商", "プロバイダー"), t("Type", "类型", "種別"), t("Plans", "套餐数", "プラン数"), t("Models", "模型数", "モデル数"), t("Monthly fee", "月费", "月額料金"), t("Lowest real $/MTok", "最低真实单价 $/MTok", "最安実質単価 $/MTok")],
     rows: sorted.map((pr) => [
       link(U.provider(pr, lang), pr.name),
       kindLabel(pr, lang),
@@ -2142,26 +2340,35 @@ const providersIndex = (lang) => {
 };
 
 const modelsIndex = (lang) => {
-  const t = (en, cn) => (lang === "zh" ? cn : en);
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
   const sorted = [...modelList].sort((a, b) => (b.releaseDate ?? "").localeCompare(a.releaseDate ?? "") || a.name.localeCompare(b.name));
   return indexPage({
     lang,
     section: "models",
-    path: [U.models("en"), U.models("zh")],
-    title: t(`AI Model Directory: ${sorted.length} Models`, `AI 模型目录（${sorted.length} 个模型）`),
+    paths: { en: U.models("en"), zh: U.models("zh"), ja: U.models("ja") },
+    title: t(
+      `AI Model Directory: ${sorted.length} Models`,
+      `AI 模型目录（${sorted.length} 个模型）`,
+      `AIモデル一覧・ディレクトリ（${sorted.length}件）`,
+    ),
     description: clip(
       t(
         `Browse ${sorted.length} AI models — GPT, Claude, Gemini, Grok, DeepSeek, Qwen, Kimi and GLM — with release dates, independent benchmarks and real cost per million tokens.`,
         `浏览 GPT、Claude、Gemini、Grok、DeepSeek、通义千问、Kimi、GLM 等全部 ${sorted.length} 个 AI 模型：集中对比发布时间、订阅套餐最低真实每百万 token 单价、官方 API 参考标价与独立榜单成绩，默认按最新模型排序。`,
+        `GPT、Claude、Gemini、Grok、DeepSeek、Qwen、Kimi、GLM など全 ${sorted.length} 件の AI モデルを収録：リリース日、サブスクリプション最安の実質100万トークン単価、公式 API 参考定価、独立ベンチマーク成績を一覧比較できます（新着順・並べ替え対応）。`,
       ),
       lang,
     ),
-    keywords: [t("AI model prices", "AI 模型价格"), t("LLM price per million tokens", "大模型每百万 token 价格"), ...sorted.slice(0, 20).map((m) => m.name)],
-    kicker: t(plural(models.size, "model"), `${models.size} 个模型`),
-    h1: t("AI model directory", "AI 模型目录"),
-    lead: t(`All ${sorted.length} models, including models with benchmark results whose pricing has not yet been recorded. Sorted by release date, newest first. Click a column heading to change the sort order. Missing values appear last.`, `全部 ${sorted.length} 个模型，包括已有榜单成绩、价格尚未收录的模型。默认按发布时间从新到旧排序，点击表头可切换排序；缺失值始终排在末尾。`),
-    caption: t("Models · click a column heading to sort", "模型 · 点击表头切换排序"),
-    head: [t("Model", "模型"), t("Maker", "厂商"), t("Release date", "发布时间"), t("Lowest real $/MTok", "最低真实单价 $/MTok"), t("Cheapest plan", "最便宜的套餐"), t("API list (reference mix)", "API 标价（参考负载）"), t("Plans", "套餐数")],
+    keywords: [t("AI model prices", "AI 模型价格", "AIモデル料金"), t("LLM price per million tokens", "大模型每百万 token 价格", "LLM 100万トークン単価"), ...sorted.slice(0, 20).map((m) => m.name)],
+    kicker: t(plural(models.size, "model"), `${models.size} 个模型`, `${models.size} モデル`),
+    h1: t("AI model directory", "AI 模型目录", "AIモデルディレクトリ"),
+    lead: t(
+      `All ${sorted.length} models, including models with benchmark results whose pricing has not yet been recorded. Sorted by release date, newest first. Click a column heading to change the sort order. Missing values appear last.`,
+      `全部 ${sorted.length} 个模型，包括已有榜单成绩、价格尚未收录的模型。默认按发布时间从新到旧排序，点击表头可切换排序；缺失值始终排在末尾。`,
+      `料金未収録でベンチマーク成績のみを持つモデルも含め全 ${sorted.length} モデルを掲載しています。初期表示は公開日の新しい順で、列見出しから並べ替えできます（未記録値は末尾に並びます）。`,
+    ),
+    caption: t("Models · click a column heading to sort", "模型 · 点击表头切换排序", "モデル · 見出しクリックで並べ替え"),
+    head: [t("Model", "模型", "モデル"), t("Maker", "厂商", "開発元"), t("Release date", "发布时间", "公開日"), t("Lowest real $/MTok", "最低真实单价 $/MTok", "最安実質単価 $/MTok"), t("Cheapest plan", "最便宜的套餐", "最安プラン"), t("API list (reference mix)", "API 标价（参考负载）", "API 定価（比較ワークロード）"), t("Plans", "套餐数", "プラン数")],
     rows: sorted.map((m) => [
       modelLink(m, lang),
       makerLink(makers.get(m.maker), lang),
@@ -2185,28 +2392,34 @@ const modelsIndex = (lang) => {
 };
 
 const comparesIndex = (lang) => {
-  const t = (en, cn) => (lang === "zh" ? cn : en);
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
   return indexPage({
     lang,
     section: "compare",
-    path: [U.compares("en"), U.compares("zh")],
-    title: t(`AI Model Comparisons (${comparisons.length} Pairs)`, `AI 模型对比（${comparisons.length} 组）`),
+    paths: { en: U.compares("en"), zh: U.compares("zh"), ja: U.compares("ja") },
+    title: t(
+      `AI Model Comparisons (${comparisons.length} Pairs)`,
+      `AI 模型对比（${comparisons.length} 组）`,
+      `AIモデル徹底比較（${comparisons.length}組）`,
+    ),
     description: clip(
       t(
         `Explore ${comparisons.length} AI model comparisons — GPT-6.2 vs Gemini 4, Claude vs GPT, Kimi vs Qwen, DeepSeek vs GLM — across shared subscriptions and leaderboards.`,
         `精选 ${comparisons.length} 组热门 AI 模型深度对比，覆盖 GPT-6.2 对 Gemini 4、Claude 对 GPT、Kimi 对通义千问、DeepSeek 对 GLM 等组合：在共同订阅套餐的同口径负载与共同独立榜单上逐项比较真实每百万 token 单价、可用额度、榜单分数与可追溯来源。`,
+        `GPT-6.2 対 Gemini 4、Claude 対 GPT、Kimi 対 Qwen、DeepSeek 対 GLM など厳選 ${comparisons.length} 組の AI モデル比較：共通サブスクリプションの同一正規化負荷での実質100万トークン単価、月間利用枠、共通リーダーボード成績を出典付きで比較。`,
       ),
       lang,
     ),
-    keywords: [t("AI model comparison", "AI 模型对比"), t("LLM comparison", "大模型对比"), ...comparisons.map(compareName)],
-    kicker: t(plural(comparisons.length, "comparison"), `${comparisons.length} 组对比`),
-    h1: t("AI model comparisons", "AI 模型对比"),
+    keywords: [t("AI model comparison", "AI 模型对比", "AIモデル比較"), t("LLM comparison", "大模型对比", "LLM比較"), ...comparisons.map(compareName)],
+    kicker: t(plural(comparisons.length, "comparison"), `${comparisons.length} 组对比`, `${comparisons.length} 組の比較`),
+    h1: t("AI model comparisons", "AI 模型对比", "AIモデル比較"),
     lead: t(
       "Curated model pairs with shared subscriptions and leaderboard snapshots. Compare token costs under matching workloads, inspect the recorded allowances, and follow each benchmark's configuration and evidence. Click a column heading to sort.",
       "精选具有共同订阅套餐和榜单快照的模型组合：在相同负载下比较单价，查看记录的额度，并追溯每项成绩的配置与证据；点击表头可切换排序。",
+      "共通のサブスクリプションおよびリーダーボードスナップショットを持つ注目モデルのペアを比較しています。同一ワークロードでの単価・利用枠・評価設定と根拠を確認でき、列見出しクリックで並べ替え可能です。",
     ),
-    caption: t("Comparisons · click a column heading to sort", "全部对比 · 点击表头切换排序"),
-    head: [t("Comparison", "对比"), t("Makers", "厂商"), t("Shared subscriptions", "共同订阅"), t("Matching workloads", "同口径套餐"), t("Shared leaderboards", "共同榜单")],
+    caption: t("Comparisons · click a column heading to sort", "全部对比 · 点击表头切换排序", "モデル比較 · 見出しクリックで並べ替え"),
+    head: [t("Comparison", "对比", "比較"), t("Makers", "厂商", "開発元"), t("Shared subscriptions", "共同订阅", "共通サブスク"), t("Matching workloads", "同口径套餐", "同一ワークロード"), t("Shared leaderboards", "共同榜单", "共通リーダーボード")],
     rows: comparisons.map((c) => [
       compareLink(c, lang),
       c.a.maker === c.b.maker ? makerLink(makers.get(c.a.maker), lang) : `${makerLink(makers.get(c.a.maker), lang)} · ${makerLink(makers.get(c.b.maker), lang)}`,
@@ -2233,32 +2446,36 @@ const comparesIndex = (lang) => {
 
 // The methodology, the same React component the explorer shows in place.
 function methodologyPage(lang) {
-  const zh = lang === "zh";
-  const t = (en, cn) => (zh ? cn : en);
-  const title = t("Methodology: Real AI Token Pricing", "方法论：AI 模型真实单价计算");
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
+  const title = t(
+    "Methodology: Real AI Token Pricing",
+    "方法论：AI 模型真实单价计算",
+    "算出方法：AIモデルの実質トークン単価",
+  );
   const description = clip(
     t(
       "How Tokenews computes real AI costs per million tokens (monthly fee ÷ usable monthly tokens), standard workload mixes, leaderboard context and evidence grades.",
       "深入了解 Tokenews 如何计算 AI 模型的真实每百万 token 单价（月费 ÷ 每月实际可用 token），以及统一比较负载、多档官方 API 参考标价、独立榜单评测配置语境与高/中/低证据置信度分级方法，所有原始数据源、计算公式与核对记录均开源可核查。",
+      "Tokenews における AI モデル実質100万トークン単価（月額料金 ÷ 月間利用可能トークン数）の算出方法、正規化ワークロード比率、公式 API 参考定価、独立リーダーボード評価設定の扱い、高・中・低の信頼度基準とオープンソース根拠データを詳しく解説します。",
     ),
     lang,
   );
-  const h1 = t("Every number has a story.", "每个数字，都有依据。");
+  const h1 = t("Every number has a story.", "每个数字，都有依据。", "すべての数字に、根拠がある。");
   return page({
     lang,
     section: null,
     path: U.method(lang),
-    alt: U.method(zh ? "en" : "zh"),
+    alts: { en: U.method("en"), zh: U.method("zh"), ja: U.method("ja") },
     title,
     description,
-    keywords: [t("real price per token", "真实单价"), t("LLM pricing methodology", "大模型价格计算方法"), t("cost per million tokens", "每百万 token 价格"), t("AI subscription allowance", "AI 订阅额度"), SITE_NAME],
+    keywords: [t("real price per token", "真实单价", "実質トークン単価"), t("LLM pricing methodology", "大模型价格计算方法", "LLM価格算出方法"), t("cost per million tokens", "每百万 token 价格", "100万トークン単価"), t("AI subscription allowance", "AI 订阅额度", "AIサブスクリプション利用枠"), SITE_NAME],
     h1,
-    body: renderToStaticMarkup(createElement(Method, { data, zh })),
+    body: renderToStaticMarkup(createElement(Method, { data, lang })),
     bare: true,
     ogType: "article",
     crumbs: [
       [NAME[lang], U.home(lang)],
-      [t("Methodology", "方法论"), U.method(lang)],
+      [t("Methodology", "方法论", "算出方法"), U.method(lang)],
     ],
     graph: { modified: updated },
     fingerprint: { title, description, h1, conventions: data.conventions },
@@ -2348,7 +2565,7 @@ turndown.addRule("mix", {
 const toMarkdown = (urlPath, html) => {
   const main = html.match(/<main[^>]*>([\s\S]*)<\/main>/)[1];
   const description = html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "";
-  const lang = html.match(/<html lang="([^"]+)"/)?.[1] ?? (urlPath.startsWith("/zh/") ? "zh-CN" : "en");
+  const lang = html.match(/<html lang="([^"]+)"/)?.[1] ?? (urlPath.startsWith("/zh/") ? "zh-CN" : urlPath.startsWith("/ja/") ? "ja" : "en");
   const unescape = (x) => x.replaceAll("&quot;", '"').replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
   return `---
 title: ${JSON.stringify(unescape(html.match(/<title>([^<]*)<\/title>/)[1]))}
@@ -2391,7 +2608,7 @@ const out = async (urlPath, html, markdown = toMarkdown(urlPath, html)) => {
   await writeFile(file, html);
   await writeFile(path.join(dist, urlPath, "index.md"), markdown);
 };
-for (const lang of ["en", "zh"]) {
+for (const lang of LANGS) {
   await out(U.makers(lang), makersIndex(lang));
   await out(U.providers(lang), providersIndex(lang));
   await out(U.models(lang), modelsIndex(lang));
@@ -2406,7 +2623,7 @@ await out(U.news(), newsIndex());
 for (const a of news) await out(U.article(a), newsArticle(a), articleMarkdown(a));
 await writeFile(path.join(dist, "news/feed.xml"), newsFeed());
 // Cloudflare Static Assets handles these without a Worker or duplicate pages.
-const comparisonRedirects = comparisons.flatMap((c) => ["en", "zh"].flatMap((lang) => {
+const comparisonRedirects = comparisons.flatMap((c) => LANGS.flatMap((lang) => {
   const canonical = U.compare(c, lang);
   const reverse = `${U.compares(lang)}${[slug(c.a.id), slug(c.b.id)].sort().reverse().join("-vs-")}/`;
   return [`${reverse} ${canonical} 301`, `${reverse.slice(0, -1)} ${canonical} 301`];
@@ -2425,15 +2642,15 @@ const pairs = [
 ];
 
 await mkdir(path.join(dist, "og"), { recursive: true });
-for (const { path: p, src } of Object.values(OG))
+for (const [p, src] of new Map(Object.values(OG).map((o) => [o.path, o.src])))
   await copyFile(path.join(repo, src), path.join(dist, p));
 await sharp(await readFile(path.join(root, "public/favicon.svg")), { density: 384 })
   .resize(512, 512)
   .png()
   .toFile(path.join(dist, "og/logo.png"));
 
-const alternates = (en, zh) =>
-  `<xhtml:link rel="alternate" hreflang="en" href="${abs(en)}"/><xhtml:link rel="alternate" hreflang="zh-CN" href="${abs(zh)}"/><xhtml:link rel="alternate" hreflang="x-default" href="${abs(en)}"/>`;
+const alternates = (en, zh, ja) =>
+  `<xhtml:link rel="alternate" hreflang="en" href="${abs(en)}"/><xhtml:link rel="alternate" hreflang="zh-CN" href="${abs(zh)}"/><xhtml:link rel="alternate" hreflang="ja" href="${abs(ja)}"/><xhtml:link rel="alternate" hreflang="x-default" href="${abs(en)}"/>`;
 await writeFile(
   path.join(dist, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>
@@ -2441,8 +2658,8 @@ await writeFile(
 <url><loc>${SITE}/</loc><lastmod>${siteUpdated}</lastmod><priority>1.0</priority></url>
 ${pairs
   .flatMap(([url, priority]) =>
-    [url("en"), url("zh")].map(
-      (u) => `<url><loc>${abs(u)}</loc><lastmod>${pageUpdates.get(u) ?? updated}</lastmod><priority>${priority}</priority>${alternates(url("en"), url("zh"))}</url>`,
+    [url("en"), url("zh"), url("ja")].map(
+      (u) => `<url><loc>${abs(u)}</loc><lastmod>${pageUpdates.get(u) ?? updated}</lastmod><priority>${priority}</priority>${alternates(url("en"), url("zh"), url("ja"))}</url>`,
     ),
   )
   .join("\n")}
@@ -2470,7 +2687,7 @@ Key definitions:
 - Standard workload mix used to compare against list prices: ${+(data.conventions.standardTokenMix.cache * 100).toFixed(2)}% cached input, ${+(data.conventions.standardTokenMix.input * 100).toFixed(2)}% input, ${+(data.conventions.standardTokenMix.output * 100).toFixed(2)}% output.
 - Benchmark scores are never mixed across leaderboards.
 
-Chinese versions of every page live under ${SITE}/zh/. Every page is also available as Markdown: add \`index.md\` to its URL (e.g. ${abs(U.model(exampleModel, "en"))}index.md).
+Chinese and Japanese versions of every page live under ${SITE}/zh/ and ${SITE}/ja/. Every page is also available as Markdown: add \`index.md\` to its URL (e.g. ${abs(U.model(exampleModel, "en"))}index.md).
 `;
 await writeFile(
   path.join(dist, "llms.txt"),
@@ -2672,6 +2889,7 @@ ${homeDescription}
 - [Methodology](${abs(U.method("en"))})
 - [AI news](${abs(U.news())}) ([RSS feed](${abs(U.feed())}))
 - [Chinese edition (中文版)](${abs(U.makers("zh"))})
+- [Japanese edition (日本語版)](${abs(U.makers("ja"))})
 - [llms.txt](${SITE}/llms.txt) · [llms-full.txt](${SITE}/llms-full.txt)
 `,
 );
@@ -2713,7 +2931,7 @@ const homeNav = `<nav class="seo-index" aria-label="News, makers, providers and 
 )}${homeList(
   "Comparisons",
   [["All comparisons", U.compares("en")], ...comparisons.map((c) => [compareName(c), U.compare(c, "en")])],
-)}<p><a href="${U.method("en")}">Methodology</a> · 中文：<a href="${U.makers("zh")}">全部厂商</a> · <a href="${U.providers("zh")}">全部供应商</a> · <a href="${U.models("zh")}">全部模型</a> · <a href="${U.compares("zh")}">全部对比</a> · <a href="${U.method("zh")}">方法论</a></p></nav>`;
+)}<p><a href="${U.method("en")}">Methodology</a> · 中文：<a href="${U.makers("zh")}">全部厂商</a> · <a href="${U.providers("zh")}">全部供应商</a> · <a href="${U.models("zh")}">全部模型</a> · <a href="${U.compares("zh")}">全部对比</a> · <a href="${U.method("zh")}">方法论</a> · 日本語：<a href="${U.makers("ja")}">全開発元</a> · <a href="${U.providers("ja")}">全プロバイダー</a> · <a href="${U.models("ja")}">全モデル</a> · <a href="${U.compares("ja")}">全モデル比較</a> · <a href="${U.method("ja")}">算出方法</a></p></nav>`;
 for (const marker of ["<!--seo:preload-->", "<!--seo:jsonld-->", "<!--seo:index-->"])
   if (!home.includes(marker)) throw new Error(`index.html is missing the ${marker} marker`);
 // The first paint is the explorer's own boot skeleton (header included), not
@@ -2730,16 +2948,15 @@ await writeFile(
 );
 
 // 404 pages: Cloudflare serves the nearest 404.html (wrangler.jsonc), so
-// /zh/... misses get the Chinese one. Not indexed, no canonical.
+// /zh/... and /ja/... misses get the localized one. Not indexed, no canonical.
 const notFound = (lang) => {
-  const zh = lang === "zh";
-  const t = (en, cn) => (zh ? cn : en);
+  const t = (en, cn, ja) => tr(lang, en, cn, ja);
   return `<!doctype html>
-<html lang="${zh ? "zh-CN" : "en"}">
+<html lang="${htmlLang(lang)}">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>${t("Page not found", "页面不存在")} | ${NAME[lang]}</title>
+<title>${t("Page not found", "页面不存在", "ページが見つかりません")} | ${NAME[lang]}</title>
 <meta name="robots" content="noindex" />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#f5f3ed" media="(prefers-color-scheme: light)" />
@@ -2751,21 +2968,21 @@ ${FONT_PRELOAD}
 <script>try{var t=localStorage.getItem("pricing-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
-${renderToStaticMarkup(createElement(SiteHeader, { lang, current: null, languageHref: zh ? "/404.html" : "/zh/404.html" }))}
+${renderToStaticMarkup(createElement(SiteHeader, { lang, current: null, languageHrefs: { en: "/404.html", zh: "/zh/404.html", ja: "/ja/404.html" } }))}
 <main id="main" class="page static-page">
-<p class="kicker">${t("Error 404", "错误 404")}</p>
-<h1>${t("Page not found", "页面不存在")}</h1>
-<p class="lead">${t("This page does not exist or has moved. Every maker, provider and model has its own page:", "该页面不存在或已移动。每个厂商、供应商和模型都有自己的页面：")}</p>
+<p class="kicker">${t("Error 404", "错误 404", "エラー 404")}</p>
+<h1>${t("Page not found", "页面不存在", "ページが見つかりません")}</h1>
+<p class="lead">${t("This page does not exist or has moved. Every maker, provider and model has its own page:", "该页面不存在或已移动。每个厂商、供应商和模型都有自己的页面：", "このページは存在しないか、移動しました。各開発元・プロバイダー・モデルのページはこちら：")}</p>
 <p class="more pills">${[
-    [U.makers(lang), t("All makers", "全部厂商")],
-    [U.providers(lang), t("All providers", "全部供应商")],
-    [U.models(lang), t("All models", "全部模型")],
-    [U.compares(lang), t("All comparisons", "全部对比")],
-    [U.method(lang), t("Methodology", "方法论")],
-    [U.news(), t("News", "资讯")],
+    [U.makers(lang), t("All makers", "全部厂商", "全開発元")],
+    [U.providers(lang), t("All providers", "全部供应商", "全プロバイダー")],
+    [U.models(lang), t("All models", "全部模型", "全モデル")],
+    [U.compares(lang), t("All comparisons", "全部对比", "全モデル比較")],
+    [U.method(lang), t("Methodology", "方法论", "算出方法")],
+    [U.news(), t("News", "资讯", "ニュース")],
   ]
     .map(([href, text]) => `<a class="more-link" href="${href}">${esc(text)}<span class="arrow" aria-hidden="true">→</span></a>`)
-    .join("")}<a class="button" href="${U.home(lang)}">${t("Interactive explorer", "交互式图表")}<span class="arrow" aria-hidden="true">→</span></a></p>
+    .join("")}<a class="button" href="${U.home(lang)}">${t("Interactive explorer", "交互式图表", "インタラクティブ探索")}<span class="arrow" aria-hidden="true">→</span></a></p>
 </main>
 ${renderToStaticMarkup(createElement(SiteFooter, { lang }))}
 ${PAGE_SCRIPT}
@@ -2774,7 +2991,10 @@ ${PAGE_SCRIPT}
 `;
 };
 await writeFile(path.join(dist, "404.html"), notFound("en"));
+await mkdir(path.join(dist, "zh"), { recursive: true });
 await writeFile(path.join(dist, "zh/404.html"), notFound("zh"));
+await mkdir(path.join(dist, "ja"), { recursive: true });
+await writeFile(path.join(dist, "ja/404.html"), notFound("ja"));
 
 // index.html, robots.txt and _headers are hand-written with the default domain.
 if (SITE !== DEFAULT_SITE)
@@ -2783,7 +3003,7 @@ if (SITE !== DEFAULT_SITE)
     await writeFile(target, (await readFile(target, "utf8")).replaceAll(DEFAULT_SITE, SITE));
   }
 
-const pageCount = 2 * (5 + makerList.length + providerList.length + modelList.length + comparisons.length) + 1 + news.length;
+const pageCount = 3 * (5 + makerList.length + providerList.length + modelList.length + comparisons.length) + 1 + news.length;
 console.log(
-  `SEO pages for ${SITE}: ${makerList.length} makers, ${providerList.length} providers, ${modelList.length} models, ${comparisons.length} comparisons × 2 languages, ${news.length} news (${pageCount} pages), sitemap with ${pageCount + 1} URLs, llms.txt.`,
+  `SEO pages for ${SITE}: ${makerList.length} makers, ${providerList.length} providers, ${modelList.length} models, ${comparisons.length} comparisons × 3 languages, ${news.length} news (${pageCount} pages), sitemap with ${pageCount + 1} URLs, llms.txt.`,
 );

@@ -15,8 +15,10 @@ import {
   price,
   tableRows,
   feeBands,
+  tr,
   unmeteredNote,
 } from "./domain";
+import { fontForLang } from "./chartLabels";
 
 const escape = (s: string) =>
   s.replace(
@@ -48,8 +50,9 @@ export default function Ranking({
   handle: React.RefObject<ChartHandle | null>;
   onQuery: (query: string) => void;
 }) {
-  const zh = state.lang === "zh",
+  const lang = state.lang,
     isPrice = state.view === "price";
+  const t = (en: string, cn: string, ja: string) => tr(lang, en, cn, ja);
   const dark = useTheme() === "dark";
   const scrollRef = useRef<HTMLDivElement>(null);
   const sorted = tableRows(rows, {
@@ -69,27 +72,21 @@ export default function Ranking({
     isPrice ? r.point.real_usd_per_mtok : r.point.monthly_yi!;
   const bar = (r: Row) => barWidth(value(r), axis);
   const decades = Math.round(Math.log10(axis.high / axis.low));
-  const scaleNote = zh ? "对数刻度 · 每格 10 倍" : "log scale · 10× per tick";
+  const scaleNote = t("log scale · 10× per tick", "对数刻度 · 每格 10 倍", "対数目盛 · 1目盛あたり10倍");
   const formatted = (r: Row) =>
     isPrice
       ? price(value(r)) +
         (value(r) === 0 ? " · " + unmeteredNote(r.point, state.lang) : "")
       : allowance(r.point, state.lang);
-  const unit = isPrice ? "USD / MTok" : zh ? "token / 月" : "tokens / month";
+  const unit = isPrice ? "USD / MTok" : t("tokens / month", "token / 月", "トークン / 月");
   const heading = isPrice
-    ? zh
-      ? "真实单价排名"
-      : "Real price ranking"
-    : zh
-      ? "月额度排名"
-      : "Monthly allowance ranking";
+    ? t("Real price ranking", "真实单价排名", "実質単価ランキング")
+    : t("Monthly allowance ranking", "月额度排名", "月間上限ランキング");
   const band = feeBands.find((b) => b.id === state.feeBand);
   const title =
     heading +
-    (!isPrice && band ? ` · ${zh ? "月费" : "Monthly fee"} ${band.label}` : "");
-  const regionLabel = zh
-    ? `${title}，可滚动列表`
-    : `${title}, scrollable list`;
+    (!isPrice && band ? ` · ${t("Monthly fee", "月费", "月額料金")} ${band.label}` : "");
+  const regionLabel = t(`${title}, scrollable list`, `${title}，可滚动列表`, `${title}（スクロール可能リスト）`);
   useEffect(() => {
     handle.current = {
       download: async (format) => {
@@ -106,7 +103,7 @@ export default function Ranking({
           format === "png"
             ? Math.max(1, Math.min(2, Math.floor(16384 / Math.max(height, 1))))
             : 1;
-        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><rect width="100%" height="100%" fill="${bg}"/><g font-family="DM Sans, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" fill="${ink}"><text x="32" y="44" font-size="23" font-weight="600">${escape(title)}</text><text x="32" y="72" font-size="12" fill="${muted}">${escape(`${sorted.length} ${zh ? "条筛选结果" : "filtered rows"} · ${unit} · ${zh ? "条形为对数刻度，每格 10 倍" : "Bars use a logarithmic scale, 10× per tick"} · Real API Pricing`)}</text>${sorted
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><rect width="100%" height="100%" fill="${bg}"/><g font-family="${escape(fontForLang(lang))}" fill="${ink}"><text x="32" y="44" font-size="23" font-weight="600">${escape(title)}</text><text x="32" y="72" font-size="12" fill="${muted}">${escape(`${sorted.length} ${t("filtered rows", "条筛选结果", "件の一致項目")} · ${unit} · ${t("Bars use a logarithmic scale, 10× per tick", "条形为对数刻度，每格 10 倍", "バーは対数目盛（1目盛あたり10倍）")} · Real API Pricing`)}</text>${sorted
           .map((r, i) => {
             const y = 112 + i * rowH;
             const titleSize = rowH < 70 ? 14 : 16,
@@ -163,15 +160,11 @@ export default function Ranking({
       >
         <div className="ranking-columns" aria-hidden={sorted.length === 0}>
           <span>#</span>
-          <span>{zh ? "模型 · 套餐与渠道" : "Model · plan & channel"}</span>
+          <span>{t("Model · plan & channel", "模型 · 套餐与渠道", "モデル · プラン＆チャネル")}</span>
           <span>
             {(isPrice
-              ? zh
-                ? "由低到高"
-                : "Cheapest first"
-              : zh
-                ? "由多到少"
-                : "Largest first") +
+              ? t("Cheapest first", "由低到高", "安い順")
+              : t("Largest first", "由多到少", "多い順")) +
               " · " +
               scaleNote}
           </span>
@@ -218,17 +211,15 @@ export default function Ranking({
                     <small>
                       {isPrice
                         ? r.point.billing === "metered"
-                          ? zh
-                            ? "按量计费"
-                            : "Pay as you go"
+                          ? t("Pay as you go", "按量计费", "従量課金")
                           : r.point.monthly_yi === null
                             ? unmeteredNote(r.point, state.lang) +
                               " · " +
                               price(r.point.price_usd) +
-                              (zh ? " / 月" : " / mo")
+                              t(" / mo", " / 月", " / 月")
                             : allowance(r.point, state.lang) +
-                              (zh ? " token / 月" : " tokens / mo")
-                        : price(r.point.price_usd) + (zh ? " / 月" : " / mo")}
+                              t(" tokens / mo", " token / 月", " トークン / 月")
+                        : price(r.point.price_usd) + t(" / mo", " / 月", " / 月")}
                     </small>
                   </span>
                 </button>
@@ -237,27 +228,27 @@ export default function Ranking({
             {limit < sorted.length && (
               <div className="sentinel-row" aria-hidden="true">
                 <span ref={(el) => void (sentinel.current = el)}>
-                  {zh ? "正在加载更多…" : "Loading more…"}
+                  {t("Loading more…", "正在加载更多…", "さらに読み込み中…")}
                 </span>
               </div>
             )}
           </>
         ) : (
           <div className="empty">
-            <h3>{zh ? "没有匹配的结果" : "No matching results"}</h3>
+            <h3>{t("No matching results", "没有匹配的结果", "一致する結果がありません")}</h3>
             <button onClick={() => onQuery("")}>
-              {zh ? "清除搜索" : "Clear search"}
+              {t("Clear search", "清除搜索", "検索をクリア")}
             </button>
           </div>
         )}
       </div>
       <ResizeHandle
         target={scrollRef}
-        label={
-          zh
-            ? "拖动调整列表高度，双击恢复"
-            : "Drag to resize the list · double-click to reset"
-        }
+        label={t(
+          "Drag to resize the list · double-click to reset",
+          "拖动调整列表高度，双击恢复",
+          "ドラッグでリストの高さを調整・ダブルクリックでリセット",
+        )}
       />
       <small className="ranking-scale-note" aria-hidden="true">
         {scaleNote}

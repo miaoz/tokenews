@@ -24,7 +24,12 @@ for (const f of files) {
 }
 
 const REQUIRED = ['rel="canonical"', 'name="description"', 'property="og:title"', 'property="og:image"', 'name="twitter:card"', "application/ld+json"];
-const SORTABLE_LIST_PAGES = new Set(["/makers/", "/zh/makers/", "/providers/", "/zh/providers/", "/models/", "/zh/models/", "/compare/", "/zh/compare/"]);
+const SORTABLE_LIST_PAGES = new Set([
+  "/makers/", "/zh/makers/", "/ja/makers/",
+  "/providers/", "/zh/providers/", "/ja/providers/",
+  "/models/", "/zh/models/", "/ja/models/",
+  "/compare/", "/zh/compare/", "/ja/compare/",
+]);
 const SPA_HASH_ALLOWLIST = /^\/#(?:lang|lock|channels|vendors|sel)=/;
 const ISO_DATETIME = /^\d{4}-\d{2}(?:-\d{2})?(?:T\d{2}:\d{2}(?::\d{2})?Z?)?$/;
 const BAD_PLURAL = /(?<![.\d-])\b1 (models|plans|providers|makers|comparisons|subscriptions|configurations|articles|sources failed)\b/i;
@@ -66,7 +71,7 @@ for (const [url, { file, html }] of pages) {
   if (!mdHref) fail(file, 'missing <link rel="alternate" type="text/markdown">');
   else if (!existsSync(path.join(dist, decodeURIComponent(mdHref)))) fail(file, `missing Markdown copy ${mdHref}`);
 
-  if (/^(\/zh)?\/providers\/[^/]+\/$/.test(url)) {
+  if (/^(\/(?:zh|ja))?\/providers\/[^/]+\/$/.test(url)) {
     const tiersSection = html.match(/<section aria-labelledby="tiers">[\s\S]*?<\/section>/)?.[0];
     if (tiersSection) {
       const names = firstColumnLinks(tiersSection);
@@ -77,7 +82,7 @@ for (const [url, { file, html }] of pages) {
       }
     }
   }
-  if (/^(\/zh)?\/makers\/[^/]+\/$/.test(url)) {
+  if (/^(\/(?:zh|ja))?\/makers\/[^/]+\/$/.test(url)) {
     const plansSection = html.match(/<section aria-labelledby="plans">[\s\S]*?<\/section>/)?.[0];
     if (plansSection) {
       const names = firstColumnLinks(plansSection);
@@ -148,8 +153,8 @@ for (const [url, { file, html }] of pages) {
   if (titles.has(title)) fail(file, `duplicate title (also ${titles.get(title)})`);
   titles.set(title, file);
   if (!/^\/news\/.+/.test(url)) {
-    const isZh = url.startsWith("/zh/");
-    const maxLen = isZh ? 68 : 80;
+    const isCjk = url.startsWith("/zh/") || url.startsWith("/ja/");
+    const maxLen = isCjk ? 68 : 80;
     if (title.length > maxLen) fail(file, `<title> is ${title.length} chars (max ${maxLen}): ${title}`);
   }
 }
@@ -158,14 +163,22 @@ for (const { file, id } of referencedLdIds)
   if (!definedLdIds.has(id)) fail(file, `unresolved JSON-LD @id reference ${id}`);
 
 for (const [url, alts] of pageAlternates) {
-  if (url === "/" || (!alts.en && !alts["zh-CN"])) continue;
-  for (const target of [alts.en, alts["zh-CN"], alts["x-default"]].filter(Boolean))
+  if (url === "/" || (!alts.en && !alts["zh-CN"] && !alts.ja)) continue;
+  for (const target of [alts.en, alts["zh-CN"], alts.ja, alts["x-default"]].filter(Boolean))
     if (!pages.has(target)) fail(pages.get(url).file, `hreflang points to missing page ${target}`);
-  if (alts.en && alts["zh-CN"]) {
-    const enAlts = pageAlternates.get(alts.en);
-    const zhAlts = pageAlternates.get(alts["zh-CN"]);
-    if (enAlts?.["zh-CN"] !== alts["zh-CN"] || enAlts?.en !== alts.en || zhAlts?.en !== alts.en || zhAlts?.["zh-CN"] !== alts["zh-CN"])
-      fail(pages.get(url).file, `non-reciprocal hreflang between ${alts.en} and ${alts["zh-CN"]}`);
+  if (alts.en && alts["zh-CN"] && alts.ja) {
+    for (const peer of [alts.en, alts["zh-CN"], alts.ja]) {
+      const peerAlts = pageAlternates.get(peer);
+      if (
+        peerAlts?.en !== alts.en ||
+        peerAlts?.["zh-CN"] !== alts["zh-CN"] ||
+        peerAlts?.ja !== alts.ja ||
+        peerAlts?.["x-default"] !== alts.en
+      )
+        fail(pages.get(url).file, `non-reciprocal hreflang on ${peer}`);
+    }
+  } else if (!url.startsWith("/news/")) {
+    fail(pages.get(url).file, "missing en/zh-CN/ja hreflang set");
   }
 }
 
@@ -195,7 +208,7 @@ for (const loc of locs) if (!pages.has(loc)) fail("sitemap.xml", `lists missing 
 const sitemapUrls = new Set(locs);
 if (sitemapUrls.size !== locs.length) fail("sitemap.xml", "duplicate URLs");
 for (const [url, { file }] of pages) if (!sitemapUrls.has(url)) fail(file, "missing from sitemap");
-for (const f of ["404.html", "zh/404.html", "robots.txt", "llms.txt", "llms-full.txt", "_headers", "_redirects"])
+for (const f of ["404.html", "zh/404.html", "ja/404.html", "robots.txt", "llms.txt", "llms-full.txt", "_headers", "_redirects"])
   if (!existsSync(path.join(dist, f))) fail(f, "missing");
 
 const manifestPath = path.join(dist, "data/indexnow-manifest.json");
@@ -230,7 +243,7 @@ if (existsSync(path.join(dist, "_redirects"))) {
   }
 }
 for (const [url, { file, html }] of pages) {
-  if (!/^(\/zh)?\/compare\/[^/]+\/$/.test(url)) continue;
+  if (!/^(\/(?:zh|ja))?\/compare\/[^/]+\/$/.test(url)) continue;
   const [a, b] = url.split("/").at(-2).split("-vs-");
   const reverse = url.replace(`${a}-vs-${b}/`, `${b}-vs-${a}/`);
   for (const alias of [reverse, reverse.slice(0, -1)])
@@ -255,15 +268,16 @@ const siteData = JSON.parse(await readFile(path.join(dist, "data/site.json"), "u
 for (const model of siteData.models ?? []) {
   const slug = model.id.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   const priced = siteData.points.some(p => p.model === model.id);
-  for (const prefix of ["", "/zh"]) {
+  for (const prefix of ["", "/zh", "/ja"]) {
     const url = `${prefix}/models/${slug}/`;
     const p = pages.get(url);
     if (!p) { fail(url, "catalog model page missing"); continue; }
     if (!pages.get(`${prefix}/models/`)?.html.includes(`href="${url}"`)) fail(url, "missing from model directory");
     if (!priced) {
-      if (/unmetered on every channel|所有渠道均不计额度/.test(p.html)) fail(url, "missing price misrepresented as unmetered");
+      if (/unmetered on every channel|所有渠道均不计额度|すべてのチャネルで上限なし/.test(p.html)) fail(url, "missing price misrepresented as unmetered");
       if (p.html.includes(`lock=${encodeURIComponent(`model:${model.id}`)}`)) fail(url, "unpriced model links to empty price chart");
-      if (!p.html.includes(prefix ? "尚未收录" : "not yet been recorded")) fail(url, "missing pricing status");
+      const missingPhrase = prefix === "/zh" ? "尚未收录" : prefix === "/ja" ? "未収録" : "not yet been recorded";
+      if (!p.html.includes(missingPhrase)) fail(url, "missing pricing status");
       const graph = JSON.parse(p.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"];
       if (graph.find(o => o["@type"] === "SoftwareApplication")?.offers) fail(url, "unpriced model publishes fabricated offers");
     }

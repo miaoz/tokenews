@@ -1,7 +1,7 @@
 import type { Lock } from "./domain";
 import type { ApiPriceCatalog } from "./apiPrices";
 
-export type Lang = "en" | "zh";
+export type Lang = "en" | "zh" | "ja";
 export type View = "pareto" | "price" | "allowance" | "table" | "method";
 export interface Point {
   id: string;
@@ -53,12 +53,15 @@ export interface Point {
   source: string;
   /** English translation of the Chinese source field (data/i18n). */
   source_en?: string;
+  source_ja?: string;
   // Notes and evidence: in site.json, but not in the explorer's explorer.json
   // (see PointNotes).
   note?: string;
   decision_note?: string;
   note_en?: string;
   decision_note_en?: string;
+  note_ja?: string;
+  decision_note_ja?: string;
   evidence?: { label: string; url: string }[];
 }
 export interface Configuration {
@@ -94,9 +97,10 @@ export interface Configuration {
   checked_at?: string;
   /** The board's own label for this configuration (raw_record.variantLabel). */
   board_label?: string;
-  /** The archived record's note in zh and en (i18n-resolved, website-only). */
+  /** The archived record's note in zh, en and ja (i18n-resolved, website-only). */
   record_note_zh?: string;
   record_note_en?: string;
+  record_note_ja?: string;
   /** Local URL of the copied score archive under /data/evidence/. */
   archive_url?: string;
   mean_cost_usd_per_task?: number | null;
@@ -115,11 +119,11 @@ export interface Mapping extends Omit<Configuration, "model"> {
     dialog (loadData.ts). site.json keeps every field. */
 export type PointNotes = Pick<
   Point,
-  "note" | "decision_note" | "note_en" | "decision_note_en" | "evidence"
+  "note" | "decision_note" | "note_en" | "decision_note_en" | "note_ja" | "decision_note_ja" | "evidence"
 >;
 export type ConfigurationNotes = Pick<
   Configuration,
-  "record_note_zh" | "record_note_en" | "archive" | "archive_url"
+  "record_note_zh" | "record_note_en" | "record_note_ja" | "archive" | "archive_url"
 >;
 export interface SiteNotes {
   points: Record<string, PointNotes>;
@@ -141,7 +145,7 @@ export interface SiteData {
   leaderboardRefresh?: Record<string, {status:'updated'|'retained-previous'|'failed';attemptedAt:string;checkedAt:string;error?:string}>;
   leaderboardCoverage?: Record<string, {
     coverage?: string;
-    recordNote?: {en:string;zh:string};
+    recordNote?: {en:string;zh:string;ja?:string};
     excludedSourceRows?: {sourceId:string;label:string;reason:string;score:number;sourceRank:number;isDay1?:boolean}[];
     observed: number;
     matchedConfigurations: number;
@@ -154,7 +158,7 @@ export interface SiteData {
   points: Point[];
   supersededPoints?: Point[];
   codingPlanUpdatedAt?: string;
-  codingPlanReviews?: {channel:string;models:string[];relatedModels?:string[];status:string;checkedAt:string;note:{en:string;zh:string};source:string}[];
+  codingPlanReviews?: {channel:string;models:string[];relatedModels?:string[];status:string;checkedAt:string;note:{en:string;zh:string;ja?:string};source:string}[];
   codingPlanWatch?: {checkedAt:string;intervalHours:number;failedSources:number;
     sources:{id:string;channel:string;url:string;status:string;lastSuccessAt?:string}[];
     pending:{id:string;channel:string;kind:string;url:string;detectedAt:string;after?:{label?:string}|null}[]};

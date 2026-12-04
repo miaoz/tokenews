@@ -136,14 +136,20 @@ body {
   text-transform: uppercase;
   color: var(--muted);
 }
-/* Chinese pages: the system monospace has no CJK glyphs, so labels mix two
+/* Chinese & Japanese pages: the system monospace has no CJK glyphs, so labels mix two
    faces. Set them in the sans, and keep names like Anthropic in their own case. */
 html[lang="zh-CN"] .kicker,
 html[lang="zh-CN"] .static-page thead th,
 html[lang="zh-CN"] .static-page caption,
 html[lang="zh-CN"] .stats dt,
 html[lang="zh-CN"] .meta dt,
-html[lang="zh-CN"] .kv dt {
+html[lang="zh-CN"] .kv dt,
+html[lang="ja"] .kicker,
+html[lang="ja"] .static-page thead th,
+html[lang="ja"] .static-page caption,
+html[lang="ja"] .stats dt,
+html[lang="ja"] .meta dt,
+html[lang="ja"] .kv dt {
   font-family: var(--font-sans);
   font-size: 12px;
   letter-spacing: 0.02em;

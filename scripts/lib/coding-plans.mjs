@@ -12,7 +12,7 @@ export function mergeCodingPlans(data, manifest, {asOf = new Date().toISOString(
   if (!validDate(asOf)) throw Error('Invalid coding plan calculation date');
   const mix = data.conventions.standardTokenMix;
   if (mix.cache !== .97 || mix.input !== .025 || mix.output !== .005) throw Error('Coding plan workload needs review');
-  for (const p of plans.values()) if (!p.note?.en || !p.note?.zh || !p.name || !p.channel) throw Error('Incomplete plan metadata');
+  for (const p of plans.values()) if (!p.note?.en || !p.note?.zh || (p.note?.ja !== undefined && !p.note.ja) || !p.name || !p.channel) throw Error('Incomplete plan metadata');
   for (const p of plans.values()) {
     if (p.pool === 'proportional') {
       const f=p.poolFractions;
@@ -21,18 +21,18 @@ export function mergeCodingPlans(data, manifest, {asOf = new Date().toISOString(
           Object.keys(f).some(k=>!['monthly','fiveHour','weekly'].includes(k))) throw Error('Proportional pool needs review');
     } else if (p.poolFractions != null) throw Error('Unexpected proportional metadata');
   }
-  for (const r of manifest.reviews ?? []) if (!validDate(r.checkedAt) || !https(r.source) || !r.note?.en || !r.note?.zh || !r.models?.length || [...r.models, ...(r.relatedModels ?? [])].some(id=>!models.has(id))) throw Error('Invalid plan availability review');
+  for (const r of manifest.reviews ?? []) if (!validDate(r.checkedAt) || !https(r.source) || !r.note?.en || !r.note?.zh || (r.note?.ja !== undefined && !r.note.ja) || !r.models?.length || [...r.models, ...(r.relatedModels ?? [])].some(id=>!models.has(id))) throw Error('Invalid plan availability review');
   const replacements = new Set(), generated = [], ids = new Set();
   for (const record of manifest.entries) {
     if (record.promoCondition != null && (record.promoCondition !== 'capacity-limited' ||
         !https(record.promoSource) || record.promoUntil)) throw Error('Conditional promotion needs reviewed terms without an invented expiry');
     if (record.promoSource != null && !record.promoCondition) throw Error('Unexpected conditional promotion source');
-    if (record.promoUntil && (!validDate(record.promoUntil) || !record.postPromoRates || !record.postPromoScope?.en || !record.postPromoScope?.zh)) throw Error('Promotion needs an expiry and reviewed fallback');
+    if (record.promoUntil && (!validDate(record.promoUntil) || !record.postPromoRates || !record.postPromoScope?.en || !record.postPromoScope?.zh || (record.postPromoScope?.ja !== undefined && !record.postPromoScope.ja))) throw Error('Promotion needs an expiry and reviewed fallback');
     const expired = record.promoUntil && asOf > record.promoUntil;
     const e = expired ? {...record,rates:record.postPromoRates,scope:record.postPromoScope,promoUntil:null} : record;
     const plan = plans.get(e.plan), model = models.get(e.model);
     if (!plan || !model || !positive(plan.monthlyUsd) || !validDate(e.checkedAt) ||
-        !https(e.source) || !https(e.identitySource) || !e.endpoint || !e.identityNote?.en || !e.identityNote?.zh)
+        !https(e.source) || !https(e.identitySource) || !e.endpoint || !e.identityNote?.en || !e.identityNote?.zh || (e.identityNote?.ja !== undefined && !e.identityNote.ja))
       throw Error(`Invalid coding plan provenance: ${e.model}`);
     if (!positive(e.monthlyCreditsUsd) || !['model', 'shared', 'proportional'].includes(plan.pool)) throw Error('Invalid credit pool');
     if (plan.sharedCreditsUsd != null && !positive(plan.sharedCreditsUsd)) throw Error('Invalid shared cap');
@@ -59,22 +59,27 @@ export function mergeCodingPlans(data, manifest, {asOf = new Date().toISOString(
     const note = {
       zh: `套餐月费 $${plan.monthlyUsd}；模型月信用额度 $${e.monthlyCreditsUsd}${plan.sharedCreditsUsd ? `，套餐共享月池上限 $${plan.sharedCreditsUsd}` : ''}。本行按全部有效额度 $${credits} 用于该模型计算：月 token = 额度 ÷ 加权费率 × 1,000,000；真实单价 = 月费 ÷ 月 token × 1,000,000。97% 缓存读、2.5% 非缓存输入、0.5% 输出。同套餐各模型及各计费时段不可相加。${plan.note.zh} ${scope.zh} ${e.identityNote.zh}`,
       en: `Monthly fee $${plan.monthlyUsd}; model credits $${e.monthlyCreditsUsd}${plan.sharedCreditsUsd ? `, capped by the $${plan.sharedCreditsUsd} shared monthly pool` : ''}. Assumes all $${credits} of effective credits go to this model. Monthly tokens = credits / weighted rate * 1,000,000; real price = fee / tokens * 1,000,000. Mix: 97% cache reads, 2.5% fresh input, 0.5% output. Models and time bands within one plan are alternatives, not additive. ${plan.note.en} ${scope.en} ${e.identityNote.en}`,
+      ja: `月額料金 $${plan.monthlyUsd}、モデル別月間クレジット枠 $${e.monthlyCreditsUsd}${plan.sharedCreditsUsd ? `（プラン共有月間プール上限 $${plan.sharedCreditsUsd}）` : ''}。有効枠 $${credits} をすべて本モデルに使用した場合の算出：月間トークン数 = 有効枠 ÷ 加重レート × 1,000,000、実質単価 = 月額料金 ÷ 月間トークン数 × 1,000,000。負荷構成はキャッシュ読込 97%・通常入力 2.5%・出力 0.5%。同一プラン内のモデル別・時間帯別枠は排他的で合算できません。${plan.note.ja ?? plan.note.en}${scope.ja ?? scope.en ? ` ${scope.ja ?? scope.en}` : ''} ${e.identityNote.ja ?? e.identityNote.en}`,
     };
     if (plan.pool === 'proportional') {
       const five=windows.fiveHour, week=windows.weekly;
       note.zh += ` 仅使用本模型时，5 小时使用价值上限 $${five}、7 天上限 $${week}；混用按各模型月额度占比共同扣减，不是各自独立美元池。`;
       note.en += ` Using only this model, the usage-value caps are $${five} per 5 hours and $${week} per 7 days; mixed models draw proportional shares of one allowance, not independent dollar pools.`;
+      note.ja += ` 本モデルのみを使用した場合の利用価値上限は 5 時間あたり $${five}・7 日間あたり $${week} です。複数モデルを併用する場合は各モデルの月間枠の割合に応じて共通プールから消費され、独立したドル枠ではありません。`;
     }
     if (e.promoCondition === 'capacity-limited') {
       note.zh += ' 加额仅在容量允许期间有效，官方未公布固定截止日期；这是核验日额度，不是永久保证。';
       note.en += ' Boosted credits apply only while capacity lasts. No fixed end date is published; this is the allowance observed on the review date, not a permanent guarantee.';
+      note.ja += ' 増量クレジットはシステム容量に余裕がある期間のみ有効で、固定の終了日は公表されていません。確認日時点の観測枠であり、恒久的な保証ではありません。';
     }
     if (e.freshInputBilling === 'cache-write') {
       note.zh += ` 采用缓存写入场景：2.5% 新输入全部按写入费率 $${e.rates.cacheWrite}/百万 token 计算，替代普通输入费率，不重复收费。`;
       note.en += ` Cache-write scenario: all 2.5% fresh input is billed at $${e.rates.cacheWrite}/MTok, replacing ordinary input rather than adding both rates.`;
+      note.ja += ` キャッシュ書き込み前提：2.5% の新規入力はすべて書き込み単価 $${e.rates.cacheWrite}/MTok で計算し、通常入力料金と重複加算しません。`;
     } else if (e.rates.cacheWrite != null) {
       note.zh += ' 缓存写入与普通输入同价，互斥计费，不重复相加。';
       note.en += ' Cache writes and fresh input have equal rates and are mutually exclusive, not additive.';
+      note.ja += ' キャッシュ書き込みと通常入力は同単価かつ排他課金であり、重複加算されません。';
     }
     const label = scope.en ? `${plan.name} · ${scope.en}` : plan.name;
     generated.push({ id, plan_id:plan.id, plan:label, plan_en:label, model:model.id, model_display:model.name,
@@ -88,7 +93,7 @@ export function mergeCodingPlans(data, manifest, {asOf = new Date().toISOString(
       workload:'standard', d:plan.monthlyUsd / credits, confidence:'medium', tier:'main', unmetered:false,
       promo_until:e.promoUntil ?? null, data_date:e.checkedAt, data_date_kind:'official', source:e.source, source_en:e.source,
       ...(e.promoCondition ? {promo_condition:e.promoCondition} : {}),
-      note:note.zh, note_en:note.en, decision_note:note.zh, decision_note_en:note.en,
+      note:note.zh, note_en:note.en, note_ja:note.ja, decision_note:note.zh, decision_note_en:note.en, decision_note_ja:note.ja,
       evidence:[{label:'Plan pricing and limits',url:e.source},{label:'Served model identity',url:e.identitySource},
         ...(e.promoSource ? [{label:'Conditional promotion terms',url:e.promoSource}] : []),
         {label:'Reviewed coding plan records',url:'/data/coding-plans.json'},

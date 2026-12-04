@@ -121,9 +121,9 @@ test('Reviewed Ling and Pro costs and conditional Flash tags survive site genera
     const row = {key:p.id, point:p, mapping:null, score:null};
     assert.ok(referenceTags([row], 'zh').includes('容量允许期间加额'));
     assert.ok(referenceTags([row], 'en').includes('Boost while capacity lasts'));
-    for (const lang of ['en', 'zh']) {
+    for (const lang of ['en', 'zh', 'ja']) {
       const exported = parse(csv([row], lang), {bom:true, columns:true}) as Record<string,string>[];
-      assert.match(Object.values(exported[0]).join(' '), lang === 'en' ? /Boost while capacity lasts/ : /容量允许期间加额/);
+      assert.match(Object.values(exported[0]).join(' '), lang === 'en' ? /Boost while capacity lasts/ : lang === 'ja' ? /容量余裕時の増量特典/ : /容量允许期间加额/);
     }
   }
 });
@@ -144,6 +144,7 @@ test("Packed mappings preserve original fields except superseded model identitie
         board_label: _b,
         record_note_zh: _rz,
         record_note_en: _re,
+        record_note_ja: _rj,
         ...m
       }) => m,
     ),
@@ -161,6 +162,10 @@ test("Anthropic workload line prices the input share as cache writes", () => {
   assert.equal(
     workloadLine(p, data.conventions, "en"),
     "Anthropic workload: 97% cache reads / 2.5% cache writes / 0.5% output",
+  );
+  assert.equal(
+    workloadLine(p, data.conventions, "ja"),
+    "Anthropic 負荷：キャッシュ読込 97% / キャッシュ書込 2.5% / 出力 0.5%",
   );
   const api = data.points.find((q) => q.id === "anthropic_opus55_api::claude-opus-5.5");
   assert.equal(api?.workload, "anthropic");
@@ -562,6 +567,10 @@ test("Invalid saved values are ignored with notice; an explicit URL language ove
   assert.deepEqual(result.state.channels, []);
   assert.equal(restore("#s=%notjson", data).warning, true);
   assert.equal(restore("", data, "zh").state.lang, "zh");
+  assert.equal(restore("", data, "ja").state.lang, "ja");
+  assert.equal(restore(serialize({ ...defaultState(), lang: "ja" }), data, "en").state.lang, "ja");
+  const legacyJa = "#s=" + encodeURIComponent(JSON.stringify({ v: 1, lang: "ja", view: "price" }));
+  assert.equal(restore(legacyJa, data).state.lang, "ja");
 });
 test("Table search, numeric ordering and CSV reflect the entire selected table rather than a page", () => {
   const s = {
@@ -609,16 +618,30 @@ test("Language conversion only changes display units and labels", () => {
   const p = { ...data.points[0], monthly_yi: 77.37 };
   assert.equal(allowance(p, "en"), "7.737 B");
   assert.equal(allowance(p, "zh"), "77.37 亿");
+  assert.equal(allowance(p, "ja"), "77.37 億");
   assert.equal(
     displayPlan("GLM (老客 ¥149) 闲时", "en"),
     "GLM (v2 ¥149) Off-peak",
   );
-  // Every archived reasoning-effort level has a Chinese label.
+  assert.equal(
+    displayPlan("GLM (老客 ¥149) 闲时", "ja"),
+    "GLM (v2 ¥149) オフピーク",
+  );
+  const zhOnlyPlan = /会员|阿里云百炼|闲时|忙时|老客|新客|促销至|导入价至/;
+  for (const pt of data.points)
+    assert.ok(!zhOnlyPlan.test(displayPlan(pt.plan, "ja")), `untranslated plan in ja: ${pt.plan}`);
+  // Every archived reasoning-effort level has a Chinese and Japanese label.
   for (const e of new Set(data.configurations.map((c) => c.reasoning_effort)))
-    if (e !== null) assert.notEqual(effortLabel(e, "zh"), e, `${e} is translated`);
+    if (e !== null) {
+      assert.notEqual(effortLabel(e, "zh"), e, `${e} is translated (zh)`);
+      assert.notEqual(effortLabel(e, "ja"), e, `${e} is translated (ja)`);
+    }
   assert.equal(effortLabel("xhigh", "zh"), "超高");
+  assert.equal(effortLabel("xhigh", "ja"), "超高");
   assert.equal(effortLabel("max", "en"), "Max");
+  assert.equal(effortLabel("max", "ja"), "最大");
   assert.equal(effortLabel(null, "zh"), null);
+  assert.equal(effortLabel(null, "ja"), null);
 });
 test("Chart names never overlap each other and leave the plot rather than collide", () => {
   const box = { left: 60, top: 20, right: 660, bottom: 420, width: 600, height: 400 };
@@ -1154,12 +1177,20 @@ test("Data date line renders the sample/official/derived kinds and stays empty w
     "2026-09-27 – 2026-09-28 · sampled",
   );
   assert.equal(
+    dataDateLine({ ...p, data_date: "2026-09-27~2026-09-28", data_date_kind: "sample" }, "ja"),
+    "2026-09-27 ~ 2026-09-28 · 実測サンプル",
+  );
+  assert.equal(
     dataDateLine({ ...p, data_date: "2026-09-05", data_date_kind: "official" }, "zh"),
     "2026-09-05 · 官方来源日期",
   );
   assert.equal(
     dataDateLine({ ...p, data_date: "2026-09-05", data_date_kind: "official" }, "en"),
     "2026-09-05 · official source date",
+  );
+  assert.equal(
+    dataDateLine({ ...p, data_date: "2026-09-05", data_date_kind: "official" }, "ja"),
+    "2026-09-05 · 公式出典日",
   );
   const derived = {
     ...p,
@@ -1175,8 +1206,13 @@ test("Data date line renders the sample/official/derived kinds and stays empty w
     dataDateLine(derived, "en"),
     "2026-07-30 · derived; uses the data date of ChatGPT Plus · gpt-5.6-sol",
   );
+  assert.equal(
+    dataDateLine(derived, "ja"),
+    "2026-07-30 · 派生値（ChatGPT Plus · gpt-5.6-sol のデータ日を使用）",
+  );
   assert.equal(dataDateLine({ ...p, data_date: null }, "zh"), "");
   assert.equal(dataDateLine({ ...p, data_date: null }, "en"), "");
+  assert.equal(dataDateLine({ ...p, data_date: null }, "ja"), "");
 });
 test("Every published point carries a data date of a known kind", () => {
   const kinds = new Set(["sample", "official", "derived"]);
@@ -1185,7 +1221,7 @@ test("Every published point carries a data date of a known kind", () => {
     assert.ok(p.data_date && re.test(p.data_date), p.id);
     assert.ok(p.data_date_kind && kinds.has(p.data_date_kind), p.id);
     assert.equal(p.data_date_kind === "derived", Boolean(p.data_date_from), p.id);
-    assert.ok(dataDateLine(p, "zh") !== "" && dataDateLine(p, "en") !== "", p.id);
+    assert.ok(dataDateLine(p, "zh") !== "" && dataDateLine(p, "en") !== "" && dataDateLine(p, "ja") !== "", p.id);
   }
 });
 const i18n = JSON.parse(
@@ -1209,14 +1245,20 @@ test("Every point's English plan/adoption fields contain no untranslated Chinese
           `${p.id}: ${v.slice(0, 80)}`,
         );
 });
-test("Every mapping note has a Chinese label and every mapping source yields a clean URL", () => {
+test("Every mapping note has a Chinese and Japanese label and every mapping source yields a clean URL", () => {
   for (const m of data.mappings) {
-    if (m.mapping_note)
+    if (m.mapping_note) {
       assert.notEqual(
         mappingNoteLabel(m.mapping_note, "zh"),
         m.mapping_note,
         m.mapping_note,
       );
+      assert.notEqual(
+        mappingNoteLabel(m.mapping_note, "ja"),
+        m.mapping_note,
+        m.mapping_note,
+      );
+    }
     const url = firstUrl(m.source);
     assert.ok(url, `no URL in: ${m.source}`);
     assert.ok(!CJK_CHAR.test(url) && !FULLWIDTH.test(url), url);
@@ -1239,6 +1281,9 @@ test("English CSV export has no Chinese in the Plan or source columns", () => {
         !CJK_CHAR.test(stripKeep(r[col] ?? "")),
         `${r["Point ID"]} ${col}: ${(r[col] ?? "").slice(0, 80)}`,
       );
+  const outJa = parse(csv(rs.slice(0, 5), "ja"), { bom: true, columns: true }) as Record<string, string>[];
+  assert.equal(outJa.length, 5);
+  assert.ok("プラン" in outJa[0] && "実質単価 USD/MTok" in outJa[0]);
 });
 
 test("Every mapping exposes score provenance: checked date, archive file, board label, localized record note", () => {
@@ -1269,6 +1314,12 @@ test("Every mapping exposes score provenance: checked date, archive file, board 
         m.record_note_zh && CJK_CHAR.test(m.record_note_zh),
         `record_note_zh: ${m.record_note_zh}`,
       );
+      if (m.configuration_id.startsWith('current:')) {
+        assert.ok(
+          m.record_note_ja && m.record_note_ja.length > 0,
+          `record_note_ja: ${m.record_note_ja}`,
+        );
+      }
     }
   }
 });
@@ -1281,6 +1332,7 @@ test('Reference qualifiers follow quota and fallback metadata without model-name
   const r = {key:'test',point,mapping,score:64};
   assert.deepEqual(referenceTags([r,r], 'en'), ['Quota estimate · low confidence','Default fallback evaluation · use unknown']);
   assert.deepEqual(referenceTags([r], 'zh'), ['额度估算 · 低置信度','默认回退评测 · 实际使用未知']);
+  assert.deepEqual(referenceTags([r], 'ja'), ['上限推計 · 低信頼度','デフォルトフォールバック評価・使用不明']);
   assert.match(referenceTags([{...r,point:{...point,confidence:'medium'}}], 'en')[0], /medium confidence/);
   assert.deepEqual(referenceTags([{...r,point:{...point,quota_is_estimated:false},mapping:null}], 'en'), []);
   assert.deepEqual(referenceTags([{...r,point:{...point,quota_is_estimated:false},mapping:{...mapping,fallback_observed:false}}], 'en'), ['Default fallback evaluation · no use reported']);
@@ -1296,12 +1348,12 @@ test('Detail and methodology keep estimate and fallback qualifications visible i
   const point = {...data.points[0],quota_is_estimated:true,confidence:'low'};
   const mapping = {...data.mappings[0],mapping_kind:'primary_model_configuration_reference',fallback_enabled:true,fallback_observed:null};
   const rows = [{key:'evidence',point,mapping,score:64}];
-  for (const lang of ['en','zh'] as const) {
+  for (const lang of ['en','zh','ja'] as const) {
     const detail = renderToStaticMarkup(createElement(Modal,{title:'Details',children:'Evidence',onClose:()=>{},evidenceRows:rows,lang}));
     for (const label of referenceTags(rows,lang)) assert.ok(detail.includes(label));
-    const method = renderToStaticMarkup(createElement(Method,{data,zh:lang==='zh'}));
-    assert.match(method,lang==='zh'?/一次性重置和另行领取的 Console API credits 不加到本订阅额度估算中/:/One-time resets and separate Console API credits are not added/);
+    const method = renderToStaticMarkup(createElement(Method,{data,lang}));
+    assert.match(method,lang==='zh'?/一次性重置和另行领取的 Console API credits 不加到本订阅额度估算中/:lang==='ja'?/単発のリセットや別途付与の Console API クレジットは本推計に含めません/:/One-time resets and separate Console API credits are not added/);
     assert.match(method,/50%/);
-    assert.match(method,lang==='zh'?/参考前沿/:/reference frontier/);
+    assert.match(method,lang==='zh'?/参考前沿/:lang==='ja'?/参考フロンティア/:/reference frontier/);
   }
 });

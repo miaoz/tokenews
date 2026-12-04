@@ -5817,7 +5817,8 @@
       "checkedAt": "2026-11-04",
       "note": {
         "zh": "已上线并有 $20 月信用额度；当前权重与榜单评测版本仍待核实，暂不绘图。",
-        "en": "Available with $20 monthly credits; served weights versus benchmark version still need verification before plotting."
+        "en": "Available with $20 monthly credits; served weights versus benchmark version still need verification before plotting.",
+        "ja": "すでに提供されており、月額 $20 のクレジット枠があります。ただし提供中の重みとベンチマーク評価バージョンの一致が未確認のため、現時点ではプロットしていません。"
       },
       "source": "https://commandcode.ai/docs/plans/goat"
     },
@@ -5830,7 +5831,8 @@
       "checkedAt": "2026-11-04",
       "note": {
         "zh": "已在云端上线并列出费率，但新版权重对应关系尚待核实，暂不绘图。",
-        "en": "Cloud availability and rates are listed; the updated weight version still needs verification before plotting."
+        "en": "Cloud availability and rates are listed; the updated weight version still needs verification before plotting.",
+        "ja": "クラウド提供と料金表は公開されていますが、更新後の重みバージョンとの対応関係が未確認のため、現時点ではプロットしていません。"
       },
       "source": "https://ollama.com/pricing"
     },
@@ -5845,7 +5847,8 @@
       "source": "https://cursor.com/docs/models-and-pricing",
       "note": {
         "en": "Available as third-party models. The current X Subscription requires prepaid top-ups for them; legacy plans keep separate monthly pools and are labeled Legacy.",
-        "zh": "第三方模型已上线。当前 X Subscription 需用预付充值额另付费用；原套餐保留双月池并已标记 Legacy，不能套用其额度。"
+        "zh": "第三方模型已上线。当前 X Subscription 需用预付充值额另付费用；原套餐保留双月池并已标记 Legacy，不能套用其额度。",
+        "ja": "サードパーティモデルとして提供されています。現行の X Subscription では利用に事前チャージが必要であり、旧プランは別の月間プールを維持したまま Legacy として区分されています。"
       }
     },
     {
@@ -5862,7 +5865,8 @@
       "source": "https://docs.factory.com/pricing/individuals",
       "note": {
         "en": "Catalog and release notes checked through November 4. Explicit named models are offered, but plan docs publish relative multipliers and rolling limits without an absolute standard-credit/token conversion. Ultra Fast is a distinct service variant.",
-        "zh": "已检查至 11 月 4 日的更新日志、型号与套餐。明确提供这些型号，但仅公布相对倍率和滚动限制，缺少基础信用额/token 换算；Ultra Fast 亦不混同普通版本。"
+        "zh": "已检查至 11 月 4 日的更新日志、型号与套餐。明确提供这些型号，但仅公布相对倍率和滚动限制，缺少基础信用额/token 换算；Ultra Fast 亦不混同普通版本。",
+        "ja": "11 月 4 日までのカタログおよびリリースノートを確認済みです。明記された各モデルが提供されていますが、ドキュメントには相対倍率とローリング制限のみが記載されており、標準クレジットやトークン数への絶対換算値が公表されていません。Ultra Fast は別バリアントとして扱います。"
       }
     },
     {
@@ -5875,7 +5879,8 @@
       "source": "https://commandcode.ai/changelog",
       "note": {
         "en": "CLI v1.89.0 explicitly retires the free Beam 1.0 offering. This applies only to Command Code; the model, other providers and earlier promotion evidence remain available. The changelog does not establish an exact retirement day.",
-        "zh": "CLI v1.89.0 明确宣布免费 Beam 1.0 下线。仅适用于 Command Code；保留模型、其他渠道和早期活动证据。更新日志未明确具体下线日期。"
+        "zh": "CLI v1.89.0 明确宣布免费 Beam 1.0 下线。仅适用于 Command Code；保留模型、其他渠道和早期活动证据。更新日志未明确具体下线日期。",
+        "ja": "CLI v1.89.0 で Beam 1.0 の無料提供終了が明記されました。これは Command Code にのみ適用され、モデル自体・他プロバイダー・過去のプロモーション記録は引き続き参照できます。変更履歴には正確な終了日は記載されていません。"
       }
     },
     {
@@ -5888,7 +5893,8 @@
       "source": "https://ollama.com/blog/reflection-beam",
       "note": {
         "en": "October 16 launch confirms Reflection Beam on beam:cloud, temporarily free with ZDR. No guaranteed monthly token pool or fixed end date is published.",
-        "zh": "10 月 16 日上线公告确认 Reflection Beam 对应 beam:cloud，限时免费且 ZDR；未公布保证月 token 额度或固定结束日期。"
+        "zh": "10 月 16 日上线公告确认 Reflection Beam 对应 beam:cloud，限时免费且 ZDR；未公布保证月 token 额度或固定结束日期。",
+        "ja": "10 月 16 日の公開発表で beam:cloud 上の Reflection Beam が確認され、ZDR 対応で期間限定無料となっています。保証された月間トークン枠や固定の終了日は公表されていません。"
       }
     },
     {
@@ -5901,7 +5907,8 @@
       "source": "https://opencode.ai/v2/docs/console/go/",
       "note": {
         "en": "Beam Free is a temporary regional offer; official usage statistics identify beam-1.0-501b-a23b. No guaranteed monthly token pool is inferred.",
-        "zh": "Beam Free 为限时、限地区活动，官方使用统计列出 beam-1.0-501b-a23b。已记录渠道对应，不推定保证月 token 额度。"
+        "zh": "Beam Free 为限时、限地区活动，官方使用统计列出 beam-1.0-501b-a23b。已记录渠道对应，不推定保证月 token 额度。",
+        "ja": "Beam Free は地域・期間限定の提供であり、公式利用統計では beam-1.0-501b-a23b と特定されています。保証された月間トークン枠は推定していません。"
       }
     },
     {
@@ -5914,7 +5921,8 @@
       "source": "https://commandcode.ai/docs/reference/cli/models",
       "note": {
         "en": "As of November 14, this model is absent from Command Code’s current model registry and free offers, and its former model page redirects to the catalog. The earlier free promotion is retained as historical evidence; no current availability or free quota is asserted. No explicit retirement date was verified.",
-        "zh": "截至 11 月 14 日，该型号已不在 Command Code 当前型号目录及免费活动中，原型号页面跳转至目录。早期免费活动保留为历史证据，不再标为当前可用或免费；尚未核实明确的下线日期。"
+        "zh": "截至 11 月 14 日，该型号已不在 Command Code 当前型号目录及免费活动中，原型号页面跳转至目录。早期免费活动保留为历史证据，不再标为当前可用或免费；尚未核实明确的下线日期。",
+        "ja": "11 月 14 日時点で、このモデルは Command Code の現行モデル一覧および無料枠から外れており、旧モデルページはカタログへリダイレクトされます。以前の無料キャンペーンは履歴証拠として保持し、現在の提供や無料枠は主張しません。明確な終了日は確認されていません。"
       }
     },
     {
@@ -5927,7 +5935,8 @@
       "source": "https://commandcode.ai/docs/resources/pricing-limits",
       "note": {
         "en": "Current pricing lists Glyph Cluster as a free preview with up to 1,000 requests/day while the preview lasts. No guaranteed monthly token pool or identity with another scored model is inferred.",
-        "zh": "当前价格说明仍列出 Glyph Cluster 免费预览，预览期间每日最多 1,000 请求。不推定保证月 token 额度，也不与其他有榜单成绩的模型合并。"
+        "zh": "当前价格说明仍列出 Glyph Cluster 免费预览，预览期间每日最多 1,000 请求。不推定保证月 token 额度，也不与其他有榜单成绩的模型合并。",
+        "ja": "現行の料金ページでは Glyph Cluster はプレビュー期間中 1 日最大 1,000 リクエストの無料プレビューとして記載されています。保証された月間トークン枠や他スコアモデルとの同一視は推定していません。"
       }
     },
     {
@@ -5940,7 +5949,8 @@
       "source": "https://commandcode.ai/changelog",
       "note": {
         "en": "CLI v1.88.4 release notes explicitly retire the free Laguna S2.1 offering. The earlier temporary-free review is historical, not a current allowance; no exact retirement day or availability on other providers is inferred.",
-        "zh": "CLI v1.88.4 更新日志明确宣布免费 Laguna S2.1 活动下线。此前限时免费记录仅保留为历史证据，不代表当前额度；不推定具体下线日或其他渠道的可用性。"
+        "zh": "CLI v1.88.4 更新日志明确宣布免费 Laguna S2.1 活动下线。此前限时免费记录仅保留为历史证据，不代表当前额度；不推定具体下线日或其他渠道的可用性。",
+        "ja": "CLI v1.88.4 のリリースノートで Laguna S2.1 の無料提供終了が明記されました。以前の期間限定無料の記録は履歴であり現行の上限ではありません。正確な終了日や他プロバイダーでの提供状況は推定していません。"
       }
     },
     {
@@ -5954,7 +5964,8 @@
       "source": "https://commandcode.ai/docs/reference/cli/models",
       "note": {
         "en": "Decision models are available for headless use; output is billed differently from ordinary generation and has no compatible leaderboard observation.",
-        "zh": "决策模型已支持无界面调用；输出计费与普通文本生成不同，暂无可兼容榜单成绩。"
+        "zh": "决策模型已支持无界面调用；输出计费与普通文本生成不同，暂无可兼容榜单成绩。",
+        "ja": "ヘッドレス利用向けの意思決定モデルとして提供されています。出力の課金体系が通常のテキスト生成と異なり、互換性のあるリーダーボード記録がありません。"
       }
     },
     {
@@ -5967,7 +5978,8 @@
       "source": "https://ollama.com/blog/clef",
       "note": {
         "en": "October 19 cloud launch confirms this decision model. Published input-only billing does not fit the standard cached-text generation workload.",
-        "zh": "10 月 19 日公告确认该决策模型云端上线；公布的仅输入计费不能套入标准缓存文本生成负载。"
+        "zh": "10 月 19 日公告确认该决策模型云端上线；公布的仅输入计费不能套入标准缓存文本生成负载。",
+        "ja": "10 月 19 日の発表でクラウド版が公開された意思決定モデルです。公表されている入力のみ課金は標準のキャッシュ付きテキスト生成負荷に当てはまりません。"
       }
     },
     {
@@ -5983,7 +5995,8 @@
       "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "note": {
         "en": "Token Plan Personal explicitly includes these models and removed weekly caps September 22. Credits depend dynamically on model, thinking and tools; published monthly credit counts are not USD or token quotas. The older Coding Plan is a different product.",
-        "zh": "Token Plan 个人版明确提供这些模型，9 月 22 日已取消周限额；Credits 随模型、思考及工具动态消耗，月 Credits 数不能视作美元或 token 额度。原 Coding Plan 为不同产品。"
+        "zh": "Token Plan 个人版明确提供这些模型，9 月 22 日已取消周限额；Credits 随模型、思考及工具动态消耗，月 Credits 数不能视作美元或 token 额度。原 Coding Plan 为不同产品。",
+        "ja": "Token Plan 個人版にこれらのモデルが明記されており、9 月 22 日に週間上限が撤廃されました。クレジットはモデル・思考機能・ツール利用により動的に消費されるため、公表の月間クレジット数はドル換算や固定トークン枠とは見なせません。旧 Coding Plan は別製品です。"
       }
     },
     {
@@ -5996,7 +6009,8 @@
       "source": "https://commandcode.ai/docs/resources/pricing-limits#glm-5.3-flash-boosted-credits",
       "note": {
         "en": "A weekly recap said 1017, but the dedicated announcement and current endpoint name GLM-5.3 Flash without a separate checkpoint. Preserve this identity; do not invent a GLM 1017 benchmark join.",
-        "zh": "周报出现 1017 字样，但专门公告与现行端点仍为 GLM-5.3 Flash，未确认独立检查点；保留已核实身份，不虚构 GLM 1017 榜单映射。"
+        "zh": "周报出现 1017 字样，但专门公告与现行端点仍为 GLM-5.3 Flash，未确认独立检查点；保留已核实身份，不虚构 GLM 1017 榜单映射。",
+        "ja": "週報では 1017 と記載されましたが、専用アナウンスと現行エンドポイントでは個別のチェックポイントのない GLM-5.3 Flash として扱われています。確認済みのモデル識別を保持し、GLM 1017 との仮想的な紐付けは行いません。"
       }
     },
     {
@@ -6009,7 +6023,8 @@
       "source": "https://commandcode.ai/docs/reference/cli/models",
       "note": {
         "en": "Fast remains a separate service endpoint. The standard DeepSeek 1017 rollout does not explicitly establish the Fast checkpoint; no checkpoint score is reassigned.",
-        "zh": "Fast 为独立服务端点；标准版 DeepSeek 1017 上线公告没有明确 Fast 的检查点，不转移 1017 成绩。"
+        "zh": "Fast 为独立服务端点；标准版 DeepSeek 1017 上线公告没有明确 Fast 的检查点，不转移 1017 成绩。",
+        "ja": "Fast は独立したサービスエンドポイントです。通常版 DeepSeek 1017 の展開告知では Fast のチェックポイントが明示されていないため、1017 スコアの流用は行いません。"
       }
     },
     {
@@ -6022,7 +6037,8 @@
       "source": "https://x.com/opencode/status/2117717721458843711",
       "note": {
         "en": "Official November 3 announcement: one-week free stealth preview, regional restrictions, 1M context. No permanent free quota or identity with another scored model is assumed.",
-        "zh": "11 月 3 日官方公告：一周免费匿名预览、限地区、1M 上下文。不推定永久免费额度，也不与其他有榜单成绩的模型合并。"
+        "zh": "11 月 3 日官方公告：一周免费匿名预览、限地区、1M 上下文。不推定永久免费额度，也不与其他有榜单成绩的模型合并。",
+        "ja": "11 月 3 日の公式発表：1 週間限定の無料ステルスプレビュー（地域制限あり・1M コンテキスト）。恒久的な無料枠や他のスコア付きモデルとの同一視は推定していません。"
       }
     },
     {
@@ -6035,7 +6051,8 @@
       "source": "https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers",
       "note": {
         "en": "Fable 5.2: Max/Ultra and Team Premium share an allowance capped at 50% of the weekly limit; Pro and Team Standard normally use credits. A launch offer temporarily provides the 50% weekly allowance on Pro/Team Standard through November 16, 2026, 23:59 PT. These plan limits alone do not establish monthly tokens. The separately reviewed subscription-estimates layer now supplies a medium-confidence Max sample extrapolation and a low-confidence Ultra cross-plan estimate; neither is a guaranteed allowance. The imported Claude Pro sample dated November 9 is a single-window historical extrapolation of the main weekly meter. Its 782M monthly-token estimate explicitly omits the 50% Fable cap and extends the temporary launch period to four weeks; it is not a guaranteed ongoing Pro allowance. The original measurement and assumptions are preserved, not independently adopted as a current quota.",
-        "zh": "Fable 5.2：Max／Ultra 与 Team Premium 共享最多周限额 50% 的额度；Pro 和 Team Standard 通常使用 credits。发布优惠临时为 Pro／Team Standard 提供 50% 周额度，截至太平洋时间 2026 年 11 月 16 日 23:59。这些套餐限制本身不能确定月 token 额度。独立 subscription-estimates 层现提供中等置信 Max 样本外推和低置信 Ultra 跨套餐估算，均不是保证额度。 新导入的 11 月 9 日 Claude Pro 样本是按主周额度条推算的单窗口历史记录。其 7.82 亿月 token 估计明确未计入 50% Fable 上限，并把临时发布优惠外推为四周，不代表 Pro 长期保证额度。保留原始测量及假设，不将其独立认定为当前可用额度。"
+        "zh": "Fable 5.2：Max／Ultra 与 Team Premium 共享最多周限额 50% 的额度；Pro 和 Team Standard 通常使用 credits。发布优惠临时为 Pro／Team Standard 提供 50% 周额度，截至太平洋时间 2026 年 11 月 16 日 23:59。这些套餐限制本身不能确定月 token 额度。独立 subscription-estimates 层现提供中等置信 Max 样本外推和低置信 Ultra 跨套餐估算，均不是保证额度。 新导入的 11 月 9 日 Claude Pro 样本是按主周额度条推算的单窗口历史记录。其 7.82 亿月 token 估计明确未计入 50% Fable 上限，并把临时发布优惠外推为四周，不代表 Pro 长期保证额度。保留原始测量及假设，不将其独立认定为当前可用额度。",
+        "ja": "Fable 5.2：Max／Ultra および Team Premium は週間上限の最大 50% を共有枠として利用でき、Pro と Team Standard は通常クレジットを消費します。ローンチ特典により 2026 年 11 月 16 日 23:59（PT）まで Pro／Team Standard にも 50% の週間枠が暫定付与されますが、これらのみでは月間トークン数は確定しません。別途レビュー済みの subscription-estimates 層では中信頼度の Max サンプル外挿と低信頼度の Ultra プラン間推計を提供していますが、いずれも保証値ではありません。11 月 9 日付の Claude Pro サンプルは主週間メーターからの単一ウィンドウ履歴外挿であり、7.82 億トークン/月の推計値は 50% 上限を含めず一時特典を 4 週間に延長したものであるため、Pro の継続的保証枠ではありません。元の実測値と前提条件を保持し、現行枠としては採用していません。"
       }
     },
     {
@@ -6048,7 +6065,8 @@
       "source": "https://support.claude.com/en/articles/14604842-cyber-verification-program",
       "note": {
         "en": "Mythos 5.2 requires Cyber Verification approval. Eligible individuals and organizations may apply; approved Pro users use credits, while approved Max/Ultra users share the relevant allowance. A paid subscription alone does not establish access. No monthly token quota or benchmark is inferred.",
-        "zh": "Mythos 5.2 须获网络安全验证批准，符合条件的个人与组织可申请；获批 Pro 用户使用 credits，获批 Max／Ultra 用户共享相应额度。付费订阅本身不代表已获访问权限，不推定月 token 额度或榜单成绩。"
+        "zh": "Mythos 5.2 须获网络安全验证批准，符合条件的个人与组织可申请；获批 Pro 用户使用 credits，获批 Max／Ultra 用户共享相应额度。付费订阅本身不代表已获访问权限，不推定月 token 额度或榜单成绩。",
+        "ja": "Mythos 5.2 の利用には Cyber Verification の承認が必要です。対象となる個人・組織が申請でき、承認された Pro ユーザーはクレジットを、承認された Max／Ultra ユーザーは該当枠を共有して利用します。有料サブスクリプションのみではアクセス権は付与されず、月間トークン枠やベンチマーク成績は推定していません。"
       }
     }
   ],

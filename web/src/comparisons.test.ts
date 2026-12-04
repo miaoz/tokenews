@@ -20,11 +20,11 @@ const models = (aa = [point()], bb = [point({ id: "plan::b", model: "b", real_us
 ]);
 const pair: readonly (readonly [string, string])[] = [["a", "b"]];
 
-test("Comparison URLs are stable for both naming orders and both languages", () => {
-  for (const lang of ["en", "zh"] as const) {
+test("Comparison URLs are stable for all naming orders and languages", () => {
+  for (const lang of ["en", "zh", "ja"] as const) {
     const path = comparePagePath("gpt-6-astra", "claude-opus-5.5", lang);
     assert.equal(path, comparePagePath("claude-opus-5.5", "gpt-6-astra", lang));
-    assert.equal(path, `${lang === "zh" ? "/zh" : ""}/compare/claude-opus-5-5-vs-gpt-6-astra/`);
+    assert.equal(path, `${lang === "en" ? "" : `/${lang}`}/compare/claude-opus-5-5-vs-gpt-6-astra/`);
   }
 });
 

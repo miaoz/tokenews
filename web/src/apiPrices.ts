@@ -1,18 +1,19 @@
 import { isPriceDate, isPriceVariantActive } from './priceValidity.mjs';
+import { intlLocale, tr } from "./domain";
 import type { SiteData } from "./types";
 
 export interface ApiPriceVariant {
   validFrom?: string;
   validUntil?: string;
   id: string;
-  label: { en: string; zh: string };
+  label: { en: string; zh: string; ja?: string };
   currency: string;
   region?: string;
   serviceTier?: string;
   /** Inclusive billing thresholds for input tokens; null means no upper tier bound. */
   context?: { min: number; max: number | null };
   rates: { input: number; cachedInput: number | null; output: number; cacheWrite?: number | null };
-  notes?: { en: string; zh: string };
+  notes?: { en: string; zh: string; ja?: string };
 }
 export interface ApiPriceModel {
   id: string;
@@ -24,7 +25,7 @@ export interface ApiPriceModel {
   referenceInput?: 'cacheWrite';
   variants: ApiPriceVariant[];
   recordUrl: string;
-  notes?: { en: string; zh: string };
+  notes?: { en: string; zh: string; ja?: string };
 }
 export interface ApiPriceCatalog {
   version: 1;
@@ -42,7 +43,7 @@ export interface ApiPriceReference {
   additionalSources?: string[];
   checkedAt: string | null;
   recordUrl: string | null;
-  notes?: { en: string; zh: string };
+  notes?: { en: string; zh: string; ja?: string };
   blended: number | null;
 }
 
@@ -77,7 +78,7 @@ export function apiPriceReference(data: SiteData, model: string, asOf = new Date
   if (!point?.list_price) return null;
   const lp = point.list_price;
   const variant: ApiPriceVariant = {
-    id: "upstream", label: { en: "Upstream reference", zh: "上游参考价" }, currency: lp.currency,
+    id: "upstream", label: { en: "Upstream reference", zh: "上游参考价", ja: "上流参照価格" }, currency: lp.currency,
     rates: { cachedInput: lp.cached, input: lp.input, output: lp.output },
   };
   return {
@@ -93,23 +94,83 @@ export function formatApiAmount(amount: number | null | undefined, currency: str
   }).format(amount);
 }
 
+const API_LABEL_JA: [RegExp, string][] = [
+  [/\bStandard\b/gi, "標準"],
+  [/\bPriority\b/gi, "優先"],
+  [/\bBatch File\b/gi, "バッチファイル"],
+  [/\bBatch\b/gi, "バッチ"],
+  [/\bFlex\b/gi, "フレックス"],
+  [/\bFast mode\b/gi, "高速モード"],
+  [/\bFast\b/gi, "高速"],
+  [/\bUltrafast\b/gi, "超高速"],
+  [/\binternational\b/gi, "国際版"],
+  [/\bGlobal cross-region\b/gi, "グローバルクロスリージョン"],
+  [/\bGlobal\b/gi, "グローバル"],
+  [/\bChina Mainland\b/gi, "中国本土"],
+  [/\bChina\b/gi, "中国"],
+  [/\bBeijing\b/gi, "北京"],
+  [/\bSingapore\b/gi, "シンガポール"],
+  [/\bUS-only\b/gi, "米国限定"],
+  [/\bimplicit cache\b/gi, "暗黙キャッシュ"],
+  [/\bexplicit cache\b/gi, "明示キャッシュ"],
+  [/\bcache TTL\b/gi, "キャッシュ TTL"],
+  [/\bcache\b/gi, "キャッシュ"],
+  [/\blong context\b/gi, "長コンテキスト"],
+  [/\bnon-regional inference\b/gi, "リージョン指定なし推論"],
+  [/\bregional inference\b/gi, "リージョン限定推論"],
+  [/\btemporary discount\b/gi, "期間限定割引"],
+  [/\blimited-time discount\b/gi, "期間限定割引"],
+  [/\btemporary (\d+%) off\b/gi, "期間限定 $1 割引"],
+  [/\bpublished list\b/gi, "公式定価"],
+  [/\bintroductory\b/gi, "導入価格"],
+  [/\binvitation only\b/gi, "招待制"],
+  [/\bthrough (\d{4}-\d{2}-\d{2})\b/gi, "$1 まで"],
+  [/\bfrom (\d{4}-\d{2}-\d{2})\b/gi, "$1 から"],
+  [/\bPaid\b/gi, "有料"],
+  [/\binput\b/gi, "入力"],
+  [/\bserverless\b/gi, "サーバーレス"],
+];
+
+function apiLabelJa(label: ApiPriceVariant["label"]): string {
+  if (label.ja) return label.ja;
+  return API_LABEL_JA.reduce((s, [re, rep]) => s.replace(re, rep), label.en);
+}
+
 export function apiPriceScope(variant: ApiPriceVariant, lang: string): string {
-  const zh = lang === "zh";
-  const parts = [variant.label[zh ? "zh" : "en"]];
-  const tiers: Record<string, [string, string]> = { standard: ["Standard", "标准档"], batch: ["Batch", "批处理"], flex: ["Flex", "弹性档"], fast: ["Fast", "快速档"], ultrafast: ["Ultrafast", "极速档"] };
+  const parts = [
+    lang === "zh" ? variant.label.zh : lang === "ja" ? apiLabelJa(variant.label) : variant.label.en,
+  ];
+  const tiers: Record<string, [string, string, string]> = {
+    standard: ["Standard", "标准档", "標準"],
+    batch: ["Batch", "批处理", "バッチ"],
+    flex: ["Flex", "弹性档", "フレックス"],
+    fast: ["Fast", "快速档", "高速"],
+    ultrafast: ["Ultrafast", "极速档", "超高速"],
+  };
   if (variant.serviceTier) {
-    const tier = tiers[variant.serviceTier]?.[zh ? 1 : 0] ?? variant.serviceTier;
+    const tier = tr(
+      lang,
+      tiers[variant.serviceTier]?.[0] ?? variant.serviceTier,
+      tiers[variant.serviceTier]?.[1] ?? variant.serviceTier,
+      tiers[variant.serviceTier]?.[2] ?? variant.serviceTier,
+    );
     if (!parts[0].toLowerCase().includes(tier.toLowerCase())) parts.push(tier);
   }
-  if (variant.region) parts.push(variant.region === "global" ? (zh ? "全球" : "Global")
-    : /^[A-Z]{2}$/.test(variant.region) ? new Intl.DisplayNames([zh ? "zh-CN" : "en"], { type: "region" }).of(variant.region)! : variant.region);
+  if (variant.region)
+    parts.push(
+      variant.region === "global"
+        ? tr(lang, "Global", "全球", "グローバル")
+        : /^[A-Z]{2}$/.test(variant.region)
+          ? new Intl.DisplayNames([intlLocale(lang)], { type: "region" }).of(variant.region)!
+          : variant.region,
+    );
   if (variant.context) {
     const { min, max } = variant.context;
     const fmt = (n: number) => n.toLocaleString("en-US");
     const range = min === 0 && max !== null ? `≤ ${fmt(max)}`
       : max === null && min > 0 ? `≥ ${fmt(min)}`
-      : max !== null ? `${fmt(min)}–${fmt(max)}` : (zh ? "全部计费长度档位" : "all billing lengths");
-    parts.push(zh ? `输入 ${range} tokens` : `${range} input tokens`);
+      : max !== null ? `${fmt(min)}–${fmt(max)}` : tr(lang, "all billing lengths", "全部计费长度档位", "全入力長対象");
+    parts.push(tr(lang, `${range} input tokens`, `输入 ${range} tokens`, `入力 ${range} トークン`));
   }
   return parts.join(" · ");
 }

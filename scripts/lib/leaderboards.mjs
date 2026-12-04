@@ -36,7 +36,7 @@ export function parseLeaderboard(html, target, checkedAt) {
   if (!Number.isFinite(score) || !Number.isInteger(rank) || !Number.isInteger(total) || rank < 1 || total < rank || version !== target.version) throw new Error(`Score/layout/version changed for ${target.model}: expected ${target.version}, found ${version}`);
   return { model: target.model, board, name, metric, version, variant: target.variant,
     effort: target.effort ?? null, score, sourceRank: rank, sourceTotal: total, sourceRankScope: target.adapter === 'artificial-analysis' ? 'comparison-group' : 'leaderboard', source: target.url, sourceHome, checkedAt,
-    excerpt, note: { en: 'Source display precision; only explicitly tracked configurations are included.', zh: '保留来源显示精度；仅收录已明确核对的评测配置。' } };
+    excerpt, note: { en: 'Source display precision; only explicitly tracked configurations are included.', zh: '保留来源显示精度；仅收录已明确核对的评测配置。', ja: '出典の表示精度を保持し、明示的に照合された設定のみを収録しています。' } };
 }
 
 export function discoverAA(html, knownUrls) {

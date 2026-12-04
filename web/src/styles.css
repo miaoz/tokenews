@@ -57,6 +57,11 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
+:root:lang(ja) {
+  --font-sans: "DM Sans Variable", "DM Sans", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "BIZ UDPGothic",
+    "Yu Gothic UI", "Meiryo", "Noto Sans JP", sans-serif;
+}
 :root[data-theme="dark"] {
   --bg: #0f1113;
   --surface: #16191d;
@@ -381,30 +386,44 @@ a.nav-link {
   gap: 8px;
 }
 .site-header .icon-button,
-.language {
+.language-switch {
   border-color: var(--line-2);
   background: var(--surface);
 }
-.language {
-  min-width: 46px;
+.language-switch {
   height: 34px;
-  padding: 0 10px;
-  font-size: 13px;
-  white-space: nowrap;
+  padding: 2px;
+  border: 1px solid var(--line-2);
 }
-/* Static pages switch language with a link: draw it like the button. */
-a.language {
+.language-switch > button,
+.language-switch > a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--line-2);
-  border-radius: var(--radius-s);
+  min-height: 28px;
+  padding: 3px 8px;
+  border: 1px solid transparent;
+  border-radius: calc(var(--radius-s) - 2px);
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
   font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  transition: color 0.15s var(--ease), background 0.15s var(--ease);
 }
-a.language:hover {
+.language-switch > button:hover,
+.language-switch > a:hover {
   text-decoration: none;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--surface-3) 75%, transparent);
+}
+.language-switch > button[aria-pressed="true"],
+.language-switch > a[aria-current="true"] {
   background: var(--surface-3);
-  border-color: var(--line-strong);
+  border-color: var(--line-2);
+  color: var(--ink);
+  font-weight: 600;
 }
 /* The toggle shows the theme it switches to; CSS picks the icon so static
    pages need no script to render it. */
@@ -460,7 +479,14 @@ th button,
 :lang(zh) th button,
 :lang(zh) .ranking-columns,
 :lang(zh) .big-formula > span,
-:lang(zh) .mix-values span {
+:lang(zh) .mix-values span,
+:lang(ja) .kicker,
+:lang(ja) .intro-stats dt,
+:lang(ja) thead th,
+:lang(ja) th button,
+:lang(ja) .ranking-columns,
+:lang(ja) .big-formula > span,
+:lang(ja) .mix-values span {
   font-family: var(--font-sans);
   font-size: 12px;
   letter-spacing: 0.02em;
@@ -3211,6 +3237,12 @@ tbody tr.sentinel-row {
     order: 3;
     flex-basis: 100%;
     height: 40px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    white-space: nowrap;
+  }
+  .site-header nav::-webkit-scrollbar {
+    display: none;
   }
   .brand {
     font-size: 15.5px;

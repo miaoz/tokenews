@@ -66,5 +66,5 @@ Defined once in `web/src/styles.css` (`:root` and `:root[data-theme="dark"]`).
 - Reach for an existing component before writing new CSS; add a new one here when you do.
 - External links get ↗; internal "go somewhere" links get →, in a `.arrow` span so it can move.
 - Don't add colours, shadows or radii outside the tokens. Don't use the accent for emphasis in prose: use weight.
-- On Chinese pages labels use the sans (the system monospace has no CJK glyphs); dates and IDs stay mono.
-- Check new UI in light and dark, in English and Chinese, and at 390px wide.
+- On Chinese (`:lang(zh)`) and Japanese (`:lang(ja)`) pages labels use the sans (the system monospace has no CJK glyphs); dates and IDs stay mono.
+- Check new UI in light and dark, in English, Chinese and Japanese, and at 390px wide.

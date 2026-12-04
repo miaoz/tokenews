@@ -37,19 +37,20 @@ import {
   searchHits,
   metricLabel,
   referenceTags,
+  tr,
 } from "./domain";
 import {
   type AnchorPoint,
   type ArenaPlacement,
   DOT_RADIUS,
   FRONTIER_RADIUS,
-  LABEL_FONT,
   LABEL_FORCE_CAP,
   LOGO_SIZE,
   badgeGroups,
   cardGroups,
   clearLabelSizeCache,
   fitLabel,
+  fontForLang,
   leaderSegment,
   orderLabelGroups,
   placeTextLabels,
@@ -81,7 +82,6 @@ import { SITE_NAME } from "./SiteChrome";
 export interface ChartHandle {
   download: (format: "png" | "svg") => Promise<void>;
 }
-const FONT = LABEL_FONT;
 
 interface SceneProps {
   width: number;
@@ -163,7 +163,7 @@ function ChartScene(p: SceneProps) {
       width={p.width}
       height={p.height}
       viewBox={`0 0 ${p.width} ${p.height}`}
-      fontFamily={FONT}
+      fontFamily={fontForLang(p.lang)}
       role="img"
       aria-label={p.ariaLabel}
       style={{ display: "block" }}
@@ -404,7 +404,7 @@ function ChartScene(p: SceneProps) {
                 fontSize={font}
                 fill={c.ink}
               >
-                {fitLabel(pl.label, p.mobile, makerLogo !== undefined)}
+                {fitLabel(pl.label, p.mobile, makerLogo !== undefined, p.lang)}
               </text>
             </g>
           );
@@ -486,21 +486,21 @@ function download(blob: Blob, filename: string) {
 }
 
 let measureCtx: CanvasRenderingContext2D | null | undefined;
-function textWidth(text: string, size: number) {
+function textWidth(text: string, size: number, lang: string) {
   if (measureCtx === undefined)
     measureCtx =
       typeof document !== "undefined"
         ? document.createElement("canvas").getContext("2d")
         : null;
   if (!measureCtx) return text.length * size * 0.6;
-  measureCtx.font = `${size}px ${FONT}`;
+  measureCtx.font = `${size}px ${fontForLang(lang)}`;
   return measureCtx.measureText(text).width;
 }
 
 function marginsFor(v: View, height: number, lang: string, mobile: boolean) {
   const probe = makeBox(600, height, { l: 60, r: 20, t: 20, b: 60 });
   const widest = Math.max(
-    ...scoreTicks(v, probe, lang).map((t) => textWidth(t.label, mobile ? 10.5 : 11.5)),
+    ...scoreTicks(v, probe, lang).map((t) => textWidth(t.label, mobile ? 10.5 : 11.5, lang)),
     16,
   );
   return {
@@ -576,7 +576,8 @@ export default function Chart({
   /** Toolbar element that hosts the navigation controls; inline when absent. */
   toolsSlot?: HTMLElement | null;
 }) {
-  const zh = state.lang === "zh";
+  const lang = state.lang;
+  const t = (en: string, cn: string, ja: string) => tr(lang, en, cn, ja);
   const dark = theme === "dark";
   const colors = chartColors(dark);
   const clipId = useId().replace(/:/g, "");
@@ -668,9 +669,13 @@ export default function Chart({
   const zeroX = zeroGroup ? zeroGroup.plotPrice : null;
 
   const board = data.boards[state.board];
-  const xTitle = zh ? "真实单价 · 美元 / 百万 token（对数）" : "Real price · USD per million tokens (log scale)";
-  const cheaper = zh ? "更便宜 →" : "Cheaper →";
-  const unmetered = zh ? "不计额度" : "unmetered";
+  const xTitle = t(
+    "Real price · USD per million tokens (log scale)",
+    "真实单价 · 美元 / 百万 token（对数）",
+    "実質単価 · USD / 100万トークン（対数目盛）",
+  );
+  const cheaper = t("Cheaper →", "更便宜 →", "安価 →");
+  const unmetered = t("unmetered", "不计额度", "上限なし");
   const markable = useMemo(
     () =>
       gs.map((g) => {
@@ -859,9 +864,11 @@ export default function Chart({
     }
   };
 
-  const ariaLabel = zh
-    ? `${board.name}：${gs.length} 个坐标，前沿 ${front.length} 个。下方卡片可逐一查看。`
-    : `${board.name}: ${gs.length} plotted coordinates, ${front.length} on the frontier. Use the cards below to inspect each.`;
+  const ariaLabel = t(
+    `${board.name}: ${gs.length} plotted coordinates, ${front.length} on the frontier. Use the cards below to inspect each.`,
+    `${board.name}：${gs.length} 个坐标，前沿 ${front.length} 个。下方卡片可逐一查看。`,
+    `${board.name}：${gs.length} 件をプロット（うちフロンティア ${front.length} 件）。下のカードから詳細を確認できます。`,
+  );
   const sceneBase = {
     view,
     colors,
@@ -928,8 +935,8 @@ export default function Chart({
               mobile={false}
               clipId="export-clip"
               header={{
-                title: `${b.name} × ${zh ? "真实单价" : "real price"}`,
-                subtitle: `${metricLabel(b.metric, state.lang)} · ${zh ? "快照" : "Snapshot"} ${b.snapshot} · ${SITE_NAME} · ${location.host}`,
+                title: `${b.name} × ${t("real price", "真实单价", "実質単価")}`,
+                subtitle: `${metricLabel(b.metric, state.lang)} · ${t("Snapshot", "快照", "スナップショット")} ${b.snapshot} · ${SITE_NAME} · ${location.host}`,
               }}
               keyRows={keyRows}
               fontCss={fontCss}
@@ -964,7 +971,7 @@ export default function Chart({
     return () => {
       handle.current = null;
     };
-  }, [handle, state.lang, state.board, zh]);
+  }, [handle, state.lang, state.board]);
 
   const hoverGroup = hoverKey ? gs.find((g) => g.key === hoverKey) : undefined;
   const hoverPoint = hoverGroup?.rows[0]?.point;
@@ -996,35 +1003,35 @@ export default function Chart({
     Math.abs(view.yt - home.yt) + Math.abs(view.yb - home.yb) > 1e-6;
 
   const controls = (
-    <div className="plot-controls" role="toolbar" aria-label={zh ? "图表操作" : "Chart navigation"}>
-      <div className="segmented" role="group" aria-label={zh ? "拖拽模式" : "Drag mode"}>
+    <div className="plot-controls" role="toolbar" aria-label={t("Chart navigation", "图表操作", "チャート操作")}>
+      <div className="segmented" role="group" aria-label={t("Drag mode", "拖拽模式", "ドラッグモード")}>
         <button
           aria-pressed={dragMode === "pan"}
-          title={zh ? "拖拽平移 · 滚轮缩放 · 双击复位" : "Drag to pan · scroll to zoom · double-click to reset"}
+          title={t("Drag to pan · scroll to zoom · double-click to reset", "拖拽平移 · 滚轮缩放 · 双击复位", "ドラッグで移動 · スクロールで拡大縮小 · ダブルクリックでリセット")}
           onClick={() => setDragMode("pan")}
         >
           <ArrowsOutCardinal size={15} />
-          <span>{zh ? "平移" : "Pan"}</span>
+          <span>{t("Pan", "平移", "移動")}</span>
         </button>
         <button
           aria-pressed={dragMode === "zoom"}
-          title={zh ? "拖出矩形放大 · 双击复位" : "Drag a box to zoom in · double-click to reset"}
+          title={t("Drag a box to zoom in · double-click to reset", "拖出矩形放大 · 双击复位", "範囲選択で拡大 · ダブルクリックでリセット")}
           onClick={() => setDragMode("zoom")}
         >
           <SelectionPlus size={15} />
-          <span>{zh ? "框选缩放" : "Box zoom"}</span>
+          <span>{t("Box zoom", "框选缩放", "範囲拡大")}</span>
         </button>
       </div>
-      <div className="segmented" role="group" aria-label={zh ? "缩放" : "Zoom"}>
-        <button aria-label={zh ? "放大" : "Zoom in"} title={zh ? "放大" : "Zoom in"} onClick={() => zoomBy(0.8)}>
+      <div className="segmented" role="group" aria-label={t("Zoom", "缩放", "ズーム")}>
+        <button aria-label={t("Zoom in", "放大", "拡大")} title={t("Zoom in", "放大", "拡大")} onClick={() => zoomBy(0.8)}>
           <MagnifyingGlassPlus size={15} />
         </button>
-        <button aria-label={zh ? "缩小" : "Zoom out"} title={zh ? "缩小" : "Zoom out"} onClick={() => zoomBy(1.25)}>
+        <button aria-label={t("Zoom out", "缩小", "縮小")} title={t("Zoom out", "缩小", "縮小")} onClick={() => zoomBy(1.25)}>
           <MagnifyingGlassMinus size={15} />
         </button>
-        <button onClick={reset} disabled={!zoomed} title={zh ? "重置视图（双击图表）" : "Reset view (double-click the plot)"}>
+        <button onClick={reset} disabled={!zoomed} title={t("Reset view (double-click the plot)", "重置视图（双击图表）", "表示をリセット（グラフをダブルクリック）")}>
           <ArrowCounterClockwise size={15} />
-          <span>{zh ? "重置" : "Reset"}</span>
+          <span>{t("Reset", "重置", "リセット")}</span>
         </button>
       </div>
       <div className="chart-search-slot">
@@ -1076,9 +1083,11 @@ export default function Chart({
           )}
         </div>
         <p id="chart-help" className="sr-only">
-          {zh
-            ? "键盘：方向键平移，加号/减号缩放，0 复位。"
-            : "Keyboard: arrow keys pan, plus and minus zoom, 0 resets."}
+          {t(
+            "Keyboard: arrow keys pan, plus and minus zoom, 0 resets.",
+            "键盘：方向键平移，加号/减号缩放，0 复位。",
+            "キーボード操作：矢印キーで移動、+ / - で拡大縮小、0 でリセット。",
+          )}
         </p>
         {hoverCard && hoverGroup && hoverPoint && (
           <div className="point-hover-card" style={hoverCard} aria-hidden="true">
@@ -1093,17 +1102,17 @@ export default function Chart({
             {hoverGroup.rows[0]?.mapping?.variant && (
               <div className="hover-variant">
                 {variantLabel(hoverGroup.rows[0].mapping.variant, state.lang)}
-                {hoverGroup.rows[0].mapping.score_is_preliminary ? (zh ? " · 初步成绩" : " · Preliminary") : ""}
+                {hoverGroup.rows[0].mapping.score_is_preliminary ? t(" · Preliminary", " · 初步成绩", " · 暫定") : ""}
               </div>
             )}
             <div className="hover-stats">
               <span>
-                <small>{zh ? "真实单价" : "Real price"}</small>
+                <small>{t("Real price", "真实单价", "実質単価")}</small>
                 {price(hoverGroup.price)} <i>/ MTok</i>
                 {hoverGroup.price === 0 && <i> · {unmeteredNote(hoverPoint, state.lang)}</i>}
               </span>
               <span>
-                <small>{zh ? "分数" : "Score"}</small>
+                <small>{t("Score", "分数", "スコア")}</small>
                 {number(hoverGroup.score, state.lang)}
                 {hoverGroup.rows[0]?.mapping?.score_is_self_reported && (
                   <i> · {selfReportTag(state.lang)}</i>
@@ -1112,15 +1121,15 @@ export default function Chart({
             </div>
             <div className="hover-foot">
               {hoverGroup.rows.length > 1
-                ? `+${hoverGroup.rows.length - 1} ${zh ? "条参考 · " : "more references · "}`
+                ? `+${hoverGroup.rows.length - 1} ${t("more references · ", "条参考 · ", "件の参照 · ")}`
                 : ""}
-              {zh ? "点击查看来源" : "Click to inspect sources"}
+              {t("Click to inspect sources", "点击查看来源", "クリックして出典を確認")}
             </div>
           </div>
         )}
       </div>
       {cardList.length > 0 && (
-        <div className="point-key" aria-label={zh ? "前沿与标注模型" : "Frontier and marked models"}>
+        <div className="point-key" aria-label={t("Frontier and marked models", "前沿与标注模型", "フロンティアおよび強調モデル")}>
           <div>
             {cardList.map((g, i) => (
               <button

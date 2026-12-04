@@ -10,20 +10,64 @@ export interface UnplottedRow {
 }
 
 export function missingReason(reason: string, lang: Lang): string {
-  const labels: Record<string, [string, string]> = {
-    "no-price-evidence": ["No reviewed price or quota matching this version", "尚无已核实、可匹配此版本的价格或额度"],
-    "no-score-evidence": ["No verified score for this model on this leaderboard", "此榜单尚无该模型的已核实成绩"],
-    "no-price-or-score-evidence": ["Catalog only: price and leaderboard score are not yet matched", "仅有型号资料，价格与榜单成绩尚未匹配"],
-    "filtered-out": ["Outside the current model, plan or configuration filters", "不在当前模型、套餐或评测配置筛选范围内"],
-    "identity-review-required": ["Source model identity needs review; other verified rows still update", "来源型号身份待审核，其他已核实记录仍正常更新"],
-    "fallback-enabled": ["Cross-model fallback enabled; actual use unverified, so no single-model price match", "评测启用跨型号回退，实际是否触发未核实，暂不关联单模型价格"],
-    "multi-model-fallback": ["Run used fallback models; no single-model price match", "运行使用了回退模型，不能对应单一模型价格"],
-    router: ["Router; no single-model price", "路由代理，不能对应单一模型价格"],
-    "ambiguous-configuration": ["Source configurations share an ambiguous label", "来源同名配置尚不能区分"],
-    "unranked-autoeval": ["Day-1 AutoEval has no human-vote rank; not comparable to the ranked leaderboard", "Day-1 AutoEval 没有人工投票排名，不与正式排名混用"],
-    "unverified-score": ["Score not verified", "分数尚未核实"],
+  const labels: Record<string, [string, string, string]> = {
+    "no-price-evidence": [
+      "No reviewed price or quota matching this version",
+      "尚无已核实、可匹配此版本的价格或额度",
+      "このバージョンに対応する検証済みの価格・上限記録がありません",
+    ],
+    "no-score-evidence": [
+      "No verified score for this model on this leaderboard",
+      "此榜单尚无该模型的已核实成绩",
+      "このリーダーボードに該当モデルの検証済みスコアがありません",
+    ],
+    "no-price-or-score-evidence": [
+      "Catalog only: price and leaderboard score are not yet matched",
+      "仅有型号资料，价格与榜单成绩尚未匹配",
+      "カタログ登録のみ：価格とリーダーボードスコアが未対応です",
+    ],
+    "filtered-out": [
+      "Outside the current model, plan or configuration filters",
+      "不在当前模型、套餐或评测配置筛选范围内",
+      "現在のモデル・プラン・評価設定のフィルター対象外です",
+    ],
+    "identity-review-required": [
+      "Source model identity needs review; other verified rows still update",
+      "来源型号身份待审核，其他已核实记录仍正常更新",
+      "出典モデルの識別確認待ちです（他の検証済み行は更新済み）",
+    ],
+    "fallback-enabled": [
+      "Cross-model fallback enabled; actual use unverified, so no single-model price match",
+      "评测启用跨型号回退，实际是否触发未核实，暂不关联单模型价格",
+      "モデル間フォールバック有効（発動有無未検証のため単一モデル価格とは対応付けません）",
+    ],
+    "multi-model-fallback": [
+      "Run used fallback models; no single-model price match",
+      "运行使用了回退模型，不能对应单一模型价格",
+      "フォールバックモデルが使用されたため、単一モデル価格には対応付けません",
+    ],
+    router: [
+      "Router; no single-model price",
+      "路由代理，不能对应单一模型价格",
+      "ルーター構成のため、単一モデル価格はありません",
+    ],
+    "ambiguous-configuration": [
+      "Source configurations share an ambiguous label",
+      "来源同名配置尚不能区分",
+      "出典上の設定ラベルが重複しており区別できません",
+    ],
+    "unranked-autoeval": [
+      "Day-1 AutoEval has no human-vote rank; not comparable to the ranked leaderboard",
+      "Day-1 AutoEval 没有人工投票排名，不与正式排名混用",
+      "Day-1 AutoEval には人手投票順位がなく、公式順位表とは比較できません",
+    ],
+    "unverified-score": [
+      "Score not verified",
+      "分数尚未核实",
+      "スコア未検証",
+    ],
   };
-  return labels[reason]?.[lang === "zh" ? 1 : 0] ?? reason;
+  return labels[reason]?.[lang === "zh" ? 1 : lang === "ja" ? 2 : 0] ?? reason;
 }
 
 /** Global evidence gaps for this board, independent of the user's filters. */

@@ -66,12 +66,16 @@ export function mergeCurrentLeaderboards(data, snapshot) {
       const displayLabel = source.rows.filter(other=>other.label===r.label).length>1
         ? `${r.label} · ${r.sourceId.replace(/^contenders\//,'')}` : r.label;
       const configId=`current:${meta.id}:${createHash('sha256').update(r.sourceId).digest('hex').slice(0,16)}`;
-      const note = {en:'Current source configuration. Subscription cost is an independent model reference, not a measurement of this agent/channel.',zh:'当前来源评测配置；订阅成本仅按模型对应，并非该代理或渠道的实测表现。'};
-      if (r.recordNote) {note.en+=' '+r.recordNote.en;note.zh+=' '+r.recordNote.zh;}
-      if (source.board.startsWith('arena_')) {note.en+=` Source configuration: ${r.sourceId}.`;note.zh+=` 来源配置：${r.sourceId}。`;}
-      if (fallbackReference) {note.en += ' The benchmark enables default refusal fallback. Actual fallback use is unverified; this is a primary-model price reference, not verified pure-model or same-plan performance.';note.zh += ' 评测启用默认拒绝回退，实际是否触发尚未核实；仅关联主模型价格作参考，不代表已核实的纯模型或同套餐实测表现。';}
-      if (r.exclusion === 'multi-model-fallback') {note.en += ' This run uses fallback models and is excluded from single-model price mappings.';note.zh += ' 此运行包含回退模型，不关联单一模型价格。';}
-      if (r.exclusion === 'ambiguous-configuration') {note.en += ' Source runs share this label; price mappings are withheld until their configurations can be distinguished.';note.zh += ' 来源存在同名运行，配置尚不能区分，因此不关联价格。';}
+      const note = {
+        en:'Current source configuration. Subscription cost is an independent model reference, not a measurement of this agent/channel.',
+        zh:'当前来源评测配置；订阅成本仅按模型对应，并非该代理或渠道的实测表现。',
+        ja:'最新の出典評価設定です。サブスクリプション単価はモデル単位の独立した参照であり、このエージェントやチャネルの実測性能ではありません。'
+      };
+      if (r.recordNote) {note.en+=' '+r.recordNote.en;note.zh+=' '+r.recordNote.zh;note.ja+=' '+(r.recordNote.ja??r.recordNote.en);}
+      if (source.board.startsWith('arena_')) {note.en+=` Source configuration: ${r.sourceId}.`;note.zh+=` 来源配置：${r.sourceId}。`;note.ja+=` 出典設定：${r.sourceId}。`;}
+      if (fallbackReference) {note.en += ' The benchmark enables default refusal fallback. Actual fallback use is unverified; this is a primary-model price reference, not verified pure-model or same-plan performance.';note.zh += ' 评测启用默认拒绝回退，实际是否触发尚未核实；仅关联主模型价格作参考，不代表已核实的纯模型或同套餐实测表现。';note.ja += ' デフォルトの拒否時フォールバックが有効なベンチマークです。実際のフォールバック発動有無は未検証のため、純粋な単一モデルや同一プランの実測値ではなく主要モデル価格の参考値として扱われます。';}
+      if (r.exclusion === 'multi-model-fallback') {note.en += ' This run uses fallback models and is excluded from single-model price mappings.';note.zh += ' 此运行包含回退模型，不关联单一模型价格。';note.ja += ' この実行にはフォールバックモデルが含まれるため、単一モデル価格との対応付けから除外されています。';}
+      if (r.exclusion === 'ambiguous-configuration') {note.en += ' Source runs share this label; price mappings are withheld until their configurations can be distinguished.';note.zh += ' 来源存在同名运行，配置尚不能区分，因此不关联价格。';note.ja += ' 出典に同一ラベルの実行が複数存在し設定を区別できないため、価格対応付けを保留しています。';}
       if (r.model && Number.isFinite(r.score)) configs.push({configuration_id:configId,board:meta.id,model:r.model,
         variant:displayLabel,board_label:displayLabel,score:r.score,score_low:r.scoreLow??null,score_high:r.scoreHigh??null,
         score_is_estimated:false,score_is_preliminary:!!r.preliminary,score_is_self_reported:false,
@@ -82,7 +86,7 @@ export function mergeCurrentLeaderboards(data, snapshot) {
         agent_harness:r.harness??null,reasoning_effort:r.effort??null,service_mode:r.serviceMode??null,
         mean_cost_usd_per_task:r.meanCost??null,median_cost_usd_per_task:r.medianCost??null,
         source:r.source??source.source,checked_at:source.checkedAt,archive_url:'/data/current-leaderboards.json',
-        record_note_en:note.en+(r.costBasis?` ${r.costBasis}`:''),record_note_zh:note.zh,
+        record_note_en:note.en+(r.costBasis?` ${r.costBasis}`:''),record_note_zh:note.zh,record_note_ja:note.ja+(r.costBasis?` ${r.costBasis}`:''),
         price_mapping_exclusion:exclusion,fallback_enabled:!!r.fallbackEnabled,fallback_observed:typeof r.fallback==='boolean'?r.fallback:null});
       const entry={model:r.model,label:displayLabel,score:r.score,reason:exclusion,preliminary:!!r.preliminary,sourceId:r.sourceId,source:r.source??source.source,...(r.releaseSlug?{releaseSlug:r.releaseSlug}:{})};
       if (exclusion) {excluded.push(entry);continue;}

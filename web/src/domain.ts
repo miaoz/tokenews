@@ -538,20 +538,26 @@ export function serialize(s: State): string {
   const query = p.toString();
   return query ? "#" + query : "";
 }
+export const intlLocale = (lang: string) =>
+  lang === "zh" ? "zh-CN" : lang === "ja" ? "ja-JP" : "en-US";
+export const htmlLang = (lang: Lang) => (lang === "zh" ? "zh-CN" : lang);
+export const tr = <T>(lang: string, en: T, zh: T, ja: T): T =>
+  lang === "zh" ? zh : lang === "ja" ? ja : en;
+
 export function restore(
   hash: string,
   data: SiteData,
   storedLang: string | null = null,
 ): { state: State; warning: boolean } {
   const state = defaultState();
-  if (storedLang === "zh") state.lang = "zh";
+  if (storedLang === "zh" || storedLang === "ja") state.lang = storedLang;
   if (!hash || hash === "#") return { state, warning: false };
   const params = new URLSearchParams(hash.slice(1));
   const legacy = params.get("s");
   if (legacy !== null) return restoreLegacy(legacy, state, data);
   let warning = false;
   const enums: Record<string, [keyof State, string[]]> = {
-    lang: ["lang", ["en", "zh"]],
+    lang: ["lang", ["en", "zh", "ja"]],
     view: ["view", ["pareto", "price", "allowance", "table", "method"]],
     config: ["configuration", ["all", "summary"]],
     labels: ["labels", ["frontier", "all", "none"]],
@@ -645,7 +651,7 @@ function restoreLegacy(
     let warning = false;
     const enums = {
       feeBand: ["all", ...feeBands.map((b) => b.id)],
-      lang: ["en", "zh"],
+      lang: ["en", "zh", "ja"],
       view: ["pareto", "price", "allowance", "method"],
       configuration: ["all", "summary"],
       labels: ["frontier", "all", "none"],
@@ -689,7 +695,7 @@ function restoreLegacy(
 export const number = (n: number | null, lang = "en", digits = 3) =>
   n === null
     ? "—"
-    : new Intl.NumberFormat(lang === "zh" ? "zh-CN" : "en-US", {
+    : new Intl.NumberFormat(intlLocale(lang), {
         maximumFractionDigits: digits,
       }).format(n);
 /**
@@ -717,69 +723,84 @@ export const priceExact = (n: number | null) =>
 export const allowance = (p: Point, lang: string) =>
   p.monthly_yi === null
     ? "—"
-    : number(lang === "zh" ? p.monthly_yi : p.monthly_yi / 10, lang, 3) +
-      (lang === "zh" ? " 亿" : " B");
+    : number(lang === "zh" || lang === "ja" ? p.monthly_yi : p.monthly_yi / 10, lang, 3) +
+      (lang === "zh" || lang === "ja" ? " 億".replace("億", lang === "zh" ? "亿" : "億") : " B");
 /** Quota-basis line for the detail panel: which workload the capacity assumes. */
 export function workloadLine(
   p: Point,
   conventions: SiteData["conventions"],
   lang: string,
 ): string {
-  const zh = lang === "zh";
   const pct = (n: number) => `${+(n * 100).toFixed(2)}%`;
   if (p.workload === "lowCache") {
     const m = conventions.lowCacheTokenMix;
-    return zh
-      ? `低缓存负载：缓存读 ${pct(m.cache)} / 输入 ${pct(m.input)} / 输出 ${pct(m.output)}`
-      : `Low-cache workload: ${pct(m.cache)} cache reads / ${pct(m.input)} input / ${pct(m.output)} output`;
+    return tr(
+      lang,
+      `Low-cache workload: ${pct(m.cache)} cache reads / ${pct(m.input)} input / ${pct(m.output)} output`,
+      `低缓存负载：缓存读 ${pct(m.cache)} / 输入 ${pct(m.input)} / 输出 ${pct(m.output)}`,
+      `低キャッシュ負荷：キャッシュ読込 ${pct(m.cache)} / 入力 ${pct(m.input)} / 出力 ${pct(m.output)}`,
+    );
   }
   if (p.workload === "gemini") {
     const m = conventions.geminiTokenMix ?? { cache: 0.9, input: 0.095, output: 0.005 };
-    return zh
-      ? `Gemini 负载：缓存读 ${pct(m.cache)} / 输入 ${pct(m.input)} / 输出 ${pct(m.output)}`
-      : `Gemini workload: ${pct(m.cache)} cache reads / ${pct(m.input)} input / ${pct(m.output)} output`;
+    return tr(
+      lang,
+      `Gemini workload: ${pct(m.cache)} cache reads / ${pct(m.input)} input / ${pct(m.output)} output`,
+      `Gemini 负载：缓存读 ${pct(m.cache)} / 输入 ${pct(m.input)} / 输出 ${pct(m.output)}`,
+      `Gemini 負荷：キャッシュ読込 ${pct(m.cache)} / 入力 ${pct(m.input)} / 出力 ${pct(m.output)}`,
+    );
   }
   if (p.workload === "anthropic") {
     const m = conventions.anthropicTokenMix;
-    return zh
-      ? `Anthropic 统一负载：缓存读 ${pct(m.cache)} / 缓存写 ${pct(m.cacheWrite)} / 输出 ${pct(m.output)}`
-      : `Anthropic workload: ${pct(m.cache)} cache reads / ${pct(m.cacheWrite)} cache writes / ${pct(m.output)} output`;
+    return tr(
+      lang,
+      `Anthropic workload: ${pct(m.cache)} cache reads / ${pct(m.cacheWrite)} cache writes / ${pct(m.output)} output`,
+      `Anthropic 统一负载：缓存读 ${pct(m.cache)} / 缓存写 ${pct(m.cacheWrite)} / 输出 ${pct(m.output)}`,
+      `Anthropic 負荷：キャッシュ読込 ${pct(m.cache)} / キャッシュ書込 ${pct(m.cacheWrite)} / 出力 ${pct(m.output)}`,
+    );
   }
   if (p.workload === "standard") {
     const m = conventions.standardTokenMix;
-    return zh
-      ? `标准负载：缓存读 ${pct(m.cache)} / 输入 ${pct(m.input)} / 输出 ${pct(m.output)}`
-      : `Standard workload: ${pct(m.cache)} cache reads / ${pct(m.input)} input / ${pct(m.output)} output`;
+    return tr(
+      lang,
+      `Standard workload: ${pct(m.cache)} cache reads / ${pct(m.input)} input / ${pct(m.output)} output`,
+      `标准负载：缓存读 ${pct(m.cache)} / 输入 ${pct(m.input)} / 输出 ${pct(m.output)}`,
+      `標準負荷：キャッシュ読込 ${pct(m.cache)} / 入力 ${pct(m.input)} / 出力 ${pct(m.output)}`,
+    );
   }
   if (p.workload === "cacheWrite") {
-    const m=conventions.standardTokenMix;
-    return zh
-      ? `缓存写入负载：缓存读 ${pct(m.cache)} / 缓存写 ${pct(m.input)} / 输出 ${pct(m.output)}；TTL 与上下文条件见计费档位`
-      : `Cache-write workload: ${pct(m.cache)} cache reads / ${pct(m.input)} cache writes / ${pct(m.output)} output; see billing tier for TTL and context conditions`;
+    const m = conventions.standardTokenMix;
+    return tr(
+      lang,
+      `Cache-write workload: ${pct(m.cache)} cache reads / ${pct(m.input)} cache writes / ${pct(m.output)} output; see billing tier for TTL and context conditions`,
+      `缓存写入负载：缓存读 ${pct(m.cache)} / 缓存写 ${pct(m.input)} / 输出 ${pct(m.output)}；TTL 与上下文条件见计费档位`,
+      `キャッシュ書込負荷：キャッシュ読込 ${pct(m.cache)} / キャッシュ書込 ${pct(m.input)} / 出力 ${pct(m.output)}（TTL・コンテキスト条件は課金ティア参照）`,
+    );
   }
-  return zh
-    ? "未折算：样本缺 token 分项（或为官方绝对 token 表），直接采用 raw token"
-    : "Not workload-normalized: sample lacks a token breakdown (or is an official absolute token table); raw tokens used as-is";
+  return tr(
+    lang,
+    "Not workload-normalized: sample lacks a token breakdown (or is an official absolute token table); raw tokens used as-is",
+    "未折算：样本缺 token 分项（或为官方绝对 token 表），直接采用 raw token",
+    "負荷換算なし：トークン内訳のないサンプル（または公式の絶対トークン表）のため、生トークン数をそのまま使用",
+  );
 }
 
 /** Data-date line for the detail panel: when this quota data was sampled or published. */
 export function dataDateLine(p: Point, lang: Lang): string {
   if (!p.data_date) return "";
-  const zh = lang === "zh";
-  const date = p.data_date.replace("~", zh ? " ~ " : " – ");
+  const date = p.data_date.replace("~", lang === "en" ? " – " : " ~ ");
   const kind =
     p.data_date_kind === "sample"
-      ? zh
-        ? "实测采样"
-        : "sampled"
+      ? tr(lang, "sampled", "实测采样", "実測サンプル")
       : p.data_date_kind === "official"
-        ? zh
-          ? "官方来源日期"
-          : "official source date"
+        ? tr(lang, "official source date", "官方来源日期", "公式出典日")
         : p.data_date_kind === "derived"
-          ? zh
-            ? `派生，沿用 ${p.data_date_from} 的数据日期`
-            : `derived; uses the data date of ${p.data_date_from}`
+          ? tr(
+              lang,
+              `derived; uses the data date of ${p.data_date_from}`,
+              `派生，沿用 ${p.data_date_from} 的数据日期`,
+              `派生値（${p.data_date_from} のデータ日を使用）`,
+            )
           : null;
   return kind ? `${date} · ${kind}` : date;
 }
@@ -792,9 +813,12 @@ export function listPriceLine(p: Point, lang: string): string {
   const f = (n: number) =>
     sym + new Intl.NumberFormat("en-US", { maximumSignificantDigits: 4 }).format(n);
   const parts = `${f(lp.cached)} / ${f(lp.input)} / ${f(lp.output)}`;
-  return lang === "zh"
-    ? `官方 API 标价：缓存读 / 输入 / 输出 = ${parts}（每 MTok）`
-    : `Official API list (cached / in / out, per MTok): ${parts}`;
+  return tr(
+    lang,
+    `Official API list (cached / in / out, per MTok): ${parts}`,
+    `官方 API 标价：缓存读 / 输入 / 输出 = ${parts}（每 MTok）`,
+    `公式 API 定価（キャッシュ読込 / 入力 / 出力、100万トークンあたり）：${parts}`,
+  );
 }
 const METRIC_ZH: Record<string, string> = {
   "Intelligence Index": "智力指数",
@@ -805,30 +829,41 @@ const METRIC_ZH: Record<string, string> = {
   "Average task score": "平均任务分",
   "Pass@1 %": "Pass@1 %",
 };
-const EFFORT: Record<string, [string, string]> = {
-  none: ["None", "无推理"],
-  low: ["Low", "低"],
-  medium: ["Medium", "中"],
-  high: ["High", "高"],
-  xhigh: ["xhigh", "超高"],
-  max: ["Max", "最高"],
-  thinking: ["Thinking", "思考"],
-  reasoning: ["Reasoning", "推理"],
-  "non-reasoning": ["Non-reasoning", "非推理"],
-  instant: ["Instant", "即时"],
-  minimal: ["Minimal", "最低"],
-  "non-thinking": ["Non-thinking", "非思考"],
+const METRIC_JA: Record<string, string> = {
+  "Intelligence Index": "知能指数",
+  "Resolution Rate %": "解決率 %",
+  "Arena Score": "Arena スコア",
+  "Net Improvement %": "純改善率 %",
+  "Coding Agent Index": "コーディング Agent 指数",
+  "Average task score": "平均タスクスコア",
+  "Pass@1 %": "Pass@1 %",
+};
+const EFFORT: Record<string, [string, string, string]> = {
+  none: ["None", "无推理", "推論なし"],
+  low: ["Low", "低", "低"],
+  medium: ["Medium", "中", "中"],
+  high: ["High", "高", "高"],
+  xhigh: ["xhigh", "超高", "超高"],
+  max: ["Max", "最高", "最大"],
+  thinking: ["Thinking", "思考", "思考"],
+  reasoning: ["Reasoning", "推理", "推論"],
+  "non-reasoning": ["Non-reasoning", "非推理", "非推論"],
+  instant: ["Instant", "即时", "即時"],
+  minimal: ["Minimal", "最低", "最小"],
+  "non-thinking": ["Non-thinking", "非思考", "非思考"],
 };
 /** Reasoning-effort level in the reader's language; unknown levels stay as published. */
 export const effortLabel = (effort: string | null, lang: string) =>
-  effort === null ? null : (EFFORT[effort]?.[lang === "zh" ? 1 : 0] ?? effort);
+  effort === null ? null : (EFFORT[effort]?.[lang === "zh" ? 1 : lang === "ja" ? 2 : 0] ?? effort);
 /** Leaderboard metric in the reader's language; unknown metrics stay as published. */
 export const metricLabel = (metric: string, lang: string) =>
-  lang === "zh" ? (METRIC_ZH[metric] ?? metric) : metric;
-/** Mapping notes are published in English; Chinese shows the translation. */
+  lang === "zh" ? (METRIC_ZH[metric] ?? metric) : lang === "ja" ? (METRIC_JA[metric] ?? metric) : metric;
+/** Mapping notes are published in English; Chinese and Japanese show the translation. */
 const MAPPING_NOTE_ZH: Record<string, string> = {
   "Primary-model price reference for a default-fallback-enabled benchmark. Actual fallback use, product harness and quota-measurement effort are unverified. Not measured performance of this plan or pure model.":
     "启用默认回退评测的主模型价格参考。实际回退使用、产品框架及额度实测推理强度均未经验证；不是该套餐或纯单模型的实测成绩。",
+  "Exact served-model reference; quota-measurement effort are unverified.":
+    "精确对应所服务的模型；额度实测的推理强度未经验证。",
   "Exact served-model reference; quota-measurement effort is unverified.":
     "精确对应所服务的模型；额度实测的推理强度未经验证。",
   "Exact served-model reference only; product harness and quota-measurement effort are unverified. Not a benchmark measurement of this subscription or API channel.":
@@ -836,26 +871,44 @@ const MAPPING_NOTE_ZH: Record<string, string> = {
   "Exact served-model reference only; product harness and quota-measurement effort are unverified. Not a benchmark measurement of this subscription or API channel. Vendor self-reported score, not an official leaderboard run.":
     "仅精确对应所服务的模型；产品框架和额度实测的推理强度未经验证。并非该订阅或 API 渠道的评测结果。厂商自报成绩，非官方榜单数据。",
 };
+const MAPPING_NOTE_JA: Record<string, string> = {
+  "Primary-model price reference for a default-fallback-enabled benchmark. Actual fallback use, product harness and quota-measurement effort are unverified. Not measured performance of this plan or pure model.":
+    "デフォルトフォールバック有効ベンチマークに対する主要モデル価格の参考対応です。実際のフォールバック発動有無、製品ハーネス、上限実測時の推論強度は未検証であり、本プランまたは純粋な単一モデルの実測性能ではありません。",
+  "Exact served-model reference; quota-measurement effort are unverified.":
+    "提供モデルの厳密な対応付けです。上限実測時の推論強度は未検証です。",
+  "Exact served-model reference; quota-measurement effort is unverified.":
+    "提供モデルの厳密な対応付けです。上限実測時の推論強度は未検証です。",
+  "Exact served-model reference only; product harness and quota-measurement effort are unverified. Not a benchmark measurement of this subscription or API channel.":
+    "提供モデルの厳密な参考対応のみであり、製品ハーネスおよび上限実測時の推論強度は未検証です。本サブスクリプションや API チャネル自体のベンチマーク実測結果ではありません。",
+  "Exact served-model reference only; product harness and quota-measurement effort are unverified. Not a benchmark measurement of this subscription or API channel. Vendor self-reported score, not an official leaderboard run.":
+    "提供モデルの厳密な参考対応のみであり、製品ハーネスおよび上限実測時の推論強度は未検証です。本サブスクリプションや API チャネル自体のベンチマーク実測結果ではありません。開発元の自己申告スコアであり、公式リーダーボード実行結果ではありません。",
+};
 export const mappingNoteLabel = (note: string, lang: string) =>
-  lang === "zh" ? (MAPPING_NOTE_ZH[note] ?? note) : note;
+  lang === "zh" ? (MAPPING_NOTE_ZH[note] ?? note) : lang === "ja" ? (MAPPING_NOTE_JA[note] ?? note) : note;
 
 /** Visible qualifications travel with a point, not with a particular model name. */
 export function referenceTags(rows: Row[], lang: string): string[] {
-  const zh = lang === "zh", tags = new Set<string>();
+  const tags = new Set<string>();
   for (const { point, mapping } of rows) {
-    if (point.quota_pool === 'proportional') tags.add(zh ? '比例共享额度 · 不可相加' : 'Proportional shared quota · not additive');
-    if (point.promo_condition === 'capacity-limited') tags.add(zh ? '容量允许期间加额' : 'Boost while capacity lasts');
+    if (point.quota_pool === 'proportional')
+      tags.add(tr(lang, 'Proportional shared quota · not additive', '比例共享额度 · 不可相加', '比例配分の共有枠・合算不可'));
+    if (point.promo_condition === 'capacity-limited')
+      tags.add(tr(lang, 'Boost while capacity lasts', '容量允许期间加额', '容量余裕時の増量特典'));
     const estimated = point.quota_is_estimated ?? (point.price_origin === "maintained-estimate" || point.data_date_kind === "derived");
     if (estimated) {
-      const confidence = { low: zh ? "低置信度" : "low confidence", medium: zh ? "中置信度" : "medium confidence", high: zh ? "高置信度" : "high confidence" }[point.confidence];
-      tags.add((zh ? "额度估算" : "Quota estimate") + (confidence ? ` · ${confidence}` : ""));
+      const confidence = {
+        low: tr(lang, "low confidence", "低置信度", "低信頼度"),
+        medium: tr(lang, "medium confidence", "中置信度", "中信頼度"),
+        high: tr(lang, "high confidence", "高置信度", "高信頼度"),
+      }[point.confidence];
+      tags.add(tr(lang, "Quota estimate", "额度估算", "上限推計") + (confidence ? ` · ${confidence}` : ""));
     }
     if (mapping?.fallback_enabled || mapping?.mapping_kind === "primary_model_configuration_reference") {
       tags.add(mapping.fallback_observed === true
-        ? (zh ? "跨模型回退 · 已观测到使用" : "Cross-model fallback · use observed")
+        ? tr(lang, "Cross-model fallback · use observed", "跨模型回退 · 已观测到使用", "モデル間フォールバック・使用観測あり")
         : mapping.fallback_observed === false
-          ? (zh ? "默认回退评测 · 未报告触发" : "Default fallback evaluation · no use reported")
-          : (zh ? "默认回退评测 · 实际使用未知" : "Default fallback evaluation · use unknown"));
+          ? tr(lang, "Default fallback evaluation · no use reported", "默认回退评测 · 未报告触发", "デフォルトフォールバック評価・発動報告なし")
+          : tr(lang, "Default fallback evaluation · use unknown", "默认回退评测 · 实际使用未知", "デフォルトフォールバック評価・使用不明"));
     }
   }
   return [...tags];
@@ -874,21 +927,29 @@ export const manufacturer = (vendor: string) =>
 export function unmeteredNote(p: Point, lang: string): string {
   if (!isUnmetered(p)) return "";
   const until = p.promo_until;
-  if (!until) return lang === "zh" ? "不计额度" : "unmetered";
-  return lang === "zh"
-    ? `促销至 ${until}，不计额度`
-    : `promo until ${until}, unmetered`;
+  if (!until) return tr(lang, "unmetered", "不计额度", "上限なし");
+  return tr(
+    lang,
+    `promo until ${until}, unmetered`,
+    `促销至 ${until}，不计额度`,
+    `${until} までキャンペーン（上限なし）`,
+  );
 }
 /** Short badge for a vendor self-reported score. */
 export function selfReportTag(lang: string): string {
-  return lang === "zh" ? "厂商自报" : "self-reported";
+  return tr(lang, "self-reported", "厂商自报", "自己申告");
 }
 /** Localize the bracketed provenance tags baked into variant names. */
 export function variantLabel(variant: string, lang: string): string {
-  if (lang !== "zh") return variant;
-  return variant
-    .replaceAll("[vendor self-report]", "[厂商自报]")
-    .replaceAll("[AA estimate]", "[AA 估计值]");
+  if (lang === "zh")
+    return variant
+      .replaceAll("[vendor self-report]", "[厂商自报]")
+      .replaceAll("[AA estimate]", "[AA 估计值]");
+  if (lang === "ja")
+    return variant
+      .replaceAll("[vendor self-report]", "[自社報告]")
+      .replaceAll("[AA estimate]", "[AA 推計]");
+  return variant;
 }
 export const isThirdParty = (p: Point) => p.channel !== manufacturer(p.vendor);
 export const accessLine = (p: Point) =>
@@ -899,6 +960,32 @@ export function displayPlan(plan: string, lang: string): string {
   if (plan.startsWith("GLM "))
     plan = plan.replaceAll("老客", "v2").replaceAll("新客", "v3");
   if (lang === "zh") return plan.replace(/\bOff-peak\b/gi, '非高峰时段').replace(/\bPeak\b/g, '高峰时段');
+  if (lang === "ja") {
+    const wordsJa: Record<string, string> = {
+      "Kimi 会员 199": "Kimi Allegretto",
+      "Kimi 会员 99": "Kimi Moderato",
+      "Kimi 会员 699": "Kimi Allegro",
+      "Kimi 会员 49": "Kimi Andante (中国版)",
+      "Kimi 会员 ": "Kimi 中国版 CNY ",
+      阿里云百炼: "Alibaba Cloud 中国版",
+      新客: "新規",
+      老客: "既存",
+      闲时: "オフピーク",
+      中间值: "中間値",
+      忙时: "ピーク",
+      " 日间": "（昼間）",
+      " 夜间0.8×": "（夜間 0.8×）",
+      "促销至 ": "キャンペーン期間 ",
+      "导入价至 ": "導入価格期間 ",
+      "Off-peak": "オフピーク",
+      "off-peak": "オフピーク",
+      Peak: "ピーク",
+    };
+    return Object.entries(wordsJa).reduce(
+      (s, [from, to]) => s.replaceAll(from, to),
+      plan,
+    );
+  }
   const words: Record<string, string> = {
     // Same-name CN/global tiers are merged into one point priced at the
     // international USD list; English shows the international tier name.
@@ -952,32 +1039,59 @@ export function csv(rows: Row[], lang: string): string {
           "分数来源",
           "采用依据",
         ]
-      : [
-          "Point ID",
-          "Model",
-          "Channel",
-          "Plan",
-          "Billing",
-          "Monthly fee USD",
-          "Original price",
-          "Currency",
-          "Monthly tokens",
-          "Real price USD/MTok",
-          "Quota confidence",
-          "Quota sharing",
-          "Single-model 5-hour usage value USD",
-          "Single-model 7-day usage value USD",
-          "Price and benchmark qualifications",
-          "Benchmark configuration",
-          "Score",
-          "AA estimated score",
-          "Vendor self-reported",
-          "Preliminary score",
-          "Harness",
-          "Effort",
-          "Score source",
-          "Adoption source",
-        ];
+      : lang === "ja"
+        ? [
+            "データ点ID",
+            "モデル",
+            "チャネル",
+            "プラン",
+            "課金方式",
+            "月額料金 USD",
+            "現地通貨価格",
+            "通貨",
+            "月間トークン数",
+            "実質単価 USD/MTok",
+            "上限信頼度",
+            "上限共有方式",
+            "単一モデル5時間利用価値 USD",
+            "単一モデル7日間利用価値 USD",
+            "価格・評価条件",
+            "評価設定",
+            "スコア",
+            "AA 推計値",
+            "自己申告",
+            "暫定スコア",
+            "Harness",
+            "Effort",
+            "スコア出典",
+            "採用根拠",
+          ]
+        : [
+            "Point ID",
+            "Model",
+            "Channel",
+            "Plan",
+            "Billing",
+            "Monthly fee USD",
+            "Original price",
+            "Currency",
+            "Monthly tokens",
+            "Real price USD/MTok",
+            "Quota confidence",
+            "Quota sharing",
+            "Single-model 5-hour usage value USD",
+            "Single-model 7-day usage value USD",
+            "Price and benchmark qualifications",
+            "Benchmark configuration",
+            "Score",
+            "AA estimated score",
+            "Vendor self-reported",
+            "Preliminary score",
+            "Harness",
+            "Effort",
+            "Score source",
+            "Adoption source",
+          ];
   const escape = (v: unknown) => {
     let t = String(v ?? "");
     if (/^[=+\-@\t\r]/.test(t)) t = "'" + t;
@@ -1011,7 +1125,7 @@ export function csv(rows: Row[], lang: string): string {
         r.mapping?.agent_harness,
         r.mapping?.reasoning_effort,
         lang === "zh" ? r.mapping?.source : (r.mapping?.source_en ?? r.mapping?.source),
-        lang === "zh" ? r.point.source : (r.point.source_en ?? r.point.source),
+        lang === "zh" ? r.point.source : lang === "ja" ? (r.point.source_ja ?? r.point.source_en ?? r.point.source) : (r.point.source_en ?? r.point.source),
       ]),
     ]
       .map((row) => row.map(escape).join(","))

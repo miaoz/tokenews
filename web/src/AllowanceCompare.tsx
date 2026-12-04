@@ -15,6 +15,7 @@ import {
   number,
   price,
   tableRows,
+  tr,
 } from "./domain";
 
 const LETTERS = ["A", "B", "C"];
@@ -84,7 +85,9 @@ export default function AllowanceCompare({
   onChange: (ids: string[]) => void;
   onSelect: (rows: Row[]) => void;
 }) {
-  const zh = state.lang === "zh";
+  const lang = state.lang;
+  const usesYi = lang === "zh" || lang === "ja";
+  const t = (en: string, cn: string, ja: string) => tr(lang, en, cn, ja);
   const dark = useTheme() === "dark";
   const [zoom, setZoom] = useState(true);
   const byId = new Map(points.map((p) => [p.id, p]));
@@ -117,7 +120,9 @@ export default function AllowanceCompare({
     ...points.filter((p) => chosenIds.has(p.id) || openPlans.has(planKey(p))),
   ]);
   const yi = (v: number) =>
-    zh ? `${number(v, "zh", 3)} 亿` : `${number(v / 10, "en", 3)} B`;
+    usesYi
+      ? `${number(v, lang, 3)} ${lang === "zh" ? "亿" : "億"}`
+      : `${number(v / 10, "en", 3)} B`;
 
   const slotColor = slots.map((s) => {
     const p = byId.get(s.id);
@@ -154,14 +159,14 @@ export default function AllowanceCompare({
   const values = items.map((x) => x.value);
   const axis = compareAxis(ready ? values : [1], zoom);
   // English shows billions (yi / 10), so its ticks need one more decimal.
-  const tickDigits = Math.max(0, Math.ceil(-Math.log10(zh ? axis.step : axis.step / 10)));
+  const tickDigits = Math.max(0, Math.ceil(-Math.log10(usesYi ? axis.step : axis.step / 10)));
   const max = Math.max(...values),
     min = Math.min(...values);
   const base = values[0];
   const plotH = items.length * LANE_H + (items.length - 1) * LANE_GAP;
   const delta = (v: number) => {
     const diff = v - base;
-    if (diff === 0) return zh ? "与基准相同" : "same as baseline";
+    if (diff === 0) return t("same as baseline", "与基准相同", "基準と同じ");
     return `${diff > 0 ? "+" : "−"}${yi(Math.abs(diff))} · ${diff > 0 ? "+" : "−"}${number(
       Math.abs((100 * diff) / base),
       state.lang,
@@ -179,50 +184,46 @@ export default function AllowanceCompare({
   );
 
   return (
-    <section className="web-ranking compare-view" aria-label={zh ? "月额度对比" : "Monthly allowance comparison"}>
+    <section className="web-ranking compare-view" aria-label={t("Monthly allowance comparison", "月额度对比", "月間上限の比較")}>
       <article className="plan-card compare-card">
         <header className="compare-head">
           <div>
             <span className="plan-card-channel">
-              {zh ? "月额度对比 · 线性刻度" : "Allowance comparison · linear scale"}
+              {t("Allowance comparison · linear scale", "月额度对比 · 线性刻度", "月間上限の比較 · 線形目盛")}
             </span>
             <h3>
               {ready
                 ? items.map((x) => x.p.model_display).join(" vs ")
-                : zh
-                  ? "选择要对比的套餐和模型"
-                  : "Choose plans and models to compare"}
+                : t("Choose plans and models to compare", "选择要对比的套餐和模型", "比較するプランとモデルを選択")}
             </h3>
             <p className="plan-card-fee">
               {!ready ? (
-                zh ? (
-                  "每一项都要先选套餐、再选模型，至少两项后显示对比。"
-                ) : (
-                  "Pick a plan, then a model, for at least two items."
+                t(
+                  "Pick a plan, then a model, for at least two items.",
+                  "每一项都要先选套餐、再选模型，至少两项后显示对比。",
+                  "各項目でプラン・モデルの順に 2 つ以上選択すると比較が表示されます。",
                 )
               ) : max > min ? (
                 <>
-                  {zh ? "差距 " : "Gap "}
+                  {t("Gap ", "差距 ", "差 ")}
                   {yi(max - min)}
                   {" · "}
                   {max / min >= 1.1
-                    ? `${zh ? "最高是最低的 " : "largest is "}${number(max / min, state.lang, 2)}×`
-                    : `${zh ? "最高比最低多 " : "largest is "}${number((100 * (max - min)) / min, state.lang, 2)}%${zh ? "" : " more"}`}
+                    ? `${t("largest is ", "最高是最低的 ", "最大は最小の ")}${number(max / min, state.lang, 2)}×`
+                    : `${t("largest is ", "最高比最低多 ", "最大は最小より ")}${number((100 * (max - min)) / min, state.lang, 2)}%${t(" more", "", " 多い")}`}
                 </>
-              ) : zh ? (
-                "额度相同"
               ) : (
-                "Same allowance"
+                t("Same allowance", "额度相同", "上限は同じ")
               )}
             </p>
           </div>
           {ready && (
-            <div className="segmented compare-scale" role="group" aria-label={zh ? "坐标轴" : "Axis"}>
+            <div className="segmented compare-scale" role="group" aria-label={t("Axis", "坐标轴", "軸")}>
               <button aria-pressed={zoom} onClick={() => setZoom(true)}>
-                {zh ? "放大差距" : "Zoom to gap"}
+                {t("Zoom to gap", "放大差距", "差を拡大")}
               </button>
               <button aria-pressed={!zoom} onClick={() => setZoom(false)}>
-                {zh ? "从 0 开始" : "From zero"}
+                {t("From zero", "从 0 开始", "0 から表示")}
               </button>
             </div>
           )}
@@ -236,14 +237,14 @@ export default function AllowanceCompare({
                 options={options}
                 plan={s.plan}
                 model={s.id}
-                zh={zh}
+                lang={lang}
                 onPlan={(plan) => setSlot(i, { plan, id: "" })}
                 onModel={(id) => setSlot(i, { plan: s.plan, id })}
               />
               {(slots.length > 2 || s.plan) && (
                 <button
                   className="icon-button"
-                  aria-label={zh ? `移除 ${LETTERS[i]}` : `Remove ${LETTERS[i]}`}
+                  aria-label={t(`Remove ${LETTERS[i]}`, `移除 ${LETTERS[i]}`, `${LETTERS[i]} を削除`)}
                   onClick={() =>
                     update(slots.length > 2 ? slots.filter((_, k) => k !== i) : slots.map((x, k) => (k === i ? EMPTY : x)))
                   }
@@ -256,7 +257,7 @@ export default function AllowanceCompare({
           {slots.length < COMPARE_MAX && (
             <button className="compare-add" onClick={() => update([...slots, EMPTY])}>
               <Plus size={14} />
-              {zh ? "添加对比项" : "Add item"}
+              {t("Add item", "添加对比项", "項目を追加")}
             </button>
           )}
         </div>
@@ -264,11 +265,13 @@ export default function AllowanceCompare({
         {ready ? (
           <>
         <p className="plan-card-caption">
-          {zh ? "单位：亿 token / 月" : "Unit: billion tokens / month"}
+          {t("Unit: billion tokens / month", "单位：亿 token / 月", "単位：億トークン / 月")}
           {axis.start > 0 &&
-            (zh
-              ? ` · 坐标轴从 ${yi(axis.start)} 起，已放大差距`
-              : ` · axis starts at ${yi(axis.start)} to magnify the gap`)}
+            t(
+              ` · axis starts at ${yi(axis.start)} to magnify the gap`,
+              ` · 坐标轴从 ${yi(axis.start)} 起，已放大差距`,
+              ` · 差を見やすくするため軸は ${yi(axis.start)} から開始`,
+            )}
         </p>
         <div className="compare-track">
           <div className="compare-plot" ref={plotRef} style={{ height: plotH }}>
@@ -328,7 +331,7 @@ export default function AllowanceCompare({
           <div className="compare-axis" aria-hidden="true">
             {axis.ticks.map((v) => (
               <span key={v} style={{ left: `${axis.pct(v)}%` }}>
-                {number(zh ? v : v / 10, state.lang, tickDigits)}
+                {number(usesYi ? v : v / 10, state.lang, tickDigits)}
               </span>
             ))}
           </div>
@@ -344,12 +347,12 @@ export default function AllowanceCompare({
                   <span className="plan-card-model">{p.model_display}</span>
                   <small>
                     {displayPlan(p.plan, state.lang)} · {price(p.price_usd)}
-                    {zh ? "/月" : "/mo"} · {price(p.real_usd_per_mtok)} / MTok
+                    {t("/mo", "/月", "/月")} · {price(p.real_usd_per_mtok)} / MTok
                   </small>
                 </span>
                 <span className="plan-card-value">
                   <strong>{yi(value)}</strong>
-                  <small>{i === 0 ? (zh ? "基准" : "baseline") : delta(value)}</small>
+                  <small>{i === 0 ? t("baseline", "基准", "基準") : delta(value)}</small>
                 </span>
               </button>
             </li>
@@ -358,9 +361,11 @@ export default function AllowanceCompare({
           </>
         ) : (
           <div className="compare-placeholder">
-            {zh
-              ? `已选好 ${items.length} / 2 项。套餐和模型都选定后，这里显示并排对比条。`
-              : `${items.length} of 2 items ready. Bars appear once each has a plan and a model.`}
+            {t(
+              `${items.length} of 2 items ready. Bars appear once each has a plan and a model.`,
+              `已选好 ${items.length} / 2 项。套餐和模型都选定后，这里显示并排对比条。`,
+              `${items.length} / 2 項目が選択済み。プランとモデルを揃えると並列比較バーが表示されます。`,
+            )}
           </div>
         )}
       </article>

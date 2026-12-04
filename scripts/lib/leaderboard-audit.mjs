@@ -100,7 +100,8 @@ export function parseAuditSource(adapter, body, board) {
     if (!version) throw new Error('Coding Agent Index version missing');
     const recordNote = version === '2.1' ? {
       en:'AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.',
-      zh:'AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。'
+      zh:'AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。',
+      ja:'AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。'
     } : null;
     for (const m of flight.matchAll(/\{"id":/g)) {
       const r = jsonAt(flight, m.index);
@@ -152,7 +153,8 @@ export function parseAuditSource(adapter, body, board) {
         nTrials:r.metrics.n_trials??r.n_trials??null,nSuccesses:r.metrics.successes??null,
         ...(version === '4.1' ? {scoreProvenance:'not-disclosed-per-row',recordNote:{
           en:'Official TB 4.1 leaderboard includes regraded TB 4.0 artifacts and retained TB 4.0 scores where regrading is unavailable or unsuitable. Per-row provenance is not disclosed; this is not evidence of a fresh 4.1 run.',
-          zh:'官方TB 4.1榜包含4.0产物重评分及无法或不宜重评分时沿用的4.0成绩；逐行来源未披露，不代表该配置重新运行了4.1。'}} : {}) };
+          zh:'官方TB 4.1榜包含4.0产物重评分及无法或不宜重评分时沿用的4.0成绩；逐行来源未披露，不代表该配置重新运行了4.1。',
+          ja:'公式 TB 4.1 リーダーボードには TB 4.0 成果物の再採点および再採点が不可・不適切な場合に引き継がれた TB 4.0 スコアが含まれます。行ごとの来歴は非公開であり、4.1 での新規実行を示すものではありません。'}} : {}) };
     });
     return { version, rows, ...(version === '4.1' ? {recordNote:rows[0].recordNote} : {}), sourceUpdatedAt: data.leaderboard.updated_at, coverage: version === '4.1'
       ? 'Official TB 4.1 configurations, including all efforts. Includes regraded 4.0 artifacts and retained 4.0 scores; per-row provenance is not disclosed. 官方TB 4.1全部effort配置，包含4.0产物重评分及沿用4.0成绩，逐行来源未披露。'

@@ -1,9 +1,9 @@
-import type { Point } from "./types";
+import type { Lang, Point } from "./types";
 import ProviderLogo from "./ProviderLogo";
 import { GlassSelect, type GlassGroup, type GlassOption } from "./GlassSelect";
 import { useTheme } from "./theme";
 import { dotColors } from "./palette";
-import { color, displayPlan, manufacturer, planKey, price } from "./domain";
+import { color, displayPlan, manufacturer, planKey, price, tr } from "./domain";
 
 export { planKey };
 /** Model-select value that stands for every model of the chosen plan. */
@@ -35,6 +35,7 @@ export default function PlanModelPicker({
   options,
   plan,
   model,
+  lang: langProp,
   zh,
   allowAll = false,
   onPlan,
@@ -43,12 +44,14 @@ export default function PlanModelPicker({
   options: ReturnType<typeof planOptions>;
   plan: string;
   model: string;
-  zh: boolean;
+  lang?: Lang;
+  zh?: boolean;
   allowAll?: boolean;
   onPlan: (plan: string) => void;
   onModel: (model: string) => void;
 }) {
-  const lang = zh ? "zh" : "en";
+  const lang: Lang = langProp ?? (zh ? "zh" : "en");
+  const t = (en: string, cn: string, ja: string) => tr(lang, en, cn, ja);
   const dark = useTheme() === "dark";
   const models = [...(options.plans.get(plan) ?? [])].sort((a, b) =>
     a.model_display.localeCompare(b.model_display),
@@ -63,7 +66,7 @@ export default function PlanModelPicker({
         return {
           value: key,
           label: displayPlan(p.plan, lang),
-          hint: `${price(p.price_usd)}${zh ? "/月" : "/mo"}`,
+          hint: `${price(p.price_usd)}${t("/mo", "/月", "/月")}`,
         };
       }),
     };
@@ -73,9 +76,11 @@ export default function PlanModelPicker({
       ? [
           {
             value: ALL_MODELS,
-            label: zh
-              ? `该套餐全部模型（${models.length}）`
-              : `All models in this plan (${models.length})`,
+            label: t(
+              `All models in this plan (${models.length})`,
+              `该套餐全部模型（${models.length}）`,
+              `このプランの全モデル（${models.length}）`,
+            ),
           },
         ]
       : []),
@@ -88,30 +93,32 @@ export default function PlanModelPicker({
   return (
     <>
       <label>
-        <span className="sr-only">{zh ? "套餐" : "Plan"}</span>
+        <span className="sr-only">{t("Plan", "套餐", "プラン")}</span>
         <GlassSelect
           value={plan}
           groups={planGroups}
           onChange={onPlan}
-          placeholder={zh ? "选择套餐…" : "Choose a plan…"}
-          ariaLabel={zh ? "套餐" : "Plan"}
+          placeholder={t("Choose a plan…", "选择套餐…", "プランを選択…")}
+          ariaLabel={t("Plan", "套餐", "プラン")}
           searchable
-          searchPlaceholder={zh ? "搜索套餐或渠道…" : "Search plans or channels…"}
-          emptyText={zh ? "无匹配" : "No matches"}
+          searchPlaceholder={t("Search plans or channels…", "搜索套餐或渠道…", "プラン・チャネルを検索…")}
+          emptyText={t("No matches", "无匹配", "該当なし")}
         />
       </label>
       <label>
-        <span className="sr-only">{zh ? "模型" : "Model"}</span>
+        <span className="sr-only">{t("Model", "模型", "モデル")}</span>
         <GlassSelect
           value={model}
           groups={[{ label: "", options: modelOptions }]}
           onChange={onModel}
           placeholder={
-            plan ? (zh ? "选择模型…" : "Choose a model…") : zh ? "先选套餐" : "Plan first"
+            plan
+              ? t("Choose a model…", "选择模型…", "モデルを選択…")
+              : t("Plan first", "先选套餐", "先にプランを選択")
           }
-          ariaLabel={zh ? "模型" : "Model"}
+          ariaLabel={t("Model", "模型", "モデル")}
           disabled={!plan}
-          emptyText={zh ? "无匹配" : "No matches"}
+          emptyText={t("No matches", "无匹配", "該当なし")}
         />
       </label>
     </>

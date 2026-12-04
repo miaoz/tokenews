@@ -57,16 +57,16 @@ test("An expired reference with no active successor is explained as missing pric
   assert.equal(unplottedSearch(expired, { ...state, find: "Carbon" }, rowsFor(expired, state))[0].reason, "no-price-evidence");
 });
 
-test("Coverage shows actual remaining gaps and precise refresh failures in both languages", () => {
+test("Coverage shows actual remaining gaps and precise refresh failures in all languages", () => {
   const edited = structuredClone(data);
   const reviewBoard = "terminal_bench_v4_1";
   edited.leaderboardRefresh = { [reviewBoard]: { status: "retained-previous", attemptedAt: "2026-11-13", checkedAt: "2026-11-04", error: "Methodology review required: terminal_bench_4 4.1" } };
-  for (const lang of ["en", "zh"] as const) {
+  for (const lang of ["en", "zh", "ja"] as const) {
     const html = renderToStaticMarkup(<LeaderboardCoverage data={edited} board={reviewBoard} lang={lang} />);
     assert.match(html, /Methodology review required: terminal_bench_4 4.1/);
     assert.doesNotMatch(html, /claude-fable-5-2/);
     assert.match(html, /type="search"/);
-    assert.match(html, lang === "en" ? /identity needs review/ : /身份待审核/);
+    assert.match(html, lang === "en" ? /identity needs review/ : lang === "ja" ? /出典モデルの識別確認待ちです/ : /身份待审核/);
   }
 });
 
@@ -105,14 +105,14 @@ test("HF Arena provenance and synthetic AutoEval / TB regrade provenance stay vi
   const withAutoEval=structuredClone(data);
   withAutoEval.leaderboardCoverage!.arena_code_current.excludedSourceRows=[{sourceId:'autoeval-test',label:'Test AutoEval',reason:'unranked-autoeval',score:1668,sourceRank:0,isDay1:true}];
   assert.ok(unplottedRows(withAutoEval,'arena_code_current').some(r=>r.reason==='unranked-autoeval'&&r.score===null));
-  for(const lang of ['en','zh'] as const) {
+  for(const lang of ['en','zh','ja'] as const) {
     const hfHtml=renderToStaticMarkup(<LeaderboardCoverage data={data} board="arena_code_current" lang={lang}/>);
-    assert.match(hfHtml,lang==='en'?/official LMArena Hugging Face dataset/:/官方 Hugging Face 数据集/);
+    assert.match(hfHtml,lang==='en'?/official LMArena Hugging Face dataset/:lang==='ja'?/公式 LMArena Hugging Face データセット/:/官方 Hugging Face 数据集/);
     const html=renderToStaticMarkup(<LeaderboardCoverage data={withAutoEval} board="arena_code_current" lang={lang}/>);
     assert.match(html,/AutoEval/);
-    assert.match(html,lang==='en'?/not mixed into the human-vote/:/不混入人工投票榜/);
+    assert.match(html,lang==='en'?/not mixed into the human-vote/:lang==='ja'?/人手投票リーダーボードには混在させません/:/不混入人工投票榜/);
     const tb=renderToStaticMarkup(<LeaderboardCoverage data={data} board="terminal_bench_v4_1" lang={lang}/>);
-    assert.match(tb,lang==='en'?/not evidence of a fresh 4.1 run/:/逐行来源未披露/);
+    assert.match(tb,lang==='en'?/not evidence of a fresh 4.1 run/:lang==='ja'?/4\.1 での新規実行を示すものではありません/:/逐行来源未披露/);
   }
 });
 

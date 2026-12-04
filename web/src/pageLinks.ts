@@ -27,11 +27,11 @@ export const pageMaker = (p: PagePoint): string =>
 export const pageSlug = (s: string): string =>
   s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
-const prefix = (lang: Lang) => (lang === "zh" ? "/zh" : "");
+const prefix = (lang: Lang) => (lang === "en" ? "" : `/${lang}`);
 
 /** The explorer with optional hash state; English, the default, adds no lang. */
 export const explorerPath = (lang: Lang, params = ""): string => {
-  const hash = [lang === "zh" ? "lang=zh" : "", params].filter(Boolean).join("&");
+  const hash = [lang !== "en" ? `lang=${lang}` : "", params].filter(Boolean).join("&");
   return hash ? `/#${hash}` : "/";
 };
 

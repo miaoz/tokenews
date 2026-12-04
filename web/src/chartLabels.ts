@@ -90,7 +90,9 @@ export function modelLabel(g: Group, lang = "en"): string {
   const tag = g.rows.some((r) => r.mapping?.score_is_self_reported)
     ? lang === "zh"
       ? " [厂商自报]"
-      : " [self-reported]"
+      : lang === "ja"
+        ? " [自社報告]"
+        : " [self-reported]"
     : "";
   return name + tag;
 }
@@ -149,6 +151,9 @@ const sizeCache = new Map<string, { width: number; height: number }>();
 let measureCtx: CanvasRenderingContext2D | null | undefined;
 export const LABEL_FONT =
   '"DM Sans Variable", "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif';
+export const JA_LABEL_FONT =
+  '"DM Sans Variable", "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "BIZ UDPGothic", "Yu Gothic UI", "Meiryo", "Noto Sans JP", sans-serif';
+export const fontForLang = (lang = "en") => (lang === "ja" ? JA_LABEL_FONT : LABEL_FONT);
 
 /**
  * Widths measured before the web font arrives are stale; drop them so labels
@@ -163,12 +168,12 @@ export function clearLabelSizeCache() {
  * renders (canvas measureText, no layout), plus 7px/3px padding and a 1px
  * border (6px/2px on mobile). Works for CJK as well as Latin names.
  */
-export function measureLabel(label: string, mobile: boolean, logo = false) {
+export function measureLabel(label: string, mobile: boolean, logo = false, lang = "en") {
   const cap = mobile ? 168 : 224;
   const font = mobile ? 10 : 11;
   const padX = mobile ? 6 : 7;
   const padY = mobile ? 2 : 3;
-  const cacheKey = `${mobile ? 1 : 0}|${logo ? 1 : 0}|${label}`;
+  const cacheKey = `${lang}|${mobile ? 1 : 0}|${logo ? 1 : 0}|${label}`;
   const hit = sizeCache.get(cacheKey);
   if (hit) return hit;
   if (measureCtx === undefined)
@@ -178,7 +183,7 @@ export function measureLabel(label: string, mobile: boolean, logo = false) {
         : null;
   let text: number;
   if (measureCtx) {
-    measureCtx.font = `${font}px ${LABEL_FONT}`;
+    measureCtx.font = `${font}px ${fontForLang(lang)}`;
     text = measureCtx.measureText(label).width;
   } else {
     text = [...label].reduce(
@@ -201,10 +206,10 @@ export function measureLabel(label: string, mobile: boolean, logo = false) {
  * The label text that fits in `width` (the measured box, capped), ending in
  * an ellipsis when the full name would overflow.
  */
-export function fitLabel(label: string, mobile: boolean, logo = false): string {
+export function fitLabel(label: string, mobile: boolean, logo = false, lang = "en"): string {
   const cap = mobile ? 168 : 224;
   // measureLabel clamps at the cap, so reaching it means the name overflows.
-  const fits = (text: string) => measureLabel(text, mobile, logo).width < cap;
+  const fits = (text: string) => measureLabel(text, mobile, logo, lang).width < cap;
   if (fits(label)) return label;
   let lo = 1;
   let hi = label.length;
@@ -335,7 +340,7 @@ export function placeTextLabels(
     const maker = isThirdParty(g.rows[0].point)
       ? manufacturer(g.rows[0].point.vendor)
       : null;
-    const size = measureLabel(label, mobile, maker !== null);
+    const size = measureLabel(label, mobile, maker !== null, lang);
     let best: { slot: (typeof DIRECTIONS)[number] & { ax: number; ay: number }; box: Box; lead: Segment | null } | null = null;
     let bestPenalty = Infinity;
     let index = 0;

@@ -61,8 +61,8 @@ test('Terra reference includes the reviewed cache-write fee instead of adding or
   assert.equal(ref.variant.rates.cacheWrite,1.25);
 });
 
-test("Shared API details expose every tier, conditions, write fees, source and verification date in both languages", () => {
-  for (const lang of ["en", "zh"]) {
+test("Shared API details expose every tier, conditions, write fees, source and verification date in all languages", () => {
+  for (const lang of ["en", "zh", "ja"] as const) {
     const reference = apiPriceReference(data, "gpt-6-astra")!;
     const html = renderToStaticMarkup(<ApiPriceDetails reference={reference} lang={lang} />);
     assert.ok(html.includes("2026-10-19"));
@@ -76,6 +76,7 @@ test("Shared API details expose every tier, conditions, write fees, source and v
   assert.equal(qwen.variant.id, "singapore-implicit");
   assert.equal(qwen.variants.find((v) => v.id === "singapore-explicit")!.rates.cachedInput, 0.17);
   assert.ok(renderToStaticMarkup(<ApiPriceDetails reference={qwen} lang="zh" />).includes("context-cache"));
+  assert.ok(renderToStaticMarkup(<ApiPriceDetails reference={qwen} lang="ja" />).includes("context-cache"));
 });
 
 test('Claude 5.2 references retain exact API prices and access caveats as upstream evidence evolves',()=>{
@@ -110,11 +111,11 @@ test('Carbon reference rolls to regular pricing on December 1 without showing a 
  assert.equal(regular.variant.id,'standard-regular');
  assert.ok(Math.abs(intro.blended!-.197)<1e-12);
  assert.ok(Math.abs(regular.blended!-.394)<1e-12);
- for(const lang of ['en','zh']){
+ for(const lang of ['en','zh','ja'] as const){
   const before=renderToStaticMarkup(<ApiPriceDetails reference={intro} lang={lang}/>);
   const after=renderToStaticMarkup(<ApiPriceDetails reference={regular} lang={lang}/>);
-  assert.ok(before.includes(lang==='en'?'Future rate':'未来费率'));
-  assert.ok(after.includes(lang==='en'?'Expired rate':'已过期费率'));
+  assert.ok(before.includes(lang==='en'?'Future rate':lang==='ja'?'将来レート':'未来费率'));
+  assert.ok(after.includes(lang==='en'?'Expired rate':lang==='ja'?'期限切れレート':'已过期费率'));
  }
 });
 

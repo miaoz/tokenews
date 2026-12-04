@@ -27,9 +27,10 @@ export function addApiPricePoints(data, catalog, manifest, asOf = new Date().toI
     const planId=`official-api:${entry.model}:${entry.variant}`, id=`${planId}::${entry.model}`;
     if (ids.has(id)) throw Error(`Duplicate API point: ${id}`);
     ids.add(id);
-    const scopeZh=`计费档位：${variant.label.zh}。`,scopeEn=`Billing tier: ${variant.label.en}. `;
+    const scopeZh=`计费档位：${variant.label.zh}。`,scopeEn=`Billing tier: ${variant.label.en}. `,scopeJa=`課金ティア：${variant.label.ja ?? variant.label.en}。`;
     const noteZh=scopeZh+`官方 API 按量计费参考；缓存读取 ${(mix.cache*100).toFixed(1)}%、${writes?'缓存写入':'非缓存输入'} ${(mix.input*100).toFixed(1)}%、输出 ${(mix.output*100).toFixed(1)}%。${writes?'假设新增输入全部写入缓存；写入价为完整费率，不额外叠加输入费。':entry.inputBilling==='input-or-cache-write-same-rate'?'5 分钟缓存写入与普通输入单价相同，互斥计费；不适用于 1 小时 TTL。':''}不代表订阅额度或榜单任务实测成本。`;
     const noteEn=scopeEn+`Official metered API reference: ${(mix.cache*100).toFixed(1)}% cache reads, ${(mix.input*100).toFixed(1)}% ${writes?'cache writes':'fresh input'}, ${(mix.output*100).toFixed(1)}% output. ${writes?'Assumes all fresh input is written to cache; write rates replace input rates, not an additional fee. ':entry.inputBilling==='input-or-cache-write-same-rate'?'5m writes and uncached input have equal rates and are mutually exclusive; excludes 1h TTL. ':''}Not a subscription quota or measured benchmark task cost.`;
+    const noteJa=scopeJa+`公式従量課金 API の参考価格：キャッシュ読込 ${(mix.cache*100).toFixed(1)}%、${writes?'キャッシュ書込':'通常入力'} ${(mix.input*100).toFixed(1)}%、出力 ${(mix.output*100).toFixed(1)}%。${writes?'新規入力はすべてキャッシュ書き込みとして計算し、通常入力料金は重複加算しません。':entry.inputBilling==='input-or-cache-write-same-rate'?'5分キャッシュ書き込みと通常入力は同額かつ排他課金で、1時間 TTL には適用されません。':''}サブスクリプションの上限やベンチマーク実測コストではありません。`;
     const label=`${model.name} API · ${variant.label.en}`;
     added.push({id,plan_id:planId,plan:label,plan_en:label,model:model.id,model_display:model.name,
       vendor:model.maker,channel:entry.channel??model.maker,label,billing:'metered',confidence:'high',tier:'main',
@@ -39,6 +40,7 @@ export function addApiPricePoints(data, catalog, manifest, asOf = new Date().toI
       unmetered:false,promo_until:variant.validUntil??null,data_date:price.checkedAt,data_date_kind:'official',source:price.source,
       note:noteZh+(price.notes?.zh??''),decision_note:noteZh,
       note_en:noteEn+' '+(price.notes?.en??''),decision_note_en:noteEn,
+      note_ja:noteJa+(price.notes?.ja??price.notes?.en?' '+(price.notes?.ja??price.notes?.en):''),decision_note_ja:noteJa,
       evidence:[{label:'Official API pricing',url:price.source}],price_origin:'maintained-api'});
   }
   return {...data,points:[...data.points,...added]};
