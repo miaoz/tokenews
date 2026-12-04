@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Early December 2026 new releases: first-party API pricing, metered API chart points, release dates, leaderboard v5.0.2/TB 4.1 refreshes, and coding plan updates.",
+  "primarySources": [
+    "https://docs.z.ai/guides/overview/pricing",
+    "https://docs.z.ai/guides/llm/glm-5.4",
+    "https://docs.bigmodel.cn/cn/guide/start/pricing",
+    "https://platform.minimax.io/docs/guides/pricing-paygo",
+    "https://platform.minimaxi.com/docs/guides/pricing-paygo",
+    "https://platform.minimax.io/docs/release-notes/models",
+    "https://platform.stepfun.ai/docs/en/pricing/details",
+    "https://platform.stepfun.com/docs/zh/pricing/details",
+    "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+    "https://docs.subq.ai/using-the-api/models/",
+    "https://docs.subq.ai/using-the-api/release-notes/",
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+    "https://www.aboutamazon.com/amazon-ergo",
+    "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+    "https://www.alibabacloud.com/help/en/model-studio/context-cache",
+    "https://opencode.ai/docs/console/go",
+    "https://opencode.ai/inference/go/v1/models",
+    "https://commandcode.ai/docs/resources/pricing-limits",
+    "https://ollama.com/pricing"
+  ],
+  "enrichedApiModels": {
+    "Zhipu": ["glm-5.4"],
+    "MiniMax": ["minimax-m4"],
+    "StepFun": ["step-5"],
+    "Subquadratic": ["subq-savant-1.4"],
+    "Amazon": ["ergo-1.0"],
+    "Alibaba": ["qwen4-35b-a3b"]
+  },
+  "addedMeteredChartModels": [
+    "glm-5.4",
+    "minimax-m4",
+    "step-5",
+    "subq-savant-1.4"
+  ],
+  "documentedRemainingGaps": {
+    "Alibaba_qwen4_35b_a3b_cache": "Alibaba Cloud context-cache docs explicitly state qwen4-35b-a3b cache-read and cache-write rates do not follow generic ratios and must be read in the Model Studio console; cachedInput is kept null and excluded from api-price-points.json.",
+    "Amazon_ergo_1_0_cache": "AWS model card and launch announcement confirm $1.00 input / $3.00 output on Amazon Bedrock, while prompt-caching read/write tiers are rendered dynamically on aws.amazon.com/bedrock/pricing; cachedInput is kept null and excluded from api-price-points.json until verified directly from AWS.",
+    "Open_weight_and_partner_only_releases": "ernie-5.5-flash-preview, ling-3.2-air, lingsante-3.1-flash, minicpm5-15b-a2.5b, midm-k-3.0-pro, quasar-1.2-358b, astra-for-law-6.2, and u2-flash were added to the model catalog and leaderboard identity maps without inventing unverified first-party USD serverless three-part pricing."
+  }
+}

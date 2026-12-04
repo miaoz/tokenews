@@ -1,12 +1,13 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-02",
+  "attemptedAt": "2026-12-04",
   "results": [
     {
       "board": "aa_intelligence_index",
-      "status": "retained-previous",
-      "error": "Methodology review required: aa_intelligence_index 5.0.2",
-      "retainedCheckedAt": "2026-11-23"
+      "status": "updated",
+      "reviewRequired": 0,
+      "identityReview": [],
+      "retainedCheckedAt": "2026-12-04"
     },
     {
       "board": "terminal_bench_4",
@@ -24,53 +25,60 @@
           "releaseSlug": null
         }
       ],
-      "retainedCheckedAt": "2026-12-02"
+      "retainedCheckedAt": "2026-12-04"
     },
     {
       "board": "aa_terminal_bench_4",
-      "status": "retained-previous",
-      "error": "Methodology review required: aa_terminal_bench_4 4.1",
-      "retainedCheckedAt": "2026-11-23"
+      "status": "updated",
+      "reviewRequired": 0,
+      "identityReview": [],
+      "retainedCheckedAt": "2026-12-04"
     },
     {
       "board": "arena_code",
       "status": "updated",
-      "reviewRequired": 1,
-      "identityReview": [
-        {
-          "label": "U2 Flash",
-          "sourceId": "hf:webdev:U2 Flash",
-          "releaseSlug": null
-        }
-      ],
-      "retainedCheckedAt": "2026-12-02"
+      "reviewRequired": 0,
+      "identityReview": [],
+      "retainedCheckedAt": "2026-12-04"
     },
     {
       "board": "arena_agent_mode",
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-02"
+      "retainedCheckedAt": "2026-12-04"
     },
     {
       "board": "aa_coding_agent_index",
-      "status": "retained-previous",
-      "error": "AA 2.1 model identity missing",
-      "retainedCheckedAt": "2026-11-23"
+      "status": "updated",
+      "reviewRequired": 2,
+      "identityReview": [
+        {
+          "label": "Devin CLI - GLM-5.3-Flash",
+          "sourceId": "ccbc84fee48d3dad8838002184be5448",
+          "releaseSlug": null
+        },
+        {
+          "label": "Devin CLI - GPT-6 Luna (Max)",
+          "sourceId": "8722627839efa6fb2bcdad00c61243aa",
+          "releaseSlug": null
+        }
+      ],
+      "retainedCheckedAt": "2026-12-04"
     },
     {
       "board": "open_design_arena",
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-02"
+      "retainedCheckedAt": "2026-12-04"
     },
     {
       "board": "deepswe_1_1",
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-02"
+      "retainedCheckedAt": "2026-12-04"
     }
   ]
 }

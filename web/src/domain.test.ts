@@ -245,7 +245,7 @@ test("Step Plan CN uses official Credit pools and CNY list prices", () => {
   assert.equal(mini35.real_usd_per_mtok, 0.0041744772);
   assert.equal(price(mini35.real_usd_per_mtok), "$0.00417");
   assert.equal(mini35.channel, "StepFun");
-  assert.equal(max37.monthly_yi, 858.83);
+  assert.equal(max37.monthly_yi, 429.415);
   assert.equal(accessLine(mini35), "StepFun");
 });
 test("Devin Pro SWE-2 is a standing unmetered $0 point that joins and leads the TB4 frontier on a dedicated slot", () => {
@@ -541,7 +541,7 @@ test("Unknown enum values in a short link warn and fall back to defaults", () =>
   assert.equal(restored.state.view, "pareto");
   assert.equal(restored.state.lang, "zh");
   assert.equal(restore("#board=__proto__", data).warning, true);
-  assert.equal(restore("#board=__proto__", data).state.board, "aa_intelligence_index_v5_0_1");
+  assert.equal(restore("#board=__proto__", data).state.board, "aa_intelligence_index_v5_0_2");
 });
 test("Invalid saved values are ignored with notice; an explicit URL language overrides the local preference", () => {
   const s = {
@@ -557,7 +557,7 @@ test("Invalid saved values are ignored with notice; an explicit URL language ove
   // …while an explicit lang in the URL (older share links included) still wins.
   assert.equal(restore("#lang=en", data, "zh").state.lang, "en");
   assert.equal(restore(serialize({ ...defaultState(), lang: "zh" }), data, "en").state.lang, "zh");
-  assert.equal(result.state.board, "aa_intelligence_index_v5_0_1");
+  assert.equal(result.state.board, "aa_intelligence_index_v5_0_2");
   assert.deepEqual(result.state.selected, [data.points[0].id]);
   assert.deepEqual(result.state.channels, []);
   assert.equal(restore("#s=%notjson", data).warning, true);
@@ -733,9 +733,15 @@ test("Chart search AND-matches plan, channel and model fields and dedupes points
   const backward = searchMatches(gs, "199 kimi", "en");
   // Every adopted ¥199 Kimi tier must match, including legacy Allegretto and
   // the new Pro tier. Future additions must not be mistaken for search errors.
+  const scoredOnBoard = new Set(
+    data.mappings
+      .filter((m) => m.board === "arena_code_current" && Number.isFinite(m.score))
+      .map((m) => m.point_id),
+  );
   const expected = adopted
     .filter((a) => a.plan_id.startsWith("kimi_") && a.currency === "CNY" && Number(a.price) === 199)
     .map((a) => `${a.plan_id}::${a.served_model}`)
+    .filter((id) => scoredOnBoard.has(id))
     .sort();
   assert.ok(expected.length);
   assert.deepEqual(

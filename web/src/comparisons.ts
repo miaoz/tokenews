@@ -50,6 +50,13 @@ export const COMPARISON_PAIRS: readonly (readonly [string, string])[] = [
   ["deepseek-v4-pro", "qwen3.8-max"],
   ["glm-5.3", "glm-5.3-flash"],
   ["kimi-k3", "kimi-k2.7-code"],
+  ["glm-5.4", "glm-5.3"],
+  ["glm-5.4", "kimi-k3.1-pro"],
+  ["glm-5.4", "qwen4-max"],
+  ["glm-5.4", "deepseek-v4.1-flash-1017"],
+  ["glm-5.4", "ergo-1.0"],
+  ["ergo-1.0", "kimi-k3.1-pro"],
+  ["ergo-1.0", "qwen4-max"],
 ];
 
 type Side = "a" | "b";

@@ -194,6 +194,60 @@
         "en": "USD rates for the Z.AI API. Cache storage is temporarily free; the price table does not publish a separate cache-write token rate. Web search is billed separately.",
         "zh": "Z.AI API 美元价。缓存存储限时免费；价表未列出独立的缓存写入 token 价，保留未知。联网搜索另计。"
       }
+    },
+    {
+      "id": "glm-5.4",
+      "source": "https://docs.z.ai/guides/overview/pricing",
+      "additionalSources": [
+        "https://docs.z.ai/guides/llm/glm-5.4",
+        "https://docs.bigmodel.cn/cn/guide/start/pricing"
+      ],
+      "checkedAt": "2026-12-04",
+      "defaultVariant": "standard",
+      "variants": [
+        {
+          "id": "standard",
+          "label": {
+            "en": "Z.AI API · standard",
+            "zh": "Z.AI API · 标准档"
+          },
+          "currency": "USD",
+          "region": "Z.AI international API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 1000000
+          },
+          "rates": {
+            "input": 1.4,
+            "cachedInput": 0.26,
+            "output": 4.4
+          }
+        },
+        {
+          "id": "china-standard",
+          "label": {
+            "en": "BigModel China API · CNY",
+            "zh": "智谱开放平台 · 人民币标准档"
+          },
+          "currency": "CNY",
+          "region": "BigModel China API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 1000000
+          },
+          "rates": {
+            "input": 8,
+            "cachedInput": 2,
+            "output": 28
+          }
+        }
+      ],
+      "notes": {
+        "en": "Released December 2, 2026 (1M context). USD rates match Z.AI pricing and CNY rates match BigModel China pricing. Cache storage is limited-time free; separate cache-write token rates are not published.",
+        "zh": "2026 年 12 月 2 日正式开放按量计费（1M 上下文）。美元价对应 Z.AI 国际站，人民币价对应智谱国内 BigModel 平台。缓存存储限时免费；官方价表未列出独立的缓存写入 token 单价。"
+      }
     }
   ]
 }

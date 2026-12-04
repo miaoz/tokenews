@@ -20,7 +20,7 @@ test('reviewed API points preserve historical prices, calculate costs and join e
  const joined=mergeCurrentLeaderboards(result,read('data/leaderboards/current.json'));
  const matches=joined.mappings.filter(m=>m.point_id===pro.id);
  assert.deepEqual(matches.map(m=>m.configuration_id.split(':')[1]).sort(),[
-  'aa_coding_agent_index_v2_1','aa_intelligence_index_v5_0_1','aa_terminal_bench_v4_0','arena_agent_mode_current',
+  'aa_coding_agent_index_v2_1','aa_intelligence_index_v5_0_2','aa_terminal_bench_v4_1','arena_agent_mode_current',
   'arena_code_current','open_design_arena_current','terminal_bench_v4_1',
  ].sort(),'current AA Agent 2.1 without fallback, TB 4.1 and Arena rows join without borrowing other versions');
  assert.ok(matches.every(m=>m.quota_effort_matched===null));
@@ -105,7 +105,7 @@ test('Hydrogen uses upstream standard API point without duplication; Qwen4 Max a
  const configs=joined.configurations.filter(c=>ids.has(c.configuration_id));
  assert.ok(configs.length>=10);
  assert.ok(configs.every(c=>c.model==='gemini-4-hydrogen'));
- assert.ok(configs.some(c=>c.board==='aa_intelligence_index_v5_0_1'&&c.reasoning_effort==='xhigh'));
+ assert.ok(configs.some(c=>c.board==='aa_intelligence_index_v5_0_2'&&c.reasoning_effort==='xhigh'));
  assert.ok(configs.some(c=>c.board==='arena_code_current')&&configs.some(c=>c.board==='arena_agent_mode_current'));
  const qwen=all.points.find(pt=>pt.id==='official-api:qwen4-max:singapore-implicit::qwen4-max');
  assert.ok(qwen && qwen.price_origin==='maintained-api');

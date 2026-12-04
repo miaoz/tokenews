@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "provider": "Amazon",
+  "unit": "per_million_tokens",
+  "models": [
+    {
+      "id": "ergo-1.0",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "additionalSources": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://aws.amazon.com/bedrock/pricing/"
+      ],
+      "checkedAt": "2026-12-04",
+      "defaultVariant": "bedrock-global",
+      "variants": [
+        {
+          "id": "bedrock-global",
+          "label": {
+            "en": "Amazon Bedrock · Global cross-region",
+            "zh": "Amazon Bedrock · 全球跨区域推理"
+          },
+          "currency": "USD",
+          "region": "Amazon Bedrock · Global cross-region",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 1000000
+          },
+          "rates": {
+            "input": 1,
+            "cachedInput": null,
+            "output": 3
+          }
+        }
+      ],
+      "notes": {
+        "en": "Launched December 1, 2026 (global.amazon.ergo-1.0, 1M context, 1.1T total / 55B active MoE open weights). Official model card and announcement state $1.00 input and $3.00 output per MTok on Amazon Bedrock; dynamic Bedrock prompt-caching read/write tables are kept null until verified directly from AWS static pricing tables.",
+        "zh": "2026 年 12 月 1 日发布（global.amazon.ergo-1.0，1M 上下文，1.1T 总参数 / 55B 激活参数开源权重 MoE）。官方模型卡及发布公告载明 Amazon Bedrock 按量价为输入 $1.00 / 输出 $3.00 每百万 tokens；动态 Prompt Caching 缓存读写单价暂未直接核验到 AWS 静态价表，保留未知。"
+      }
+    }
+  ]
+}

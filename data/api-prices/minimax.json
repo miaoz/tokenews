@@ -255,6 +255,60 @@
         "https://platform.minimax.io/docs/api-reference/text-anthropic-api",
         "https://platform.minimaxi.com/docs/guides/pricing-paygo"
       ]
+    },
+    {
+      "id": "minimax-m4",
+      "source": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "additionalSources": [
+        "https://platform.minimaxi.com/docs/guides/pricing-paygo",
+        "https://platform.minimax.io/docs/release-notes/models"
+      ],
+      "checkedAt": "2026-12-04",
+      "defaultVariant": "standard",
+      "variants": [
+        {
+          "id": "standard",
+          "label": {
+            "en": "MiniMax API · international · Standard",
+            "zh": "MiniMax API · 国际版 · 标准档"
+          },
+          "currency": "USD",
+          "region": "MiniMax international API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 1000000
+          },
+          "rates": {
+            "input": 0.8,
+            "cachedInput": 0.05,
+            "output": 3.1
+          }
+        },
+        {
+          "id": "china-standard",
+          "label": {
+            "en": "MiniMax API · China · Standard",
+            "zh": "MiniMax API · 国内版 · 标准档"
+          },
+          "currency": "CNY",
+          "region": "MiniMax China API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 1000000
+          },
+          "rates": {
+            "input": 5,
+            "cachedInput": 0.3,
+            "output": 20
+          }
+        }
+      ],
+      "notes": {
+        "en": "Released December 3, 2026 (API ID: MiniMax-M4, 1M context). Flat token rates across the full 1M context window; separate cache-write rates are not published.",
+        "zh": "2026 年 12 月 3 日发布（API ID：MiniMax-M4，1M 上下文）。1M 全上下文长度统一单价；未单独公布缓存写入费率。"
+      }
     }
   ]
 }

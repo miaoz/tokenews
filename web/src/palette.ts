@@ -6,6 +6,7 @@ export const channelColors: Record<string, string> = {
   Meta: '#0866FF',
   Baseten: '#198A65',
   'Thinking Machines': '#6366F1',
+  Subquadratic: '#D97706',
 };
 export const FALLBACK_COLOR = palette.fallback;
 export const FRONTIER_COLOR = palette.frontier;

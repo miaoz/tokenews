@@ -235,3 +235,29 @@ test('Multi-maker 2026-11-26 enrichment records exact official rates across flag
   assert.equal(solar4.origin, 'maintained');
   assert.deepEqual(solar4.variant.rates, { input: 0.3, cachedInput: 0.06, output: 1.2 });
 });
+
+test('December 2026 enrichment records official rates for glm-5.4, minimax-m4, step-5, subq-savant-1.4, ergo-1.0 and qwen4-35b-a3b', () => {
+  const glm54 = apiPriceReference(data, 'glm-5.4', '2026-12-04')!;
+  assert.equal(glm54.origin, 'maintained');
+  assert.deepEqual(glm54.variant.rates, { input: 1.4, cachedInput: 0.26, output: 4.4 });
+
+  const m4 = apiPriceReference(data, 'minimax-m4', '2026-12-04')!;
+  assert.equal(m4.origin, 'maintained');
+  assert.deepEqual(m4.variant.rates, { input: 0.8, cachedInput: 0.05, output: 3.1 });
+
+  const step5 = apiPriceReference(data, 'step-5', '2026-12-04')!;
+  assert.equal(step5.origin, 'maintained');
+  assert.deepEqual(step5.variant.rates, { input: 1, cachedInput: 0.1, cacheWrite: 1, output: 2.7 });
+
+  const subq = apiPriceReference(data, 'subq-savant-1.4', '2026-12-04')!;
+  assert.equal(subq.origin, 'maintained');
+  assert.deepEqual(subq.variant.rates, { input: 0.1, cachedInput: 0.01, output: 0.5 });
+
+  const ergo = apiPriceReference(data, 'ergo-1.0', '2026-12-04')!;
+  assert.equal(ergo.origin, 'maintained');
+  assert.deepEqual(ergo.variant.rates, { input: 1, cachedInput: null, output: 3 });
+
+  const qwen35b = apiPriceReference(data, 'qwen4-35b-a3b', '2026-12-04')!;
+  assert.equal(qwen35b.origin, 'maintained');
+  assert.deepEqual(qwen35b.variant.rates, { input: 0.06, cachedInput: null, output: 0.36 });
+});

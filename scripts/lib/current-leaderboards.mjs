@@ -2,9 +2,9 @@ import { createHash } from 'node:crypto';
 import { resolveModel, resolveAAReleaseIdentity } from './leaderboard-audit.mjs';
 
 export const CURRENT_BOARDS = {
-  aa_intelligence_index: { id:'aa_intelligence_index_v5_0_1', version:'5.0.1', name:'Artificial Analysis Intelligence Index v5.0.1', metric:'Intelligence Index' },
+  aa_intelligence_index: { id:'aa_intelligence_index_v5_0_2', version:'5.0.2', name:'Artificial Analysis Intelligence Index v5.0.2', metric:'Intelligence Index' },
   terminal_bench_4: { id:'terminal_bench_v4_1', version:'4.1', name:'Terminal-Bench 4.1', metric:'Resolution Rate %' },
-  aa_terminal_bench_4: { id:'aa_terminal_bench_v4_0', version:'4.0', name:'Terminal-Bench 4.0 (AA)', metric:'Resolution Rate %' },
+  aa_terminal_bench_4: { id:'aa_terminal_bench_v4_1', version:'4.1', name:'Terminal-Bench 4.1 (AA)', metric:'Resolution Rate %' },
   arena_code: { id:'arena_code_current', version:null, name:'Code Arena | WebDev Overall', metric:'Arena Score' },
   arena_agent_mode: { id:'arena_agent_mode_current', version:null, name:'Agent Arena | Overall', metric:'Net Improvement %' },
   aa_coding_agent_index: { id:'aa_coding_agent_index_v2_1', version:'2.1', name:'Artificial Analysis Coding Agent Index v2.1', metric:'Coding Agent Index' },
@@ -25,7 +25,7 @@ export function prepareCurrentSource(source, parsed, checkedAt, catalog, identit
     if (row.score !== null && !Number.isFinite(row.score)) throw new Error(`Invalid score: ${row.label}`);
     // Some source release slugs are reused for a new checkpoint. Where reviewed,
     // require the exact release name too; an unknown name remains quarantined.
-    const resolved = row.router ? null : row.releaseSlug ? resolveAAReleaseIdentity(row,identities)
+    const resolved = row.router || row.unlinkedModel ? null : row.releaseSlug ? resolveAAReleaseIdentity(row,identities)
       : source.adapter === 'arena' ? (row.sourceId.startsWith('hf:') ? identities.arenaConfigurations?.[row.identity] : identities.arenaSources?.[row.sourceId])
       : resolveModel(row.identity, catalog.models, identities.aliases);
     const model = resolved && catalog.models.some(m=>m.id===resolved) ? resolved : null;

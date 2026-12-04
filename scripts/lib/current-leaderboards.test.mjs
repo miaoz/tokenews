@@ -29,7 +29,7 @@ test('every current board has real price references and only its own current con
  assert.deepEqual(merged.points,baseline.points);
  assert.ok(historical.every(c=>merged.configurations.includes(c)));
  assert.equal(merged.boards.aa_intelligence_index.current,false);
- assert.equal(merged.boards.aa_intelligence_index_v5_0_1.current,true);
+ assert.equal(merged.boards.aa_intelligence_index_v5_0_2.current,true);
 });
 test('unpriced models, dated releases and composite agents never borrow another model’s quota',()=>{
  const currentMappings=merged.mappings.filter(m=>m.configuration_id.startsWith('current:'));
@@ -40,7 +40,7 @@ test('unpriced models, dated releases and composite agents never borrow another 
  const coverage=merged.leaderboardCoverage.aa_coding_agent_index_v2_1;
  assert.equal(coverage.excluded.filter(r=>r.reason==='router').length,1);
  assert.equal(coverage.excluded.filter(r=>r.reason==='multi-model-fallback').length,9);
- assert.ok(merged.leaderboardCoverage.aa_intelligence_index_v5_0_1.unpriced.some(r=>r.model==='muse-wonder-full'));
+ assert.ok(merged.leaderboardCoverage.aa_intelligence_index_v5_0_2.unpriced.some(r=>r.model==='muse-wonder-full'));
  assert.notEqual(identities.aaReleases['deepseek-v4-pro'],'deepseek-v4-pro');
  assert.notEqual(identities.arenaConfigurations['NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)'],'nemotron-3.5-super-vl');
 });
@@ -49,7 +49,7 @@ test('publication rejects broken structure/methodology but quarantines unknown i
  const duplicate=structuredClone(snapshot);duplicate.sources[0].rows.push(duplicate.sources[0].rows[0]);
  assert.throws(()=>mergeCurrentLeaderboards(baseline,duplicate));
  const source={board:'aa_intelligence_index',adapter:'aa-models',url:'https://artificialanalysis.ai/leaderboards/models'};
- const parsed={version:'5.0.1',rows:[{sourceId:'unknown',identity:'unknown',label:'unknown',score:42}]};
+ const parsed={version:'5.0.2',rows:[{sourceId:'unknown',identity:'unknown',label:'unknown',score:42}]};
  assert.throws(()=>prepareCurrentSource(source,{...parsed,version:'6.0'},'2026-11-04',catalog,identities));
  const quarantined=prepareCurrentSource(source,parsed,'2026-11-04',catalog,identities);
  assert.equal(quarantined.rows[0].model,null);
@@ -91,7 +91,7 @@ test('enabled fallback is an explicit primary-model reference; unknown identity 
  {sourceId:'unknown',releaseSlug:'unreviewed-new-model',identity:'New',label:'New',score:50},
  {sourceId:'fallback',identity:model,label:'Default Fallback',score:60,fallbackEnabled:true},
  {sourceId:'observed',identity:model,label:'Observed Fallback',score:70,fallbackEnabled:true,fallback:true}];
- const prepared=prepareCurrentSource(source,{version:'5.0.1',rows},'2026-11-13',catalog,identities);
+ const prepared=prepareCurrentSource(source,{version:'5.0.2',rows},'2026-11-13',catalog,identities);
  assert.equal(prepared.rows[0].exclusion,null);
  assert.equal(prepared.rows[2].exclusion,'fallback-enabled');
  const result=mergeCurrentLeaderboards(baseline,{...snapshot,sources:snapshot.sources.map(s=>s.board===source.board?prepared:s)});
@@ -110,9 +110,9 @@ test('enabled fallback is an explicit primary-model reference; unknown identity 
  assert.equal(result.leaderboardCoverage[prepared.id].matchedConfigurations,2);
 });
 
-test('TB 4.1 is separate from AA 4.0 and preserves source provenance without inventing run dates',()=>{
+test('TB 4.1 is separate from AA 4.1 and preserves source provenance without inventing run dates',()=>{
  assert.equal(CURRENT_BOARDS.terminal_bench_4.id,'terminal_bench_v4_1');
- assert.equal(CURRENT_BOARDS.aa_terminal_bench_4.version,'4.0');
+ assert.equal(CURRENT_BOARDS.aa_terminal_bench_4.version,'4.1');
  const old=structuredClone(snapshot);const tb=old.sources.find(s=>s.board==='terminal_bench_4');tb.version='4.0';tb.id='terminal_bench_v4_0';
  assert.throws(()=>mergeCurrentLeaderboards(baseline,old),/Invalid current snapshot/);
  const model=baseline.points[0].model;
@@ -142,7 +142,7 @@ test('source-level excluded rows survive preparation and coverage without becomi
 
 test('reused AA release slugs require exact reviewed release names and never cross Ling checkpoints',()=>{
  const source={board:'aa_terminal_bench_4',adapter:'aa-terminal',url:'https://artificialanalysis.ai/leaderboards/models'};
- const parsed={version:'4.0',rows:[
+ const parsed={version:'4.1',rows:[
   {sourceId:'old',identity:'Ling 3.1 Flash',label:'Ling 3.1 Flash',releaseSlug:'ling-3-1-flash',score:33.33},
   {sourceId:'new',identity:'Ling 3.1 Flash 1019',label:'Ling 3.1 Flash 1019',releaseSlug:'ling-3-1-flash',score:32.83},
   {sourceId:'unknown',identity:'Ling 3.1 Flash future',label:'Ling 3.1 Flash future',releaseSlug:'ling-3-1-flash',score:40},

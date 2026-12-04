@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "provider": "Subquadratic",
+  "unit": "per_million_tokens",
+  "models": [
+    {
+      "id": "subq-savant-1.4",
+      "source": "https://docs.subq.ai/using-the-api/models/",
+      "additionalSources": [
+        "https://docs.subq.ai/using-the-api/release-notes/"
+      ],
+      "checkedAt": "2026-12-04",
+      "defaultVariant": "standard",
+      "variants": [
+        {
+          "id": "standard",
+          "label": {
+            "en": "SubQ API · public preview",
+            "zh": "SubQ API · 公开预览版"
+          },
+          "currency": "USD",
+          "region": "SubQ API",
+          "serviceTier": "preview",
+          "context": {
+            "min": 0,
+            "max": 4000000
+          },
+          "rates": {
+            "input": 0.1,
+            "cachedInput": 0.01,
+            "output": 0.5
+          }
+        }
+      ],
+      "notes": {
+        "en": "Public preview GA on December 2, 2026 (API ID: subq-savant-1.4, 4M context window). Same flat rates apply at any prompt length. Reasoning is always enabled (low, high, or max effort) and billed as output tokens; no separate cache-write fee is published.",
+        "zh": "2026 年 12 月 2 日开放公开预览（API ID：subq-savant-1.4，4M 上下文窗口）。全上下文长度统一单价。推理始终开启（支持 low / high / max）并按输出 tokens 计费；官方文档未公布单独的缓存写入费用。"
+      }
+    }
+  ]
+}

@@ -130,6 +130,8 @@ const MAKERS = {
   "Thinking Machines": { url: "https://thinkingmachines.ai" },
   "Thinking Machines Lab": { url: "https://thinkingmachines.ai" },
   inclusionAI: { url: "https://developer.ant-ling.com" },
+  Amazon: { zhName: "亚马逊", url: "https://aws.amazon.com/bedrock", alt: ["AWS", "Amazon Bedrock"] },
+  Subquadratic: { url: "https://docs.subq.ai", alt: ["SubQ"] },
   Other: {},
 };
 // Providers that are not also makers; the rest reuse the maker's site.
@@ -142,6 +144,7 @@ const PROVIDER_URLS = {
   Cursor: "https://cursor.com",
   Baseten: "https://www.baseten.co",
   "Thinking Machines": "https://thinkingmachines.ai",
+  OpenDesign: "https://open-design.ai",
 };
 
 // ---------------------------------------------------------------------------
@@ -221,13 +224,22 @@ const listPrice = (lp) => {
 const CONF = { high: ["High", "高"], medium: ["Medium", "中"], low: ["Low", "低"] };
 const conf = (c, lang) => CONF[c]?.[lang === "zh" ? 1 : 0] ?? c;
 const BOARD_ZH = {
+  aa_intelligence_index_v5_0_2: "AA 智力指数榜 v5.0.2",
+  aa_intelligence_index_v5_0_1: "AA 智力指数榜 v5.0.1",
   aa_intelligence_index: "AA 智力指数榜",
+  terminal_bench_v4_1: "Terminal-Bench 4.1 终端榜",
   terminal_bench_4: "Terminal-Bench 4.0 终端榜",
-  aa_terminal_bench_4: "Terminal-Bench 4.0（AA）",
+  aa_terminal_bench_v4_1: "Terminal-Bench 4.1（AA）",
+  aa_terminal_bench_4: "Terminal-Bench 4.1（AA）",
+  arena_code_current: "Code Arena 网页开发榜",
   arena_code: "Code Arena 网页开发榜",
+  arena_agent_mode_current: "Agent Arena 榜",
   arena_agent_mode: "Agent Arena 榜",
+  aa_coding_agent_index_v2_1: "AA 编程 Agent 指数榜 v2.1",
   aa_coding_agent_index: "AA 编程 Agent 指数榜",
+  open_design_arena_current: "OpenDesign 设计榜",
   open_design_arena: "OpenDesign 设计榜",
+  deepswe_v1_1: "DeepSWE v1.1",
   deepswe_1_1: "DeepSWE v1.1",
 };
 const METRIC_ZH = {

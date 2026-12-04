@@ -303,6 +303,42 @@
       "model": "gpt-5.4-mini",
       "variant": "standard",
       "inputBilling": "input-only"
+    },
+    {
+      "model": "glm-5.4",
+      "variant": "standard",
+      "inputBilling": "input-only",
+      "context": {
+        "min": 0,
+        "max": 1000000
+      }
+    },
+    {
+      "model": "minimax-m4",
+      "variant": "standard",
+      "inputBilling": "input-only",
+      "context": {
+        "min": 0,
+        "max": 1000000
+      }
+    },
+    {
+      "model": "step-5",
+      "variant": "usd-standard",
+      "inputBilling": "input-or-cache-write-same-rate",
+      "context": {
+        "min": 0,
+        "max": 1000000
+      }
+    },
+    {
+      "model": "subq-savant-1.4",
+      "variant": "standard",
+      "inputBilling": "input-only",
+      "context": {
+        "min": 0,
+        "max": 4000000
+      }
     }
   ]
 }

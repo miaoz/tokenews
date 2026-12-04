@@ -1297,6 +1297,59 @@
         "en": "Comparison default uses Singapore international standard pricing with implicit caching ($1.50/$0.075/$4.50). Single-tier pricing up to 1M context across thinking and non-thinking modes; regional, explicit-cache, batch, and domestic CNY list variants are included separately.",
         "zh": "对比默认采用新加坡国际标准档及隐式缓存价（$1.50/$0.075/$4.50）。0<Token≤1M 不分阶梯、思考与非思考同价；其余地域、显式缓存 TTL、批处理及国内站人民币标价分档列出。"
       }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "additionalSources": [
+        "https://www.alibabacloud.com/help/en/model-studio/context-cache"
+      ],
+      "checkedAt": "2026-12-04",
+      "defaultVariant": "singapore-standard",
+      "variants": [
+        {
+          "id": "singapore-standard",
+          "label": {
+            "en": "Standard · international (Singapore)",
+            "zh": "标准档 · 国际（新加坡）"
+          },
+          "currency": "USD",
+          "region": "SG",
+          "serviceTier": "standard",
+          "context": {
+            "min": 1,
+            "max": 1000000
+          },
+          "rates": {
+            "input": 0.06,
+            "cachedInput": null,
+            "output": 0.36
+          }
+        },
+        {
+          "id": "beijing-standard",
+          "label": {
+            "en": "Standard · China (Beijing)",
+            "zh": "标准档 · 中国内地（北京）"
+          },
+          "currency": "USD",
+          "region": "CN-Beijing",
+          "serviceTier": "standard",
+          "context": {
+            "min": 1,
+            "max": 1000000
+          },
+          "rates": {
+            "input": 0.057,
+            "cachedInput": null,
+            "output": 0.339
+          }
+        }
+      ],
+      "notes": {
+        "en": "0<Token≤1M single-tier list prices across thinking and non-thinking modes ($0.06/$0.36 Singapore; $0.057/$0.339 China Beijing). Alibaba Cloud context-cache documentation states qwen4-35b-a3b cache-read and cache-write rates do not follow generic ratios and require checking the Model Studio console, so cachedInput is left null.",
+        "zh": "0<Token≤1M 单一阶梯、思考与非思考同价（新加坡 $0.06/$0.36；北京 $0.057/$0.339）。阿里云上下文缓存文档注明 qwen4-35b-a3b 的缓存读写不适用通用折扣比例、需在百炼控制台查看，因此 cachedInput 保留未知。"
+      }
     }
   ]
 }

@@ -4,6 +4,62 @@
   "unit": "per_million_tokens",
   "models": [
     {
+      "id": "step-5",
+      "source": "https://platform.stepfun.ai/docs/en/pricing/details",
+      "additionalSources": [
+        "https://platform.stepfun.com/docs/zh/pricing/details",
+        "https://platform.stepfun.ai/docs/en/guides/models/step-5"
+      ],
+      "checkedAt": "2026-12-04",
+      "defaultVariant": "usd-standard",
+      "variants": [
+        {
+          "id": "usd-standard",
+          "label": {
+            "en": "StepFun International API · USD",
+            "zh": "阶跃星辰国际 API · 美元"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 1000000
+          },
+          "rates": {
+            "input": 1,
+            "cachedInput": 0.1,
+            "cacheWrite": 1,
+            "output": 2.7
+          }
+        },
+        {
+          "id": "cny-standard",
+          "label": {
+            "en": "StepFun China API · CNY",
+            "zh": "阶跃星辰国内 API · 人民币"
+          },
+          "currency": "CNY",
+          "region": "CN",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 1000000
+          },
+          "rates": {
+            "input": 7,
+            "cachedInput": 0.7,
+            "cacheWrite": 7,
+            "output": 20
+          }
+        }
+      ],
+      "notes": {
+        "en": "GA release November 30, 2026. API ID: step-5 (1M context). Official docs state cache-miss input includes writing new content to cache (same rate as ordinary input, not an extra charge). Output tokens include reasoning tokens.",
+        "zh": "2026 年 11 月 30 日正式发布，API 调用 ID：step-5（1M 上下文）。官方文档注明缓存未命中输入价已包含将新内容写入缓存的费用（不重复收费）。输出 tokens 包含推理过程。"
+      }
+    },
+    {
       "id": "step-5-preview",
       "source": "https://platform.stepfun.ai/docs/en/pricing/details",
       "additionalSources": [

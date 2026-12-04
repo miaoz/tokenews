@@ -118,11 +118,13 @@ export function parseAuditSource(adapter, body, board) {
           || r.evals.some(e=>!Number.isFinite(e.weight)||Math.abs(e.weight-1/3)>1e-9)) throw new Error('AA 2.1 component methodology mismatch');
         if (!Number.isInteger(r.safety?.fallbackAttemptCount) || r.safety.fallbackAttemptCount < 0
           || !Number.isInteger(r.safety?.attemptCount) || r.safety.attemptCount < 1 || r.safety.fallbackAttemptCount > r.safety.attemptCount) throw new Error('AA 2.1 fallback evidence missing or invalid');
-        if (typeof r.isRouter !== 'boolean' || !r.isRouter && !(r.model?.release?.name || r.model?.release?.shortName)) throw new Error('AA 2.1 model identity missing');
+        const hasLinkedRelease = Boolean(r.model?.release?.name || r.model?.release?.shortName);
+        const isUnlinkedRow = r.model === null && typeof r.display?.model === 'string' && r.display.model.trim() !== '';
+        if (typeof r.isRouter !== 'boolean' || !Object.hasOwn(r, 'model') || (!r.isRouter && !hasLinkedRelease && !isUnlinkedRow)) throw new Error('AA 2.1 model identity missing');
       }
       rows.set(r.id, { identity: r.model?.release?.name ?? r.model?.release?.shortName ?? r.displayLabel, sourceId: r.id,
         label: r.displayLabel, score: r.indexScore * 100, harness: r.agentName,
-        router: !!r.isRouter, effort: r.model?.effort?.slug ?? null,
+        router: !!r.isRouter, ...(!r.isRouter && r.model === null ? { unlinkedModel: true } : {}), effort: r.model?.effort?.slug ?? null,
         fallback: Number.isFinite(r.safety?.fallbackAttemptCount) ? r.safety.fallbackAttemptCount > 0 : null,
         fallbackEnabled: /\bDefault Fallback\b/i.test(r.displayLabel),
         meanCost: r.mean?.costUsd ?? null, medianCost: r.percentiles?.costUsd?.p50 ?? null,
@@ -217,7 +219,7 @@ export function compareAudit(source, parsed, models, configurations, aliases = {
     const resolved = Object.hasOwn(source, 'identityBySourceId')
       ? (Object.hasOwn(source.identityBySourceId ?? {}, r.sourceId) ? source.identityBySourceId[r.sourceId] : null)
       : resolveModel(r.identity, models, aliases);
-    const model = !r.router && models.some(m => m.id === resolved) ? resolved : null;
+    const model = !r.router && !r.unlinkedModel && models.some(m => m.id === resolved) ? resolved : null;
     return { ...r, model, status: r.router ? 'router-review' : !model ? 'identity-review' : !oldModels.has(model) ? 'missing-from-board' : 'tracked-model' };
   });
   return { board: source.board, source: source.url, status: 'checked', baselineVersion: source.baselineVersion,

@@ -176,7 +176,18 @@ test('AA agent 2.1 validates components and preserves measured fallback, harness
 });
 test('AA agent 2.1 rejects component changes, unknown shapes and conflicting repeated IDs',()=>{
  for(const mutate of [r=>r.evals.pop(),r=>r.evals[0].datasetIndexName='frontiercode-v1.1',r=>r.evals[0].weight=.5,
- r=>r.indexComponentCount=2,r=>r.evalCount=2,r=>r.indexScore=null,r=>r.indexScore=1.1,r=>delete r.model,r=>delete r.isRouter,
+ r=>r.indexComponentCount=2,r=>r.evalCount=2,r=>r.indexScore=null,r=>r.indexScore=1.1,r=>delete r.model,r=>r.model=null,r=>delete r.isRouter,
  r=>delete r.agentName,r=>delete r.safety,r=>r.safety.fallbackAttemptCount=-1,r=>r.safety.fallbackAttemptCount=1000]) {const row=agent21();mutate(row);assert.throws(()=>parse21([row]));}
  const row=agent21();assert.throws(()=>parse21([row,{...row,indexScore:.8}]),/Conflicting/);
+});
+
+test('AA agent 2.1 quarantines rows with model: null and display.model without inferring base models',()=>{
+ const unlinked={...agent21(),id:'agent-21-unlinked',agentName:'Devin CLI',displayLabel:'Devin CLI - GLM-5.3-Flash',display:{agent:'Devin CLI',model:'GLM-5.3-Flash'},model:null};
+ const parsed=parse21([unlinked]);
+ assert.equal(parsed.rows.length,1);
+ assert.equal(parsed.rows[0].unlinkedModel,true);
+ assert.equal(parsed.rows[0].router,false);
+ const audited=compareAudit({board:'aa_coding_agent_index',url:'https://artificialanalysis.ai/agents/coding-agents',baselineVersion:'2.1'},parsed,[{id:'glm-5.3-flash',name:'GLM 5.3 Flash'}],[],{'Devin CLI - GLM-5.3-Flash':'glm-5.3-flash'});
+ assert.equal(audited.rows[0].model,null);
+ assert.equal(audited.rows[0].status,'identity-review');
 });

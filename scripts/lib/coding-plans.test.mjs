@@ -28,7 +28,7 @@ test('Legacy fixed shared-pool mode still caps credits, and other plan fees are 
   changed.entries.find(e=>e.model==='kimi-k3.1-pro'&&e.plan==='command_code_goat').monthlyCreditsUsd=1000;
   const p=mergeCodingPlans(base,changed).points.find(p=>p.id==='command_code_goat::kimi-k3.1-pro');
   assert.ok(Math.abs(p.monthly_tokens-100/.294*1e6)<1e-6);
-  assert.ok(Math.abs(result.points.find(p=>p.id==='opencode_go::kimi-k3.1-pro').real_usd_per_mtok-.196)<1e-12);
+  assert.ok(Math.abs(result.points.find(p=>p.id==='opencode_go::kimi-k3.1-pro').real_usd_per_mtok-.049)<1e-12);
 });
 test('New Ollama credits are separate from legacy samples; original source values survive in the audit archive',()=>{
   const originals=new Map([...result.points.filter(p=>!p.price_origin),...result.supersededPoints].map(p=>[p.id,p]));
@@ -128,7 +128,7 @@ test('New upstream OpenCode Kimi and MiniMax rows are explicitly reviewed and ar
     unreviewed.entries.find(e=>e.plan==='opencode_go'&&e.model===model).replaces=[];
     assert.throws(()=>mergeCodingPlans(base,unreviewed),/overwrite/);
     const newer=structuredClone(base);
-    newer.points.find(p=>p.id===id).data_date='2026-11-05';
+    newer.points.find(p=>p.id===id).data_date=new Date(Date.parse(entry.checkedAt)+86400e3).toISOString().slice(0,10);
     assert.throws(()=>mergeCodingPlans(newer,manifest),/Newer upstream/);
   }
 });
@@ -232,4 +232,23 @@ test('GLM-5.3 Flash capacity boosts preserve prices and have visible conditional
   const m=structuredClone(manifest);mutate(m.entries.find(e=>e.id==='command_code_pro::glm-5.3-flash'));
   assert.throws(()=>mergeCodingPlans(base,m),/promotion/i);
  }
+});
+
+test('December 2026 coding plan updates cover glm-5.4, minimax-m4, ergo-1.0, subq-savant-1.4 and step-5 GA',()=>{
+ const current=mergeCodingPlans(base,manifest,{asOf:'2026-12-04'});
+ for(const id of [
+  'opencode_go::glm-5.4','opencode_go::minimax-m4','opencode_go::step-5','opencode_go::hy4-flash',
+  'command_code_goat::glm-5.4','command_code_goat::minimax-m4','command_code_goat::ergo-1.0',
+  'command_code_goat::subq-savant-1.4','command_code_goat::inkling-2-small','command_code_goat::step-5',
+  'ollama_pro_credits::glm-5.4','ollama_pro_credits::ergo-1.0','ollama_pro_credits::inkling-2-small',
+ ]) {
+  assert.ok(current.points.some(p=>p.id===id),`missing coding plan point: ${id}`);
+ }
+ assert.ok(!current.points.some(p=>p.id==='command_code_go::glm-5.4'),'GLM-5.4 requires GOAT or higher on Command Code');
+ assert.ok(!current.points.some(p=>p.id==='command_code_go::step-5-preview'),'Step 5 GA requires GOAT or higher on Command Code');
+ const ergo=current.points.find(p=>p.id==='command_code_goat::ergo-1.0');
+ assert.ok(ergo);
+ assert.equal(ergo.workload,'standard');
+ assert.equal(ergo.list_price.input,1.25);
+ assert.match(ergo.note_en,/Cache-write scenario: all 2\.5% fresh input is billed at \$1\.25\/MTok/);
 });

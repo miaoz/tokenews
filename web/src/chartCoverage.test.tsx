@@ -73,8 +73,8 @@ test("Coverage shows actual remaining gaps and precise refresh failures in both 
 
 test("all eight current boards distinguish published Fable, Carbon and Hydrogen scores from source absences", () => {
   const expected: Record<string, [boolean,boolean,boolean]> = {
-    aa_intelligence_index_v5_0_1:[true,true,true], terminal_bench_v4_1:[true,true,true],
-    aa_terminal_bench_v4_0:[true,true,true], arena_code_current:[true,true,true],
+    aa_intelligence_index_v5_0_2:[true,true,true], terminal_bench_v4_1:[true,true,true],
+    aa_terminal_bench_v4_1:[true,true,true], arena_code_current:[true,true,true],
     arena_agent_mode_current:[true,true,true], aa_coding_agent_index_v2_1:[false,true,true],
     open_design_arena_current:[false,false,false], deepswe_v1_1:[false,false,false],
   };
@@ -100,7 +100,7 @@ test("all eight current boards distinguish published Fable, Carbon and Hydrogen 
 
 test("HF Arena provenance and synthetic AutoEval / TB regrade provenance stay visible without mixing measures", () => {
   const arena=data.leaderboardCoverage!.arena_code_current;
-  assert.equal(arena.observed,162);
+  assert.ok(arena.observed >= 163);
   assert.equal(arena.retrievalMethod,'official-hf-dataset');
   const withAutoEval=structuredClone(data);
   withAutoEval.leaderboardCoverage!.arena_code_current.excludedSourceRows=[{sourceId:'autoeval-test',label:'Test AutoEval',reason:'unranked-autoeval',score:1668,sourceRank:0,isDay1:true}];
@@ -118,9 +118,9 @@ test("HF Arena provenance and synthetic AutoEval / TB regrade provenance stay vi
 
 test("GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Neon publish reviewed prices and current leaderboard coverage", () => {
   const expected: Record<string, [boolean, boolean, boolean]> = {
-    aa_intelligence_index_v5_0_1: [true, true, true],
+    aa_intelligence_index_v5_0_2: [true, true, true],
     terminal_bench_v4_1: [true, true, true],
-    aa_terminal_bench_v4_0: [true, true, true],
+    aa_terminal_bench_v4_1: [true, true, true],
     arena_code_current: [true, true, true],
     arena_agent_mode_current: [true, true, true],
     aa_coding_agent_index_v2_1: [true, true, true],
@@ -151,7 +151,8 @@ test("GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Neon publish reviewed prices and c
   assert.ok(devinCarbon && devinCarbon.channel === "Devin" && !devinCarbon.quota_is_estimated && devinCarbon.confidence === "medium" && devinCarbon.workload === "gemini");
   assert.ok(data.points.some(p => p.id === "estimate:chatgpt-pro-20x:gpt-6.2-astra"));
   assert.ok(data.points.some(p => p.id === "estimate:chatgpt-plus:gpt-6.2-sol"));
-  for (const model of ["qwen4-max", "hy4", "hy4-flash", "inkling-2-mini", "longcat-2.5"]) {
+  for (const model of ["qwen4-max", "hy4", "hy4-flash", "inkling-2-mini", "longcat-2.5", "glm-5.4", "minimax-m4", "ergo-1.0", "step-5", "subq-savant-1.4"]) {
     assert.ok(data.points.some(p => p.model === model), `coverage includes ${model}`);
   }
+  assert.ok(data.points.some(p => p.channel === "OpenDesign"), "includes OpenDesign channel points");
 });

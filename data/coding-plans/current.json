@@ -147,44 +147,45 @@
       "plan": "opencode_go",
       "model": "kimi-k3.1-pro",
       "endpoint": "kimi-k3.1-pro",
-      "checkedAt": "2026-11-04",
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "identitySource": "https://x.com/opencode/status/2113699251616412056",
+      "checkedAt": "2026-12-04",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
       "identityNote": {
-        "zh": "仅对应公开型号；不代表此渠道、框架或推理强度的实测成绩。",
-        "en": "Public model identity only; not a benchmark of this channel, harness or reasoning effort."
+        "en": "Updated OpenCode Go monthly allowance ($60 Go / $120 Go Plus / $65 Go Teams) verified via live models API and landing page.",
+        "zh": "根据 OpenCode Go 官方 models API 与落地页实测更新月额度（Go $60 / Go Plus $120 / Go Teams $65）。"
       },
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.2,
-        "cacheWrite": 2.0
+        "cacheWrite": 2
       },
-      "monthlyCreditsUsd": 15.0,
+      "monthlyCreditsUsd": 60,
       "replaces": [
         "opencode_go::kimi-k3.1-pro"
       ]
     },
     {
       "plan": "opencode_go",
-      "model": "step-5-preview",
-      "endpoint": "step-5-preview",
-      "checkedAt": "2026-11-04",
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "model": "step-5",
+      "endpoint": "step-5",
+      "checkedAt": "2026-12-04",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
       "identityNote": {
-        "zh": "仅对应公开型号；不代表此渠道、框架或推理强度的实测成绩。",
-        "en": "Public model identity only; not a benchmark of this channel, harness or reasoning effort."
+        "en": "Step 5 GA replaced step-5-preview at the same three-part price ($1/$2.70/cached $0.10) and monthly credits.",
+        "zh": "Step 5 正式版替代 step-5-preview，沿用相同三段费率（$1/$2.70/缓存读 $0.10）与月额度。"
       },
       "rates": {
-        "input": 1.0,
+        "input": 1,
         "output": 2.7,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 15.0,
+      "monthlyCreditsUsd": 15,
       "replaces": [
-        "opencode_go::step-5-preview"
-      ]
+        "opencode_go::step-5"
+      ],
+      "id": "opencode_go::step-5"
     },
     {
       "plan": "opencode_go",
@@ -202,7 +203,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "replaces": [
         "opencode_go::minimax-m3.1-flash"
       ]
@@ -223,7 +224,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "id": "opencode_go::deepseek-v4.1-flash::off-peak",
       "scope": {
         "zh": "低峰",
@@ -246,7 +247,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "id": "opencode_go::deepseek-v4.1-flash",
       "scope": {
         "zh": "高峰",
@@ -260,38 +261,39 @@
       "plan": "opencode_go_plus",
       "model": "kimi-k3.1-pro",
       "endpoint": "kimi-k3.1-pro",
-      "checkedAt": "2026-11-04",
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "identitySource": "https://x.com/opencode/status/2113699251616412056",
+      "checkedAt": "2026-12-04",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
       "identityNote": {
-        "zh": "仅对应公开型号；不代表此渠道、框架或推理强度的实测成绩。",
-        "en": "Public model identity only; not a benchmark of this channel, harness or reasoning effort."
+        "en": "Updated OpenCode Go monthly allowance ($60 Go / $120 Go Plus / $65 Go Teams) verified via live models API and landing page.",
+        "zh": "根据 OpenCode Go 官方 models API 与落地页实测更新月额度（Go $60 / Go Plus $120 / Go Teams $65）。"
       },
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.2,
-        "cacheWrite": 2.0
+        "cacheWrite": 2
       },
-      "monthlyCreditsUsd": 60.0
+      "monthlyCreditsUsd": 120
     },
     {
       "plan": "opencode_go_plus",
-      "model": "step-5-preview",
-      "endpoint": "step-5-preview",
-      "checkedAt": "2026-11-04",
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "model": "step-5",
+      "endpoint": "step-5",
+      "checkedAt": "2026-12-04",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
       "identityNote": {
-        "zh": "仅对应公开型号；不代表此渠道、框架或推理强度的实测成绩。",
-        "en": "Public model identity only; not a benchmark of this channel, harness or reasoning effort."
+        "en": "Step 5 GA replaced step-5-preview at the same three-part price ($1/$2.70/cached $0.10) and monthly credits.",
+        "zh": "Step 5 正式版替代 step-5-preview，沿用相同三段费率（$1/$2.70/缓存读 $0.10）与月额度。"
       },
       "rates": {
-        "input": 1.0,
+        "input": 1,
         "output": 2.7,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 60.0
+      "monthlyCreditsUsd": 60,
+      "id": "opencode_go_plus::step-5"
     },
     {
       "plan": "opencode_go_plus",
@@ -309,7 +311,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 80.0
+      "monthlyCreditsUsd": 80
     },
     {
       "plan": "opencode_go_plus",
@@ -327,7 +329,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 200.0,
+      "monthlyCreditsUsd": 200,
       "id": "opencode_go_plus::deepseek-v4.1-flash::off-peak",
       "scope": {
         "zh": "低峰",
@@ -350,7 +352,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 200.0,
+      "monthlyCreditsUsd": 200,
       "id": "opencode_go_plus::deepseek-v4.1-flash",
       "scope": {
         "zh": "高峰",
@@ -361,38 +363,39 @@
       "plan": "opencode_go_teams",
       "model": "kimi-k3.1-pro",
       "endpoint": "kimi-k3.1-pro",
-      "checkedAt": "2026-11-04",
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "identitySource": "https://x.com/opencode/status/2113699251616412056",
+      "checkedAt": "2026-12-04",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
       "identityNote": {
-        "zh": "仅对应公开型号；不代表此渠道、框架或推理强度的实测成绩。",
-        "en": "Public model identity only; not a benchmark of this channel, harness or reasoning effort."
+        "en": "Updated OpenCode Go monthly allowance ($60 Go / $120 Go Plus / $65 Go Teams) verified via live models API and landing page.",
+        "zh": "根据 OpenCode Go 官方 models API 与落地页实测更新月额度（Go $60 / Go Plus $120 / Go Teams $65）。"
       },
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.2,
-        "cacheWrite": 2.0
+        "cacheWrite": 2
       },
-      "monthlyCreditsUsd": 20.0
+      "monthlyCreditsUsd": 65
     },
     {
       "plan": "opencode_go_teams",
-      "model": "step-5-preview",
-      "endpoint": "step-5-preview",
-      "checkedAt": "2026-11-04",
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "model": "step-5",
+      "endpoint": "step-5",
+      "checkedAt": "2026-12-04",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
       "identityNote": {
-        "zh": "仅对应公开型号；不代表此渠道、框架或推理强度的实测成绩。",
-        "en": "Public model identity only; not a benchmark of this channel, harness or reasoning effort."
+        "en": "Step 5 GA replaced step-5-preview at the same three-part price ($1/$2.70/cached $0.10) and monthly credits.",
+        "zh": "Step 5 正式版替代 step-5-preview，沿用相同三段费率（$1/$2.70/缓存读 $0.10）与月额度。"
       },
       "rates": {
-        "input": 1.0,
+        "input": 1,
         "output": 2.7,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 20.0
+      "monthlyCreditsUsd": 20,
+      "id": "opencode_go_teams::step-5"
     },
     {
       "plan": "opencode_go_teams",
@@ -410,7 +413,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 25.0
+      "monthlyCreditsUsd": 25
     },
     {
       "plan": "opencode_go_teams",
@@ -428,7 +431,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 105.0,
+      "monthlyCreditsUsd": 105,
       "id": "opencode_go_teams::deepseek-v4.1-flash::off-peak",
       "scope": {
         "zh": "低峰",
@@ -451,7 +454,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 105.0,
+      "monthlyCreditsUsd": 105,
       "id": "opencode_go_teams::deepseek-v4.1-flash",
       "scope": {
         "zh": "高峰",
@@ -474,7 +477,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "id": "command_code_goat::deepseek-v4.1-flash::off-peak",
       "scope": {
         "zh": "低峰",
@@ -497,7 +500,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "id": "command_code_goat::deepseek-v4.1-flash",
       "scope": {
         "zh": "高峰",
@@ -540,7 +543,7 @@
         "output": 0.9,
         "cache": 0.06
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::ling-3.1-flash-1019",
       "replaces": [
@@ -558,11 +561,11 @@
       "source": "https://commandcode.ai/docs/plans/goat",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.2
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::kimi-k3.1-pro",
       "identityNote": {
@@ -581,7 +584,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::minimax-m3.1-flash",
       "identityNote": {
@@ -600,7 +603,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::muse-spark-open",
       "identityNote": {
@@ -619,7 +622,7 @@
         "output": 0.5,
         "cache": 0.04
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::nemotron-3.5-super-vl",
       "identityNote": {
@@ -643,7 +646,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 60.0,
+      "monthlyCreditsUsd": 60,
       "scope": {
         "zh": "高峰",
         "en": "Peak"
@@ -665,7 +668,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 60.0,
+      "monthlyCreditsUsd": 60,
       "scope": {
         "zh": "低峰",
         "en": "Off-peak"
@@ -688,7 +691,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 60.0
+      "monthlyCreditsUsd": 60
     },
     {
       "plan": "ollama_pro_credits",
@@ -706,7 +709,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 60.0
+      "monthlyCreditsUsd": 60
     },
     {
       "plan": "ollama_max_credits",
@@ -724,7 +727,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "scope": {
         "zh": "高峰",
         "en": "Peak"
@@ -746,7 +749,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "scope": {
         "zh": "低峰",
         "en": "Off-peak"
@@ -769,7 +772,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 300.0
+      "monthlyCreditsUsd": 300
     },
     {
       "plan": "ollama_max_credits",
@@ -787,7 +790,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 300.0
+      "monthlyCreditsUsd": 300
     },
     {
       "plan": "ollama_team_credits",
@@ -805,7 +808,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 1000.0,
+      "monthlyCreditsUsd": 1000,
       "scope": {
         "zh": "高峰",
         "en": "Peak"
@@ -827,7 +830,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 1000.0,
+      "monthlyCreditsUsd": 1000,
       "scope": {
         "zh": "低峰",
         "en": "Off-peak"
@@ -850,7 +853,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 1000.0
+      "monthlyCreditsUsd": 1000
     },
     {
       "plan": "ollama_team_credits",
@@ -868,7 +871,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 1000.0
+      "monthlyCreditsUsd": 1000
     },
     {
       "plan": "command_code_go",
@@ -881,7 +884,7 @@
         "output": 0.5,
         "cache": 0.03
       },
-      "monthlyCreditsUsd": 10.0,
+      "monthlyCreditsUsd": 10,
       "checkedAt": "2026-11-15",
       "id": "command_code_go::glm-5.3-flash",
       "identityNote": {
@@ -902,7 +905,7 @@
         "output": 4.4,
         "cache": 0.26
       },
-      "monthlyCreditsUsd": 10.0,
+      "monthlyCreditsUsd": 10,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::glm-5.3",
       "identityNote": {
@@ -917,12 +920,12 @@
       "source": "https://commandcode.ai/docs/plans/go",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 7.0,
+      "monthlyCreditsUsd": 7,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::qwen3.8-max",
       "identityNote": {
@@ -938,11 +941,11 @@
       "source": "https://commandcode.ai/docs/plans/go",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25
       },
-      "monthlyCreditsUsd": 7.0,
+      "monthlyCreditsUsd": 7,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::qwen3.8-max-0902",
       "identityNote": {
@@ -961,7 +964,7 @@
         "output": 0.9,
         "cache": 0.06
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::ling-3.1-flash-1019",
       "identityNote": {
@@ -976,11 +979,11 @@
       "source": "https://commandcode.ai/docs/plans/go",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.2
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::kimi-k3.1-pro",
       "identityNote": {
@@ -999,7 +1002,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::qwen3.8-omni-flash",
       "identityNote": {
@@ -1018,7 +1021,7 @@
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::hy4-preview",
       "identityNote": {
@@ -1037,7 +1040,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::minimax-m3.1-flash",
       "identityNote": {
@@ -1056,7 +1059,7 @@
         "output": 0.64,
         "cache": 0.02
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::ornith-1.5-122b",
       "identityNote": {
@@ -1075,7 +1078,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::qwen3.8-flash",
       "identityNote": {
@@ -1094,7 +1097,7 @@
         "output": 1.25,
         "cache": 0.075
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::glm-5.3-flashx",
       "identityNote": {
@@ -1113,7 +1116,7 @@
         "output": 0.2,
         "cache": 0.002
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::muse-spark-1.3-contributor",
       "identityNote": {
@@ -1132,7 +1135,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::muse-spark-open",
       "identityNote": {
@@ -1151,7 +1154,7 @@
         "output": 0.87,
         "cache": 0.0036
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::mimo-v2.6-pro",
       "identityNote": {
@@ -1170,28 +1173,9 @@
         "output": 0.28,
         "cache": 0.0028
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::mimo-v2.6-flash",
-      "identityNote": {
-        "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
-        "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
-      }
-    },
-    {
-      "plan": "command_code_go",
-      "model": "step-5-preview",
-      "endpoint": "stepfun/Step-5-Preview",
-      "source": "https://commandcode.ai/docs/plans/go",
-      "identitySource": "https://commandcode.ai/changelog",
-      "rates": {
-        "input": 1.0,
-        "output": 2.7,
-        "cache": 0.05
-      },
-      "monthlyCreditsUsd": 6.0,
-      "checkedAt": "2026-11-04",
-      "id": "command_code_go::step-5-preview",
       "identityNote": {
         "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
         "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
@@ -1208,7 +1192,7 @@
         "output": 0.5,
         "cache": 0.04
       },
-      "monthlyCreditsUsd": 6.0,
+      "monthlyCreditsUsd": 6,
       "checkedAt": "2026-11-04",
       "id": "command_code_go::nemotron-3.5-super-vl",
       "identityNote": {
@@ -1232,7 +1216,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 10.0,
+      "monthlyCreditsUsd": 10,
       "id": "command_code_go::deepseek-v4.1-flash",
       "scope": {
         "zh": "高峰",
@@ -1255,7 +1239,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 10.0,
+      "monthlyCreditsUsd": 10,
       "id": "command_code_go::deepseek-v4.1-flash::off-peak",
       "scope": {
         "en": "Off-peak",
@@ -1273,7 +1257,7 @@
         "output": 0.5,
         "cache": 0.03
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "checkedAt": "2026-11-15",
       "id": "command_code_goat::glm-5.3-flash",
       "identityNote": {
@@ -1293,12 +1277,12 @@
       "source": "https://commandcode.ai/docs/plans/goat",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::qwen3.8-max",
       "identityNote": {
@@ -1321,7 +1305,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::qwen3.8-omni-flash",
       "identityNote": {
@@ -1339,12 +1323,12 @@
       "source": "https://commandcode.ai/docs/plans/goat",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 4.0,
-        "output": 12.0,
+        "input": 4,
+        "output": 12,
         "cache": 0.5,
-        "cacheWrite": 5.0
+        "cacheWrite": 5
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::qwen3.8-max-prime",
       "identityNote": {
@@ -1360,11 +1344,11 @@
       "source": "https://commandcode.ai/docs/plans/goat",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::qwen3.8-max-0902",
       "identityNote": {
@@ -1386,7 +1370,7 @@
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::hy4-preview",
       "identityNote": {
@@ -1408,7 +1392,7 @@
         "output": 0.64,
         "cache": 0.02
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::ornith-1.5-122b",
       "identityNote": {
@@ -1427,7 +1411,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::qwen3.8-flash",
       "identityNote": {
@@ -1449,7 +1433,7 @@
         "output": 1.25,
         "cache": 0.075
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::glm-5.3-flashx",
       "identityNote": {
@@ -1493,7 +1477,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::muse-spark-1.3",
       "identityNote": {
@@ -1515,7 +1499,7 @@
         "output": 0.2,
         "cache": 0.002
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::muse-spark-1.3-contributor",
       "identityNote": {
@@ -1537,7 +1521,7 @@
         "output": 0.87,
         "cache": 0.0036
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::mimo-v2.6-pro",
       "identityNote": {
@@ -1559,7 +1543,7 @@
         "output": 0.28,
         "cache": 0.0028
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_goat::mimo-v2.6-flash",
       "identityNote": {
@@ -1572,24 +1556,24 @@
     },
     {
       "plan": "command_code_goat",
-      "model": "step-5-preview",
-      "endpoint": "stepfun/Step-5-Preview",
+      "model": "step-5",
+      "endpoint": "stepfun/Step-5",
       "source": "https://commandcode.ai/docs/plans/goat",
-      "identitySource": "https://commandcode.ai/changelog",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
       "rates": {
-        "input": 1.0,
+        "input": 1,
         "output": 2.7,
-        "cache": 0.05
+        "cache": 0.1
       },
-      "monthlyCreditsUsd": 20.0,
-      "checkedAt": "2026-11-04",
-      "id": "command_code_goat::step-5-preview",
+      "monthlyCreditsUsd": 20,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_goat::step-5",
       "identityNote": {
-        "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
-        "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
+        "en": "Step 5 GA replaced step-5-preview with $0.10/MTok cached read; minimum plan tier moved to GOAT.",
+        "zh": "Step 5 正式版替代 step-5-preview，缓存读取单价调整为 $0.10/MTok；最低可用套餐升至 GOAT。"
       },
       "replaces": [
-        "command_code_goat::step-5-preview"
+        "command_code_goat::step-5"
       ]
     },
     {
@@ -1603,7 +1587,7 @@
         "output": 0.5,
         "cache": 0.03
       },
-      "monthlyCreditsUsd": 110.0,
+      "monthlyCreditsUsd": 110,
       "checkedAt": "2026-11-15",
       "id": "command_code_pro::glm-5.3-flash",
       "identityNote": {
@@ -1624,7 +1608,7 @@
         "output": 0.9,
         "cache": 0.06
       },
-      "monthlyCreditsUsd": 110.0,
+      "monthlyCreditsUsd": 110,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::ling-3.1-flash-1019",
       "identityNote": {
@@ -1639,12 +1623,12 @@
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::qwen3.8-max",
       "identityNote": {
@@ -1660,12 +1644,12 @@
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 1.0,
-        "output": 5.0,
+        "input": 1,
+        "output": 5,
         "cache": 0.05,
         "cacheWrite": 1.25
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "scope": {
         "en": "≤272K context; cache-write input",
         "zh": "≤272K 上下文；新输入按缓存写入计费"
@@ -1685,12 +1669,12 @@
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
+        "input": 2,
         "output": 7.5,
         "cache": 0.1,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "scope": {
         "en": ">272K context; cache-write input",
         "zh": ">272K 上下文；新输入按缓存写入计费"
@@ -1710,11 +1694,11 @@
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::gemini-4-argon",
       "identityNote": {
@@ -1729,11 +1713,11 @@
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.2
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::kimi-k3.1-pro",
       "identityNote": {
@@ -1752,7 +1736,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::qwen3.8-omni-flash",
       "identityNote": {
@@ -1767,12 +1751,12 @@
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 4.0,
-        "output": 12.0,
+        "input": 4,
+        "output": 12,
         "cache": 0.5,
-        "cacheWrite": 5.0
+        "cacheWrite": 5
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::qwen3.8-max-prime",
       "identityNote": {
@@ -1788,11 +1772,11 @@
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::qwen3.8-max-0902",
       "identityNote": {
@@ -1811,7 +1795,7 @@
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::hy4-preview",
       "identityNote": {
@@ -1830,7 +1814,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::minimax-m3.1-flash",
       "identityNote": {
@@ -1849,7 +1833,7 @@
         "output": 0.64,
         "cache": 0.02
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::ornith-1.5-122b",
       "identityNote": {
@@ -1868,7 +1852,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::qwen3.8-flash",
       "identityNote": {
@@ -1887,7 +1871,7 @@
         "output": 1.25,
         "cache": 0.075
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::glm-5.3-flashx",
       "identityNote": {
@@ -1925,7 +1909,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::muse-spark-1.3",
       "identityNote": {
@@ -1944,7 +1928,7 @@
         "output": 0.2,
         "cache": 0.002
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::muse-spark-1.3-contributor",
       "identityNote": {
@@ -1963,7 +1947,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::muse-spark-open",
       "identityNote": {
@@ -1982,7 +1966,7 @@
         "output": 0.87,
         "cache": 0.0036
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::mimo-v2.6-pro",
       "identityNote": {
@@ -2001,7 +1985,7 @@
         "output": 0.28,
         "cache": 0.0028
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::mimo-v2.6-flash",
       "identityNote": {
@@ -2011,21 +1995,21 @@
     },
     {
       "plan": "command_code_pro",
-      "model": "step-5-preview",
-      "endpoint": "stepfun/Step-5-Preview",
+      "model": "step-5",
+      "endpoint": "stepfun/Step-5",
       "source": "https://commandcode.ai/docs/plans/pro",
-      "identitySource": "https://commandcode.ai/changelog",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
       "rates": {
-        "input": 1.0,
+        "input": 1,
         "output": 2.7,
-        "cache": 0.05
+        "cache": 0.1
       },
-      "monthlyCreditsUsd": 30.0,
-      "checkedAt": "2026-11-04",
-      "id": "command_code_pro::step-5-preview",
+      "monthlyCreditsUsd": 30,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_pro::step-5",
       "identityNote": {
-        "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
-        "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
+        "en": "Step 5 GA replaced step-5-preview with $0.10/MTok cached read; minimum plan tier moved to GOAT.",
+        "zh": "Step 5 正式版替代 step-5-preview，缓存读取单价调整为 $0.10/MTok；最低可用套餐升至 GOAT。"
       }
     },
     {
@@ -2039,7 +2023,7 @@
         "output": 0.5,
         "cache": 0.04
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "checkedAt": "2026-11-04",
       "id": "command_code_pro::nemotron-3.5-super-vl",
       "identityNote": {
@@ -2063,7 +2047,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 110.0,
+      "monthlyCreditsUsd": 110,
       "id": "command_code_pro::deepseek-v4.1-flash",
       "scope": {
         "zh": "高峰",
@@ -2086,7 +2070,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 110.0,
+      "monthlyCreditsUsd": 110,
       "id": "command_code_pro::deepseek-v4.1-flash::off-peak",
       "scope": {
         "en": "Off-peak",
@@ -2104,7 +2088,7 @@
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::hy4-preview",
       "identityNote": {
@@ -2119,11 +2103,11 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.2
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::kimi-k3.1-pro",
       "identityNote": {
@@ -2142,7 +2126,7 @@
         "output": 0.5,
         "cache": 0.03
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::glm-5.3-flash",
       "identityNote": {
@@ -2161,7 +2145,7 @@
         "output": 1.25,
         "cache": 0.075
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::glm-5.3-flashx",
       "identityNote": {
@@ -2180,7 +2164,7 @@
         "output": 4.4,
         "cache": 0.26
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::glm-5.3",
       "identityNote": {
@@ -2199,7 +2183,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::minimax-m3.1-flash",
       "identityNote": {
@@ -2218,7 +2202,7 @@
         "output": 0.64,
         "cache": 0.02
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::ornith-1.5-122b",
       "identityNote": {
@@ -2237,7 +2221,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::qwen3.8-omni-flash",
       "identityNote": {
@@ -2252,12 +2236,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 4.0,
-        "output": 12.0,
+        "input": 4,
+        "output": 12,
         "cache": 0.5,
-        "cacheWrite": 5.0
+        "cacheWrite": 5
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::qwen3.8-max-prime",
       "identityNote": {
@@ -2273,11 +2257,11 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::qwen3.8-max-0902",
       "identityNote": {
@@ -2292,12 +2276,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::qwen3.8-max",
       "identityNote": {
@@ -2317,7 +2301,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::qwen3.8-flash",
       "identityNote": {
@@ -2336,7 +2320,7 @@
         "output": 0.9,
         "cache": 0.06
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::ling-3.1-flash-1019",
       "identityNote": {
@@ -2346,21 +2330,21 @@
     },
     {
       "plan": "command_code_max_10",
-      "model": "step-5-preview",
-      "endpoint": "stepfun/Step-5-Preview",
+      "model": "step-5",
+      "endpoint": "stepfun/Step-5",
       "source": "https://commandcode.ai/docs/plans/max",
-      "identitySource": "https://commandcode.ai/changelog",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
       "rates": {
-        "input": 1.0,
+        "input": 1,
         "output": 2.7,
-        "cache": 0.05
+        "cache": 0.1
       },
-      "monthlyCreditsUsd": 150.0,
-      "checkedAt": "2026-11-04",
-      "id": "command_code_max_10::step-5-preview",
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_10::step-5",
       "identityNote": {
-        "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
-        "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
+        "en": "Step 5 GA replaced step-5-preview with $0.10/MTok cached read; minimum plan tier moved to GOAT.",
+        "zh": "Step 5 正式版替代 step-5-preview，缓存读取单价调整为 $0.10/MTok；最低可用套餐升至 GOAT。"
       }
     },
     {
@@ -2374,7 +2358,7 @@
         "output": 0.87,
         "cache": 0.0036
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::mimo-v2.6-pro",
       "identityNote": {
@@ -2393,7 +2377,7 @@
         "output": 0.28,
         "cache": 0.0028
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::mimo-v2.6-flash",
       "identityNote": {
@@ -2412,7 +2396,7 @@
         "output": 0.5,
         "cache": 0.04
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::nemotron-3.5-super-vl",
       "identityNote": {
@@ -2427,12 +2411,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.1,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "scope": {
         "en": "≤272K context; cache-write input",
         "zh": "≤272K 上下文；新输入按缓存写入计费"
@@ -2452,12 +2436,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 4.0,
-        "output": 15.0,
+        "input": 4,
+        "output": 15,
         "cache": 0.2,
-        "cacheWrite": 5.0
+        "cacheWrite": 5
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "scope": {
         "en": ">272K context; cache-write input",
         "zh": ">272K 上下文；新输入按缓存写入计费"
@@ -2477,12 +2461,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 1.0,
-        "output": 5.0,
+        "input": 1,
+        "output": 5,
         "cache": 0.05,
         "cacheWrite": 1.25
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "scope": {
         "en": "≤272K context; cache-write input",
         "zh": "≤272K 上下文；新输入按缓存写入计费"
@@ -2502,12 +2486,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
+        "input": 2,
         "output": 7.5,
         "cache": 0.1,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "scope": {
         "en": ">272K context; cache-write input",
         "zh": ">272K 上下文；新输入按缓存写入计费"
@@ -2527,11 +2511,11 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::gemini-4-argon",
       "identityNote": {
@@ -2546,11 +2530,11 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 4.0,
-        "output": 20.0,
+        "input": 4,
+        "output": 20,
         "cache": 0.2
       },
-      "monthlyCreditsUsd": 100.0,
+      "monthlyCreditsUsd": 100,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::muse-wonder",
       "identityNote": {
@@ -2569,7 +2553,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::muse-spark-1.3",
       "identityNote": {
@@ -2588,7 +2572,7 @@
         "output": 0.2,
         "cache": 0.002
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::muse-spark-1.3-contributor",
       "identityNote": {
@@ -2607,7 +2591,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_10::muse-spark-open",
       "identityNote": {
@@ -2631,7 +2615,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "id": "command_code_max_10::deepseek-v4.1-flash",
       "scope": {
         "zh": "高峰",
@@ -2654,7 +2638,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 150.0,
+      "monthlyCreditsUsd": 150,
       "id": "command_code_max_10::deepseek-v4.1-flash::off-peak",
       "scope": {
         "en": "Off-peak",
@@ -2672,7 +2656,7 @@
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::hy4-preview",
       "identityNote": {
@@ -2687,11 +2671,11 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.2
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::kimi-k3.1-pro",
       "identityNote": {
@@ -2710,7 +2694,7 @@
         "output": 0.5,
         "cache": 0.03
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::glm-5.3-flash",
       "identityNote": {
@@ -2729,7 +2713,7 @@
         "output": 1.25,
         "cache": 0.075
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::glm-5.3-flashx",
       "identityNote": {
@@ -2748,7 +2732,7 @@
         "output": 4.4,
         "cache": 0.26
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::glm-5.3",
       "identityNote": {
@@ -2767,7 +2751,7 @@
         "output": 0.6,
         "cache": 0.015
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::minimax-m3.1-flash",
       "identityNote": {
@@ -2786,7 +2770,7 @@
         "output": 0.64,
         "cache": 0.02
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::ornith-1.5-122b",
       "identityNote": {
@@ -2805,7 +2789,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::qwen3.8-omni-flash",
       "identityNote": {
@@ -2820,12 +2804,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 4.0,
-        "output": 12.0,
+        "input": 4,
+        "output": 12,
         "cache": 0.5,
-        "cacheWrite": 5.0
+        "cacheWrite": 5
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::qwen3.8-max-prime",
       "identityNote": {
@@ -2841,11 +2825,11 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::qwen3.8-max-0902",
       "identityNote": {
@@ -2860,12 +2844,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::qwen3.8-max",
       "identityNote": {
@@ -2885,7 +2869,7 @@
         "output": 0.47,
         "cache": 0.016
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::qwen3.8-flash",
       "identityNote": {
@@ -2904,7 +2888,7 @@
         "output": 0.9,
         "cache": 0.06
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::ling-3.1-flash-1019",
       "identityNote": {
@@ -2914,21 +2898,21 @@
     },
     {
       "plan": "command_code_max_20",
-      "model": "step-5-preview",
-      "endpoint": "stepfun/Step-5-Preview",
+      "model": "step-5",
+      "endpoint": "stepfun/Step-5",
       "source": "https://commandcode.ai/docs/plans/max",
-      "identitySource": "https://commandcode.ai/changelog",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
       "rates": {
-        "input": 1.0,
+        "input": 1,
         "output": 2.7,
-        "cache": 0.05
+        "cache": 0.1
       },
-      "monthlyCreditsUsd": 300.0,
-      "checkedAt": "2026-11-04",
-      "id": "command_code_max_20::step-5-preview",
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_20::step-5",
       "identityNote": {
-        "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
-        "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
+        "en": "Step 5 GA replaced step-5-preview with $0.10/MTok cached read; minimum plan tier moved to GOAT.",
+        "zh": "Step 5 正式版替代 step-5-preview，缓存读取单价调整为 $0.10/MTok；最低可用套餐升至 GOAT。"
       }
     },
     {
@@ -2942,7 +2926,7 @@
         "output": 0.87,
         "cache": 0.0036
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::mimo-v2.6-pro",
       "identityNote": {
@@ -2961,7 +2945,7 @@
         "output": 0.28,
         "cache": 0.0028
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::mimo-v2.6-flash",
       "identityNote": {
@@ -2980,7 +2964,7 @@
         "output": 0.5,
         "cache": 0.04
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::nemotron-3.5-super-vl",
       "identityNote": {
@@ -2995,12 +2979,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.1,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 200.0,
+      "monthlyCreditsUsd": 200,
       "scope": {
         "en": "≤272K context; cache-write input",
         "zh": "≤272K 上下文；新输入按缓存写入计费"
@@ -3020,12 +3004,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 4.0,
-        "output": 15.0,
+        "input": 4,
+        "output": 15,
         "cache": 0.2,
-        "cacheWrite": 5.0
+        "cacheWrite": 5
       },
-      "monthlyCreditsUsd": 200.0,
+      "monthlyCreditsUsd": 200,
       "scope": {
         "en": ">272K context; cache-write input",
         "zh": ">272K 上下文；新输入按缓存写入计费"
@@ -3045,12 +3029,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 1.0,
-        "output": 5.0,
+        "input": 1,
+        "output": 5,
         "cache": 0.05,
         "cacheWrite": 1.25
       },
-      "monthlyCreditsUsd": 200.0,
+      "monthlyCreditsUsd": 200,
       "scope": {
         "en": "≤272K context; cache-write input",
         "zh": "≤272K 上下文；新输入按缓存写入计费"
@@ -3070,12 +3054,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
+        "input": 2,
         "output": 7.5,
         "cache": 0.1,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 200.0,
+      "monthlyCreditsUsd": 200,
       "scope": {
         "en": ">272K context; cache-write input",
         "zh": ">272K 上下文；新输入按缓存写入计费"
@@ -3095,11 +3079,11 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 200.0,
+      "monthlyCreditsUsd": 200,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::gemini-4-argon",
       "identityNote": {
@@ -3114,11 +3098,11 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 4.0,
-        "output": 20.0,
+        "input": 4,
+        "output": 20,
         "cache": 0.2
       },
-      "monthlyCreditsUsd": 200.0,
+      "monthlyCreditsUsd": 200,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::muse-wonder",
       "identityNote": {
@@ -3137,7 +3121,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::muse-spark-1.3",
       "identityNote": {
@@ -3156,7 +3140,7 @@
         "output": 0.2,
         "cache": 0.002
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::muse-spark-1.3-contributor",
       "identityNote": {
@@ -3175,7 +3159,7 @@
         "output": 4.25,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "checkedAt": "2026-11-04",
       "id": "command_code_max_20::muse-spark-open",
       "identityNote": {
@@ -3199,7 +3183,7 @@
         "output": 1.2,
         "cache": 0.006
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "id": "command_code_max_20::deepseek-v4.1-flash",
       "scope": {
         "zh": "高峰",
@@ -3222,7 +3206,7 @@
         "output": 0.6,
         "cache": 0.003
       },
-      "monthlyCreditsUsd": 300.0,
+      "monthlyCreditsUsd": 300,
       "id": "command_code_max_20::deepseek-v4.1-flash::off-peak",
       "scope": {
         "en": "Off-peak",
@@ -3240,7 +3224,7 @@
         "output": 0.5,
         "cache": 0.03
       },
-      "monthlyCreditsUsd": 60.0,
+      "monthlyCreditsUsd": 60,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3262,7 +3246,7 @@
         "output": 4.4,
         "cache": 0.26
       },
-      "monthlyCreditsUsd": 200.0,
+      "monthlyCreditsUsd": 200,
       "identityNote": {
         "en": "Standing $200/month Go limit verified live after the November 22 promotional boost ended; matches the official models API and Go documentation.",
         "zh": "11 月 22 日促销结束后实测核验恢复为 Go 常设 $200 月额度，与官方 models API 及 Go 文档一致。"
@@ -3284,7 +3268,7 @@
         "output": 0.28,
         "cache": 0.0028
       },
-      "monthlyCreditsUsd": 60.0,
+      "monthlyCreditsUsd": 60,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3306,7 +3290,7 @@
         "output": 0.87,
         "cache": 0.003625
       },
-      "monthlyCreditsUsd": 15.0,
+      "monthlyCreditsUsd": 15,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3328,7 +3312,7 @@
         "output": 0.2,
         "cache": 0.002
       },
-      "monthlyCreditsUsd": 60.0,
+      "monthlyCreditsUsd": 60,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3346,12 +3330,12 @@
       "source": "https://opencode.ai/v2/docs/console/go/",
       "identitySource": "https://opencode.ai/v2/docs/console/go/",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 15.0,
+      "monthlyCreditsUsd": 15,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3375,7 +3359,7 @@
         "cache": 0.016,
         "cacheWrite": 0.2
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3398,7 +3382,7 @@
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 30.0,
+      "monthlyCreditsUsd": 30,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3413,14 +3397,14 @@
       "plan": "opencode_go",
       "model": "gemini-4-argon",
       "endpoint": "gemini-4-argon",
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
       "rates": {
         "input": 2,
         "output": 10,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 30,
+      "monthlyCreditsUsd": 15,
       "promoUntil": "2026-11-30",
       "postPromoRates": {
         "input": 4,
@@ -3436,11 +3420,11 @@
         "zh": "2026-11-30 后常规费率"
       },
       "identityNote": {
-        "en": "The current endpoint is standard Argon, not the old Contributor endpoint. Discount expires November 30; later builds use the published regular rates.",
-        "zh": "当前端点为正式版 Argon，与旧 Contributor 区分；五折于 11 月 30 日结束，之后构建自动使用已公布原价。"
+        "en": "Monthly allowance reduced on December 3 ($15 Go / $60 Go Plus / $20 Go Teams); introductory 50% rate discount expired November 30 and regular rates ($4/$20/cached $0.20) apply.",
+        "zh": "12 月 3 日起月额度下调（Go $15 / Go Plus $60 / Go Teams $20）；五折导入优惠已于 11 月 30 日到期，现行构建适用常规费率（$4/$20/缓存读 $0.20）。"
       },
       "id": "opencode_go::gemini-4-argon-contributor",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-12-04",
       "replaces": [
         "opencode_go::gemini-4-argon-contributor"
       ]
@@ -3456,7 +3440,7 @@
         "output": 0.5,
         "cache": 0.03
       },
-      "monthlyCreditsUsd": 180.0,
+      "monthlyCreditsUsd": 180,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3475,7 +3459,7 @@
         "output": 4.4,
         "cache": 0.26
       },
-      "monthlyCreditsUsd": 400.0,
+      "monthlyCreditsUsd": 400,
       "identityNote": {
         "en": "Standing $400/month Go Plus limit verified live after the November 22 promotional boost ended; matches the official models API and Go documentation.",
         "zh": "11 月 22 日促销结束后实测核验恢复为 Go Plus 常设 $400 月额度，与官方 models API 及 Go 文档一致。"
@@ -3494,7 +3478,7 @@
         "output": 0.28,
         "cache": 0.0028
       },
-      "monthlyCreditsUsd": 120.0,
+      "monthlyCreditsUsd": 120,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3513,7 +3497,7 @@
         "output": 0.87,
         "cache": 0.003625
       },
-      "monthlyCreditsUsd": 60.0,
+      "monthlyCreditsUsd": 60,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3532,7 +3516,7 @@
         "output": 0.2,
         "cache": 0.002
       },
-      "monthlyCreditsUsd": 120.0,
+      "monthlyCreditsUsd": 120,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3547,12 +3531,12 @@
       "source": "https://opencode.ai/v2/docs/console/go/",
       "identitySource": "https://opencode.ai/v2/docs/console/go/",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 60.0,
+      "monthlyCreditsUsd": 60,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3573,7 +3557,7 @@
         "cache": 0.016,
         "cacheWrite": 0.2
       },
-      "monthlyCreditsUsd": 90.0,
+      "monthlyCreditsUsd": 90,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3593,7 +3577,7 @@
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 120.0,
+      "monthlyCreditsUsd": 120,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3605,14 +3589,14 @@
       "plan": "opencode_go_plus",
       "model": "gemini-4-argon",
       "endpoint": "gemini-4-argon",
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
       "rates": {
         "input": 2,
         "output": 10,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 120,
+      "monthlyCreditsUsd": 60,
       "promoUntil": "2026-11-30",
       "postPromoRates": {
         "input": 4,
@@ -3628,10 +3612,10 @@
         "zh": "2026-11-30 后常规费率"
       },
       "identityNote": {
-        "en": "The current endpoint is standard Argon, not the old Contributor endpoint. Discount expires November 30; later builds use the published regular rates.",
-        "zh": "当前端点为正式版 Argon，与旧 Contributor 区分；五折于 11 月 30 日结束，之后构建自动使用已公布原价。"
+        "en": "Monthly allowance reduced on December 3 ($15 Go / $60 Go Plus / $20 Go Teams); introductory 50% rate discount expired November 30 and regular rates ($4/$20/cached $0.20) apply.",
+        "zh": "12 月 3 日起月额度下调（Go $15 / Go Plus $60 / Go Teams $20）；五折导入优惠已于 11 月 30 日到期，现行构建适用常规费率（$4/$20/缓存读 $0.20）。"
       },
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-12-04",
       "id": "opencode_go_plus::gemini-4-argon"
     },
     {
@@ -3645,7 +3629,7 @@
         "output": 0.5,
         "cache": 0.03
       },
-      "monthlyCreditsUsd": 65.0,
+      "monthlyCreditsUsd": 65,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3664,7 +3648,7 @@
         "output": 4.4,
         "cache": 0.26
       },
-      "monthlyCreditsUsd": 205.0,
+      "monthlyCreditsUsd": 205,
       "identityNote": {
         "en": "Standing $205/month Go Teams limit verified live after the November 22 promotional boost ended; matches the official models API.",
         "zh": "11 月 22 日促销结束后实测核验恢复为 Go Teams 常设 $205 月额度，与官方 models API 一致。"
@@ -3683,7 +3667,7 @@
         "output": 0.28,
         "cache": 0.0028
       },
-      "monthlyCreditsUsd": 65.0,
+      "monthlyCreditsUsd": 65,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3702,7 +3686,7 @@
         "output": 0.87,
         "cache": 0.003625
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3721,7 +3705,7 @@
         "output": 0.2,
         "cache": 0.002
       },
-      "monthlyCreditsUsd": 65.0,
+      "monthlyCreditsUsd": 65,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3736,12 +3720,12 @@
       "source": "https://opencode.ai/v2/docs/console/go/",
       "identitySource": "https://opencode.ai/v2/docs/console/go/",
       "rates": {
-        "input": 2.0,
-        "output": 6.0,
+        "input": 2,
+        "output": 6,
         "cache": 0.25,
         "cacheWrite": 2.5
       },
-      "monthlyCreditsUsd": 20.0,
+      "monthlyCreditsUsd": 20,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3762,7 +3746,7 @@
         "cache": 0.016,
         "cacheWrite": 0.2
       },
-      "monthlyCreditsUsd": 35.0,
+      "monthlyCreditsUsd": 35,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3782,7 +3766,7 @@
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 35.0,
+      "monthlyCreditsUsd": 35,
       "identityNote": {
         "en": "Current official Go table and endpoint list explicitly name this model.",
         "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
@@ -3794,14 +3778,14 @@
       "plan": "opencode_go_teams",
       "model": "gemini-4-argon",
       "endpoint": "gemini-4-argon",
-      "source": "https://opencode.ai/v2/docs/console/go/",
-      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
       "rates": {
         "input": 2,
         "output": 10,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 35,
+      "monthlyCreditsUsd": 20,
       "promoUntil": "2026-11-30",
       "postPromoRates": {
         "input": 4,
@@ -3817,10 +3801,10 @@
         "zh": "2026-11-30 后常规费率"
       },
       "identityNote": {
-        "en": "The current endpoint is standard Argon, not the old Contributor endpoint. Discount expires November 30; later builds use the published regular rates.",
-        "zh": "当前端点为正式版 Argon，与旧 Contributor 区分；五折于 11 月 30 日结束，之后构建自动使用已公布原价。"
+        "en": "Monthly allowance reduced on December 3 ($15 Go / $60 Go Plus / $20 Go Teams); introductory 50% rate discount expired November 30 and regular rates ($4/$20/cached $0.20) apply.",
+        "zh": "12 月 3 日起月额度下调（Go $15 / Go Plus $60 / Go Teams $20）；五折导入优惠已于 11 月 30 日到期，现行构建适用常规费率（$4/$20/缓存读 $0.20）。"
       },
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-12-04",
       "id": "opencode_go_teams::gemini-4-argon"
     },
     {
@@ -3944,9 +3928,9 @@
       "source": "https://ollama.com/pricing",
       "identitySource": "https://ollama.com/library/kimi-k3",
       "rates": {
-        "input": 3.0,
+        "input": 3,
         "cache": 0.3,
-        "output": 15.0
+        "output": 15
       },
       "monthlyCreditsUsd": 60,
       "identityNote": {
@@ -3963,9 +3947,9 @@
       "source": "https://ollama.com/pricing",
       "identitySource": "https://ollama.com/library/kimi-k3",
       "rates": {
-        "input": 3.0,
+        "input": 3,
         "cache": 0.3,
-        "output": 15.0
+        "output": 15
       },
       "monthlyCreditsUsd": 300,
       "identityNote": {
@@ -3982,9 +3966,9 @@
       "source": "https://ollama.com/pricing",
       "identitySource": "https://ollama.com/library/kimi-k3",
       "rates": {
-        "input": 3.0,
+        "input": 3,
         "cache": 0.3,
-        "output": 15.0
+        "output": 15
       },
       "monthlyCreditsUsd": 1000,
       "identityNote": {
@@ -4887,7 +4871,7 @@
       "plan": "opencode_go",
       "model": "longcat-2.5",
       "endpoint": "longcat-2.5",
-      "source": "https://opencode.ai/v2/docs/console/go/",
+      "source": "https://opencode.ai/docs/console/go",
       "identitySource": "https://opencode.ai/inference/go/v1/models",
       "rates": {
         "input": 0.3,
@@ -4895,18 +4879,21 @@
         "cache": 0.006
       },
       "monthlyCreditsUsd": 60,
-      "checkedAt": "2026-11-22",
+      "checkedAt": "2026-12-04",
       "id": "opencode_go::longcat-2.5",
       "identityNote": {
         "en": "Official OpenCode Go models API lists longcat-2.5 at $60/month on Go ($0.30 input / $1.20 output / $0.006 cache read; cache.write = $0). Docs state China hosting requiring Global regions.",
         "zh": "OpenCode Go 官方 models API 列出 longcat-2.5 在 Go 月额度 $60（输入 $0.30 / 输出 $1.20 / 缓存读 $0.006，缓存写 $0）；文档注明中国托管并需开启 Global 区域。"
-      }
+      },
+      "replaces": [
+        "opencode_go::longcat-2.5"
+      ]
     },
     {
       "plan": "opencode_go_plus",
       "model": "longcat-2.5",
       "endpoint": "longcat-2.5",
-      "source": "https://opencode.ai/v2/docs/console/go/",
+      "source": "https://opencode.ai/docs/console/go",
       "identitySource": "https://opencode.ai/inference/go/v1/models",
       "rates": {
         "input": 0.3,
@@ -4914,7 +4901,7 @@
         "cache": 0.006
       },
       "monthlyCreditsUsd": 240,
-      "checkedAt": "2026-11-22",
+      "checkedAt": "2026-12-04",
       "id": "opencode_go_plus::longcat-2.5",
       "identityNote": {
         "en": "Official OpenCode Go models API lists longcat-2.5 at $240/month on Go Plus (cache.write = $0; Global regions required).",
@@ -4925,7 +4912,7 @@
       "plan": "opencode_go_teams",
       "model": "longcat-2.5",
       "endpoint": "longcat-2.5",
-      "source": "https://opencode.ai/v2/docs/console/go/",
+      "source": "https://opencode.ai/docs/console/go",
       "identitySource": "https://opencode.ai/inference/go/v1/models",
       "rates": {
         "input": 0.3,
@@ -4933,7 +4920,7 @@
         "cache": 0.006
       },
       "monthlyCreditsUsd": 65,
-      "checkedAt": "2026-11-22",
+      "checkedAt": "2026-12-04",
       "id": "opencode_go_teams::longcat-2.5",
       "identityNote": {
         "en": "Official OpenCode Go models API lists longcat-2.5 at $65/month per member on Go Teams (cache.write = $0; Global regions required).",
@@ -4995,6 +4982,817 @@
       "identityNote": {
         "en": "Command Code Max page confirms DeepSeek V4.1 Flash Ultrafast uses the full $300/month shared pool on Max 20×.",
         "zh": "Command Code Max 页确认 DeepSeek V4.1 Flash Ultrafast 在 Max 20× 享有全额 $300 共享月额度。"
+      }
+    },
+    {
+      "plan": "opencode_go",
+      "model": "hy4-flash",
+      "endpoint": "hy4-flash",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "rates": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 100,
+      "checkedAt": "2026-12-04",
+      "id": "opencode_go::hy4-flash",
+      "replaces": [
+        "opencode_go::hy4-flash"
+      ],
+      "identityNote": {
+        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
+        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+      }
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "hy4-flash",
+      "endpoint": "hy4-flash",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "rates": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 200,
+      "checkedAt": "2026-12-04",
+      "id": "opencode_go_plus::hy4-flash",
+      "identityNote": {
+        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
+        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+      }
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "hy4-flash",
+      "endpoint": "hy4-flash",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "rates": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 105,
+      "checkedAt": "2026-12-04",
+      "id": "opencode_go_teams::hy4-flash",
+      "identityNote": {
+        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
+        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+      }
+    },
+    {
+      "plan": "opencode_go",
+      "model": "glm-5.4",
+      "endpoint": "glm-5.4",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "rates": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache": 0.26
+      },
+      "monthlyCreditsUsd": 15,
+      "checkedAt": "2026-12-04",
+      "id": "opencode_go::glm-5.4",
+      "identityNote": {
+        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
+        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+      }
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "glm-5.4",
+      "endpoint": "glm-5.4",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "rates": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache": 0.26
+      },
+      "monthlyCreditsUsd": 60,
+      "checkedAt": "2026-12-04",
+      "id": "opencode_go_plus::glm-5.4",
+      "identityNote": {
+        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
+        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+      }
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "glm-5.4",
+      "endpoint": "glm-5.4",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "rates": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache": 0.26
+      },
+      "monthlyCreditsUsd": 20,
+      "checkedAt": "2026-12-04",
+      "id": "opencode_go_teams::glm-5.4",
+      "identityNote": {
+        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
+        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+      }
+    },
+    {
+      "plan": "opencode_go",
+      "model": "minimax-m4",
+      "endpoint": "minimax-m4",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "rates": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache": 0.05
+      },
+      "monthlyCreditsUsd": 15,
+      "checkedAt": "2026-12-04",
+      "id": "opencode_go::minimax-m4",
+      "identityNote": {
+        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
+        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+      }
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "minimax-m4",
+      "endpoint": "minimax-m4",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "rates": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache": 0.05
+      },
+      "monthlyCreditsUsd": 60,
+      "checkedAt": "2026-12-04",
+      "id": "opencode_go_plus::minimax-m4",
+      "identityNote": {
+        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
+        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+      }
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "minimax-m4",
+      "endpoint": "minimax-m4",
+      "source": "https://opencode.ai/docs/console/go",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "rates": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache": 0.05
+      },
+      "monthlyCreditsUsd": 20,
+      "checkedAt": "2026-12-04",
+      "id": "opencode_go_teams::minimax-m4",
+      "identityNote": {
+        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
+        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+      }
+    },
+    {
+      "plan": "command_code_go",
+      "model": "ergo-1.0",
+      "endpoint": "amazon/ergo-1.0",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 1,
+        "output": 3,
+        "cache": 0.03,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "monthlyCreditsUsd": 6,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_go::ergo-1.0",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "ergo-1.0",
+      "endpoint": "amazon/ergo-1.0",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 1,
+        "output": 3,
+        "cache": 0.03,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "monthlyCreditsUsd": 20,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_goat::ergo-1.0",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "ergo-1.0",
+      "endpoint": "amazon/ergo-1.0",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 1,
+        "output": 3,
+        "cache": 0.03,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "monthlyCreditsUsd": 30,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_pro::ergo-1.0",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "ergo-1.0",
+      "endpoint": "amazon/ergo-1.0",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 1,
+        "output": 3,
+        "cache": 0.03,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_10::ergo-1.0",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "ergo-1.0",
+      "endpoint": "amazon/ergo-1.0",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 1,
+        "output": 3,
+        "cache": 0.03,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_20::ergo-1.0",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "glm-5.4",
+      "endpoint": "zai-org/GLM-5.4",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache": 0.26
+      },
+      "monthlyCreditsUsd": 15,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_goat::glm-5.4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "glm-5.4",
+      "endpoint": "zai-org/GLM-5.4",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache": 0.26
+      },
+      "monthlyCreditsUsd": 25,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_pro::glm-5.4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "glm-5.4",
+      "endpoint": "zai-org/GLM-5.4",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache": 0.26
+      },
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_10::glm-5.4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "glm-5.4",
+      "endpoint": "zai-org/GLM-5.4",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache": 0.26
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_20::glm-5.4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_go",
+      "model": "inkling-2-small",
+      "endpoint": "thinkingmachines/inkling-2-small",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.3,
+        "output": 1,
+        "cache": 0.03
+      },
+      "monthlyCreditsUsd": 6,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_go::inkling-2-small",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "inkling-2-small",
+      "endpoint": "thinkingmachines/inkling-2-small",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.3,
+        "output": 1,
+        "cache": 0.03
+      },
+      "monthlyCreditsUsd": 20,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_goat::inkling-2-small",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "inkling-2-small",
+      "endpoint": "thinkingmachines/inkling-2-small",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.3,
+        "output": 1,
+        "cache": 0.03
+      },
+      "monthlyCreditsUsd": 30,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_pro::inkling-2-small",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "inkling-2-small",
+      "endpoint": "thinkingmachines/inkling-2-small",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.3,
+        "output": 1,
+        "cache": 0.03
+      },
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_10::inkling-2-small",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "inkling-2-small",
+      "endpoint": "thinkingmachines/inkling-2-small",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.3,
+        "output": 1,
+        "cache": 0.03
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_20::inkling-2-small",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_go",
+      "model": "minimax-m4",
+      "endpoint": "minimax/minimax-m4",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache": 0.05
+      },
+      "monthlyCreditsUsd": 6,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_go::minimax-m4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "minimax-m4",
+      "endpoint": "minimax/minimax-m4",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache": 0.05
+      },
+      "monthlyCreditsUsd": 20,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_goat::minimax-m4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "minimax-m4",
+      "endpoint": "minimax/minimax-m4",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache": 0.05
+      },
+      "monthlyCreditsUsd": 30,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_pro::minimax-m4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "minimax-m4",
+      "endpoint": "minimax/minimax-m4",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache": 0.05
+      },
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_10::minimax-m4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "minimax-m4",
+      "endpoint": "minimax/minimax-m4",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache": 0.05
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_20::minimax-m4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_go",
+      "model": "subq-savant-1.4",
+      "endpoint": "subquadratic/subq-savant-1.4",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 6,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_go::subq-savant-1.4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "subq-savant-1.4",
+      "endpoint": "subquadratic/subq-savant-1.4",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 15,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_goat::subq-savant-1.4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "subq-savant-1.4",
+      "endpoint": "subquadratic/subq-savant-1.4",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 25,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_pro::subq-savant-1.4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "subq-savant-1.4",
+      "endpoint": "subquadratic/subq-savant-1.4",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_10::subq-savant-1.4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "subq-savant-1.4",
+      "endpoint": "subquadratic/subq-savant-1.4",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-04",
+      "id": "command_code_max_20::subq-savant-1.4",
+      "identityNote": {
+        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
+        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+      }
+    },
+    {
+      "plan": "ollama_pro_credits",
+      "model": "ergo-1.0",
+      "endpoint": "ergo:cloud",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/ergo",
+      "rates": {
+        "input": 1.1,
+        "cache": 0.033,
+        "output": 3.3
+      },
+      "monthlyCreditsUsd": 60,
+      "checkedAt": "2026-12-04",
+      "id": "ollama_pro_credits::ergo-1.0",
+      "identityNote": {
+        "en": "Ollama Cloud library (ergo:cloud) and official pricing table list this model under shared monthly credit plans.",
+        "zh": "Ollama Cloud 模型库（ergo:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
+      }
+    },
+    {
+      "plan": "ollama_max_credits",
+      "model": "ergo-1.0",
+      "endpoint": "ergo:cloud",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/ergo",
+      "rates": {
+        "input": 1.1,
+        "cache": 0.033,
+        "output": 3.3
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-04",
+      "id": "ollama_max_credits::ergo-1.0",
+      "identityNote": {
+        "en": "Ollama Cloud library (ergo:cloud) and official pricing table list this model under shared monthly credit plans.",
+        "zh": "Ollama Cloud 模型库（ergo:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
+      }
+    },
+    {
+      "plan": "ollama_team_credits",
+      "model": "ergo-1.0",
+      "endpoint": "ergo:cloud",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/ergo",
+      "rates": {
+        "input": 1.1,
+        "cache": 0.033,
+        "output": 3.3
+      },
+      "monthlyCreditsUsd": 1000,
+      "checkedAt": "2026-12-04",
+      "id": "ollama_team_credits::ergo-1.0",
+      "identityNote": {
+        "en": "Ollama Cloud library (ergo:cloud) and official pricing table list this model under shared monthly credit plans.",
+        "zh": "Ollama Cloud 模型库（ergo:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
+      }
+    },
+    {
+      "plan": "ollama_pro_credits",
+      "model": "glm-5.4",
+      "endpoint": "glm-5.4:cloud",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/glm-5.4",
+      "rates": {
+        "input": 1.4,
+        "cache": 0.26,
+        "output": 4.4
+      },
+      "monthlyCreditsUsd": 60,
+      "checkedAt": "2026-12-04",
+      "id": "ollama_pro_credits::glm-5.4",
+      "identityNote": {
+        "en": "Ollama Cloud library (glm-5.4:cloud) and official pricing table list this model under shared monthly credit plans.",
+        "zh": "Ollama Cloud 模型库（glm-5.4:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
+      }
+    },
+    {
+      "plan": "ollama_max_credits",
+      "model": "glm-5.4",
+      "endpoint": "glm-5.4:cloud",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/glm-5.4",
+      "rates": {
+        "input": 1.4,
+        "cache": 0.26,
+        "output": 4.4
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-04",
+      "id": "ollama_max_credits::glm-5.4",
+      "identityNote": {
+        "en": "Ollama Cloud library (glm-5.4:cloud) and official pricing table list this model under shared monthly credit plans.",
+        "zh": "Ollama Cloud 模型库（glm-5.4:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
+      }
+    },
+    {
+      "plan": "ollama_team_credits",
+      "model": "glm-5.4",
+      "endpoint": "glm-5.4:cloud",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/glm-5.4",
+      "rates": {
+        "input": 1.4,
+        "cache": 0.26,
+        "output": 4.4
+      },
+      "monthlyCreditsUsd": 1000,
+      "checkedAt": "2026-12-04",
+      "id": "ollama_team_credits::glm-5.4",
+      "identityNote": {
+        "en": "Ollama Cloud library (glm-5.4:cloud) and official pricing table list this model under shared monthly credit plans.",
+        "zh": "Ollama Cloud 模型库（glm-5.4:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
+      }
+    },
+    {
+      "plan": "ollama_pro_credits",
+      "model": "inkling-2-small",
+      "endpoint": "inkling-2-small:cloud",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/inkling-2-small",
+      "rates": {
+        "input": 0.3,
+        "cache": 0.03,
+        "output": 1
+      },
+      "monthlyCreditsUsd": 60,
+      "checkedAt": "2026-12-04",
+      "id": "ollama_pro_credits::inkling-2-small",
+      "identityNote": {
+        "en": "Ollama Cloud library (inkling-2-small:cloud) and official pricing table list this model under shared monthly credit plans.",
+        "zh": "Ollama Cloud 模型库（inkling-2-small:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
+      }
+    },
+    {
+      "plan": "ollama_max_credits",
+      "model": "inkling-2-small",
+      "endpoint": "inkling-2-small:cloud",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/inkling-2-small",
+      "rates": {
+        "input": 0.3,
+        "cache": 0.03,
+        "output": 1
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-04",
+      "id": "ollama_max_credits::inkling-2-small",
+      "identityNote": {
+        "en": "Ollama Cloud library (inkling-2-small:cloud) and official pricing table list this model under shared monthly credit plans.",
+        "zh": "Ollama Cloud 模型库（inkling-2-small:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
+      }
+    },
+    {
+      "plan": "ollama_team_credits",
+      "model": "inkling-2-small",
+      "endpoint": "inkling-2-small:cloud",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/inkling-2-small",
+      "rates": {
+        "input": 0.3,
+        "cache": 0.03,
+        "output": 1
+      },
+      "monthlyCreditsUsd": 1000,
+      "checkedAt": "2026-12-04",
+      "id": "ollama_team_credits::inkling-2-small",
+      "identityNote": {
+        "en": "Ollama Cloud library (inkling-2-small:cloud) and official pricing table list this model under shared monthly credit plans.",
+        "zh": "Ollama Cloud 模型库（inkling-2-small:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
       }
     }
   ],
@@ -5265,6 +6063,7 @@
     "evidence-2026-11-14.json",
     "evidence-2026-11-15.json",
     "evidence-2026-11-18.json",
-    "evidence-2026-11-22.json"
+    "evidence-2026-11-22.json",
+    "evidence-2026-12-04.json"
   ]
 }
