@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-02T21:44:48.223Z",
+  "checkedAt": "2026-12-04T01:14:52.721Z",
   "intervalHours": 24,
-  "newEvents": 46,
+  "newEvents": 162,
   "pending": [
     {
       "id": "4533c6040aa95efeaf575f7486523b4550c1a1975e7ba1df4f0cfa6f888e5935",
@@ -37195,6 +37195,4511 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "7df65ca90d419b440f9544e2ddf7d6f043668687b06b47e6b748c33e8c0a4aa9",
+      "sourceId": "opencode-releases",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://opencode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:a2e8311a46d05c310ecc52b5008a419c469299a4ac7357f63fafa764be117eaf",
+        "hash": "a2e8311a46d05c310ecc52b5008a419c469299a4ac7357f63fafa764be117eaf",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://opencode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4050aef13b8c60f21b365ea60f8b34ac9735cd625165b595360ce9697d792ad2",
+      "sourceId": "opencode-releases",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://github.com/anomalyco/opencode/pull/67635",
+      "before": null,
+      "after": {
+        "key": "text:f9632e13983d279cab9687c00f032e11838108e72158ce6dfdbcdc178981b044",
+        "hash": "f9632e13983d279cab9687c00f032e11838108e72158ce6dfdbcdc178981b044",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://github.com/anomalyco/opencode/pull/67635"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b3c9fab314ab269dc315369588acc1f3c7dbb2f7cf942ca77316547073a70490",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:c8aa2c60c99f59d299a6edb87d82aec804bddad0f693d400a4d4ce3eb408304c",
+        "hash": "c8aa2c60c99f59d299a6edb87d82aec804bddad0f693d400a4d4ce3eb408304c",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1087c159207878acd7cdd271dd91c15a47247bfa62f6a2e88f137b55073b1dcd",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "1M",
+          "$0.30",
+          "$1.00",
+          "$0.03",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "bb1dd93af0268536f15c050c460af6f8476d5df324c0a12337b0b6c6f309446b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e4f567483c2b55d4a7e5a4da3593a6c9409a59987674cc26419df4e9c08b115e",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "1M",
+          "$0.80",
+          "$3.10",
+          "$0.05",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "fda1d145b95f666d92352ad5522f61ad00e19536bed7bb80fa00488b0ae7e7fb"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c0ed356a5a1b64f64ea2340cbc620aa9027994f7b79cf9278d860e4c810364ff",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Flint 1.1 Free:0",
+        "type": "table-row",
+        "label": "Flint 1.1 Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Flint 1.1 Free",
+          "262K",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          ""
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "9fcac545d5ea21eec5db9f9e7d12024746d9de87ac88ccfa55c2df903e04b45e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d6633f8d16beacb13e58bb60bbe22718c86085cda5896f52b253b2910d34e5ac",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "4.2M",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "89256fb7115b581213de19df0ea24251719b956555ba46ee831f66a4d3a00ae2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0ec076e43787dbf5566fe24fa0568d32aa8122a9cb38a0a564326457ed6349e9",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Beam 1.0 Contributor Free:0",
+        "type": "table-row",
+        "label": "Beam 1.0 Contributor Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Beam 1.0 Contributor Free",
+          "1M",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          ""
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "931d41141ad9e5ef8332dbc3463995750ace9d0155bc5862e2ced56488552bef"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b5b9282097fed01ce6c8b1af4d4a6bba303eb3bb114d875cda35c3881a55418c",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:bd8b07cb8008569ca1eaca5c4be7beb71d2f5369c624b0762dafdd608b8be9cb",
+        "hash": "bd8b07cb8008569ca1eaca5c4be7beb71d2f5369c624b0762dafdd608b8be9cb",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c1c37ddece13bdb0040969a895839b33707541c8a0bef5c684911f59b13f398c",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "928",
+          "1,860",
+          "3,090"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "191c1d3b6f83b6c32635ce11df062b09d1a9d60b988e5fec795fbe1f02b6ba30"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b5dec33151e7993fb0a4ac96c35e1a92209fa5d684ad8a67e5adeb019375094b",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "2,650",
+          "5,290",
+          "8,820"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "fea72d27e24658bbdbbfed6815d4d6dbc7b675f8ae388dc9912112895a1e9f82"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "501f37913a78abe20a6f9addaf4dce3c47958dfc3fba297f3556d4de146ef4ba",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "510",
+          "1,020",
+          "1,700"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "ce85fa3ccc16ffac02130b1dbf41106b47df07b256d162bb820e7db72f7ebfce"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "842dd428220f783c76515148297d937013a8314240fe3c8db46e681e2dfe6a3a",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "$0.30",
+          "$1.00",
+          "$0.03",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "e56c8010e14596f2078ce2ac3ad54db0f85b3aefb1933becc9f98ad5c707845e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7778d65bf8cf237ae03b71dfb5a870ce045f03f0c3fe71550fe1794b261099f5",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "d63529b5a4be17c15f7a18856c7e62e1a1202007c53a93d0d5229eaaafe097d4"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5882892c905256de62e1ec4f1d1ccd91ef63834b852507a27f3bd66e73c88fcb",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "$0.80",
+          "$3.10",
+          "$0.05",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "19fa8137f744d8305103073dbe9e44d0f390a418f764f0690a55d259399163a0"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2ce523143b41aaa3afd4e2f7d0ca973153f7e3273ff6e648d1269c1ae914dc81",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Flint Free:0",
+        "type": "table-row",
+        "label": "Flint Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Flint Free",
+          "262K",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          ""
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "c04d82b16526dbe214c69cc3f42bacaba4d84da088da53f9d6462f55438810a0"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "a2b942215feda6b88d088f68d319d042910cdf990c551dac44520449959de6c6",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:2544b2c556db5d10e03f3eece167891f4faedbc253bb5c0f7e6d0a28f3619495",
+        "hash": "2544b2c556db5d10e03f3eece167891f4faedbc253bb5c0f7e6d0a28f3619495",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "18a307c053c7fcd4b9324e9a659db310187d4dc92630b5cde01d691706b60769",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "1M",
+          "$0.30",
+          "$1.00",
+          "$0.03",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "bb1dd93af0268536f15c050c460af6f8476d5df324c0a12337b0b6c6f309446b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8d65ee19c45b901e351ed399dbc0205a49b578d95e3875c851f9d56c8187a096",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "1M",
+          "$0.80",
+          "$3.10",
+          "$0.05",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "fda1d145b95f666d92352ad5522f61ad00e19536bed7bb80fa00488b0ae7e7fb"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9faced86321bb6aa678c03df907f1a2efd246d78f3c249da3b7a08c63482b0c0",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:Flint 1.1 Free:0",
+        "type": "table-row",
+        "label": "Flint 1.1 Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Flint 1.1 Free",
+          "262K",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          ""
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "9fcac545d5ea21eec5db9f9e7d12024746d9de87ac88ccfa55c2df903e04b45e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d95b42207ad593b32dd4ed864ea248d0080a95f717ce760a8b7746cbec630515",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "4.2M",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "89256fb7115b581213de19df0ea24251719b956555ba46ee831f66a4d3a00ae2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "619f87305b840aa7f536752ff706a5725a431670f81b85abd7ee0e1d67c92545",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:Beam 1.0 Contributor Free:0",
+        "type": "table-row",
+        "label": "Beam 1.0 Contributor Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Beam 1.0 Contributor Free",
+          "1M",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          ""
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "931d41141ad9e5ef8332dbc3463995750ace9d0155bc5862e2ced56488552bef"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c06d7cfbe6b34fcea686aad886b187f04672d24738e8b94954897bc5d1051dda",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:ba55be7623a5f9fbafe98d44e1dbb03a95cfe75951c28f85432b49c2deef8ad4",
+        "hash": "ba55be7623a5f9fbafe98d44e1dbb03a95cfe75951c28f85432b49c2deef8ad4",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6af389891a7561dbf133b6950a9937dc02554e73d7ee0527ae45f4e3a5aea7c1",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "2,060",
+          "5,150",
+          "10,300"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "f81951ad35cd1f324886d9d333bcc65dcae446665f28ce7d4d508bc99a926011"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0423349b8e20f6b049c1bd88e345cadc1dc4597c05a5443e2ab1aa3a19de356a",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "4,410",
+          "11,000",
+          "22,100"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "d8d5f4e654d50e10a3314880c3872491afd44435b8ea8555794ee76e868f03a6"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9fa394934d7ae21629a71fe221eb08a5ef09890ebd085fedd9a3513d8d664ec3",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "1,130",
+          "2,830",
+          "5,670"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "6eb1efd986667b5d27a24a128c4f15cbb3522b532328eee4c1efeda9b545d5ac"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7073bad009d5209925d566b22f98cb0105282d9d259d51b41ce91f954b180ef5",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:96d755183743818c9c29e729d73c59d8a8a2c01f66dba4bec9d448d656278979",
+        "hash": "96d755183743818c9c29e729d73c59d8a8a2c01f66dba4bec9d448d656278979",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [
+          "Qwen 4 Max ",
+          "GLM-5.4 and SubQ Savant 1.4 start at "
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ce82dd2c656ec5b89a9f5103893ae4b40b380be3b754a5e284d75eeffb6d26f7",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "$0.30",
+          "$1.00",
+          "$0.03",
+          "-",
+          "$20"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "088cbfcdb772b8716dac41542f292c4e41b6b666dbeb2f38a7ba68e0db54902d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "eb707d7c5a88b45f5e991af65bea75b089ef63692a2aaa368687d94e545c3c9d",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$15"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "8f20f0a38ab9737c5e9c8be69c30426ec8ed611cf81a8a53cfcea46770519543"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8b25a74a12eb47bddb909edbe68a7cf35c62da36ecc42682bf9790a0e6aa033b",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "$0.80",
+          "$3.10",
+          "$0.05",
+          "-",
+          "$20"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "13006fecef12ddc490daa870420415cdd55986024186af57ee6caa91802b8266"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ff153aabd4fe0502dbce501facf2f2a943b34ea6e10725c82d1098e594aecc56",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:5fc247816328732d:0:Flint Free:0",
+        "type": "table-row",
+        "label": "Flint Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Flint Free",
+          "262K",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          ""
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "c04d82b16526dbe214c69cc3f42bacaba4d84da088da53f9d6462f55438810a0"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "b99763ddaef1e3afbd29cafaccdd219ab3938fe6cb4b2226b74bafa02e2b4d84",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:475e2adc8b55a72ab188f8f55890421fc8313f779c6a99a4f85a94f05fbab320",
+        "hash": "475e2adc8b55a72ab188f8f55890421fc8313f779c6a99a4f85a94f05fbab320",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3a87f66bbb7e13aa2acbddd1a4c91357956468fcaa44ef3a5a31289ea5c0e146",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "1M",
+          "$0.30",
+          "$1.00",
+          "$0.03",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "bb1dd93af0268536f15c050c460af6f8476d5df324c0a12337b0b6c6f309446b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a48786801dd34736143671492d11a9db20191e3149dc7723e5a8c2a78a234ad6",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "1M",
+          "$0.80",
+          "$3.10",
+          "$0.05",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "fda1d145b95f666d92352ad5522f61ad00e19536bed7bb80fa00488b0ae7e7fb"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f1ac5cfab05c2ae211156cb9d3268076f70e116ab89ddba86c4caa2d0d5d93aa",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:Flint 1.1 Free:0",
+        "type": "table-row",
+        "label": "Flint 1.1 Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Flint 1.1 Free",
+          "262K",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          ""
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "9fcac545d5ea21eec5db9f9e7d12024746d9de87ac88ccfa55c2df903e04b45e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "79a6982f782e4c96da8729737301a4456060af398bb6f9aafd2d72f3fb98fc8a",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "4.2M",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "89256fb7115b581213de19df0ea24251719b956555ba46ee831f66a4d3a00ae2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2906e9812438b393181dd90ce46a6ffdf3492ddae392eb728b68ba4825de4590",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:Beam 1.0 Contributor Free:0",
+        "type": "table-row",
+        "label": "Beam 1.0 Contributor Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Beam 1.0 Contributor Free",
+          "1M",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          ""
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "931d41141ad9e5ef8332dbc3463995750ace9d0155bc5862e2ced56488552bef"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "70923a1cd07e837aa5043b5773500110fb99053120a72640f86eca4fb9ff1a90",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:81a99475b36a9f2572059df0b83b666b93f39a3d7be5bb3972d3daf06235739c",
+        "hash": "81a99475b36a9f2572059df0b83b666b93f39a3d7be5bb3972d3daf06235739c",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "598923e6a257b000a0488c661d33be8bd6c84a0b9bde541d16c8bfa9da9864cb",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "3,090",
+          "7,730",
+          "15,500"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "3eb347c2f4b1eb703fc4f335d40762102a899be3217d4f7d7e153e628442bbdb"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "495e56957d298d6182b20131b9a6824e7598491e296ca7d0baca5b436178ae9a",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "7,350",
+          "18,400",
+          "36,800"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "b406fad61bde495744c0e2334ff9a2c5675c9a748b47c6a4e63815b431b56906"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d1c364a527c8d1725e00ccd0c5c5c27682262ec8294b22c221535125070dc8fc",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "1,700",
+          "4,250",
+          "8,500"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "24a05fa3bfbde771ad915c67e2314b98cfdbd862308914b43e0c5647cdf990fc"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "743ac3859828f3245525569bfde686cee015f9ded5f3abea61e6b80077154827",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:1e3cde73425f5502624631387a4328fc956ab168b58620595a13940a8876d483",
+        "hash": "1e3cde73425f5502624631387a4328fc956ab168b58620595a13940a8876d483",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "Qwen 4 Max ",
+          "GLM-5.4 and SubQ Savant 1.4 start at "
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e51fc06a144a9937c35e51ea7f019e7acf9b738bb61ae9864d9ec0d96cd089b2",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:37ebc8270b944870:0:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "$0.30",
+          "$1.00",
+          "$0.03",
+          "-",
+          "$30"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "191307c4392bd414aaee460a176fa8f25359f581f123db63e6fd89fed3d960ba"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fa7bfbaed5f1b7d427a706428b32121e63d12776d6a7b15f8bf8fbb5b844b5e9",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:37ebc8270b944870:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$25"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "6d2c9c26c4d71524dd510c8ed27038b946cbe29c7ba389bd93d1bbfb9dae34e1"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "46cc5ea7cf7390162e48b9ac5affee7d2216727392d5a276a5a0ee66c6b658fb",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:37ebc8270b944870:0:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "$0.80",
+          "$3.10",
+          "$0.05",
+          "-",
+          "$30"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "d8593c82620c94c9f9031eff3afa0877b3a65c6f81ff2c86b27b57734d2fe696"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "08ef6f9320e61274c1e508d61197a9058fe002f27e3be8f45387c3db1d4eb360",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:20d53e007c5a4d72:0:Flint Free:0",
+        "type": "table-row",
+        "label": "Flint Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Flint Free",
+          "262K",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          ""
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "c04d82b16526dbe214c69cc3f42bacaba4d84da088da53f9d6462f55438810a0"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "1494e12b82dafcbd0870f0c4140bb5917e1998f67fcd847d1d716f261f47c15b",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max#flint-free",
+      "before": null,
+      "after": {
+        "key": "text:c2cbc9140f719da637af008c3d78951f5623ff9964c8b7bd8d657aa2f04616d3",
+        "hash": "c2cbc9140f719da637af008c3d78951f5623ff9964c8b7bd8d657aa2f04616d3",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/max#flint-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7668568eb097256fddeeda479bf0dd69f62952338d3c4466c2ad70d5aa3a2239",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max#beam-contributor-free",
+      "before": null,
+      "after": {
+        "key": "text:6112c4b2c8d5cc6782914bc43466bf071c568ada16dd008012a2547db5d7e99d",
+        "hash": "6112c4b2c8d5cc6782914bc43466bf071c568ada16dd008012a2547db5d7e99d",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [
+          "beam-contributor:free is free"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max#beam-contributor-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f90df9a1b9e607c92bf4f5612c06f34c5e0cc0bd23724230b5c63d6245a72b26",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/models",
+      "before": null,
+      "after": {
+        "key": "text:4934fde08b2c7aa0d0363b4b5e56095d428c62596a776f7e191a1df530d9bc5a",
+        "hash": "4934fde08b2c7aa0d0363b4b5e56095d428c62596a776f7e191a1df530d9bc5a",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Claude Opus",
+          "Claude Fable"
+        ],
+        "url": "https://commandcode.ai/models"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9c35f0ab0365386a9a5052a65b0902833f5c70088f75902a29c0cd159b6068f8",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:Flint 1.1:0",
+        "type": "table-row",
+        "label": "Flint 1.1",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Flint 1.1",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "32d4b4fc1afcaac4618fb6f642e1f10e97db0109194a3b9c8c7c450d3828be2d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2a110a3f05b3a75fa3fe93aa758dcde950a9edcfc64a822f859e8445f40dc64e",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:Beam 1.0 Contributor:0",
+        "type": "table-row",
+        "label": "Beam 1.0 Contributor",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Beam 1.0 Contributor",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "81726d8dac5629c7cee9a32fe568dd145a01e7832e6cc4618e08576cfcef23e4"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c2c1c56e743f7c4679efb599d33f68587cf43e050cb319cefce72c2df9483ac1",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "12,800",
+          "25,500",
+          "42,500"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "71bb8d111ef147802308226281bf29d6fe3760a5c949bd2927e1e7445a94e641"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9193cf386cb54169ab3a3aac72fd66b2440e8ea0d7201b3d1456178efd39266f",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "66,200",
+          "132,000",
+          "221,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "e4cbd3572b8e8a5902eb058c91bff35f54fafb0361f2f635b33afcb9a149055e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ed8c205251cfee0c5b1a5d864fcc18927f3255739e9a00ef0ff162629f9f82bf",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "23,200",
+          "46,400",
+          "77,300"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "be5fc684d466ec388ffb6788fd7e9c74d84490ad171542856b57972d11d0f668"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "548b49751bdc7f8223ec2b6ecbe2213c3aae599aae2081bdc3a0412d4ac08e16",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:Flint 1.1:0",
+        "type": "table-row",
+        "label": "Flint 1.1",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Flint 1.1",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "6b19eadb61f9eedcb22d3fc62c739fa6fc7f203fbbdc30e1e42c7867582a6495"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "dedfb2f26cdb434648f31633634cf5b6ca6d33fea82b4c99ed7ef82426155889",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:Beam 1.0 Contributor:0",
+        "type": "table-row",
+        "label": "Beam 1.0 Contributor",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Beam 1.0 Contributor",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "5f739702d97cb68c0ff9e5644ef705383912fa25ab3eddaf306acbb30e053083"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b4aa2df2cc97a9c377e7796d19e23bcea45af501dc4da33a970a106b6e4b0e8d",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:MiniMax M4:0",
+        "type": "table-row",
+        "label": "MiniMax M4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "MiniMax M4",
+          "$0.80",
+          "$3.10",
+          "$0.05",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "8f9d835b4ca50d682972f33836568ff487238f686986cdc20068eec1c60ff340"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "af190a307a58a20481b8b2764512e78359f0c88f87e7ec4d4482696101b7e120",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "aef517aa2b22c47d3c5e6a91a88368abb8f135aeb09f9816ea5b809f9bb40528"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a106a2c2c6c73b5292a4642f29f94ee35e4d2e31fd21ded461679319f2b37753",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:Inkling 2 Small:0",
+        "type": "table-row",
+        "label": "Inkling 2 Small",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Inkling 2 Small",
+          "$0.30",
+          "$1.00",
+          "$0.03",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "31974fcfa919965ebf849f4012431cf1ecbf04fa8ee2cea46d9e35567602f33c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ffbf335e922a6ab4ce81ffb917dc2c4ddd01d5f1c83272c5611af7bf8cff0c3f",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:0:Flint:0",
+        "type": "table-row",
+        "label": "Flint",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Flint",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "f4b1284ca90ed0641ff72d0efa21f4db6e8beef56aefb54e6568e6e037070bf8"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "095df59dfbe2c06505f646d059f626b3711f7170825d0cf0fdc8b4b0a82da3c6",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:1:Flint:0",
+        "type": "table-row",
+        "label": "Flint",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Flint",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "1bd8fbccabe1e66fd7ae86bc506795deac9104402a9bfb5bc2091235ef5c952a"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "f81638229ef4c1d62b86018264e7527178d1a35818aa42944043b8252b7859f5",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:3d73cebf7649af3e:0:minimax/minimax-m4 Copy model id:0",
+        "type": "table-row",
+        "label": "minimax/minimax-m4 Copy model id",
+        "heading": "MiniMax",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "minimax/minimax-m4 Copy model id",
+          "MiniMax M4",
+          "+ 1",
+          "flagship multimodal reasoning for long-horizon agents"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "8750b1e1e6144643b1ea88c13d51625ac7a992a59f7b52d9f5ac784a319e8f23"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "70e53b57e2416083f4ca465307d2a7e7de6df121cee883d1bf36218fc01d5556",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:1d6f49f1bb28adfd:0:recursive/flint-v1.1:free Copy model id:0",
+        "type": "table-row",
+        "label": "recursive/flint-v1.1:free Copy model id",
+        "heading": "Recursive",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "recursive/flint-v1.1:free Copy model id",
+          "Flint 1.1",
+          "",
+          "open-weight MoE coding model, 2.5B active"
+        ],
+        "signals": [
+          "version",
+          "promotion",
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "4dfaf85f98ef44eda3418aadf6a93792ab5671ca5477cabaa80acee119e339a4"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "dd3f203673d4142d40d304f76367008dc1baf9b6a1803ac22bdf45bd7e5e6346",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:d2fba43bb26b025b:0:reflection/beam-contributor:free Copy model id:0",
+        "type": "table-row",
+        "label": "reflection/beam-contributor:free Copy model id",
+        "heading": "Reflection AI",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "reflection/beam-contributor:free Copy model id",
+          "Beam 1.0 Contributor",
+          "",
+          "reasoning model for coding and agentic workflows"
+        ],
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "f3f7592076a19c78d08e3407e306988c756b79c3b2cf27b0b7007f3ba04a46d9"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d8ed1f8fa724a57149eeb49bc6ba20c447723cb07f9bf8437d3b544b2ec1f323",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:4746f57ea24c139a:0:subquadratic/subq-savant-1.4 Copy model id:0",
+        "type": "table-row",
+        "label": "subquadratic/subq-savant-1.4 Copy model id",
+        "heading": "Subquadratic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "subquadratic/subq-savant-1.4 Copy model id",
+          "SubQ Savant 1.4",
+          "+ 1",
+          "long-context reasoning model with 4M context"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "ca9ac854628a0d3152324e2f32258595cff86bd7d2ca5ff48ec49f45a07ca349"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e2f4b4c52e4b36a8de31a36ef32d94b580c3f130179207c5f13736d25e5e8897",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:4891f56ff33e5c92:0:thinkingmachines/inkling-2-small Copy model id:0",
+        "type": "table-row",
+        "label": "thinkingmachines/inkling-2-small Copy model id",
+        "heading": "Thinking Machines",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "thinkingmachines/inkling-2-small Copy model id",
+          "Inkling 2 Small",
+          "+ 1",
+          "multimodal MoE reasoning with 1M context"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "fa1aba6cf473c6b7bfbb091264bfee7cb0d7a9a91d0ecc0a80a1ec75a0f82686"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6cd2dd92838de6c21cd7dfa06417c1f2e4e083a9bb4206b753793a3e277c19fd",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": {
+        "key": "row:v2:1d6f49f1bb28adfd:0:recursive/flint-v1.0:free Copy model id:0",
+        "type": "table-row",
+        "label": "recursive/flint-v1.0:free Copy model id",
+        "heading": "Recursive",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "recursive/flint-v1.0:free Copy model id",
+          "Flint",
+          "",
+          "open-weight MoE coding model, 2.5B active"
+        ],
+        "signals": [
+          "version",
+          "promotion",
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "91d87453d153cec8f2817c12bb274979f28c82643a2e3432b02ee22e701e12c1"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "116775c35e3ffe2063109ea010778ca128d2eace1dc6de210c30e2d5b339894d",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#flint-free",
+      "before": null,
+      "after": {
+        "key": "text:c2cbc9140f719da637af008c3d78951f5623ff9964c8b7bd8d657aa2f04616d3",
+        "hash": "c2cbc9140f719da637af008c3d78951f5623ff9964c8b7bd8d657aa2f04616d3",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#flint-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b111057b10f6cab9523a6f040b0df10731901c5eeadd6bf65b03bbde0c4dcff8",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free",
+      "before": null,
+      "after": {
+        "key": "text:6112c4b2c8d5cc6782914bc43466bf071c568ada16dd008012a2547db5d7e99d",
+        "hash": "6112c4b2c8d5cc6782914bc43466bf071c568ada16dd008012a2547db5d7e99d",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [
+          "beam-contributor:free is free"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "cd8ad63841c3b99567be6f1a443c4769c911392a8533b0e3c1149a8258761108",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:accb44f9fef7f9a7991cad569e7bf6f78f7b102072b79e28a4cd176769adabc5",
+        "hash": "accb44f9fef7f9a7991cad569e7bf6f78f7b102072b79e28a4cd176769adabc5",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "96525c37ff514893fb6ae72bce519ed44e3ae1e7f90e0af2cadf5895d9c3e4f2",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:38de4d0d2b53262d1ff7d31cbefe8e4d12d95d70ada0186391c038acc5c443d8",
+        "hash": "38de4d0d2b53262d1ff7d31cbefe8e4d12d95d70ada0186391c038acc5c443d8",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "18fc6c7c364922d290170f570faf1facdf04725ef47155c8b279ce352e3e97bd",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#flint-free",
+      "before": null,
+      "after": {
+        "key": "text:daff8554e00105be9f7359262204da1260527b322b58ac882e4ee121196c9be2",
+        "hash": "daff8554e00105be9f7359262204da1260527b322b58ac882e4ee121196c9be2",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#flint-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "217411764661c5df2e43aa377465bd520a2cf1b2eecf0ca9a572b0ca6c872d87",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free",
+      "before": null,
+      "after": {
+        "key": "text:da5c51fd76d7d737370915e80958996f8b5a04f083b1fe496cff4a4cb2831b3a",
+        "hash": "da5c51fd76d7d737370915e80958996f8b5a04f083b1fe496cff4a4cb2831b3a",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [
+          "Beam 1.0 Contributor FREE"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2d5af8ae63168f51b0de8fa65e2fa82352abf27d1d125fd066942ec55d889578",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:ab96d4d6facadb6b3704792484c36b8144c9bd5da912f53d256cf60c5a1d69eb",
+        "hash": "ab96d4d6facadb6b3704792484c36b8144c9bd5da912f53d256cf60c5a1d69eb",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "MiniMax M4"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a34d8e747d83af76c02f4cb766765105282a7ca366342f002a106e06b442d240",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:7899e956e672e522d2eed1e2aae02a5e8c741731e6eed654c3d50f40cd954f1f",
+        "hash": "7899e956e672e522d2eed1e2aae02a5e8c741731e6eed654c3d50f40cd954f1f",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4b184b42f67f84bff9ac839fd1729a0d166d0594e4751732fb44fe31d138a648",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:76eaece8049b646a491b4da19898689d093d718e264f4ae389e66907c6b21553",
+        "hash": "76eaece8049b646a491b4da19898689d093d718e264f4ae389e66907c6b21553",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9d0a1a5a2f98ce2e8e76f6f394f68b93eee1bfcdebd85a9c54cf16d909a3b12e",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:74024c608347643c263cc157ab9773fe606a3230067870ab372bc7934588cbff",
+        "hash": "74024c608347643c263cc157ab9773fe606a3230067870ab372bc7934588cbff",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "abcc97b55b382846fc3c9452b470843e0afc2bf728030ab95eb46d8c9f5eda73",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:d4a5a785d77d742f5408c285075a77057eec6b3eccbd1afec0e94af02f3be58b",
+        "hash": "d4a5a785d77d742f5408c285075a77057eec6b3eccbd1afec0e94af02f3be58b",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9b2e6de615914970706f1718c4f41d788d322d1edcb292e898c039e9ba321dbd",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:18c74a8e3a8a710fb86e4a8012ca2e072b81bbe1d95ff5f1c5f0b6c6db39880c",
+        "hash": "18c74a8e3a8a710fb86e4a8012ca2e072b81bbe1d95ff5f1c5f0b6c6db39880c",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "102702102f682ad800969ff31a5f2367324699287bc8e921f955187ec5d30111",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:394056458e8e50f9f2bbb88370e904041fac8899147225a32b4eb9b81815e1e5",
+        "hash": "394056458e8e50f9f2bbb88370e904041fac8899147225a32b4eb9b81815e1e5",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d22c18e2319d7e15177a982e1d50ad0d7945b3bfefc2ce1b46beeac95f279bdd",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:0b7a6405ea90671dddcc8fee33b3d564f464a1a4c98ef28a8208edba6ec6071c",
+        "hash": "0b7a6405ea90671dddcc8fee33b3d564f464a1a4c98ef28a8208edba6ec6071c",
+        "type": "announcement",
+        "signals": [
+          "version",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fa408429da12a8219d595ad5313d6c28dfd465e411bb49e786ea31d7051402a6",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:039dac47d9146661d14574670299ec97e0d3d1bdb088b7002058046796084ed4",
+        "hash": "039dac47d9146661d14574670299ec97e0d3d1bdb088b7002058046796084ed4",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [
+          "beam-contributor:free"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "68bae4614e4546724d655cd72b1267002e98f95acbd3672447c8b2d58ce997d4",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:b897d3fd30868054c1106de0c3201e011121144bbf895413a1fd9b8f93da07b2",
+        "hash": "b897d3fd30868054c1106de0c3201e011121144bbf895413a1fd9b8f93da07b2",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Beam 1.0 Contributor"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "613e657cd10dcc8485b30513abff9c7b72a7d85bda42de9f9612e11d89c4bee9",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:4edd925592537d3a25833ef0badf4aa204c1e41b84504d6eb2317c816023bdfe",
+        "hash": "4edd925592537d3a25833ef0badf4aa204c1e41b84504d6eb2317c816023bdfe",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [
+          "Beam 1.0 Contributor is free."
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0b92e288107778641c9e388fd6312245d5846c941f2e1a842981405dc1961aa0",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:b2e0257ffc79339bff0bcf0e287959886d4874f8590b7b789aae3b901f7ae622",
+        "hash": "b2e0257ffc79339bff0bcf0e287959886d4874f8590b7b789aae3b901f7ae622",
+        "type": "announcement",
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "models": [
+          "Beam 1.0 Contributor is Reflection AI",
+          "Beam reasoning model for coding and agentic work"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c62546d3fb1d69aa97102e9030a2a565a97311163b4f837f1096ad54e8804a35",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:5c77b4af8d9f76e49976d6fe3d22e5d8f7c07709ac6837f393688f18cd272d68",
+        "hash": "5c77b4af8d9f76e49976d6fe3d22e5d8f7c07709ac6837f393688f18cd272d68",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Beam 1.0 Contributor won"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "aaeea1953fb883070a598b0e91aace4bce015a4367b6699711ae6ebc7bf41998",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free",
+      "before": null,
+      "after": {
+        "key": "row:v2:9e0fa7aa50f78759:0:Input:0",
+        "type": "table-row",
+        "label": "Input",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Price"
+        ],
+        "cells": [
+          "Input",
+          "$0.00"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free",
+        "hash": "b522b3e4da8a1763fd6780ba99d23787c9fd482812c64f7c3eee2ed39e904e55"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7e95de2fa7d0ff283e818e467fddfe2d266f4957bfba3c29c40ca71acd2f8648",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free",
+      "before": null,
+      "after": {
+        "key": "row:v2:9e0fa7aa50f78759:0:Output:0",
+        "type": "table-row",
+        "label": "Output",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Price"
+        ],
+        "cells": [
+          "Output",
+          "$0.00"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free",
+        "hash": "626add57041be3ca6b3ef651ffa0ea0f384371efe6552729c5d30e67fbf9dd70"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b2731e898b84b8c9d0c3ca3e977a8320c7e42692e2168139cda3b8333fb1cf7e",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free",
+      "before": null,
+      "after": {
+        "key": "row:v2:9e0fa7aa50f78759:0:Cache read:0",
+        "type": "table-row",
+        "label": "Cache read",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Price"
+        ],
+        "cells": [
+          "Cache read",
+          "$0.00"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#beam-contributor-free",
+        "hash": "961289dcdd976d98133e6457b4997983775180c9cc84b1fba33d2ce8f12e9210"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "10424af90b8fc724f7e9be7927cc6307cfd964ae27bf865e4022850a2fd7fe00",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://ollama.com/pricing#model-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:c3aa2030d9013733:0:ergo:0",
+        "type": "table-row",
+        "label": "ergo",
+        "heading": "Model pricing",
+        "columns": [
+          "Model",
+          "Input",
+          "Cached input",
+          "Output"
+        ],
+        "cells": [
+          "ergo",
+          "$1.10",
+          "$0.033",
+          "$3.30"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://ollama.com/pricing#model-pricing",
+        "hash": "0e0d90892839c455154c56aa3d49d65114c74e2d56f7fcc25ec1f5303875a864"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9ea20b6f3c19996300dc11b3565a24ac415a1f13c607334bcd74785ef97c3132",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://ollama.com/pricing#model-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:c3aa2030d9013733:0:glm-5.4:0",
+        "type": "table-row",
+        "label": "glm-5.4",
+        "heading": "Model pricing",
+        "columns": [
+          "Model",
+          "Input",
+          "Cached input",
+          "Output"
+        ],
+        "cells": [
+          "glm-5.4",
+          "$1.40",
+          "$0.26",
+          "$4.40"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://ollama.com/pricing#model-pricing",
+        "hash": "9a0234a6aade59498a202f73da8f32a7dddb686b05f1a4db35c89c0ec622bb96"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4d7726cc54f7de8e5ab8a7cdbd34f46c1d69e39754bf7298cfb1a2ed43041d30",
+      "sourceId": "factory-releases",
+      "channel": "Factory",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://docs.factory.com/changelog/release-notes.md",
+      "before": null,
+      "after": {
+        "key": "text:59c9eea13f3d2f9b3032d3be17f6ff1d10d645fbe25d8c7c08126d932bfa4d69",
+        "hash": "59c9eea13f3d2f9b3032d3be17f6ff1d10d645fbe25d8c7c08126d932bfa4d69",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://docs.factory.com/changelog/release-notes.md"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "15d895e72cbc9f5837388fd44942d153a712169a4c35c7e4762daea9a3619920",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/build/agents-window/models/gpt-6-2-astra",
+      "before": null,
+      "after": {
+        "key": "text:e2f742f77199e3c34462635242fef1e8aef5b4ca8defce70733ae69c7d89469a",
+        "hash": "e2f742f77199e3c34462635242fef1e8aef5b4ca8defce70733ae69c7d89469a",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Astra"
+        ],
+        "url": "https://cursor.com/build/agents-window/models/gpt-6-2-astra"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "26263f8c3cb44426d4965e5699bc782da0b2c587d013c1f3abaafd9317d33f8f",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/build/agents-window/models/gpt-6-2-sol",
+      "before": null,
+      "after": {
+        "key": "text:280501d2a9ffb110a58326bdbecdb356b070dbd427954ec67b06654ce13a48c4",
+        "hash": "280501d2a9ffb110a58326bdbecdb356b070dbd427954ec67b06654ce13a48c4",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Sol"
+        ],
+        "url": "https://cursor.com/build/agents-window/models/gpt-6-2-sol"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4285e426a27a9350d659c4e0c51b9b204464ff358736f60192565d559a13888d",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": {
+        "key": "row:v2:056c36d7e31b2e4a:0:Gemini 4 Argon:0",
+        "type": "table-row",
+        "label": "Gemini 4 Argon",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Gemini 4 Argon",
+          "Google",
+          "$ 2",
+          "-",
+          "$ 0.1",
+          "$ 10",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "779bf1da1fef66d0b5882350396b2388261f5e24d87ce97d730fe8bd5487ca4a"
+      },
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:Gemini 4 Argon:0",
+        "type": "table-row",
+        "label": "Gemini 4 Argon",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Gemini 4 Argon",
+          "Google",
+          "$ 4",
+          "-",
+          "$ 0.2",
+          "$ 20",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "2e44ee8bb3d79e5e118bda027b076b8fe7778e4796256434738305e823091660"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "afad21d7647b0f4b750170988fe0ea3aec41f7e6b5092e4ed8b2944ad88fbbba",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": {
+        "key": "row:v2:056c36d7e31b2e4a:0:Gemini 4 Carbon:0",
+        "type": "table-row",
+        "label": "Gemini 4 Carbon",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Gemini 4 Carbon",
+          "Google",
+          "$ 2",
+          "-",
+          "$ 0.1",
+          "$ 10",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "af9bab3fb45652af6ac3ffeedd7546b4f3a03698898836ad8de42f7d2c9ad3ff"
+      },
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:Gemini 4 Carbon:0",
+        "type": "table-row",
+        "label": "Gemini 4 Carbon",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Gemini 4 Carbon",
+          "Google",
+          "$ 4",
+          "-",
+          "$ 0.2",
+          "$ 20",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "7c7a24a995f3f4a6f7a7c7f0d6e88452c346cea45d7ed586dc464ba54cc5ad79"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1515dc67afbb81c6460f73a57ac9e1304a2f969b5de23ddfd0de8562ebdfda31",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:GPT-6 Astra:0",
+        "type": "table-row",
+        "label": "GPT-6 Astra",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "GPT-6 Astra",
+          "OpenAI",
+          "$ 10",
+          "$ 12.5",
+          "$ 1",
+          "$ 50",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "d27ca654a559ad352e5bdd922cda41231c66298e1e68579429c20927a2b6e099"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "dd960e5f570653bded5443a7fffae8280f46e50655561bffbd09f6399368fcd5",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:GPT-6 Luna:0",
+        "type": "table-row",
+        "label": "GPT-6 Luna",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "GPT-6 Luna",
+          "OpenAI",
+          "$ 0.1",
+          "$ 0.125",
+          "$ 0.01",
+          "$ 0.5",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "0bc011b348839cfd582b35978c096a0e41daa8190ff6f51093bea7440ebdf30e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9fe74cde7db3de597730444f379df543d594617003a538a2909a28e73388eb92",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:GPT-6 Sol:0",
+        "type": "table-row",
+        "label": "GPT-6 Sol",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "GPT-6 Sol",
+          "OpenAI",
+          "$ 2",
+          "$ 2.5",
+          "$ 0.2",
+          "$ 10",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "47dd718b6e886892b8e789d8373621c3f76c2612e788948bf7fffd94fffcc25e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "60ad550f530688cc008ab35c3ebdc7ae081cd99827779c354e6115af63b5b6d7",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:GPT-6.1 Sol:0",
+        "type": "table-row",
+        "label": "GPT-6.1 Sol",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "GPT-6.1 Sol",
+          "OpenAI",
+          "$ 2",
+          "$ 2.5",
+          "$ 0.1",
+          "$ 10",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "0140ba2f0d9d7416ddfbff0f0584f080486a12b84f09268f73d29a42408875fe"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5e531f514497b9d29b6f78164f1b0bccd9ce071ec822800663fa3162c12a9874",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:GPT-6.1 Terra:0",
+        "type": "table-row",
+        "label": "GPT-6.1 Terra",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "GPT-6.1 Terra",
+          "OpenAI",
+          "$ 1",
+          "$ 1.25",
+          "$ 0.05",
+          "$ 5",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "93cb4b62e05e5263c1fadb94bb90b88cd7cfcb99efc0877db283994cc6f77431"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "efdfe71da5a1921c2ecc9fe3a42a0f2a64a96402344f0e519639c0146aa896dc",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:GPT-6.2 Astra:0",
+        "type": "table-row",
+        "label": "GPT-6.2 Astra",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "GPT-6.2 Astra",
+          "OpenAI",
+          "$ 8",
+          "$ 10",
+          "$ 0.4",
+          "$ 40",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "94fd401520a43fab8d6ee79db08f5bdda7eb3e957abef6def261e5f267d3df99"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c443fb6eca984987233bb095a737842dd01e86d880a47911b9042280d0e25173",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:GPT-6.2 Sol:0",
+        "type": "table-row",
+        "label": "GPT-6.2 Sol",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "GPT-6.2 Sol",
+          "OpenAI",
+          "$ 2",
+          "$ 2.5",
+          "$ 0.1",
+          "$ 10",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "b7cd41de1a10d9c533efcdceab874f140898b498abbfaf086687cd9d40726e17"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "51de5c8b9e1094f78a0a7151bc6ae97eaf7e70d99b605eb8fce85e9148d37c1e",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:f169b668fb9dcd6ebe25ff77336c6095724e77627a8a7739a65b15db9ee925d9",
+        "hash": "f169b668fb9dcd6ebe25ff77336c6095724e77627a8a7739a65b15db9ee925d9",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Astra : Requires Max Mode on legacy request-based plans"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d73e6026a92d57bd440140fdbdde63ec6d04860aae2489ecc31f564de838d277",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:c5b987e176a331659c57879e7355ab48027d4625b50bc6ac2d3b9abb5f31e50f",
+        "hash": "c5b987e176a331659c57879e7355ab48027d4625b50bc6ac2d3b9abb5f31e50f",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Astra : Agentic and reasoning capabilities"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "daacda8feda1c3949ece4898e2b2176eb42ac93896d7daf9fac02cf1b7b5b0f8",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:dbbdb19a97fd3bd10ee765ab1571c237fcad5177d66eeba861bbf5b86965049f",
+        "hash": "dbbdb19a97fd3bd10ee765ab1571c237fcad5177d66eeba861bbf5b86965049f",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6 Astra : Fast mode is available at 2x pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "48fb310e5535f22cd0c384a022405339901816e5febdcdb430a98a97fecd121b",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:4619cfbefbda5ecfe0a40db784349641b920ebce164bd24afb31e2a6c126c8d9",
+        "hash": "4619cfbefbda5ecfe0a40db784349641b920ebce164bd24afb31e2a6c126c8d9",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "GPT-6 Astra : Long context supports up to 1M tokens "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8663ca2965780b70b3417279236db86e2c34c97959dd2e389a309f41a25daf0a",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:81c0c5096b38a103a2c172fa0cd4ce4879ca087a13c805a4c72fc785a61cea71",
+        "hash": "81c0c5096b38a103a2c172fa0cd4ce4879ca087a13c805a4c72fc785a61cea71",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6 Astra : Fast mode is available for long context "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8e05b778a806ef6864555b26f093b51f21eac79153fa3396b933af0608bce6b7",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:f5584f47e78c1d2b939ceb293dc57009e1e3c439dc0deb8e48122119c543d09e",
+        "hash": "f5584f47e78c1d2b939ceb293dc57009e1e3c439dc0deb8e48122119c543d09e",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Astra : Cache writes are billed at 1.25x the uncached input ra"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "14c212d75c93683999d8295a32224219af114d814bda2ef3d94fde2d0942b72f",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:f97a4201c4aadd98d4516c6e3ed6adb17158495ac369b143b8829c41a4a41ed1",
+        "hash": "f97a4201c4aadd98d4516c6e3ed6adb17158495ac369b143b8829c41a4a41ed1",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "GPT-6 Astra : Regional and US-only endpoints are priced 10"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "16331866dcbce4887989ef9769bed286ec66786ccdc739653a3800a87c447c51",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:47d45e242375d6775953c7998320eb1c27b2697c6fa988d0752552d21b91aa92",
+        "hash": "47d45e242375d6775953c7998320eb1c27b2697c6fa988d0752552d21b91aa92",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Luna : Requires Max Mode on legacy request-based plans"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ddbd7c023fa76f9f1115691ac46815e9a02988a7c08cd038660d6f87c08cd1ae",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:6a727f33f5572d1fba6c92705eb83939f8b7b0270aef141bca3a53bcf7609eb5",
+        "hash": "6a727f33f5572d1fba6c92705eb83939f8b7b0270aef141bca3a53bcf7609eb5",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Luna : Smallest GPT-6 variant"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a4deae98ac4fc5b9add42437a79675097be4adf4a9f844f4c245c9016b5d0719",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:676a9f5fb162a4d739c824d6c43168e3974cd05b687e5f41c693543b8c836678",
+        "hash": "676a9f5fb162a4d739c824d6c43168e3974cd05b687e5f41c693543b8c836678",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Luna : Agentic and reasoning capabilities"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "48e48fdbb0dbe68130da10d603ad17c2d7473e72b84367871a5d5d570ccab493",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:da95e556c4eb7010a2cf76c0a337aa218c8e19d10d42d6ec02d68aae79cd72d3",
+        "hash": "da95e556c4eb7010a2cf76c0a337aa218c8e19d10d42d6ec02d68aae79cd72d3",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6 Luna : Fast mode is available at 2x pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1a4cc37870b88050270662ef1f523b9b3593421b28bbd6510f140f1b02cb5b1e",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:9ceb6ed478b87e1a255921fd159a32e20c99d7b7c1caa5631708ae683b9028ef",
+        "hash": "9ceb6ed478b87e1a255921fd159a32e20c99d7b7c1caa5631708ae683b9028ef",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "GPT-6 Luna : Long context supports up to 1M tokens "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9819a4294d08550a72771840f0e000336c28ce3f29da02da991d3030537bbd3a",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:efd7b31b394533905e85cc0ecb9b27028174230cfb8f0c618b98c330cf014519",
+        "hash": "efd7b31b394533905e85cc0ecb9b27028174230cfb8f0c618b98c330cf014519",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6 Luna : Fast mode is available for long context "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "75fff0937f648c6a56abceb9ee184221990d474d993304ea5203c4f5b7ae7897",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:36c0fd96e39baea792490df184075df6c082f10f69aa3b5127866e4b664f8419",
+        "hash": "36c0fd96e39baea792490df184075df6c082f10f69aa3b5127866e4b664f8419",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Luna : Cache writes are billed at 1.25x the uncached input rat"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "46e7405f0e125419d1a8f025064ccd39bb41fd84c2fff4aba4f63c06b608a2e8",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:272bf8521a877f5b71510eb084e1c6d8beec8a391573547d183a5657cc3d8eb9",
+        "hash": "272bf8521a877f5b71510eb084e1c6d8beec8a391573547d183a5657cc3d8eb9",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "GPT-6 Luna : Regional and US-only endpoints are priced 10"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "24c37fb8169b407aa1afa7cfe1db58cdd3a6ec4f48f6dd41f9daa96399c58418",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:93e0e6976e40259e2c93fe1a1f6f980c99e739b5d8a8b0afa4687f2fd9390725",
+        "hash": "93e0e6976e40259e2c93fe1a1f6f980c99e739b5d8a8b0afa4687f2fd9390725",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Sol : Requires Max Mode on legacy request-based plans"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "bcde052f42bd07e1acdd98ee2a4ca847b1159572238d35c9802b3e0ba692551b",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:f439962929012bef232759456e1845bd9f452b3e455c7ec2f5e82bfcc84db82d",
+        "hash": "f439962929012bef232759456e1845bd9f452b3e455c7ec2f5e82bfcc84db82d",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Sol : Agentic and reasoning capabilities"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6850529d8c1d7f7729411b5634dbd3b76098354b8d7bdfa212bf2fc5a209a440",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:854cb5a2d10c3a2f9d0d085adfef17ab3aeac21d6e84eb5c32d567328983f03b",
+        "hash": "854cb5a2d10c3a2f9d0d085adfef17ab3aeac21d6e84eb5c32d567328983f03b",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6 Sol : Fast mode is available at 2x pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7580cbe6b17f3de3e32b1c9b37632774f2f02771bb7f41a7490252728cccbed1",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:f2ec53398d7fd1cac3548c091e10b3f21c5307ca20ff76a70d21d54f1a354ccc",
+        "hash": "f2ec53398d7fd1cac3548c091e10b3f21c5307ca20ff76a70d21d54f1a354ccc",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "GPT-6 Sol : Long context supports up to 1M tokens "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f1d56ad07e295406fc319f337399d987b0944ba4ab05b95085badbe991fe37d4",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:bbcc5ec56c1d8afb8c780dee89fa31f4eb4796d1cb6e9ff1b7f14b14de82dec7",
+        "hash": "bbcc5ec56c1d8afb8c780dee89fa31f4eb4796d1cb6e9ff1b7f14b14de82dec7",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6 Sol : Fast mode is available for long context "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "11738525310d4f033479d8532421a7bccf0973f22dccd545084416b57c4ad3c9",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:e4007fb191205bba1659e5e66b424e86dad1ae906204fe6ea5f6a17b2b365abc",
+        "hash": "e4007fb191205bba1659e5e66b424e86dad1ae906204fe6ea5f6a17b2b365abc",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Sol : Cache writes are billed at 1.25x the uncached input rate"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fb29ad05c3d08d74082e6c2dcd3172fdf38a34aa4bc8a23cafa6e127ea462181",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:a4e3b07889717e182697917085f25a3e25101112c9fca52f12d8385185b795f5",
+        "hash": "a4e3b07889717e182697917085f25a3e25101112c9fca52f12d8385185b795f5",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "GPT-6 Sol : Regional and US-only endpoints are priced 10"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "740e6fcd845c3b9bdfa59d8f3d89a2d655c920e942c61fc6e1e56266d3f23bf2",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:737d1aea299e47a9aefbca3b39ed4d40fc7f624443b7b0022d27d1089ab4e027",
+        "hash": "737d1aea299e47a9aefbca3b39ed4d40fc7f624443b7b0022d27d1089ab4e027",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.1 Sol : Requires Max Mode on legacy request-based plans"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c7aa903e2a17c2c45359b8f2a0e8c41ec17b2e245b2db102785c1e125862f1d7",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:c470d1339cdd01ae509d8d79f1c2a2250537dc29a40b406b592fcaa2104adcac",
+        "hash": "c470d1339cdd01ae509d8d79f1c2a2250537dc29a40b406b592fcaa2104adcac",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.1 Sol : Agentic and reasoning capabilities"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "821aec47e5996d128808344e352dfeb6fd860dcfd99a41a0fc87a9f6e5a0bcca",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:3c48fe60e6039f535939fe17e10d8587c86234637f16bbeb8b67ee5ec8299f5d",
+        "hash": "3c48fe60e6039f535939fe17e10d8587c86234637f16bbeb8b67ee5ec8299f5d",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6.1 Sol : Fast mode is available at 2x pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5702c7c0dd5f114d4f47bc0ca38ed07f91dda17ebb8bee93a95cd9500a334da0",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:c14b2a0c8f26b65a5a5a6729eb18752009e6f78f00b48f54d34ccbb65a567eb7",
+        "hash": "c14b2a0c8f26b65a5a5a6729eb18752009e6f78f00b48f54d34ccbb65a567eb7",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "GPT-6.1 Sol : Long context supports up to 1M tokens "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "988f57aff2f77f7bb2876d48d49eb9d784e000c953cd79e99baacc3a7b8aabd2",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:649264f43e20c3fcf97844a60ebce03b490e4bd2715fef1105175355ea96649f",
+        "hash": "649264f43e20c3fcf97844a60ebce03b490e4bd2715fef1105175355ea96649f",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6.1 Sol : Fast mode is available for long context "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "65c47916b756e0847efe2edc436807c2f4e27b063c909fe403bced83a0dfea35",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:ab2fbcc4007c4830a80d1e475071e177c9c2793cf03bd08faddf8a4ec67da499",
+        "hash": "ab2fbcc4007c4830a80d1e475071e177c9c2793cf03bd08faddf8a4ec67da499",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.1 Sol : Cache writes are billed at 1.25x the uncached input ra"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "087bd5f7fbe2d9383e50015a9707bca8b5687eecb2e2cf37c45233cf15f380c6",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:fe3111694910581a2b8b06c10eec10a2e1c5f0d89a8bdc50c3856cea54f28979",
+        "hash": "fe3111694910581a2b8b06c10eec10a2e1c5f0d89a8bdc50c3856cea54f28979",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "GPT-6.1 Sol : Regional and US-only endpoints are priced 10"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9d8ffa6b3305c5279f540933416fbe0b6de2895952d7a15f08cc18d90524ec62",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:ad1c7105cb3c2778d96ca48ac7fc540b72d78d77eba98ce7f70ab6b02fca7903",
+        "hash": "ad1c7105cb3c2778d96ca48ac7fc540b72d78d77eba98ce7f70ab6b02fca7903",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.1 Terra : Requires Max Mode on legacy request-based plans"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a849dc71c4f36a46ce8efe04687e14b1fe7ac9ec8ecbdcd7ca69988f2cd40815",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:a5f70744319ab9e9df6bc25859eb5b1c87ccd6306e4363cf39e429756f8c9ce2",
+        "hash": "a5f70744319ab9e9df6bc25859eb5b1c87ccd6306e4363cf39e429756f8c9ce2",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.1 Terra : Mid-tier GPT-6 variant between Sol and Luna"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c084566da1b01d44aa51aef5edefc9886cf2df3ee7136a2119c84dd276a83421",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:1788ff562c9ea5893dad9b4a7cf504f906fdda83cf292fb89945fd34ef10fa36",
+        "hash": "1788ff562c9ea5893dad9b4a7cf504f906fdda83cf292fb89945fd34ef10fa36",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.1 Terra : Agentic and reasoning capabilities"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d7cfb1de531e3e612d82c5e027bbd792ede2e62e58cb31fa3dd8dc60b1c7a722",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:0f11b94649198eacedf6cf1da77dce122b3a5b0689dec5e774a559938743a3f8",
+        "hash": "0f11b94649198eacedf6cf1da77dce122b3a5b0689dec5e774a559938743a3f8",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6.1 Terra : Fast mode is available at 2x pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0b228c961e80f89817fad040db072e45ca79d6b36a5e57c1a54eeabc57ce3652",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:8a5c5b2d61d693b0755b79edd0a779476c3c5735f23579b81460c4ba612e79dc",
+        "hash": "8a5c5b2d61d693b0755b79edd0a779476c3c5735f23579b81460c4ba612e79dc",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "GPT-6.1 Terra : Long context supports up to 1M tokens "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "cac65dbd3b5c181a1530e41ced650374173728aab5b450ee5bf98286f29f0690",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:48d717ca3f9e8579600e8f20eb3a3fd544af6040f0f8b6885777753dced441d3",
+        "hash": "48d717ca3f9e8579600e8f20eb3a3fd544af6040f0f8b6885777753dced441d3",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6.1 Terra : Fast mode is available for long context "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e589d7a617c8ac5c592ed9dd35976473da9e5f3301d438eacdb48196c5612741",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:6145981fafdd6cbf844d1c5adefad4d8e2b6bd9406ecb884e09a89a0b7f38aba",
+        "hash": "6145981fafdd6cbf844d1c5adefad4d8e2b6bd9406ecb884e09a89a0b7f38aba",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.1 Terra : Cache writes are billed at 1.25x the uncached input "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "38da838da1c14043eedc5c7f03b6c0994a106ead962c671ba04303c10a94f433",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:d154eb80c95487328a7b1ca55f573f20e8e4d48255a9af4ea4c8fdfd5103a774",
+        "hash": "d154eb80c95487328a7b1ca55f573f20e8e4d48255a9af4ea4c8fdfd5103a774",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "GPT-6.1 Terra : Regional and US-only endpoints are priced 10"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5aeafc5bd52f88ec63db995a3fa2057c5dead38aebd11666434dbb786eec1aa2",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:30728a99aa4f2c6c040fc688fed305472273415bb5939fbe403858ce70a5fd19",
+        "hash": "30728a99aa4f2c6c040fc688fed305472273415bb5939fbe403858ce70a5fd19",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Astra : Requires Max Mode on legacy request-based plans"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "330f40fca7b4f033769e8f4965bfebc17a25c8a322e80f10771ab344dac7d885",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:3c0d38e827b9993ed3202a69a2f7a8ff7b7daf2aa09aed49690c169235ca3983",
+        "hash": "3c0d38e827b9993ed3202a69a2f7a8ff7b7daf2aa09aed49690c169235ca3983",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Astra : Agentic and reasoning capabilities"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5f8191d9914484220add754005d99fa170ea78dbce67ee4f2c2554c3d892cb53",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:30d048073795fc574066fcc4f7310cf14809740e30810f7d759c58275f101340",
+        "hash": "30d048073795fc574066fcc4f7310cf14809740e30810f7d759c58275f101340",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6.2 Astra : Fast mode is available at 2x pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6e132414e7330c1a760996c3e6183dcbe90003013cf92a3eb7ad190144aef5c2",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:80ed4a23d50745510845f03410591734b147cdf80ef35a3876e5a9ac50756a79",
+        "hash": "80ed4a23d50745510845f03410591734b147cdf80ef35a3876e5a9ac50756a79",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "GPT-6.2 Astra : Long context supports up to 1M tokens "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5e4f488bd281b1286ec478a85a9a55998debea8e0cbc77be7a5fdd4f74dff498",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:5b5542023407ef7b69249e7dd07b87ea6d239c5e7bb00ff0afbde5c991a666ac",
+        "hash": "5b5542023407ef7b69249e7dd07b87ea6d239c5e7bb00ff0afbde5c991a666ac",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6.2 Astra : Fast mode is available for long context "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f0c9b3d9546bf13ba996f9d30396338e6cfac2414e3fae4baf3817085f1f6a9c",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:3a0b8122e642ea98b8e148d9c98a53c6040d8a608582419b086a2fe39bc736f3",
+        "hash": "3a0b8122e642ea98b8e148d9c98a53c6040d8a608582419b086a2fe39bc736f3",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Astra : Cache writes are billed at 1.25x the uncached input "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7851d3aa646bceb9788fe0b041009088706cefe7e1882d2c29aab3438375df4e",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:616d729138282a0bf0e7be9db214708059119cbf97d604dee11234f709603adc",
+        "hash": "616d729138282a0bf0e7be9db214708059119cbf97d604dee11234f709603adc",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "GPT-6.2 Astra : Regional and US-only endpoints are priced 10"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a2c40bdc96520577938f66331aa6bdf112ce61669b996b02169da7a04df0b921",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:6a9c07f272d5dc42b5c9e90e31a841681c6ca0ccc7790d6f4092d0014d15d365",
+        "hash": "6a9c07f272d5dc42b5c9e90e31a841681c6ca0ccc7790d6f4092d0014d15d365",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Sol : Requires Max Mode on legacy request-based plans"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1b83532388558a2cca728a123240fdf30f1f539432cd6008cd1b041e4c7472eb",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:7ae8dd3da6d189fcc9dc954c5a5c09385a6b99ece80c4a22a23b25fb04a8e73b",
+        "hash": "7ae8dd3da6d189fcc9dc954c5a5c09385a6b99ece80c4a22a23b25fb04a8e73b",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Sol : Agentic and reasoning capabilities"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "21fe2f0c80a1a8f9edb85e8c83bce7b683b07624cb62a3d947722b6049bfabc5",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:b632977e940e653d0d856e3225343aa89292325172a0799cd4bba7ab4e746826",
+        "hash": "b632977e940e653d0d856e3225343aa89292325172a0799cd4bba7ab4e746826",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6.2 Sol : Fast mode is available at 2x pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b3b85fac22f72008271c5ecabf187761afde275700d10db655f78996e71c1fbe",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:4c93425c927a1ee4286aa914b817214fd2516daf311376c4959bfb440983b038",
+        "hash": "4c93425c927a1ee4286aa914b817214fd2516daf311376c4959bfb440983b038",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "GPT-6.2 Sol : Long context supports up to 1M tokens "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "aa027f47c835721c755b87100e0d38a3d891a9d1263ed7dd2d52df717c993cf1",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:9d272f6230d4f39ce0e1e64d4f037b7884cd8f0b697cb5235b05083dc6b5c656",
+        "hash": "9d272f6230d4f39ce0e1e64d4f037b7884cd8f0b697cb5235b05083dc6b5c656",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "GPT-6.2 Sol : Fast mode is available for long context "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ab808217fbe6486a95d60f0e1703a9dcfba46047a0fa1955049a54ab6a825a77",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:9b47058e35307322a59dae084f8a7683ac77e480c4663bf5cf8780b57ed09a24",
+        "hash": "9b47058e35307322a59dae084f8a7683ac77e480c4663bf5cf8780b57ed09a24",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Sol : Cache writes are billed at 1.25x the uncached input ra"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8b24c5dd5a600bb1c91fabf12ab0ffb8dd73a1ca0788212193a09a48234c6834",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:5c94dbab230cc854d62d33853dd597c37fc726900c2282a260786d166e41c14f",
+        "hash": "5c94dbab230cc854d62d33853dd597c37fc726900c2282a260786d166e41c14f",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "GPT-6.2 Sol : Regional and US-only endpoints are priced 10"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e25e781ed6d0071c7e528e0eafdb48465664596411a2865b0b3eafe5a175da07",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace",
+      "before": null,
+      "after": {
+        "key": "text:509d717c784bda4fd0ae3a7a335bb0fe3ffd16a15b6b27b4dfc3eba4bd66d596",
+        "hash": "509d717c784bda4fd0ae3a7a335bb0fe3ffd16a15b6b27b4dfc3eba4bd66d596",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4551727fe7705530338e3c6840de4f225573cc9202c1ea0277305db355618252",
+      "sourceId": "opencode-social",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://x.com/opencode/status/2128522211523019208",
+      "before": null,
+      "after": {
+        "key": "post:2128522211523019208",
+        "type": "announcement",
+        "hash": "2f17fe7d2c236bee50a8dfcd3c3c2560cbecb40639ad7314471c636741fee711",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "MiniMax M4 is now available in OpenCode Go 2.74T/66B "
+        ],
+        "url": "https://x.com/opencode/status/2128522211523019208",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "53480086d1fa6e452d280c91f35ffce14dc85e7fdbde13e51f702e045821455d",
+      "sourceId": "opencode-social",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://x.com/opencode/status/2128457066042073206",
+      "before": null,
+      "after": {
+        "key": "post:2128457066042073206",
+        "type": "announcement",
+        "hash": "3718e3c8cf52d1e202ccab84eaaeb615c075e8f76c954b339d5f31427920b33c",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "GLM 5.4 is now available in OpenCode Go "
+        ],
+        "url": "https://x.com/opencode/status/2128457066042073206",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a46505cbf5a415556bf55cd206409a37c9e23a4b78c24d9d2e51827c8dfcb301",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://x.com/CommandCodeAI/status/2128615551941652583",
+      "before": null,
+      "after": {
+        "key": "post:2128615551941652583",
+        "type": "announcement",
+        "hash": "20ae2c8fd8f704175342a9a5ef61f89e3a403b3ea3d74ce4159a68213e668e9a",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "MiniMax-M4 renders 2.5x faster with our tool repairs. Built this Snow Gl"
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2128615551941652583",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fa84d51f5da150b20a122ec87d1b88a6aee365ebde3200033f8c6bc1648b06ef",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://x.com/CommandCodeAI/status/2128563256860320107",
+      "before": null,
+      "after": {
+        "key": "post:2128563256860320107",
+        "type": "announcement",
+        "hash": "824f20dd23d6de9e1518dcdd65cbb0f6428df8e76c83434ef5e8681dd5f66120",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2128563256860320107",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "248c88fc7fa881ef4af6ee7ea9519386258f997e9e9a412e449b5715314e4a59",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://x.com/CommandCodeAI/status/2128510282960150605",
+      "before": null,
+      "after": {
+        "key": "post:2128510282960150605",
+        "type": "announcement",
+        "hash": "6c569bb5776f6787ac90d6b763e53637d2cfe0c0f050b5b1e678e7091aee79df",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2128510282960150605",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fe66625833aba5bca87a5a00e3faf9d03eca73ab227241973fc64f0ea2018889",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://x.com/CommandCodeAI/status/2128510281815113923",
+      "before": null,
+      "after": {
+        "key": "post:2128510281815113923",
+        "type": "announcement",
+        "hash": "75a42dbfeca424a7db4f81da2c659d20afe0bb83e9387401e0e801ad56423d12",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "MiniMax-M4 now live in Command Code GOAT. - 1M token context - 2.74T tot"
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2128510281815113923",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3803c304c86103642e757447173f951ff7ef2fa20dbc335485aa95ddecf704f1",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-04T01:14:52.721Z",
+      "url": "https://x.com/CommandCodeAI/status/2128293461912900040",
+      "before": null,
+      "after": {
+        "key": "post:2128293461912900040",
+        "type": "announcement",
+        "hash": "568971f36c9fd74fb7e8f8553ca5007942a2e7fb8f7f1507491bbde3c517fdc8",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2128293461912900040",
+        "relevant": true
+      },
+      "status": "pending"
     }
   ],
   "resolvedCount": 433,
@@ -37204,10 +41709,10 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/v2/docs/console/go/",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
       "lastSuccessAt": "2026-11-16T06:49:25.500Z",
       "status": "failed",
-      "consecutiveFailures": 17,
+      "consecutiveFailures": 18,
       "retrieval": "http",
       "error": "Source structure changed: 54 records, expected at least 60; fallback: Source structure changed: 54 records, expected at least 60",
       "recordCount": 419
@@ -37217,92 +41722,92 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 20
+      "recordCount": 22
     },
     {
       "id": "command-code-go",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 228
+      "recordCount": 238
     },
     {
       "id": "command-code-goat",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 280
+      "recordCount": 290
     },
     {
       "id": "command-code-pro",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 339
+      "recordCount": 349
     },
     {
       "id": "command-code-max",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 289
+      "recordCount": 298
     },
     {
       "id": "command-code-models",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 135
+      "recordCount": 139
     },
     {
       "id": "command-code-terms",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 452
+      "recordCount": 465
     },
     {
       "id": "command-code-releases",
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -37313,20 +41818,20 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 74
+      "recordCount": 76
     },
     {
       "id": "ollama-announcements",
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -37337,8 +41842,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -37349,8 +41854,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -37361,32 +41866,32 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 559
+      "recordCount": 560
     },
     {
       "id": "cursor-pricing",
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 315
+      "recordCount": 374
     },
     {
       "id": "cursor-releases",
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -37397,20 +41902,20 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 81
+      "recordCount": 82
     },
     {
       "id": "alibaba-coding-global",
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -37421,8 +41926,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -37433,8 +41938,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -37445,8 +41950,8 @@
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
@@ -37457,8 +41962,8 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-02T21:44:48.223Z",
-      "lastSuccessAt": "2026-12-02T21:44:48.223Z",
+      "attemptedAt": "2026-12-04T01:14:52.721Z",
+      "lastSuccessAt": "2026-12-04T01:14:52.721Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
