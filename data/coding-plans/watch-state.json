@@ -6,10 +6,10 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/v2/docs/console/go/",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
       "lastSuccessAt": "2026-11-16T06:49:25.500Z",
       "status": "failed",
-      "consecutiveFailures": 19,
+      "consecutiveFailures": 20,
       "retrieval": "http",
       "snapshot": {
         "checkedAt": "2026-11-16T06:49:25.500Z",
@@ -8241,21 +8241,21 @@
         ],
         "hash": "6c944ef32669bbe4058fb70cf85a0d26721c8ebb13cb6cffa7f6d6b3dae100ca"
       },
-      "error": "Source structure changed: 56 records, expected at least 60; fallback: Source structure changed: 56 records, expected at least 60"
+      "error": "Source structure changed: 57 records, expected at least 60; fallback: Source structure changed: 57 records, expected at least 60"
     },
     "opencode-releases": {
       "id": "opencode-releases",
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "69f92e0c5ce92c6822dde0ea71546b7e1604754449f2520aa86c02c03c184b6c",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "1022d9ec0392eeafa0c0b7963cb2cef4bad751733397049ebe62fd24d8a111a1",
         "records": [
           {
             "key": "text:ff94560512e11fc8c2b4dcb0b737174a8aa00a563a78b7968da55b01dc06225f",
@@ -8482,14 +8482,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "ecef1f3932a5fe9564b7da9df985fad81f53658b0e04965912445342c302cf19",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "47b5eaca955f48753b8994510c4dba3bf912c41e6c8b322e6c6c1b926295b9ff",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -8680,14 +8680,43 @@
             "url": "https://commandcode.ai/docs/plans/goat"
           },
           {
-            "key": "text:c8aa2c60c99f59d299a6edb87d82aec804bddad0f693d400a4d4ce3eb408304c",
-            "hash": "c8aa2c60c99f59d299a6edb87d82aec804bddad0f693d400a4d4ce3eb408304c",
+            "key": "text:390213beee9412a26442976977d57ba66135f26f96be9481ced6a516366a4998",
+            "hash": "390213beee9412a26442976977d57ba66135f26f96be9481ced6a516366a4998",
             "type": "announcement",
             "signals": [
               "promotion"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/go"
+          },
+          {
+            "key": "row:v2:e9602f4baf5bb37d:0:Tinsel Alpha Free:0",
+            "type": "table-row",
+            "label": "Tinsel Alpha Free",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Tinsel Alpha Free",
+              "1M",
+              "Free",
+              "Free",
+              "Free",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "promotion"
+            ],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "3910a5b6e84e6e59143fb6183bd8838aaa8ef3c0e3b27fa1227d20a6525dc91e"
           },
           {
             "key": "row:v2:e9602f4baf5bb37d:0:Inkling 2 Small:0",
@@ -10605,8 +10634,8 @@
             "hash": "7c12b5f472ef6a5905482e80a798fc3aa488b62504e104ccb2baca674e066b37"
           },
           {
-            "key": "text:bd8b07cb8008569ca1eaca5c4be7beb71d2f5369c624b0762dafdd608b8be9cb",
-            "hash": "bd8b07cb8008569ca1eaca5c4be7beb71d2f5369c624b0762dafdd608b8be9cb",
+            "key": "text:3dd3acbb92a334a9c9b9d8d311aea1b04c0134261ae70534d57b8a93a4719a06",
+            "hash": "3dd3acbb92a334a9c9b9d8d311aea1b04c0134261ae70534d57b8a93a4719a06",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -13707,7 +13736,7 @@
             "url": "https://commandcode.ai/docs/resources/zdr#what-zdr-costs"
           }
         ],
-        "hash": "251505ae27d37a0f1e97b9a4dc0ef13755da1ed8fbadddb98d7107016bfd84db"
+        "hash": "129d8b55305dada09499885979701f36444421bfc279085301ec0789e865918e"
       }
     },
     "command-code-goat": {
@@ -13715,14 +13744,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "1520a0dd32f312f322de6eed3c04fb06559bc80fe6d474c3ef4559c82c64b086",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "9a86ec34b7067784db168446791bea252f2e368bced13989fd649c3ac5c590a3",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -13959,14 +13988,43 @@
             "url": "https://commandcode.ai/docs/plans/pro"
           },
           {
-            "key": "text:2544b2c556db5d10e03f3eece167891f4faedbc253bb5c0f7e6d0a28f3619495",
-            "hash": "2544b2c556db5d10e03f3eece167891f4faedbc253bb5c0f7e6d0a28f3619495",
+            "key": "text:c704d0a76bb823c07517d76ca159eb4cf4ca244500ca59429d99f6b22c6c3359",
+            "hash": "c704d0a76bb823c07517d76ca159eb4cf4ca244500ca59429d99f6b22c6c3359",
             "type": "announcement",
             "signals": [
               "promotion"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/goat"
+          },
+          {
+            "key": "row:v2:5fc247816328732d:0:Tinsel Alpha Free:0",
+            "type": "table-row",
+            "label": "Tinsel Alpha Free",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Tinsel Alpha Free",
+              "1M",
+              "Free",
+              "Free",
+              "Free",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "promotion"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "3910a5b6e84e6e59143fb6183bd8838aaa8ef3c0e3b27fa1227d20a6525dc91e"
           },
           {
             "key": "row:v2:5fc247816328732d:0:Inkling 2 Small:0",
@@ -16350,8 +16408,8 @@
             "hash": "7c12b5f472ef6a5905482e80a798fc3aa488b62504e104ccb2baca674e066b37"
           },
           {
-            "key": "text:ba55be7623a5f9fbafe98d44e1dbb03a95cfe75951c28f85432b49c2deef8ad4",
-            "hash": "ba55be7623a5f9fbafe98d44e1dbb03a95cfe75951c28f85432b49c2deef8ad4",
+            "key": "text:50678b2ccddcaa72012f9dc1d3dd924bbdaf98039b0eeec6c4dfa91cfb2da6f3",
+            "hash": "50678b2ccddcaa72012f9dc1d3dd924bbdaf98039b0eeec6c4dfa91cfb2da6f3",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -20226,7 +20284,7 @@
             "url": "https://commandcode.ai/docs/resources/zdr#what-zdr-costs"
           }
         ],
-        "hash": "d47d2e079a79805226dea08a343eb30aae198ea62dec0063a725c48af8eed7c9"
+        "hash": "0cfc56b460e8e7958c59a229a213d156defecbccd40d9de12232acc0e0f72310"
       }
     },
     "command-code-pro": {
@@ -20234,14 +20292,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "38868b6c47aa26ceec5d45ddd7b0f83ed07a2ec6b8f812074b7f0be1702bd61a",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "b0998ba120435d96050605871b34edf6ba7ce5e00797b8eff7b842b60d71a704",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -20496,14 +20554,43 @@
             "url": "https://commandcode.ai/models"
           },
           {
-            "key": "text:475e2adc8b55a72ab188f8f55890421fc8313f779c6a99a4f85a94f05fbab320",
-            "hash": "475e2adc8b55a72ab188f8f55890421fc8313f779c6a99a4f85a94f05fbab320",
+            "key": "text:7813a1eca11e77b4a6e0544e073d9ba33644232a952cc7e5becfbacdef534924",
+            "hash": "7813a1eca11e77b4a6e0544e073d9ba33644232a952cc7e5becfbacdef534924",
             "type": "announcement",
             "signals": [
               "promotion"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/pro"
+          },
+          {
+            "key": "row:v2:20d53e007c5a4d72:0:Tinsel Alpha Free:0",
+            "type": "table-row",
+            "label": "Tinsel Alpha Free",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Tinsel Alpha Free",
+              "1M",
+              "Free",
+              "Free",
+              "Free",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "promotion"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "3910a5b6e84e6e59143fb6183bd8838aaa8ef3c0e3b27fa1227d20a6525dc91e"
           },
           {
             "key": "row:v2:20d53e007c5a4d72:0:Inkling 2 Small:0",
@@ -23438,8 +23525,8 @@
             "hash": "03f581c211c9e38fb50ca42f7a28c6442b7157bad768f52a5874f3758e1d8682"
           },
           {
-            "key": "text:81a99475b36a9f2572059df0b83b666b93f39a3d7be5bb3972d3daf06235739c",
-            "hash": "81a99475b36a9f2572059df0b83b666b93f39a3d7be5bb3972d3daf06235739c",
+            "key": "text:e7c1ff5ffe304ab57100ef31295a53ee1a4580705850622f57a4e3394416c3bc",
+            "hash": "e7c1ff5ffe304ab57100ef31295a53ee1a4580705850622f57a4e3394416c3bc",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -28248,7 +28335,7 @@
             "url": "https://commandcode.ai/billing?plan=pro"
           }
         ],
-        "hash": "1a9937d25df523d92206d27afb6c224e2dcd3540b94ec40f8a4847b954a350bc"
+        "hash": "da05e1891306ddf562770d1c78233e3dd6375fcf89f4c566dea32fe60a6b7d3d"
       }
     },
     "command-code-max": {
@@ -28256,14 +28343,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "f1f7139b641f57584d927bf3a69c99300a3726eb05d4f469b7ae6ea93c8f74d2",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "f99060ab51c441c6dff684f6f47f3c5121d464fe6aa1cf1c81f2d34fcc2e6cd6",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -28477,6 +28564,17 @@
             "url": "https://commandcode.ai/docs/plans/max#glyph-cluster-free"
           },
           {
+            "key": "text:9ef70ef124f76d9c41337c6bc54bb223037c48e34e19daba16dc953b46ca9138",
+            "hash": "9ef70ef124f76d9c41337c6bc54bb223037c48e34e19daba16dc953b46ca9138",
+            "type": "announcement",
+            "signals": [
+              "pricing",
+              "promotion"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/plans/max#tinsel-alpha-free"
+          },
+          {
             "key": "text:c2cbc9140f719da637af008c3d78951f5623ff9964c8b7bd8d657aa2f04616d3",
             "hash": "c2cbc9140f719da637af008c3d78951f5623ff9964c8b7bd8d657aa2f04616d3",
             "type": "announcement",
@@ -28658,8 +28756,8 @@
             "url": "https://commandcode.ai/docs/plans/max"
           },
           {
-            "key": "text:4934fde08b2c7aa0d0363b4b5e56095d428c62596a776f7e191a1df530d9bc5a",
-            "hash": "4934fde08b2c7aa0d0363b4b5e56095d428c62596a776f7e191a1df530d9bc5a",
+            "key": "text:747a074a6a9dda6bc1d7922adfa1b847efb26bec91a15edb9ac65f00a1f44b8c",
+            "hash": "747a074a6a9dda6bc1d7922adfa1b847efb26bec91a15edb9ac65f00a1f44b8c",
             "type": "announcement",
             "signals": [
               "availability"
@@ -28796,6 +28894,29 @@
             ],
             "url": "https://commandcode.ai/docs/plans/max",
             "hash": "d263ebaa8e9bf2c9185611fc2be63c19112f8d9a801e388a4e14964ce84be47d"
+          },
+          {
+            "key": "row:v2:49da236506327215:0:Tinsel Alpha:0",
+            "type": "table-row",
+            "label": "Tinsel Alpha",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Requests / 5 hours",
+              "Requests / week",
+              "Requests / month"
+            ],
+            "cells": [
+              "Tinsel Alpha",
+              "Free",
+              "Free",
+              "Free"
+            ],
+            "signals": [
+              "promotion"
+            ],
+            "url": "https://commandcode.ai/docs/plans/max",
+            "hash": "091ea2b14cc55be563220458a25dfa16926b7d34a11a1e75cee18c0fc275b7e5"
           },
           {
             "key": "row:v2:49da236506327215:0:Flint 1.1:0",
@@ -31206,6 +31327,36 @@
             ],
             "url": "https://commandcode.ai/docs/plans/max",
             "hash": "7976325ba182b131044e6a091f75f639ca4bb8a6edafaec54a5153beb1fc14ef"
+          },
+          {
+            "key": "row:v2:49da236506327215:1:Tinsel Alpha:0",
+            "type": "table-row",
+            "label": "Tinsel Alpha",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Input",
+              "Output",
+              "Cache Read",
+              "Cache Write",
+              "Max 10× credits",
+              "Max 20× credits"
+            ],
+            "cells": [
+              "Tinsel Alpha",
+              "$0.00",
+              "$0.00",
+              "$0.00",
+              "-",
+              "Free",
+              "Free"
+            ],
+            "signals": [
+              "pricing",
+              "promotion"
+            ],
+            "url": "https://commandcode.ai/docs/plans/max",
+            "hash": "211ef955204a6e71f18a7b4eda0ec46a37c40ad37a344cd9ccde73e835043351"
           },
           {
             "key": "row:v2:49da236506327215:1:Flint 1.1:0",
@@ -34773,7 +34924,7 @@
             "url": "https://commandcode.ai/billing"
           }
         ],
-        "hash": "515ac5abc5db009c04150793fc5216bab24a7da1f1827bef7d37ac17e5fbacbd"
+        "hash": "2a98ab84aef276be20742d5dc55c520b71fc3cd3873703f9ebb3ce107f697e67"
       }
     },
     "command-code-models": {
@@ -34781,14 +34932,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "d3b061e879d6b14e4891941681e031b9445abc590b75bea6c3be48b18a04dbf4",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "71858d3a118b91ada4fa645c3401761967cf904c77e610292255cfbb94e9a75e",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -36970,6 +37121,30 @@
             "hash": "8ea2a6d8f993810301df456c62ce209eedec5030dc492a8b3a03829fcce4e430"
           },
           {
+            "key": "row:v2:41c28627e1bc76c8:0:stealth/tinsel-alpha:free Copy model id:0",
+            "type": "table-row",
+            "label": "stealth/tinsel-alpha:free Copy model id",
+            "heading": "Stealth",
+            "columns": [
+              "Model ID",
+              "Name",
+              "Capabilities",
+              "Best for"
+            ],
+            "cells": [
+              "stealth/tinsel-alpha:free Copy model id",
+              "Tinsel Alpha",
+              "+ 1",
+              "small stealth model for focused code edits and tool calls"
+            ],
+            "signals": [
+              "promotion",
+              "availability"
+            ],
+            "url": "https://commandcode.ai/docs/reference/cli/models",
+            "hash": "c85f73b26323eee9633010e9d141ef4020057db55fa5a87c683f32bb7053522b"
+          },
+          {
             "key": "row:v2:01112233ab65a4d1:0:stepfun/Step-3.5-Flash Copy model id:0",
             "type": "table-row",
             "label": "stepfun/Step-3.5-Flash Copy model id",
@@ -37668,7 +37843,7 @@
             "url": "https://commandcode.ai/docs/interactive-mode"
           }
         ],
-        "hash": "78b00f795bc0fac772a32e068294b13eb21969183be050e575a701609ae4b03d"
+        "hash": "8dcd0a331a13861a2af57a9324344c4344b2345bd4f8e18ab46eb01dec8394f3"
       }
     },
     "command-code-terms": {
@@ -37676,14 +37851,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "704e54d49dd7806573647ba0ed4bbb7c1ce2a52e4c346bb97487ae80f36f4391",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "454fe60dc557d06df33d1f996a4da34909c15523e064ce8cde75246e373c862e",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -37883,6 +38058,17 @@
               "glyph-cluster:free is free"
             ],
             "url": "https://commandcode.ai/docs/resources/pricing-limits#glyph-cluster-free"
+          },
+          {
+            "key": "text:9ef70ef124f76d9c41337c6bc54bb223037c48e34e19daba16dc953b46ca9138",
+            "hash": "9ef70ef124f76d9c41337c6bc54bb223037c48e34e19daba16dc953b46ca9138",
+            "type": "announcement",
+            "signals": [
+              "pricing",
+              "promotion"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free"
           },
           {
             "key": "text:c2cbc9140f719da637af008c3d78951f5623ff9964c8b7bd8d657aa2f04616d3",
@@ -38840,8 +39026,8 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:38de4d0d2b53262d1ff7d31cbefe8e4d12d95d70ada0186391c038acc5c443d8",
-            "hash": "38de4d0d2b53262d1ff7d31cbefe8e4d12d95d70ada0186391c038acc5c443d8",
+            "key": "text:ed0500808eb75510a44286497015732c50e77fb04d70201f3e4c8ddac0db2be7",
+            "hash": "ed0500808eb75510a44286497015732c50e77fb04d70201f3e4c8ddac0db2be7",
             "type": "announcement",
             "signals": [
               "promotion"
@@ -38880,6 +39066,16 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:73997f7ff2b29aba22dc4e9fec86ed13e61c411fced6d231651a1e579b2a277c",
+            "hash": "73997f7ff2b29aba22dc4e9fec86ed13e61c411fced6d231651a1e579b2a277c",
+            "type": "announcement",
+            "signals": [
+              "promotion"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free"
           },
           {
             "key": "text:daff8554e00105be9f7359262204da1260527b322b58ac882e4ee121196c9be2",
@@ -41078,8 +41274,8 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:74024c608347643c263cc157ab9773fe606a3230067870ab372bc7934588cbff",
-            "hash": "74024c608347643c263cc157ab9773fe606a3230067870ab372bc7934588cbff",
+            "key": "text:6c9fbd0a4ab0d67eab27cbf496dfbadcfd033114706da008547eff9fb0b876aa",
+            "hash": "6c9fbd0a4ab0d67eab27cbf496dfbadcfd033114706da008547eff9fb0b876aa",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -41961,6 +42157,103 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:edd3ce99711c523d0d794f9f68f9fa3567e55d2513e8cbc92dfbcea1dcfe0bc8",
+            "hash": "edd3ce99711c523d0d794f9f68f9fa3567e55d2513e8cbc92dfbcea1dcfe0bc8",
+            "type": "announcement",
+            "signals": [
+              "promotion"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:a5faaa7e3455264af36481d7ea2cbc3a9885f520892e254a26147d8055ea026b",
+            "hash": "a5faaa7e3455264af36481d7ea2cbc3a9885f520892e254a26147d8055ea026b",
+            "type": "announcement",
+            "signals": [
+              "availability"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:50f42036fccfcf79ea941946b0ebb7dbaf6c34583bbb0a6250469679a427c0a4",
+            "hash": "50f42036fccfcf79ea941946b0ebb7dbaf6c34583bbb0a6250469679a427c0a4",
+            "type": "announcement",
+            "signals": [
+              "promotion"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:e0bf22a8b0173ac555e3189334e32a182daf14d6d11a48cb37f80b0dd437c145",
+            "hash": "e0bf22a8b0173ac555e3189334e32a182daf14d6d11a48cb37f80b0dd437c145",
+            "type": "announcement",
+            "signals": [
+              "availability"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "row:v2:765650097d6f6f84:0:Input:0",
+            "type": "table-row",
+            "label": "Input",
+            "heading": "Details",
+            "columns": [
+              "Per 1M tokens",
+              "Price"
+            ],
+            "cells": [
+              "Input",
+              "$0.00"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+            "hash": "b522b3e4da8a1763fd6780ba99d23787c9fd482812c64f7c3eee2ed39e904e55"
+          },
+          {
+            "key": "row:v2:765650097d6f6f84:0:Output:0",
+            "type": "table-row",
+            "label": "Output",
+            "heading": "Details",
+            "columns": [
+              "Per 1M tokens",
+              "Price"
+            ],
+            "cells": [
+              "Output",
+              "$0.00"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+            "hash": "626add57041be3ca6b3ef651ffa0ea0f384371efe6552729c5d30e67fbf9dd70"
+          },
+          {
+            "key": "row:v2:765650097d6f6f84:0:Cache read:0",
+            "type": "table-row",
+            "label": "Cache read",
+            "heading": "Details",
+            "columns": [
+              "Per 1M tokens",
+              "Price"
+            ],
+            "cells": [
+              "Cache read",
+              "$0.00"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+            "hash": "961289dcdd976d98133e6457b4997983775180c9cc84b1fba33d2ce8f12e9210"
           },
           {
             "key": "text:10e5b24a098e9f83fd4e075e6666638b8a64431a6e33b26ab95aa23c69d910fe",
@@ -42999,7 +43292,7 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           }
         ],
-        "hash": "abec5ff4dd13ed9193b376d9fc5d1906f9554c339884571a88f5c28b87535958"
+        "hash": "d3bdd7b44a8de436ba67a7210dd124ddcc961f764499f6bfe62856d60f9ca740"
       }
     },
     "command-code-releases": {
@@ -43007,14 +43300,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "89d9dd0f7a1bbce2193c03df45e5b71ed88b63a488c3268126f90f2a1ae5ae7b",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "6366447e8bb91c7cd73bfb8f366c70a997224d0553421340b569415fc77559be",
         "records": [
           {
             "key": "text:bd8dd4dffb1815aee0594f932f11f97d5d8c758be925e2b3ca3d2274d31060a6",
@@ -47317,14 +47610,14 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "647d5c15296aef6f631505f20a73031576da03866bdad6103be76bad01228632",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "63e9d6b5002db20a6b7ad20a45cd1c32b60f71a56f97c9855ea2a376f6a3f262",
         "records": [
           {
             "key": "text:dfe95783edfef7918760312f94edd764f4ce3ffd38b90c2c955a0cc3b250f040",
@@ -48445,14 +48738,14 @@
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "d7248dd5e1f14cfcb566d106ebcfe4e0ef1167ce8e85bc5da622b84fb8c79714",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "694b2e0bf9d28529de18d7e6d341d254d6f407ba7f0dc56babc4cb09155e98f6",
         "records": [
           {
             "key": "text:ab3c438e769e5ab5a3d07b57c25a52b9c414b88a7334e486dcf6c70f96b0073c",
@@ -49044,13 +49337,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
         "bodySha256": "e51783bf578589eb84cfff176b858bca03f7704e33337a958eaeb4055e56cc80",
         "records": [
           {
@@ -51004,13 +51297,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
         "bodySha256": "9789b1dca2967612587ad6be0a7714fcb6cd2dd9749c0e883a10fb23773cfa7c",
         "records": [
           {
@@ -51259,13 +51552,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
         "bodySha256": "d8db9a15d7c76972bf3830dbf58d2a3d9520a86a65d371bf3793794512cf9952",
         "records": [
           {
@@ -57008,14 +57301,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "de4ca36fe850152e4d7db37182747ca0aca02f4b2827157b5c9826e347e01e58",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "a4d58abdfa0408972c8b68c4239e09d431def582bbb0cc0f7a1543e8d5a62535",
         "records": [
           {
             "key": "text:d17d2d78d76e6a6cd13048de225e107ac73de4aa5f8914e58a0cfaa9698c373e",
@@ -62074,14 +62367,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "ffde5a7f8416f8275c701ee3f00a3e855fbb619e6c346ec94fe3baa8beb9dca1",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "6e998fb7dd15b71a60a699d93c577ba32c9f4b793c59cdb70001199b12953d2f",
         "records": [
           {
             "key": "text:4b6928ce6cac2ac0ceb96310e8f373ccfde46581a8d00524c088ed04f08ce7f9",
@@ -62208,14 +62501,14 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "7d9598b10f19d9801dbba44aef171d85344826e8d872d4884428af71b419c5a2",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "07f81d5ef8b0f2d90589e76e1b0bd1d2bdb3ef98e12b7e1f88136b6e70c6674f",
         "records": [
           {
             "key": "text:8f188bc90439c5b341aca73eb4d84c3dd04eb3bbd57acda295334fbde1178a0f",
@@ -62248,8 +62541,8 @@
             "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
           },
           {
-            "key": "text:509d717c784bda4fd0ae3a7a335bb0fe3ffd16a15b6b27b4dfc3eba4bd66d596",
-            "hash": "509d717c784bda4fd0ae3a7a335bb0fe3ffd16a15b6b27b4dfc3eba4bd66d596",
+            "key": "text:2162741702919313269e3da65eb1af8987d80307aa0c2346ceaef747de9d890e",
+            "hash": "2162741702919313269e3da65eb1af8987d80307aa0c2346ceaef747de9d890e",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -62259,6 +62552,17 @@
             "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-2"
           },
           {
+            "key": "text:509d717c784bda4fd0ae3a7a335bb0fe3ffd16a15b6b27b4dfc3eba4bd66d596",
+            "hash": "509d717c784bda4fd0ae3a7a335bb0fe3ffd16a15b6b27b4dfc3eba4bd66d596",
+            "type": "announcement",
+            "signals": [
+              "pricing",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-3"
+          },
+          {
             "key": "text:953b86ada268eee538250e2e70eb223f3693fe97318f59df2bef5888ab080672",
             "hash": "953b86ada268eee538250e2e70eb223f3693fe97318f59df2bef5888ab080672",
             "type": "announcement",
@@ -62266,7 +62570,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-3"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-4"
           },
           {
             "key": "text:97068789947cc43ffb4a6d96de676cbdd34efb883e2b6af678835f1b2ae42ea9",
@@ -62286,7 +62590,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-4"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-5"
           },
           {
             "key": "text:d6ae5de9a51c08ac907eb442f98d3db4e69e47451401b60c0346974775673d6d",
@@ -62307,7 +62611,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-6"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-7"
           },
           {
             "key": "text:b0982dd952daa0a3478d3080c207a3d34abd9930cac7314da9b7cb9f1a0dedd6",
@@ -62338,7 +62642,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-10"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-11"
           },
           {
             "key": "text:7497ad08bfcd2d18461ae3239c58a54330377887b6442830b0d301544a8b29f4",
@@ -62349,7 +62653,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-12"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-13"
           },
           {
             "key": "text:cf763f731d432f15a78d5fd1e331c434596f1fb7e0a8c6d91b4c69a0e14cfe4f",
@@ -62371,7 +62675,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-13"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-14"
           },
           {
             "key": "text:a4153734e95e97bb2f87aaad2ac3234dd705623f0ea4666975f2ddeaba757fef",
@@ -63124,7 +63428,7 @@
             "url": "https://docs.devin.ai/release-notes/overview"
           }
         ],
-        "hash": "4f042d432d4d6bbd22b8e85f1cc5197b35d1bf21836e2d0f4d99284a338aa4d7"
+        "hash": "3dcf334e5a17a6652390ff0d81aae48be042873369f52646eab0bc7bfd45592b"
       }
     },
     "alibaba-coding-global": {
@@ -63132,14 +63436,14 @@
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "2be849d371154cd88c69f3086da4bd46265f2012263d8c8ad786ab150b98e833",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "22227fc5c820e9543150f30e492b10fa34e9db8cb10080390ce838a027074005",
         "records": [
           {
             "key": "text:0686d515f782875e3d4496656bed3259cca990eb3f6893deb942abc5bd278f24",
@@ -63625,14 +63929,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "235f93a312a19b541d391a96c7ab2d5d2cbaf34100e1ad70a6d1ef9bad01a8ce",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "a2fdd0a36af23ffb073bf6f0b8076e70340fa5acfeed110cf20715958c9cd1a2",
         "records": [
           {
             "key": "text:775eabf14c55f66ea3e7ef7b3737a001f72434663b87e260b4d68fe798af9495",
@@ -64078,14 +64382,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-05T08:04:42.136Z",
-        "bodySha256": "808bfa68a04554f41c7b33313947bd1729e0e4df11a358c8a7c1ac6724b4ad4a",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
+        "bodySha256": "d8cb0999927d450e38f6ae16111f97e146be904f69f44c4cb4bdb8e66518052c",
         "records": [
           {
             "key": "text:c6331a8c511a8bcbc3875d6eab0b268db2d55d5b5e18db81347f58611f6c7435",
@@ -65028,13 +65332,22 @@
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
+          {
+            "key": "post:2129350779769348567",
+            "type": "announcement",
+            "hash": "b217ff2ae9002cf7b010527d7e09ba4cda88275af7fb8c0211ec30ca060dd1a1",
+            "signals": [],
+            "models": [],
+            "url": "https://x.com/opencode/status/2129350779769348567",
+            "relevant": false
+          },
           {
             "key": "post:2129061559817076877",
             "type": "announcement",
@@ -65152,19 +65465,10 @@
             "models": [],
             "url": "https://x.com/opencode/status/2126433856370638952",
             "relevant": false
-          },
-          {
-            "key": "post:2125885381308723441",
-            "type": "announcement",
-            "hash": "0fcd4a506d5d0e8c3c54c0455847fb110bd5669806219c20bab4d89a8e820566",
-            "signals": [],
-            "models": [],
-            "url": "https://x.com/opencode/status/2125885381308723441",
-            "relevant": false
           }
         ],
-        "hash": "04c8efa479dda7f6728b476abe25e6ce3e65e21ef431209bc8b662477e477ec6",
-        "checkedAt": "2026-12-05T08:04:42.136Z",
+        "hash": "9448a0b3ec5d644b7ade4679b6aff5e0c996d6c86032b688575567cac9017519",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
         "discoveredVia": "https://teapawt.net/opencode"
       }
     },
@@ -65173,13 +65477,50 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-05T08:04:42.136Z",
-      "lastSuccessAt": "2026-12-05T08:04:42.136Z",
+      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
+          {
+            "key": "post:2129396442913730598",
+            "type": "announcement",
+            "hash": "56d0f23dbd81a2f8b6c86d8f9bc163f74ff9549769dba955d00dd3defca92326",
+            "signals": [],
+            "models": [],
+            "url": "https://x.com/CommandCodeAI/status/2129396442913730598",
+            "relevant": false
+          },
+          {
+            "key": "post:2129396441714237945",
+            "type": "announcement",
+            "hash": "d53a0d27e52d6cd97a30b3c7b32675108f28cdc451c8220bb9ec3aa562a7a6b7",
+            "signals": [
+              "pricing",
+              "promotion",
+              "availability"
+            ],
+            "models": [
+              "GLM-5.4: 25"
+            ],
+            "url": "https://x.com/CommandCodeAI/status/2129396441714237945",
+            "relevant": true
+          },
+          {
+            "key": "post:2129231752799695162",
+            "type": "announcement",
+            "hash": "dff2a4ce8c342f0cf27c6974b95724c8b5194d0137f3f58f4c4425d2c57a1a22",
+            "signals": [
+              "pricing",
+              "promotion",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://x.com/CommandCodeAI/status/2129231752799695162",
+            "relevant": true
+          },
           {
             "key": "post:2129036883749732859",
             "type": "announcement",
@@ -65276,48 +65617,6 @@
             "relevant": true
           },
           {
-            "key": "post:2127998521848852721",
-            "type": "announcement",
-            "hash": "25dc98448f137781113662ef0f7494e0e8f5983088eceafc99bd261878f72ac4",
-            "signals": [
-              "availability"
-            ],
-            "models": [
-              "GLM-5.4 is now live in Command Code GOAT. - 1M token context"
-            ],
-            "url": "https://x.com/CommandCodeAI/status/2127998521848852721",
-            "relevant": true
-          },
-          {
-            "key": "post:2127920257897844777",
-            "type": "announcement",
-            "hash": "c4c3488c29f082e46b839ecdc0cc1e1bdbfe868c130ea6a14b77cc345f8f63c8",
-            "signals": [
-              "version",
-              "availability"
-            ],
-            "models": [
-              "GPT-6 Astra on DeepSWE Available on all plans "
-            ],
-            "url": "https://x.com/CommandCodeAI/status/2127920257897844777",
-            "relevant": true
-          },
-          {
-            "key": "post:2127438045427507304",
-            "type": "announcement",
-            "hash": "b047b544cf57361a8ce43bd05b93e01da5c7f312589a4a647dbf4489c86472e4",
-            "signals": [
-              "promotion"
-            ],
-            "models": [
-              "Step 5 is now live in Command Code GOAT. ",
-              "Kimi K3.1 Pro ",
-              "Qwen4 Max on cost MOAT members get exclusive 10"
-            ],
-            "url": "https://x.com/CommandCodeAI/status/2127438045427507304",
-            "relevant": true
-          },
-          {
             "key": "post:2124891250138730562",
             "type": "announcement",
             "hash": "9fff96a739d736b3f05f27ad6fb947f10eebf27fce997b5634731f4a0d2d6677",
@@ -65329,8 +65628,8 @@
             "relevant": false
           }
         ],
-        "hash": "1d058f3dfcbfe176e450054e3ff2e55572f9f06d4d222a05649e9ad31a16083f",
-        "checkedAt": "2026-12-05T08:04:42.136Z",
+        "hash": "a7aa90b1e8ba00d234c274f7be2316cd43fab07833f95f8f4d4c318b0ddcd6d5",
+        "checkedAt": "2026-12-06T07:50:32.083Z",
         "discoveredVia": "https://teapawt.net/CommandCodeAI"
       }
     }
@@ -127920,7 +128219,716 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "9e84a3fc566e6c315fc010c17163156d71b7dd7cdf811d292a468999cf3abdb9",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:390213beee9412a26442976977d57ba66135f26f96be9481ced6a516366a4998",
+        "hash": "390213beee9412a26442976977d57ba66135f26f96be9481ced6a516366a4998",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "965c268281c2da8fff76c774951e4b6f7b4fa3fcdb76689250e56e8a3cecd30a",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Tinsel Alpha Free:0",
+        "type": "table-row",
+        "label": "Tinsel Alpha Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Tinsel Alpha Free",
+          "1M",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "3910a5b6e84e6e59143fb6183bd8838aaa8ef3c0e3b27fa1227d20a6525dc91e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "92d46c5762514007a2698d3aa560b17720a807a78ba07fb054df7a64d8d027ff",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:3dd3acbb92a334a9c9b9d8d311aea1b04c0134261ae70534d57b8a93a4719a06",
+        "hash": "3dd3acbb92a334a9c9b9d8d311aea1b04c0134261ae70534d57b8a93a4719a06",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1c0ff8257d472263855c57eeaa07471cfb9eade8236825348a2566bde72e762f",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:c704d0a76bb823c07517d76ca159eb4cf4ca244500ca59429d99f6b22c6c3359",
+        "hash": "c704d0a76bb823c07517d76ca159eb4cf4ca244500ca59429d99f6b22c6c3359",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a99a1242aeb2fccf87efedf84b5ce84500b6b78d665547a07f42d3cdd0b72d9f",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:Tinsel Alpha Free:0",
+        "type": "table-row",
+        "label": "Tinsel Alpha Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Tinsel Alpha Free",
+          "1M",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "3910a5b6e84e6e59143fb6183bd8838aaa8ef3c0e3b27fa1227d20a6525dc91e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "caa3ae77590315d4a1e0e15e0346bdde93e984b852008fe8f238fa8eeae1e340",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:50678b2ccddcaa72012f9dc1d3dd924bbdaf98039b0eeec6c4dfa91cfb2da6f3",
+        "hash": "50678b2ccddcaa72012f9dc1d3dd924bbdaf98039b0eeec6c4dfa91cfb2da6f3",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5253953ae80ad7121262dec0c207e98952e49956d557f53cab6d70aea26d9a70",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:7813a1eca11e77b4a6e0544e073d9ba33644232a952cc7e5becfbacdef534924",
+        "hash": "7813a1eca11e77b4a6e0544e073d9ba33644232a952cc7e5becfbacdef534924",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "023dc34bd2cf1b41f51bfa1e19a6e8c5df0ffa3420dc47b7a91930b9aaccc5e5",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:Tinsel Alpha Free:0",
+        "type": "table-row",
+        "label": "Tinsel Alpha Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Tinsel Alpha Free",
+          "1M",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "3910a5b6e84e6e59143fb6183bd8838aaa8ef3c0e3b27fa1227d20a6525dc91e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a16cf9fbe9f00b0934b0502ec3cab9661fc8ad7fd942cd07ba3b2b793beaf05a",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:e7c1ff5ffe304ab57100ef31295a53ee1a4580705850622f57a4e3394416c3bc",
+        "hash": "e7c1ff5ffe304ab57100ef31295a53ee1a4580705850622f57a4e3394416c3bc",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3bb32dcf6463c6edfaf9dbf9b7895153654c7d790f4414a9da97ef248233650c",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/max#tinsel-alpha-free",
+      "before": null,
+      "after": {
+        "key": "text:9ef70ef124f76d9c41337c6bc54bb223037c48e34e19daba16dc953b46ca9138",
+        "hash": "9ef70ef124f76d9c41337c6bc54bb223037c48e34e19daba16dc953b46ca9138",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/max#tinsel-alpha-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d6b9392ed0ffd5d1ee809a8964cca9129642d46975ddae379d40d78077736f69",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/models",
+      "before": null,
+      "after": {
+        "key": "text:747a074a6a9dda6bc1d7922adfa1b847efb26bec91a15edb9ac65f00a1f44b8c",
+        "hash": "747a074a6a9dda6bc1d7922adfa1b847efb26bec91a15edb9ac65f00a1f44b8c",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Claude Opus",
+          "Claude Fable"
+        ],
+        "url": "https://commandcode.ai/models"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "35a99eea5064ea43fc60d801d6084d67e118d175fff342a53b28495696d89a3c",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:Tinsel Alpha:0",
+        "type": "table-row",
+        "label": "Tinsel Alpha",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Tinsel Alpha",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "091ea2b14cc55be563220458a25dfa16926b7d34a11a1e75cee18c0fc275b7e5"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "53bbb847e7b4b7989775031d41503e523abe215f4cf3b7acfae5f9fc65cb5718",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:Tinsel Alpha:0",
+        "type": "table-row",
+        "label": "Tinsel Alpha",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Tinsel Alpha",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "211ef955204a6e71f18a7b4eda0ec46a37c40ad37a344cd9ccde73e835043351"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8e41a9082ef30694170b483caaf45d7407f50ab1ddfb18f4cc542db5bcbddb0e",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:41c28627e1bc76c8:0:stealth/tinsel-alpha:free Copy model id:0",
+        "type": "table-row",
+        "label": "stealth/tinsel-alpha:free Copy model id",
+        "heading": "Stealth",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "stealth/tinsel-alpha:free Copy model id",
+          "Tinsel Alpha",
+          "+ 1",
+          "small stealth model for focused code edits and tool calls"
+        ],
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "c85f73b26323eee9633010e9d141ef4020057db55fa5a87c683f32bb7053522b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4e5353834885397715ec664853a729077b7f873713fa6d829844fcce825c0cf3",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+      "before": null,
+      "after": {
+        "key": "text:9ef70ef124f76d9c41337c6bc54bb223037c48e34e19daba16dc953b46ca9138",
+        "hash": "9ef70ef124f76d9c41337c6bc54bb223037c48e34e19daba16dc953b46ca9138",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4c052ee9398bfcd8c0d12b4fd642db4724d92f2fe3d623ecf2be172524d93743",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:ed0500808eb75510a44286497015732c50e77fb04d70201f3e4c8ddac0db2be7",
+        "hash": "ed0500808eb75510a44286497015732c50e77fb04d70201f3e4c8ddac0db2be7",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ce013bb6893127a492801d06755266ea1b4c9e4cf62639f2909dc37ca0b3a59d",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+      "before": null,
+      "after": {
+        "key": "text:73997f7ff2b29aba22dc4e9fec86ed13e61c411fced6d231651a1e579b2a277c",
+        "hash": "73997f7ff2b29aba22dc4e9fec86ed13e61c411fced6d231651a1e579b2a277c",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6985859404b0500e815c01e573b44ed3320ff43a622d7c0ede242f010244b4eb",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:6c9fbd0a4ab0d67eab27cbf496dfbadcfd033114706da008547eff9fb0b876aa",
+        "hash": "6c9fbd0a4ab0d67eab27cbf496dfbadcfd033114706da008547eff9fb0b876aa",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "31a8b0b52087e851d61331f947481e5ed4e81508a77b23955808ca4ca68505a9",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:edd3ce99711c523d0d794f9f68f9fa3567e55d2513e8cbc92dfbcea1dcfe0bc8",
+        "hash": "edd3ce99711c523d0d794f9f68f9fa3567e55d2513e8cbc92dfbcea1dcfe0bc8",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e1cb9859a040cffa8c10d7bc7322a1523b200ee1dc7225e5c1d58a5ce8930753",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:a5faaa7e3455264af36481d7ea2cbc3a9885f520892e254a26147d8055ea026b",
+        "hash": "a5faaa7e3455264af36481d7ea2cbc3a9885f520892e254a26147d8055ea026b",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2539219b99e1cfeea2e2dfc75ad15ba9356a75d4bb99cb7113b5b16221880b38",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:50f42036fccfcf79ea941946b0ebb7dbaf6c34583bbb0a6250469679a427c0a4",
+        "hash": "50f42036fccfcf79ea941946b0ebb7dbaf6c34583bbb0a6250469679a427c0a4",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1407442ebe28f395881285c6f239e2c227d834af79622376207710789bc146e5",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:e0bf22a8b0173ac555e3189334e32a182daf14d6d11a48cb37f80b0dd437c145",
+        "hash": "e0bf22a8b0173ac555e3189334e32a182daf14d6d11a48cb37f80b0dd437c145",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b9b7f46a1c6d894d70683e8616ecd437862917821002abcb18305ac3e685db8f",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+      "before": null,
+      "after": {
+        "key": "row:v2:765650097d6f6f84:0:Input:0",
+        "type": "table-row",
+        "label": "Input",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Price"
+        ],
+        "cells": [
+          "Input",
+          "$0.00"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+        "hash": "b522b3e4da8a1763fd6780ba99d23787c9fd482812c64f7c3eee2ed39e904e55"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c05df168dbaa929bb812bda77102917dd969314c5046b4fed5482d0f13526fb0",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+      "before": null,
+      "after": {
+        "key": "row:v2:765650097d6f6f84:0:Output:0",
+        "type": "table-row",
+        "label": "Output",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Price"
+        ],
+        "cells": [
+          "Output",
+          "$0.00"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+        "hash": "626add57041be3ca6b3ef651ffa0ea0f384371efe6552729c5d30e67fbf9dd70"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4bb2e1ccdd649444d2e6ff0e4509affd338e0c7660dffc5848c9a41e7ed68801",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+      "before": null,
+      "after": {
+        "key": "row:v2:765650097d6f6f84:0:Cache read:0",
+        "type": "table-row",
+        "label": "Cache read",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Price"
+        ],
+        "cells": [
+          "Cache read",
+          "$0.00"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#tinsel-alpha-free",
+        "hash": "961289dcdd976d98133e6457b4997983775180c9cc84b1fba33d2ce8f12e9210"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "cad98a553ed7a05a6f9cd46e07e2b86b22d1cba47136afd5b3694b16e0ca5e8c",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-2",
+      "before": null,
+      "after": {
+        "key": "text:2162741702919313269e3da65eb1af8987d80307aa0c2346ceaef747de9d890e",
+        "hash": "2162741702919313269e3da65eb1af8987d80307aa0c2346ceaef747de9d890e",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "83a7bd8cf76f7ab32ee49acd0937cc0518084f016902354a9668d095c17cfc53",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://x.com/CommandCodeAI/status/2129396441714237945",
+      "before": null,
+      "after": {
+        "key": "post:2129396441714237945",
+        "type": "announcement",
+        "hash": "d53a0d27e52d6cd97a30b3c7b32675108f28cdc451c8220bb9ec3aa562a7a6b7",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [
+          "GLM-5.4: 25"
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2129396441714237945",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4b6a6b89d808a8213d0f31b1475590189112ec749fdf39b2c0670e4e2779835e",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-06T07:50:32.083Z",
+      "url": "https://x.com/CommandCodeAI/status/2129231752799695162",
+      "before": null,
+      "after": {
+        "key": "post:2129231752799695162",
+        "type": "announcement",
+        "hash": "dff2a4ce8c342f0cf27c6974b95724c8b5194d0137f3f58f4c4425d2c57a1a22",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2129231752799695162",
+        "relevant": true
+      },
+      "status": "pending"
     }
   ],
-  "checkedAt": "2026-12-05T08:04:42.136Z"
+  "checkedAt": "2026-12-06T07:50:32.083Z"
 }
