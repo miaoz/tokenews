@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T07:50:32.083Z",
+  "checkedAt": "2026-12-07T08:37:04.126Z",
   "intervalHours": 24,
-  "newEvents": 28,
+  "newEvents": 38,
   "pending": [
     {
       "id": "4533c6040aa95efeaf575f7486523b4550c1a1975e7ba1df4f0cfa6f888e5935",
@@ -43382,6 +43382,1245 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "9f79d2df619db30633ea04c207fe95b0f7d67c557504d13f27707b080c24a859",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:04bb4de46650470b9b3ba83bf86567739ef49d05e66198ee58d9e569059d75fd",
+        "hash": "04bb4de46650470b9b3ba83bf86567739ef49d05e66198ee58d9e569059d75fd",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "cf93237a95d4068d5816fee95549c220d0a455ce9e5664aafb946e0238b66c55",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:SubQ Savant 1.4 Free:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4 Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4 Free",
+          "4.2M",
+          "$0.10 Free",
+          "$0.50 Free",
+          "$0.01 Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "a7252f3e6e460e42ec5419afcd83b01cc0beb95b95a363d8f162f779c6e444ad"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8a6a6ce45a36adecf13ecfe71763d7fb81d800a117c4ad56b7d7150aaaea35be",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:0630e53ae39d0083:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "2,650",
+          "5,290",
+          "8,820"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "fea72d27e24658bbdbbfed6815d4d6dbc7b675f8ae388dc9912112895a1e9f82"
+      },
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "803bfd5ad950b447db258e9d385e28968cd563753b174b2941a957a812e5d1a9"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b42307a4a19fd963ab50ab0515cc97c9aac873f7bc2030ce44605bb8af3615f7",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:0630e53ae39d0083:2:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "d63529b5a4be17c15f7a18856c7e62e1a1202007c53a93d0d5229eaaafe097d4"
+      },
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "9b59d0f4370fe1a7481cf96046b60af2ca080300f1d1196aafe784d54e8fea3b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ddaf89fe2c46670daf5e01d8a6b9b8711c91b521677c12f92171d11b6c03e144",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:e9602f4baf5bb37d:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "4.2M",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "89256fb7115b581213de19df0ea24251719b956555ba46ee831f66a4d3a00ae2"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "3c202ca46e873f3de0124e126da0bb3d4d9d05a75242438e36913b45657fa227",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:5f418ce3245d51b83038e270fb488f17bf1ea2d2cd5d2782e901db84929ef7df",
+        "hash": "5f418ce3245d51b83038e270fb488f17bf1ea2d2cd5d2782e901db84929ef7df",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ca741f26448007ae8dc4e7e6fcd4ae608818b1417b4f12a9c483ed7eeb86b647",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:SubQ Savant 1.4 Free:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4 Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4 Free",
+          "4.2M",
+          "$0.10 Free",
+          "$0.50 Free",
+          "$0.01 Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "a7252f3e6e460e42ec5419afcd83b01cc0beb95b95a363d8f162f779c6e444ad"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f92e525c4cd010d8745bb934570c9506ed080b28deefad4bd80e107716beabdf",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "4,410",
+          "11,000",
+          "22,100"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "d8d5f4e654d50e10a3314880c3872491afd44435b8ea8555794ee76e868f03a6"
+      },
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "803bfd5ad950b447db258e9d385e28968cd563753b174b2941a957a812e5d1a9"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6e0f373794cd9cce4a89e440d788f85e216d23e86cd52038234b2b57869115c1",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$15"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "8f20f0a38ab9737c5e9c8be69c30426ec8ed611cf81a8a53cfcea46770519543"
+      },
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "$15"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "4e2a1304476608c2bb54fcbbd7c827602613b609d0bcdb9f508da7163f4c00a8"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3bdb6bfed7080bfbd3e124dbfe751aaeb0b2e40757d9e87efa8c0a0789d38027",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:5fc247816328732d:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "4.2M",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "89256fb7115b581213de19df0ea24251719b956555ba46ee831f66a4d3a00ae2"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "e35b6a6881040bc6f5f15c225430094bda731736f3d1c97bde8a4605ee75bb6e",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:4ae0ee75077d0a1520548977003e56f0baf875728fbc88d0aafe74dda5a84794",
+        "hash": "4ae0ee75077d0a1520548977003e56f0baf875728fbc88d0aafe74dda5a84794",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "716631f1b2d6b75c9a917df485cf1188aaaaa56f5148966cbe41fed3e99df443",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:SubQ Savant 1.4 Free:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4 Free",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4 Free",
+          "4.2M",
+          "$0.10 Free",
+          "$0.50 Free",
+          "$0.01 Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "a7252f3e6e460e42ec5419afcd83b01cc0beb95b95a363d8f162f779c6e444ad"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2a4caabe46c174905a31fb9a13d9927b7c2d188a469eb9506610eda9e0141dda",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:00a20accdbd25290:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "7,350",
+          "18,400",
+          "36,800"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "b406fad61bde495744c0e2334ff9a2c5675c9a748b47c6a4e63815b431b56906"
+      },
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "803bfd5ad950b447db258e9d385e28968cd563753b174b2941a957a812e5d1a9"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "26c0d6b8bf0fa3a63100b9063bb57f6ebbe4c57cf53ce12f03c71c6216ebf20b",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:37ebc8270b944870:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$25"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "6d2c9c26c4d71524dd510c8ed27038b946cbe29c7ba389bd93d1bbfb9dae34e1"
+      },
+      "after": {
+        "key": "row:v2:37ebc8270b944870:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "$25"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "02ee9e74359e38d8a40ffda3f10e657e7987c40196b4f735fc95f413c09fc715"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "dff37943f9c124e40dbbbc6ead659524f49b1a3f646ede0d81139aefb2dbbbbc",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:20d53e007c5a4d72:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "4.2M",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "89256fb7115b581213de19df0ea24251719b956555ba46ee831f66a4d3a00ae2"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "ad0858c31f649d8071f23869893fbd3a66e4aa28595ebc92bed6691fa8b9a567",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/max#subq-savant-1-4-free",
+      "before": null,
+      "after": {
+        "key": "text:2368e1baeab611d5c466f27960ea74af0053db9e7a29c11208c95b9b182c18c3",
+        "hash": "2368e1baeab611d5c466f27960ea74af0053db9e7a29c11208c95b9b182c18c3",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/max#subq-savant-1-4-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "87aee701f71cfdde5c26aa747e4b07f2b8fe6e3703fc570b698b092994f329e1",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "66,200",
+          "132,000",
+          "221,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "e4cbd3572b8e8a5902eb058c91bff35f54fafb0361f2f635b33afcb9a149055e"
+      },
+      "after": {
+        "key": "row:v2:49da236506327215:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "803bfd5ad950b447db258e9d385e28968cd563753b174b2941a957a812e5d1a9"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "95399cc6c5c4c4779aedeaad43f23ecbf643880c5724d9b453f3e5f11e55152f",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:1:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "aef517aa2b22c47d3c5e6a91a88368abb8f135aeb09f9816ea5b809f9bb40528"
+      },
+      "after": {
+        "key": "row:v2:49da236506327215:1:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "09b749f181ba4b2fa395665b7c7d22d11d473d4bcff5a829cb46d58e3b3f45a2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2452d6b2e7c4300df20ddbfe4f7cd6c767148de4b13b89de5427705a448afdf3",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+      "before": null,
+      "after": {
+        "key": "text:2368e1baeab611d5c466f27960ea74af0053db9e7a29c11208c95b9b182c18c3",
+        "hash": "2368e1baeab611d5c466f27960ea74af0053db9e7a29c11208c95b9b182c18c3",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3d58e6d2178e21b5f9d55ee90b697d7fac20e590368e34c79598a224e8d4b1fa",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:cc1906fa85053eaac1cf793a04d6a9944fbc40cf53f16b95b2f705c2777ca623",
+        "hash": "cc1906fa85053eaac1cf793a04d6a9944fbc40cf53f16b95b2f705c2777ca623",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "50dfc86e69a7840304cfc678fec60269dd4928f061b423efed5252956f47a60e",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:b464aba8533a6feb9734d3219c4ef1580308e29d63111a893b8ce15576a09e03",
+        "hash": "b464aba8533a6feb9734d3219c4ef1580308e29d63111a893b8ce15576a09e03",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c13e10addde6fe377bdd8f67df01d3978d9673fd90efe24cc0c900dec8d6328e",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+      "before": null,
+      "after": {
+        "key": "text:11508cc4a8ce27c22d90b797771a83de9645c4ec2adde785d62feb514395785b",
+        "hash": "11508cc4a8ce27c22d90b797771a83de9645c4ec2adde785d62feb514395785b",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d08cc0d9e06c650770220e4fbdca60c99e9ef76df4ae9bb5145a1f5e30adbdd8",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:65ed2d9a60ee5070b6a4f68d5640e73ac083e9d2e0fc18ee93d9ba0d31760c07",
+        "hash": "65ed2d9a60ee5070b6a4f68d5640e73ac083e9d2e0fc18ee93d9ba0d31760c07",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "28288b8986b9bad4e87263ae87c90d690c5f6d47e4b5129bf9ebc3c5e244cb56",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:5d2fe715206c0779330785d513f8e8a857dc4cd3bd2ea1410194c1cec79bdf7c",
+        "hash": "5d2fe715206c0779330785d513f8e8a857dc4cd3bd2ea1410194c1cec79bdf7c",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b47a70343bdd535c1529f1204995a9894b362ec063dae405aed3ad5f9aa31add",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:15a25da877ee22118f651e726b9a9e3200f00d0ba27d5c230ec0e4de49697b00",
+        "hash": "15a25da877ee22118f651e726b9a9e3200f00d0ba27d5c230ec0e4de49697b00",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f1bd81664ae86bea640c0eaee66ec27659e091ebcb033a94d9adddddb24baa68",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:6aa31b6ee69b48eea190b874f9b2963fe07e20b6e66b70dda0242cdc9efef705",
+        "hash": "6aa31b6ee69b48eea190b874f9b2963fe07e20b6e66b70dda0242cdc9efef705",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7c28eb233daf3c3e7461ee4b3490ce2ba9350e9adc0a63a567c2755e27f4b7b5",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:1c7caa5b4bd9bcae792705fd6d5ee4db958678004ab9665b300deedd36059fe1",
+        "hash": "1c7caa5b4bd9bcae792705fd6d5ee4db958678004ab9665b300deedd36059fe1",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "57528e621c79f838b2fc97d9a7d41d27068c1b117ed977dd6fe5c1af517bb681",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:4c99566dd96773cdd5cc718be49df5d96d98d963f7ab0a128be04dd65d2b6ec8",
+        "hash": "4c99566dd96773cdd5cc718be49df5d96d98d963f7ab0a128be04dd65d2b6ec8",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b34905df9138d9f0ed08646f99e0c9ebe5eb9973d488431354a3b249b4cd1a6f",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+      "before": null,
+      "after": {
+        "key": "row:v2:8940280a6ceefec4:0:Input:0",
+        "type": "table-row",
+        "label": "Input",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Was",
+          "Now",
+          "Off"
+        ],
+        "cells": [
+          "Input",
+          "$0.10",
+          "$0.00",
+          "100%"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+        "hash": "0abe0bfb56ee4694661ee58f8d27fa8836082ef6762afe5fde91432a40e9ace2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b4e9ede9b71ad9e1705498226ca43cc4b7126ec82f7bbd5d55ee48a9fc6c597f",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+      "before": null,
+      "after": {
+        "key": "row:v2:8940280a6ceefec4:0:Output:0",
+        "type": "table-row",
+        "label": "Output",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Was",
+          "Now",
+          "Off"
+        ],
+        "cells": [
+          "Output",
+          "$0.50",
+          "$0.00",
+          "100%"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+        "hash": "5bf73ffe8010dd0f33e0269b944b4b90bb1a091548a05854be523f04084cedae"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8b65cec46a94fadaddd1f7cdea4a710124eb6d61540f48b138dd63836b04df54",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+      "before": null,
+      "after": {
+        "key": "row:v2:8940280a6ceefec4:0:Cache read:0",
+        "type": "table-row",
+        "label": "Cache read",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Was",
+          "Now",
+          "Off"
+        ],
+        "cells": [
+          "Cache read",
+          "$0.01",
+          "$0.00",
+          "100%"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+        "hash": "b39a53e43f30da1fcd41ffcdfa1b80bbdfbd16a0291d140363814cdfd42a0387"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "45604f8058071ce85b804c7a572654863937ef99801b4341d733cf76d4e7587e",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:3f11789e972fa4d5476975d4943f3fefe63677cd6d2cb8363a9b8fc406068086",
+        "hash": "3f11789e972fa4d5476975d4943f3fefe63677cd6d2cb8363a9b8fc406068086",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "30cbd3fee4436a3aa404c850689f6ff49c1448b5261eb755b0c701b3334d62b6",
+      "sourceId": "cursor-releases",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://cursor.com/changelog",
+      "before": null,
+      "after": {
+        "key": "text:628d0b268a0919b9fc31d5bb03b6cc5802b9a190e862866bb19a0215b5e3d6ee",
+        "hash": "628d0b268a0919b9fc31d5bb03b6cc5802b9a190e862866bb19a0215b5e3d6ee",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok Build in Slack and other shared surfaces is now purpose-built fo"
+        ],
+        "url": "https://cursor.com/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "07139e626bd6f06f2d924dcee4cd5c20d9b9407f0562ab9aacb7f8e8b52e5582",
+      "sourceId": "cursor-releases",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://cursor.com/changelog",
+      "before": null,
+      "after": {
+        "key": "text:67651f51a67d38c52b1c2eb64a7d87cda0423cf057b113e3ec1297732444a84c",
+        "hash": "67651f51a67d38c52b1c2eb64a7d87cda0423cf057b113e3ec1297732444a84c",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4d14c6dad6504867d546383e5d0c4f6281e72f653a13943aa7cc7a418b63dd4e",
+      "sourceId": "cursor-releases",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://cursor.com/changelog",
+      "before": null,
+      "after": {
+        "key": "text:c3124de6a6e43fb202b06580b66fdb868d86952102266f146b30a37dcdcce607",
+        "hash": "c3124de6a6e43fb202b06580b66fdb868d86952102266f146b30a37dcdcce607",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://cursor.com/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5259a0d2f5c1a05f773f67f4bd52184835271bca444f8b4351c6b1fd8ece96c5",
+      "sourceId": "opencode-social",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://x.com/opencode/status/2129650503659483168",
+      "before": null,
+      "after": {
+        "key": "post:2129650503659483168",
+        "type": "announcement",
+        "hash": "380433ec2ae501a3c44276c8ea8afd9439991b012e1e33cf7e5bb01d160058ed",
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/opencode/status/2129650503659483168",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "148ba9fcb226f6476668f157d52880047f30a845e7e9a5e30e393d2d7d867799",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://x.com/CommandCodeAI/status/2129842659992977504",
+      "before": null,
+      "after": {
+        "key": "post:2129842659992977504",
+        "type": "announcement",
+        "hash": "0a39721eac6d122c96e9f03542656a42ab7fcc1932390884b6b47e4b83f83d08",
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2129842659992977504",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "822d02e5c565ab5bad497bfecc73c2ac3a8a004fd1a3927f3b2e70273e4aa07b",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-07T08:37:04.126Z",
+      "url": "https://x.com/CommandCodeAI/status/2129788873949794761",
+      "before": null,
+      "after": {
+        "key": "post:2129788873949794761",
+        "type": "announcement",
+        "hash": "12efb03af058e7d283e9abc03b39cdc6cc8816cc1fa9aab2498e8c1ea3b534fb",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [
+          "MiniMax-M4 ",
+          "GLM-5.4 ",
+          "Beam 1.0 Contributor ",
+          "Step 5 "
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2129788873949794761",
+        "relevant": true
+      },
+      "status": "pending"
     }
   ],
   "resolvedCount": 433,
@@ -43391,12 +44630,12 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/v2/docs/console/go/",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
       "lastSuccessAt": "2026-11-16T06:49:25.500Z",
       "status": "failed",
-      "consecutiveFailures": 20,
+      "consecutiveFailures": 21,
       "retrieval": "http",
-      "error": "Source structure changed: 57 records, expected at least 60; fallback: Source structure changed: 57 records, expected at least 60",
+      "error": "Source structure changed: 56 records, expected at least 60; fallback: Source structure changed: 56 records, expected at least 60",
       "recordCount": 419
     },
     {
@@ -43404,8 +44643,8 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43416,8 +44655,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43428,8 +44667,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43440,8 +44679,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43452,20 +44691,20 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 301
+      "recordCount": 302
     },
     {
       "id": "command-code-models",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43476,20 +44715,20 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 474
+      "recordCount": 486
     },
     {
       "id": "command-code-releases",
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43500,8 +44739,8 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43512,8 +44751,8 @@
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43524,8 +44763,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43536,8 +44775,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43548,8 +44787,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43560,8 +44799,8 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43572,20 +44811,20 @@
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 12
+      "recordCount": 13
     },
     {
       "id": "devin-releases",
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43596,8 +44835,8 @@
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43608,8 +44847,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43620,8 +44859,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -43632,8 +44871,8 @@
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
@@ -43644,8 +44883,8 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-06T07:50:32.083Z",
-      "lastSuccessAt": "2026-12-06T07:50:32.083Z",
+      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
