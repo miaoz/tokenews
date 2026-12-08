@@ -6,10 +6,10 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/v2/docs/console/go/",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
       "lastSuccessAt": "2026-11-16T06:49:25.500Z",
       "status": "failed",
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "retrieval": "http",
       "snapshot": {
         "checkedAt": "2026-11-16T06:49:25.500Z",
@@ -8241,22 +8241,34 @@
         ],
         "hash": "6c944ef32669bbe4058fb70cf85a0d26721c8ebb13cb6cffa7f6d6b3dae100ca"
       },
-      "error": "Source structure changed: 56 records, expected at least 60; fallback: Source structure changed: 56 records, expected at least 60"
+      "error": "Source structure changed: 55 records, expected at least 60; fallback: Source structure changed: 55 records, expected at least 60"
     },
     "opencode-releases": {
       "id": "opencode-releases",
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "cb54fdec2cb1469747886715ab10935fdaf227d9854717f1fa3a1eaddd8e8c42",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "35c36b670b667c3d595c325c3ac2269aa65923a23d9b1e5318a0dc8290f29aa8",
         "records": [
+          {
+            "key": "text:ab249995d9a8cc393af58a4178091fbed89a8ded8856347e2c429021db42ba03",
+            "hash": "ab249995d9a8cc393af58a4178091fbed89a8ded8856347e2c429021db42ba03",
+            "type": "announcement",
+            "signals": [
+              "availability"
+            ],
+            "models": [
+              "Gemini native APIs "
+            ],
+            "url": "https://github.com/anomalyco/opencode/pull/68384"
+          },
           {
             "key": "text:ff94560512e11fc8c2b4dcb0b737174a8aa00a563a78b7968da55b01dc06225f",
             "hash": "ff94560512e11fc8c2b4dcb0b737174a8aa00a563a78b7968da55b01dc06225f",
@@ -8462,19 +8474,9 @@
             ],
             "models": [],
             "url": "https://opencode.ai/changelog"
-          },
-          {
-            "key": "text:bcd0ee5a272da759279f392f5aabbf0aa18696e549eabf5548e4e346a7262ca3",
-            "hash": "bcd0ee5a272da759279f392f5aabbf0aa18696e549eabf5548e4e346a7262ca3",
-            "type": "announcement",
-            "signals": [],
-            "models": [
-              "step again"
-            ],
-            "url": "https://github.com/anomalyco/opencode/pull/63207"
           }
         ],
-        "hash": "35fb263acb1c790715d79cbeb4fe301064b9819f797c6e6a469ea657cdbb270c"
+        "hash": "a76c0bb03d7ef49146094da576c5ee5efeeb29fbdfd72c6ca5da75e03949b844"
       }
     },
     "command-code-go": {
@@ -8482,14 +8484,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "02b20fb8bbeccc45c90d64714aeb41a02038b6686ca2fff04e640142e4635872",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "dc3ca8b1325b527ad2eb100461293d2d679293359b16d24e8dd702c3682f3b22",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -8697,6 +8699,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8706,6 +8709,7 @@
             "cells": [
               "Tinsel Alpha Free",
               "1M",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -8726,6 +8730,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8735,6 +8740,7 @@
             "cells": [
               "Inkling 2 Small",
               "1M",
+              "30.7",
               "$0.30",
               "$1.00",
               "$0.03",
@@ -8755,6 +8761,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8764,6 +8771,7 @@
             "cells": [
               "MiniMax M4",
               "1M",
+              "46.7",
               "$0.80",
               "$3.10",
               "$0.05",
@@ -8784,6 +8792,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8793,6 +8802,7 @@
             "cells": [
               "Flint 1.1 Free",
               "262K",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -8813,6 +8823,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8822,6 +8833,7 @@
             "cells": [
               "SubQ Savant 1.4 Free",
               "4.2M",
+              "—",
               "$0.10 Free",
               "$0.50 Free",
               "$0.01 Free",
@@ -8843,6 +8855,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8852,6 +8865,7 @@
             "cells": [
               "Beam 1.0 Contributor Free",
               "1M",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -8872,6 +8886,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8881,6 +8896,7 @@
             "cells": [
               "Ergo 1.0",
               "1M",
+              "38.0",
               "$1.00",
               "$3.00",
               "$0.03",
@@ -8901,6 +8917,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8910,6 +8927,7 @@
             "cells": [
               "Inkling 2 Mini",
               "1M",
+              "20.1",
               "$0.075",
               "$0.30",
               "$0.015",
@@ -8923,35 +8941,6 @@
             "hash": "0987797250c7d12e50cec19e15b898fcff5958b37338a10ddbc5f91eb88f558f"
           },
           {
-            "key": "row:v2:e9602f4baf5bb37d:0:Tencent Hy4 Flash:0",
-            "type": "table-row",
-            "label": "Tencent Hy4 Flash",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "Tencent Hy4 Flash",
-              "1M",
-              "$0.07",
-              "$0.281",
-              "$0.003",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/go",
-            "hash": "272f08882ec01b3b4216acd8946c693338c7af80b4c695e88e2f3cb6285397d8"
-          },
-          {
             "key": "row:v2:e9602f4baf5bb37d:0:Qwen 4 Max:0",
             "type": "table-row",
             "label": "Qwen 4 Max",
@@ -8959,6 +8948,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8968,6 +8958,7 @@
             "cells": [
               "Qwen 4 Max",
               "1M",
+              "42.8",
               "$1.50",
               "$4.50",
               "$0.075",
@@ -8981,6 +8972,37 @@
             "hash": "c1def69ea1a4154e67eaee7b671c9976fec5bb51711779d29c8e76870e45a8f5"
           },
           {
+            "key": "row:v2:e9602f4baf5bb37d:0:Tencent Hy4 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4 Flash",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Tencent Hy4 Flash",
+              "1M",
+              "—",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "272f08882ec01b3b4216acd8946c693338c7af80b4c695e88e2f3cb6285397d8"
+          },
+          {
             "key": "row:v2:e9602f4baf5bb37d:0:Muse Ember:0",
             "type": "table-row",
             "label": "Muse Ember",
@@ -8988,6 +9010,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -8997,6 +9020,7 @@
             "cells": [
               "Muse Ember",
               "1M",
+              "36.1",
               "$0.10",
               "$0.50",
               "$0.004",
@@ -9017,6 +9041,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9026,6 +9051,7 @@
             "cells": [
               "Tencent Hy4",
               "1M",
+              "34.6",
               "$0.834",
               "$2.501",
               "$0.042",
@@ -9046,6 +9072,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9055,6 +9082,7 @@
             "cells": [
               "Ling 3.1 Flash 1019",
               "1M",
+              "29.7",
               "$0.30",
               "$0.90",
               "$0.06",
@@ -9069,6 +9097,37 @@
             "hash": "ec31a3124dd8c35c54599f08fa76a437c0c9d116a58d81249d6e20c6d359d1d0"
           },
           {
+            "key": "row:v2:e9602f4baf5bb37d:0:Mistral Large 4:0",
+            "type": "table-row",
+            "label": "Mistral Large 4",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Mistral Large 4",
+              "524K",
+              "26.1",
+              "$1.36",
+              "$4.18",
+              "$0.14",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "8a4d064cf7f9d0700fa47b12315f3eb5cdf47cb64518a68f3a476955e67fc87d"
+          },
+          {
             "key": "row:v2:e9602f4baf5bb37d:0:Kimi K3.1 Pro:0",
             "type": "table-row",
             "label": "Kimi K3.1 Pro",
@@ -9076,6 +9135,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9085,6 +9145,7 @@
             "cells": [
               "Kimi K3.1 Pro",
               "1M",
+              "46.6",
               "$2.00",
               "$10.00",
               "$0.20",
@@ -9105,6 +9166,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9114,6 +9176,7 @@
             "cells": [
               "Ornith 1.5 122B",
               "262K",
+              "—",
               "$0.16",
               "$0.64",
               "$0.02",
@@ -9134,6 +9197,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9143,6 +9207,7 @@
             "cells": [
               "MiniMax M3.1 Flash",
               "1M",
+              "29.1",
               "$0.15",
               "$0.60",
               "$0.015",
@@ -9156,6 +9221,37 @@
             "hash": "76236d273006824f7bf9c96a9089165573f901eca19b01bbbf91b177949e7753"
           },
           {
+            "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+              "1M",
+              "32.4",
+              "$0.15 +1",
+              "$0.60 +1",
+              "$0.003 +1",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
+          },
+          {
             "key": "row:v2:e9602f4baf5bb37d:0:Muse Spark Open:0",
             "type": "table-row",
             "label": "Muse Spark Open",
@@ -9163,6 +9259,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9172,6 +9269,7 @@
             "cells": [
               "Muse Spark Open",
               "1M",
+              "24.9",
               "$1.25",
               "$4.25",
               "$0.15",
@@ -9192,6 +9290,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9201,6 +9300,7 @@
             "cells": [
               "Nemotron 3.5 Super VL",
               "262K",
+              "13.6",
               "$0.20",
               "$0.50",
               "$0.04",
@@ -9221,6 +9321,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9230,6 +9331,7 @@
             "cells": [
               "Ling 3.1 Flash",
               "262K",
+              "—",
               "$0.30",
               "$0.90",
               "$0.06",
@@ -9250,6 +9352,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9259,6 +9362,7 @@
             "cells": [
               "Glyph Cluster Free",
               "256K",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -9272,35 +9376,6 @@
             "hash": "ce51135eb3a36808f609088f7f66ce59e1e7d2fc2099ce80a08f1eacc7d733a5"
           },
           {
-            "key": "row:v2:e9602f4baf5bb37d:0:Mistral Large 4:0",
-            "type": "table-row",
-            "label": "Mistral Large 4",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "Mistral Large 4",
-              "524K",
-              "$1.36",
-              "$4.18",
-              "$0.14",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/go",
-            "hash": "8a4d064cf7f9d0700fa47b12315f3eb5cdf47cb64518a68f3a476955e67fc87d"
-          },
-          {
             "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
             "type": "table-row",
             "label": "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
@@ -9308,6 +9383,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9317,6 +9393,7 @@
             "cells": [
               "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "—",
               "$0.16 +1",
               "$0.58 +1",
               "$0.016 +1",
@@ -9337,6 +9414,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9346,6 +9424,7 @@
             "cells": [
               "GPT-6 Luna",
               "1.1M",
+              "27.9",
               "$0.10 + 1",
               "$0.50 + 1",
               "$0.01 + 1",
@@ -9366,6 +9445,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9375,6 +9455,7 @@
             "cells": [
               "MiMo V2.6 Flash",
               "1M",
+              "26.8",
               "$0.14",
               "$0.28",
               "$0.0028",
@@ -9395,6 +9476,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9404,6 +9486,7 @@
             "cells": [
               "MiMo V2.6 Pro",
               "1M",
+              "29.9",
               "$0.435",
               "$0.87",
               "$0.0036",
@@ -9424,6 +9507,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9433,6 +9517,7 @@
             "cells": [
               "GLM-5.3 FlashX",
               "1M",
+              "—",
               "$0.37",
               "$1.25",
               "$0.075",
@@ -9453,6 +9538,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9462,6 +9548,7 @@
             "cells": [
               "Qwen 3.8 Omni Flash",
               "1M",
+              "—",
               "$0.15",
               "$0.47",
               "$0.016",
@@ -9475,35 +9562,6 @@
             "hash": "cf6ce37b7417fb1fd9286c49e45a923213f9817a92e7a1a51105d4d12a26f129"
           },
           {
-            "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
-            "type": "table-row",
-            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-              "1M",
-              "$0.15 +1",
-              "$0.60 +1",
-              "$0.003 +1",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/go",
-            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
-          },
-          {
             "key": "row:v2:e9602f4baf5bb37d:0:Muse Spark 1.3 Contributor:0",
             "type": "table-row",
             "label": "Muse Spark 1.3 Contributor",
@@ -9511,6 +9569,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9520,6 +9579,7 @@
             "cells": [
               "Muse Spark 1.3 Contributor",
               "1M",
+              "—",
               "$0.10",
               "$0.20",
               "$0.002",
@@ -9540,6 +9600,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9549,6 +9610,7 @@
             "cells": [
               "Qwen 3.8 Max 0902",
               "1M",
+              "33.7",
               "$2.00",
               "$6.00",
               "$0.25",
@@ -9569,6 +9631,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9578,6 +9641,7 @@
             "cells": [
               "Tencent Hy4 Preview",
               "1M",
+              "—",
               "$0.834",
               "$2.501",
               "$0.042",
@@ -9598,6 +9662,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9607,6 +9672,7 @@
             "cells": [
               "GLM-5.3 Flash",
               "1M",
+              "27.7",
               "$0.15",
               "$0.50",
               "$0.03",
@@ -9627,6 +9693,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9636,6 +9703,7 @@
             "cells": [
               "LongCat 2.0",
               "1M",
+              "—",
               "$0.30",
               "$1.20",
               "$0.006",
@@ -9656,6 +9724,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9665,6 +9734,7 @@
             "cells": [
               "Qwen 3.8 Flash",
               "1M",
+              "—",
               "$0.16",
               "$0.47",
               "$0.016",
@@ -9685,6 +9755,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9694,6 +9765,7 @@
             "cells": [
               "DeepSeek V4 Flash Fast",
               "1M",
+              "—",
               "$0.28",
               "$0.56",
               "$0.07",
@@ -9714,6 +9786,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9723,6 +9796,7 @@
             "cells": [
               "DeepSeek V4 Flash Vision (exp) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "—",
               "$0.15 +1",
               "$0.60 +1",
               "$0.003 +1",
@@ -9743,6 +9817,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9752,6 +9827,7 @@
             "cells": [
               "GLM-5.3",
               "1M",
+              "31.6",
               "$1.40",
               "$4.40",
               "$0.26",
@@ -9772,6 +9848,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9781,6 +9858,7 @@
             "cells": [
               "Qwen 3.8 27B",
               "262K",
+              "20.1",
               "$0.40",
               "$3.00",
               "$0.04",
@@ -9801,6 +9879,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9810,6 +9889,7 @@
             "cells": [
               "DeepSeek V4 Pro (latest) Off-peak shown (17h/day) · peak $1.32 / $3.96 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "23.1",
               "$0.66 +1",
               "$1.98 +1",
               "$0.022 +1",
@@ -9830,6 +9910,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9839,6 +9920,7 @@
             "cells": [
               "Muse Spark 1.2 Contributor",
               "1M",
+              "—",
               "$0.10",
               "$0.20",
               "$0.002",
@@ -9859,6 +9941,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9868,6 +9951,7 @@
             "cells": [
               "Qwen 3.8 Max",
               "1M",
+              "—",
               "$2.00",
               "$6.00",
               "$0.25",
@@ -9888,6 +9972,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9897,6 +9982,7 @@
             "cells": [
               "DeepSeek V4 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "—",
               "$0.15 +1",
               "$0.60 +1",
               "$0.003 +1",
@@ -9917,6 +10003,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9926,6 +10013,7 @@
             "cells": [
               "Inkling Small",
               "1M",
+              "12.9",
               "$0.50",
               "$1.20",
               "$0.10",
@@ -9946,6 +10034,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9955,6 +10044,7 @@
             "cells": [
               "Qwen 3.7 Flash",
               "1M",
+              "—",
               "$0.03 + 2",
               "$0.13 + 2",
               "$0.006 + 2",
@@ -9975,6 +10065,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -9984,6 +10075,7 @@
             "cells": [
               "Inkling",
               "256K",
+              "12.5",
               "$1.00",
               "$4.05",
               "$0.17",
@@ -10004,6 +10096,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10013,6 +10106,7 @@
             "cells": [
               "Kimi K3",
               "1M",
+              "—",
               "$3.00",
               "$15.00",
               "$0.30",
@@ -10033,6 +10127,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10042,6 +10137,7 @@
             "cells": [
               "GPT-5.6 Luna",
               "1.1M",
+              "23.8",
               "$0.20 + 1",
               "$1.20 + 1",
               "$0.02 + 1",
@@ -10062,6 +10158,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10071,6 +10168,7 @@
             "cells": [
               "Grok 4.5",
               "500K",
+              "—",
               "$2.00",
               "$6.00",
               "$0.50",
@@ -10091,6 +10189,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10100,6 +10199,7 @@
             "cells": [
               "Tencent Hy3",
               "262K",
+              "—",
               "$0.14",
               "$0.58",
               "$0.035",
@@ -10120,6 +10220,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10129,6 +10230,7 @@
             "cells": [
               "GLM-5.2 Fast",
               "1M",
+              "—",
               "$3.00",
               "$10.25",
               "$0.50",
@@ -10149,6 +10251,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10158,6 +10261,7 @@
             "cells": [
               "GLM-5.2",
               "1M",
+              "—",
               "$1.40",
               "$4.40",
               "$0.26",
@@ -10178,6 +10282,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10187,6 +10292,7 @@
             "cells": [
               "Kimi K2.7 Code HighSpeed",
               "262K",
+              "—",
               "$1.90",
               "$8.00",
               "$0.38",
@@ -10207,6 +10313,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10216,6 +10323,7 @@
             "cells": [
               "Kimi K2.7 Code",
               "256K",
+              "—",
               "$0.95",
               "$4.00",
               "$0.19",
@@ -10236,6 +10344,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10245,6 +10354,7 @@
             "cells": [
               "Nemotron 3 Ultra",
               "1M",
+              "11.8",
               "$0.60",
               "$2.40",
               "$0.12",
@@ -10265,6 +10375,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10274,6 +10385,7 @@
             "cells": [
               "MiniMax M3 -50%",
               "1M",
+              "19.0",
               "$0.60 $0.30 + 1",
               "$2.40 $1.20 + 1",
               "$0.12 $0.06 + 1",
@@ -10294,6 +10406,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10303,6 +10416,7 @@
             "cells": [
               "Qwen 3.7 Plus",
               "1M",
+              "—",
               "$0.40 + 1",
               "$1.60 + 1",
               "$0.08 + 1",
@@ -10323,6 +10437,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10332,6 +10447,7 @@
             "cells": [
               "Step 3.7 Flash",
               "256K",
+              "—",
               "$0.20",
               "$1.15",
               "$0.04",
@@ -10352,6 +10468,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10361,6 +10478,7 @@
             "cells": [
               "Qwen 3.7 Max",
               "1M",
+              "—",
               "$2.50",
               "$7.50",
               "$0.50",
@@ -10381,6 +10499,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10390,6 +10509,7 @@
             "cells": [
               "Step 3.5 Flash",
               "262K",
+              "—",
               "$0.09",
               "$0.30",
               "$0.02",
@@ -10410,6 +10530,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10419,6 +10540,7 @@
             "cells": [
               "GLM-5.1",
               "200K",
+              "—",
               "$1.40",
               "$4.40",
               "$0.26",
@@ -10439,6 +10561,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10448,6 +10571,7 @@
             "cells": [
               "MiniMax M2.7",
               "200K",
+              "—",
               "$0.30",
               "$1.20",
               "$0.06",
@@ -10468,6 +10592,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10477,6 +10602,7 @@
             "cells": [
               "Qwen 3.6 Max Preview",
               "200K",
+              "—",
               "$1.30",
               "$7.80",
               "$0.26",
@@ -10497,6 +10623,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10506,6 +10633,7 @@
             "cells": [
               "Qwen 3.6 Plus",
               "200K",
+              "—",
               "$0.50 + 1",
               "$3.00 + 1",
               "$0.10 + 1",
@@ -10526,6 +10654,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10535,6 +10664,7 @@
             "cells": [
               "Kimi K2.6",
               "256K",
+              "—",
               "$0.95",
               "$4.00",
               "$0.16",
@@ -10555,6 +10685,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10564,6 +10695,7 @@
             "cells": [
               "GLM-5",
               "200K",
+              "—",
               "$1.00",
               "$3.20",
               "$0.20",
@@ -10584,6 +10716,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10593,6 +10726,7 @@
             "cells": [
               "Kimi K2.5",
               "256K",
+              "—",
               "$0.60",
               "$3.00",
               "$0.10",
@@ -10613,6 +10747,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -10622,6 +10757,7 @@
             "cells": [
               "MiniMax M2.5",
               "200K",
+              "—",
               "$0.30",
               "$1.20",
               "$0.03",
@@ -13747,14 +13883,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "1758b4760501739488560569a64328e7b3fce2b83c147328a65edf3bb57be328",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "c1e0621cbf194c03b479c62e4bcb8ecbd5490518f9b2be6206a652196d0ccc1c",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -14008,6 +14144,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14017,6 +14154,7 @@
             "cells": [
               "Tinsel Alpha Free",
               "1M",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -14037,6 +14175,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14046,6 +14185,7 @@
             "cells": [
               "Inkling 2 Small",
               "1M",
+              "30.7",
               "$0.30",
               "$1.00",
               "$0.03",
@@ -14066,6 +14206,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14075,6 +14216,7 @@
             "cells": [
               "MiniMax M4",
               "1M",
+              "46.7",
               "$0.80",
               "$3.10",
               "$0.05",
@@ -14095,6 +14237,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14104,6 +14247,7 @@
             "cells": [
               "Flint 1.1 Free",
               "262K",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -14117,6 +14261,37 @@
             "hash": "9fcac545d5ea21eec5db9f9e7d12024746d9de87ac88ccfa55c2df903e04b45e"
           },
           {
+            "key": "row:v2:5fc247816328732d:0:GLM-5.4:0",
+            "type": "table-row",
+            "label": "GLM-5.4",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "GLM-5.4",
+              "1M",
+              "41.7",
+              "$1.40",
+              "$4.40",
+              "$0.26",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "f4e6ee4b465226d0735e594bf04c0fe9d27d2c3a96f128928ff49f17007cc1fe"
+          },
+          {
             "key": "row:v2:5fc247816328732d:0:SubQ Savant 1.4 Free:0",
             "type": "table-row",
             "label": "SubQ Savant 1.4 Free",
@@ -14124,6 +14299,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14133,6 +14309,7 @@
             "cells": [
               "SubQ Savant 1.4 Free",
               "4.2M",
+              "—",
               "$0.10 Free",
               "$0.50 Free",
               "$0.01 Free",
@@ -14154,6 +14331,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14163,6 +14341,7 @@
             "cells": [
               "Beam 1.0 Contributor Free",
               "1M",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -14183,6 +14362,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14192,6 +14372,7 @@
             "cells": [
               "Ergo 1.0",
               "1M",
+              "38.0",
               "$1.00",
               "$3.00",
               "$0.03",
@@ -14205,35 +14386,6 @@
             "hash": "3c540eaff665817c980360aceeb71d1ab272d74237fbdc8b9311654f52535031"
           },
           {
-            "key": "row:v2:5fc247816328732d:0:GLM-5.4:0",
-            "type": "table-row",
-            "label": "GLM-5.4",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "GLM-5.4",
-              "1M",
-              "$1.40",
-              "$4.40",
-              "$0.26",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/goat",
-            "hash": "f4e6ee4b465226d0735e594bf04c0fe9d27d2c3a96f128928ff49f17007cc1fe"
-          },
-          {
             "key": "row:v2:5fc247816328732d:0:Step 5:0",
             "type": "table-row",
             "label": "Step 5",
@@ -14241,6 +14393,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14250,6 +14403,7 @@
             "cells": [
               "Step 5",
               "1M",
+              "40.4",
               "$1.00",
               "$2.70",
               "$0.10",
@@ -14270,6 +14424,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14279,6 +14434,7 @@
             "cells": [
               "Inkling 2 Mini",
               "1M",
+              "20.1",
               "$0.075",
               "$0.30",
               "$0.015",
@@ -14292,35 +14448,6 @@
             "hash": "0987797250c7d12e50cec19e15b898fcff5958b37338a10ddbc5f91eb88f558f"
           },
           {
-            "key": "row:v2:5fc247816328732d:0:Tencent Hy4 Flash:0",
-            "type": "table-row",
-            "label": "Tencent Hy4 Flash",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "Tencent Hy4 Flash",
-              "1M",
-              "$0.07",
-              "$0.281",
-              "$0.003",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/goat",
-            "hash": "272f08882ec01b3b4216acd8946c693338c7af80b4c695e88e2f3cb6285397d8"
-          },
-          {
             "key": "row:v2:5fc247816328732d:0:Qwen 4 Max:0",
             "type": "table-row",
             "label": "Qwen 4 Max",
@@ -14328,6 +14455,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14337,6 +14465,7 @@
             "cells": [
               "Qwen 4 Max",
               "1M",
+              "42.8",
               "$1.50",
               "$4.50",
               "$0.075",
@@ -14350,6 +14479,37 @@
             "hash": "c1def69ea1a4154e67eaee7b671c9976fec5bb51711779d29c8e76870e45a8f5"
           },
           {
+            "key": "row:v2:5fc247816328732d:0:Tencent Hy4 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4 Flash",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Tencent Hy4 Flash",
+              "1M",
+              "—",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "272f08882ec01b3b4216acd8946c693338c7af80b4c695e88e2f3cb6285397d8"
+          },
+          {
             "key": "row:v2:5fc247816328732d:0:Muse Ember:0",
             "type": "table-row",
             "label": "Muse Ember",
@@ -14357,6 +14517,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14366,6 +14527,7 @@
             "cells": [
               "Muse Ember",
               "1M",
+              "36.1",
               "$0.10",
               "$0.50",
               "$0.004",
@@ -14386,6 +14548,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14395,6 +14558,7 @@
             "cells": [
               "DeepSeek V4.1 Flash Ultrafast",
               "1M",
+              "—",
               "$2.40",
               "$9.60",
               "$0.048",
@@ -14415,6 +14579,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14424,6 +14589,7 @@
             "cells": [
               "Tencent Hy4",
               "1M",
+              "34.6",
               "$0.834",
               "$2.501",
               "$0.042",
@@ -14444,6 +14610,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14453,6 +14620,7 @@
             "cells": [
               "Ling 3.1 Flash 1019",
               "1M",
+              "29.7",
               "$0.30",
               "$0.90",
               "$0.06",
@@ -14467,6 +14635,37 @@
             "hash": "ec31a3124dd8c35c54599f08fa76a437c0c9d116a58d81249d6e20c6d359d1d0"
           },
           {
+            "key": "row:v2:5fc247816328732d:0:Mistral Large 4:0",
+            "type": "table-row",
+            "label": "Mistral Large 4",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Mistral Large 4",
+              "524K",
+              "26.1",
+              "$1.36",
+              "$4.18",
+              "$0.14",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "8a4d064cf7f9d0700fa47b12315f3eb5cdf47cb64518a68f3a476955e67fc87d"
+          },
+          {
             "key": "row:v2:5fc247816328732d:0:Kimi K3.1 Pro:0",
             "type": "table-row",
             "label": "Kimi K3.1 Pro",
@@ -14474,6 +14673,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14483,6 +14683,7 @@
             "cells": [
               "Kimi K3.1 Pro",
               "1M",
+              "46.6",
               "$2.00",
               "$10.00",
               "$0.20",
@@ -14503,6 +14704,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14512,6 +14714,7 @@
             "cells": [
               "Ornith 1.5 122B",
               "262K",
+              "—",
               "$0.16",
               "$0.64",
               "$0.02",
@@ -14532,6 +14735,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14541,6 +14745,7 @@
             "cells": [
               "MiniMax M3.1 Flash",
               "1M",
+              "29.1",
               "$0.15",
               "$0.60",
               "$0.015",
@@ -14554,6 +14759,37 @@
             "hash": "76236d273006824f7bf9c96a9089165573f901eca19b01bbbf91b177949e7753"
           },
           {
+            "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+              "1M",
+              "32.4",
+              "$0.15 +1",
+              "$0.60 +1",
+              "$0.003 +1",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
+          },
+          {
             "key": "row:v2:5fc247816328732d:0:Muse Spark Open:0",
             "type": "table-row",
             "label": "Muse Spark Open",
@@ -14561,6 +14797,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14570,6 +14807,7 @@
             "cells": [
               "Muse Spark Open",
               "1M",
+              "24.9",
               "$1.25",
               "$4.25",
               "$0.15",
@@ -14590,6 +14828,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14599,6 +14838,7 @@
             "cells": [
               "Nemotron 3.5 Super VL",
               "262K",
+              "13.6",
               "$0.20",
               "$0.50",
               "$0.04",
@@ -14619,6 +14859,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14628,6 +14869,7 @@
             "cells": [
               "Jev 1.14.0 Decision model · headless (cmd -p) and the API only, not in /model",
               "32K",
+              "—",
               "$0.042",
               "$0.00",
               "$0.00",
@@ -14649,6 +14891,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14658,6 +14901,7 @@
             "cells": [
               "Ling 3.1 Flash",
               "262K",
+              "—",
               "$0.30",
               "$0.90",
               "$0.06",
@@ -14678,6 +14922,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14687,6 +14932,7 @@
             "cells": [
               "Claude Haiku 5.5",
               "1M",
+              "36.5",
               "$0.10 + 1",
               "$0.50 + 1",
               "$0.01 + 1",
@@ -14707,6 +14953,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14716,6 +14963,7 @@
             "cells": [
               "Glyph Cluster Free",
               "256K",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -14729,35 +14977,6 @@
             "hash": "ce51135eb3a36808f609088f7f66ce59e1e7d2fc2099ce80a08f1eacc7d733a5"
           },
           {
-            "key": "row:v2:5fc247816328732d:0:Mistral Large 4:0",
-            "type": "table-row",
-            "label": "Mistral Large 4",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "Mistral Large 4",
-              "524K",
-              "$1.36",
-              "$4.18",
-              "$0.14",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/goat",
-            "hash": "8a4d064cf7f9d0700fa47b12315f3eb5cdf47cb64518a68f3a476955e67fc87d"
-          },
-          {
             "key": "row:v2:5fc247816328732d:0:Claude Sonnet 5.5:0",
             "type": "table-row",
             "label": "Claude Sonnet 5.5",
@@ -14765,6 +14984,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14774,6 +14994,7 @@
             "cells": [
               "Claude Sonnet 5.5",
               "1M",
+              "54.7",
               "$2.00",
               "$10.00",
               "$0.10",
@@ -14794,6 +15015,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14803,6 +15025,7 @@
             "cells": [
               "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "—",
               "$0.16 +1",
               "$0.58 +1",
               "$0.016 +1",
@@ -14823,6 +15046,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14832,6 +15056,7 @@
             "cells": [
               "GPT-6 Luna",
               "1.1M",
+              "27.9",
               "$0.10 + 1",
               "$0.50 + 1",
               "$0.01 + 1",
@@ -14852,6 +15077,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14861,6 +15087,7 @@
             "cells": [
               "Qwen 3.8 Max Prime",
               "1M",
+              "—",
               "$4.00",
               "$12.00",
               "$0.50",
@@ -14881,6 +15108,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14890,6 +15118,7 @@
             "cells": [
               "Jev Decision model · headless (cmd -p) and the API only, not in /model",
               "32K",
+              "—",
               "$0.042",
               "$0.00",
               "$0.00",
@@ -14911,6 +15140,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14920,6 +15150,7 @@
             "cells": [
               "MiMo V2.6 Flash",
               "1M",
+              "26.8",
               "$0.14",
               "$0.28",
               "$0.0028",
@@ -14940,6 +15171,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14949,6 +15181,7 @@
             "cells": [
               "MiMo V2.6 Pro",
               "1M",
+              "29.9",
               "$0.435",
               "$0.87",
               "$0.0036",
@@ -14969,6 +15202,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -14978,6 +15212,7 @@
             "cells": [
               "MiMo V2.6 Pro UltraSpeed",
               "1M",
+              "—",
               "$4.35",
               "$8.70",
               "$0.036",
@@ -14998,6 +15233,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15007,6 +15243,7 @@
             "cells": [
               "Grok 4.7",
               "500K",
+              "35.4",
               "$2.00 + 1",
               "$6.00 + 1",
               "$0.50 + 1",
@@ -15027,6 +15264,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15036,6 +15274,7 @@
             "cells": [
               "GLM-5.3 FlashX",
               "1M",
+              "—",
               "$0.37",
               "$1.25",
               "$0.075",
@@ -15056,6 +15295,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15065,6 +15305,7 @@
             "cells": [
               "Qwen 3.8 Omni Flash",
               "1M",
+              "—",
               "$0.15",
               "$0.47",
               "$0.016",
@@ -15078,35 +15319,6 @@
             "hash": "cf6ce37b7417fb1fd9286c49e45a923213f9817a92e7a1a51105d4d12a26f129"
           },
           {
-            "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
-            "type": "table-row",
-            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-              "1M",
-              "$0.15 +1",
-              "$0.60 +1",
-              "$0.003 +1",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/goat",
-            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
-          },
-          {
             "key": "row:v2:5fc247816328732d:0:Gemini 3.8 Flash:0",
             "type": "table-row",
             "label": "Gemini 3.8 Flash",
@@ -15114,6 +15326,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15123,6 +15336,7 @@
             "cells": [
               "Gemini 3.8 Flash",
               "1M",
+              "30.7",
               "$1.50",
               "$7.50",
               "$0.15",
@@ -15143,6 +15357,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15152,6 +15367,7 @@
             "cells": [
               "Muse Spark 1.3",
               "1M",
+              "36.6",
               "$1.25",
               "$4.25",
               "$0.15",
@@ -15172,6 +15388,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15181,6 +15398,7 @@
             "cells": [
               "Muse Spark 1.3 Contributor",
               "1M",
+              "—",
               "$0.10",
               "$0.20",
               "$0.002",
@@ -15201,6 +15419,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15210,6 +15429,7 @@
             "cells": [
               "Qwen 3.8 Max 0902",
               "1M",
+              "33.7",
               "$2.00",
               "$6.00",
               "$0.25",
@@ -15230,6 +15450,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15239,6 +15460,7 @@
             "cells": [
               "Tencent Hy4 Preview",
               "1M",
+              "—",
               "$0.834",
               "$2.501",
               "$0.042",
@@ -15259,6 +15481,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15268,6 +15491,7 @@
             "cells": [
               "GLM-5.3 Flash",
               "1M",
+              "27.7",
               "$0.15",
               "$0.50",
               "$0.03",
@@ -15288,6 +15512,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15297,6 +15522,7 @@
             "cells": [
               "LongCat 2.0",
               "1M",
+              "—",
               "$0.30",
               "$1.20",
               "$0.006",
@@ -15317,6 +15543,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15326,6 +15553,7 @@
             "cells": [
               "Qwen 3.8 Flash",
               "1M",
+              "—",
               "$0.16",
               "$0.47",
               "$0.016",
@@ -15346,6 +15574,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15355,6 +15584,7 @@
             "cells": [
               "DeepSeek V4 Flash Fast",
               "1M",
+              "—",
               "$0.28",
               "$0.56",
               "$0.07",
@@ -15375,6 +15605,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15384,6 +15615,7 @@
             "cells": [
               "DeepSeek V4 Flash Vision (exp) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "—",
               "$0.15 +1",
               "$0.60 +1",
               "$0.003 +1",
@@ -15404,6 +15636,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15413,6 +15646,7 @@
             "cells": [
               "GLM-5.3",
               "1M",
+              "31.6",
               "$1.40",
               "$4.40",
               "$0.26",
@@ -15433,6 +15667,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15442,6 +15677,7 @@
             "cells": [
               "Qwen 3.8 27B",
               "262K",
+              "20.1",
               "$0.40",
               "$3.00",
               "$0.04",
@@ -15462,6 +15698,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15471,6 +15708,7 @@
             "cells": [
               "DeepSeek V4 Pro (latest) Off-peak shown (17h/day) · peak $1.32 / $3.96 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "23.1",
               "$0.66 +1",
               "$1.98 +1",
               "$0.022 +1",
@@ -15491,6 +15729,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15500,6 +15739,7 @@
             "cells": [
               "Gemini 3.7 Flash",
               "1M",
+              "—",
               "$1.50",
               "$7.50",
               "$0.15",
@@ -15520,6 +15760,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15529,6 +15770,7 @@
             "cells": [
               "Grok 4.6",
               "500K",
+              "—",
               "$2.00 + 1",
               "$6.00 + 1",
               "$0.50 + 1",
@@ -15549,6 +15791,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15558,6 +15801,7 @@
             "cells": [
               "Muse Spark 1.2",
               "1M",
+              "—",
               "$1.25",
               "$4.25",
               "$0.15",
@@ -15578,6 +15822,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15587,6 +15832,7 @@
             "cells": [
               "Muse Spark 1.2 Contributor",
               "1M",
+              "—",
               "$0.10",
               "$0.20",
               "$0.002",
@@ -15607,6 +15853,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15616,6 +15863,7 @@
             "cells": [
               "Qwen 3.8 Max",
               "1M",
+              "—",
               "$2.00",
               "$6.00",
               "$0.25",
@@ -15636,6 +15884,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15645,6 +15894,7 @@
             "cells": [
               "DeepSeek V4 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "—",
               "$0.15 +1",
               "$0.60 +1",
               "$0.003 +1",
@@ -15665,6 +15915,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15674,6 +15925,7 @@
             "cells": [
               "Inkling Small",
               "1M",
+              "12.9",
               "$0.50",
               "$1.20",
               "$0.10",
@@ -15694,6 +15946,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15703,6 +15956,7 @@
             "cells": [
               "Qwen 3.7 Flash",
               "1M",
+              "—",
               "$0.03 + 2",
               "$0.13 + 2",
               "$0.006 + 2",
@@ -15723,6 +15977,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15732,6 +15987,7 @@
             "cells": [
               "Inkling",
               "256K",
+              "12.5",
               "$1.00",
               "$4.05",
               "$0.17",
@@ -15752,6 +16008,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15761,6 +16018,7 @@
             "cells": [
               "Kimi K3",
               "1M",
+              "—",
               "$3.00",
               "$15.00",
               "$0.30",
@@ -15781,6 +16039,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15790,6 +16049,7 @@
             "cells": [
               "GPT-5.6 Luna",
               "1.1M",
+              "23.8",
               "$0.20 + 1",
               "$1.20 + 1",
               "$0.02 + 1",
@@ -15810,6 +16070,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15819,6 +16080,7 @@
             "cells": [
               "GPT-5.6 Sol",
               "1.1M",
+              "—",
               "$5.00 + 1",
               "$30.00 + 1",
               "$0.50 + 1",
@@ -15839,6 +16101,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15848,6 +16111,7 @@
             "cells": [
               "Grok 4.5",
               "500K",
+              "—",
               "$2.00",
               "$6.00",
               "$0.50",
@@ -15868,6 +16132,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15877,6 +16142,7 @@
             "cells": [
               "Tencent Hy3",
               "262K",
+              "—",
               "$0.14",
               "$0.58",
               "$0.035",
@@ -15897,6 +16163,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15906,6 +16173,7 @@
             "cells": [
               "GLM-5.2 Fast",
               "1M",
+              "—",
               "$3.00",
               "$10.25",
               "$0.50",
@@ -15926,6 +16194,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15935,6 +16204,7 @@
             "cells": [
               "GLM-5.2",
               "1M",
+              "—",
               "$1.40",
               "$4.40",
               "$0.26",
@@ -15955,6 +16225,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15964,6 +16235,7 @@
             "cells": [
               "Kimi K2.7 Code HighSpeed",
               "262K",
+              "—",
               "$1.90",
               "$8.00",
               "$0.38",
@@ -15984,6 +16256,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -15993,6 +16266,7 @@
             "cells": [
               "Kimi K2.7 Code",
               "256K",
+              "—",
               "$0.95",
               "$4.00",
               "$0.19",
@@ -16013,6 +16287,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16022,6 +16297,7 @@
             "cells": [
               "Nemotron 3 Ultra",
               "1M",
+              "11.8",
               "$0.60",
               "$2.40",
               "$0.12",
@@ -16042,6 +16318,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16051,6 +16328,7 @@
             "cells": [
               "MiniMax M3 -50%",
               "1M",
+              "19.0",
               "$0.60 $0.30 + 1",
               "$2.40 $1.20 + 1",
               "$0.12 $0.06 + 1",
@@ -16071,6 +16349,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16080,6 +16359,7 @@
             "cells": [
               "Qwen 3.7 Plus",
               "1M",
+              "—",
               "$0.40 + 1",
               "$1.60 + 1",
               "$0.08 + 1",
@@ -16100,6 +16380,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16109,6 +16390,7 @@
             "cells": [
               "Step 3.7 Flash",
               "256K",
+              "—",
               "$0.20",
               "$1.15",
               "$0.04",
@@ -16129,6 +16411,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16138,6 +16421,7 @@
             "cells": [
               "Qwen 3.7 Max",
               "1M",
+              "—",
               "$2.50",
               "$7.50",
               "$0.50",
@@ -16158,6 +16442,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16167,6 +16452,7 @@
             "cells": [
               "Step 3.5 Flash",
               "262K",
+              "—",
               "$0.09",
               "$0.30",
               "$0.02",
@@ -16187,6 +16473,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16196,6 +16483,7 @@
             "cells": [
               "GLM-5.1",
               "200K",
+              "—",
               "$1.40",
               "$4.40",
               "$0.26",
@@ -16216,6 +16504,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16225,6 +16514,7 @@
             "cells": [
               "MiniMax M2.7",
               "200K",
+              "—",
               "$0.30",
               "$1.20",
               "$0.06",
@@ -16245,6 +16535,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16254,6 +16545,7 @@
             "cells": [
               "Qwen 3.6 Max Preview",
               "200K",
+              "—",
               "$1.30",
               "$7.80",
               "$0.26",
@@ -16274,6 +16566,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16283,6 +16576,7 @@
             "cells": [
               "Qwen 3.6 Plus",
               "200K",
+              "—",
               "$0.50 + 1",
               "$3.00 + 1",
               "$0.10 + 1",
@@ -16303,6 +16597,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16312,6 +16607,7 @@
             "cells": [
               "Kimi K2.6",
               "256K",
+              "—",
               "$0.95",
               "$4.00",
               "$0.16",
@@ -16332,6 +16628,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16341,6 +16638,7 @@
             "cells": [
               "GLM-5",
               "200K",
+              "—",
               "$1.00",
               "$3.20",
               "$0.20",
@@ -16361,6 +16659,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16370,6 +16669,7 @@
             "cells": [
               "Kimi K2.5",
               "256K",
+              "—",
               "$0.60",
               "$3.00",
               "$0.10",
@@ -16390,6 +16690,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -16399,6 +16700,7 @@
             "cells": [
               "MiniMax M2.5",
               "200K",
+              "—",
               "$0.30",
               "$1.20",
               "$0.03",
@@ -20298,14 +20600,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "197a4158ee5fa362533f11a709f68c39af92bc0446c7ebfe32a0cdbb340ecf14",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "73dc15b80ecb409e0d0cd94d64077a2b6999e2078ad96b003d14e73c1436a337",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -20577,6 +20879,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20586,6 +20889,7 @@
             "cells": [
               "Tinsel Alpha Free",
               "1M",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -20606,6 +20910,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20615,6 +20920,7 @@
             "cells": [
               "Inkling 2 Small",
               "1M",
+              "30.7",
               "$0.30",
               "$1.00",
               "$0.03",
@@ -20635,6 +20941,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20644,6 +20951,7 @@
             "cells": [
               "MiniMax M4",
               "1M",
+              "46.7",
               "$0.80",
               "$3.10",
               "$0.05",
@@ -20664,6 +20972,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20673,6 +20982,7 @@
             "cells": [
               "Flint 1.1 Free",
               "262K",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -20686,6 +20996,37 @@
             "hash": "9fcac545d5ea21eec5db9f9e7d12024746d9de87ac88ccfa55c2df903e04b45e"
           },
           {
+            "key": "row:v2:20d53e007c5a4d72:0:GLM-5.4:0",
+            "type": "table-row",
+            "label": "GLM-5.4",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "GLM-5.4",
+              "1M",
+              "41.7",
+              "$1.40",
+              "$4.40",
+              "$0.26",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "f4e6ee4b465226d0735e594bf04c0fe9d27d2c3a96f128928ff49f17007cc1fe"
+          },
+          {
             "key": "row:v2:20d53e007c5a4d72:0:SubQ Savant 1.4 Free:0",
             "type": "table-row",
             "label": "SubQ Savant 1.4 Free",
@@ -20693,6 +21034,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20702,6 +21044,7 @@
             "cells": [
               "SubQ Savant 1.4 Free",
               "4.2M",
+              "—",
               "$0.10 Free",
               "$0.50 Free",
               "$0.01 Free",
@@ -20723,6 +21066,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20732,6 +21076,7 @@
             "cells": [
               "Beam 1.0 Contributor Free",
               "1M",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -20752,6 +21097,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20761,6 +21107,7 @@
             "cells": [
               "Ergo 1.0",
               "1M",
+              "38.0",
               "$1.00",
               "$3.00",
               "$0.03",
@@ -20774,35 +21121,6 @@
             "hash": "3c540eaff665817c980360aceeb71d1ab272d74237fbdc8b9311654f52535031"
           },
           {
-            "key": "row:v2:20d53e007c5a4d72:0:GLM-5.4:0",
-            "type": "table-row",
-            "label": "GLM-5.4",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "GLM-5.4",
-              "1M",
-              "$1.40",
-              "$4.40",
-              "$0.26",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/pro",
-            "hash": "f4e6ee4b465226d0735e594bf04c0fe9d27d2c3a96f128928ff49f17007cc1fe"
-          },
-          {
             "key": "row:v2:20d53e007c5a4d72:0:Step 5:0",
             "type": "table-row",
             "label": "Step 5",
@@ -20810,6 +21128,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20819,6 +21138,7 @@
             "cells": [
               "Step 5",
               "1M",
+              "40.4",
               "$1.00",
               "$2.70",
               "$0.10",
@@ -20839,6 +21159,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20848,6 +21169,7 @@
             "cells": [
               "Inkling 2 Mini",
               "1M",
+              "20.1",
               "$0.075",
               "$0.30",
               "$0.015",
@@ -20868,6 +21190,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20877,6 +21200,7 @@
             "cells": [
               "Gemini 4 Neon",
               "1M",
+              "61.5",
               "$3.00",
               "$15.00",
               "$0.15",
@@ -20897,6 +21221,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20906,6 +21231,7 @@
             "cells": [
               "GPT-6.2 Sol",
               "1.1M",
+              "57.3",
               "$2.00 + 1",
               "$10.00 + 1",
               "$0.10 + 1",
@@ -20919,35 +21245,6 @@
             "hash": "9139daf29a95ad75c1cc2382104e91ade71b329546763831fda3eac499877937"
           },
           {
-            "key": "row:v2:20d53e007c5a4d72:0:Tencent Hy4 Flash:0",
-            "type": "table-row",
-            "label": "Tencent Hy4 Flash",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "Tencent Hy4 Flash",
-              "1M",
-              "$0.07",
-              "$0.281",
-              "$0.003",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/pro",
-            "hash": "272f08882ec01b3b4216acd8946c693338c7af80b4c695e88e2f3cb6285397d8"
-          },
-          {
             "key": "row:v2:20d53e007c5a4d72:0:Qwen 4 Max:0",
             "type": "table-row",
             "label": "Qwen 4 Max",
@@ -20955,6 +21252,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20964,6 +21262,7 @@
             "cells": [
               "Qwen 4 Max",
               "1M",
+              "42.8",
               "$1.50",
               "$4.50",
               "$0.075",
@@ -20977,6 +21276,37 @@
             "hash": "c1def69ea1a4154e67eaee7b671c9976fec5bb51711779d29c8e76870e45a8f5"
           },
           {
+            "key": "row:v2:20d53e007c5a4d72:0:Tencent Hy4 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4 Flash",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Tencent Hy4 Flash",
+              "1M",
+              "—",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "272f08882ec01b3b4216acd8946c693338c7af80b4c695e88e2f3cb6285397d8"
+          },
+          {
             "key": "row:v2:20d53e007c5a4d72:0:Gemini 4 Carbon:0",
             "type": "table-row",
             "label": "Gemini 4 Carbon",
@@ -20984,6 +21314,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -20993,6 +21324,7 @@
             "cells": [
               "Gemini 4 Carbon",
               "1M",
+              "60.1",
               "$2.00",
               "$10.00",
               "$0.10",
@@ -21013,6 +21345,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21022,6 +21355,7 @@
             "cells": [
               "Muse Ember",
               "1M",
+              "36.1",
               "$0.10",
               "$0.50",
               "$0.004",
@@ -21042,6 +21376,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21051,6 +21386,7 @@
             "cells": [
               "DeepSeek V4.1 Flash Ultrafast",
               "1M",
+              "—",
               "$2.40",
               "$9.60",
               "$0.048",
@@ -21071,6 +21407,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21080,6 +21417,7 @@
             "cells": [
               "Tencent Hy4",
               "1M",
+              "34.6",
               "$0.834",
               "$2.501",
               "$0.042",
@@ -21100,6 +21438,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21109,6 +21448,7 @@
             "cells": [
               "Ling 3.1 Flash 1019",
               "1M",
+              "29.7",
               "$0.30",
               "$0.90",
               "$0.06",
@@ -21123,6 +21463,37 @@
             "hash": "ec31a3124dd8c35c54599f08fa76a437c0c9d116a58d81249d6e20c6d359d1d0"
           },
           {
+            "key": "row:v2:20d53e007c5a4d72:0:Mistral Large 4:0",
+            "type": "table-row",
+            "label": "Mistral Large 4",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Mistral Large 4",
+              "524K",
+              "26.1",
+              "$1.36",
+              "$4.18",
+              "$0.14",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "8a4d064cf7f9d0700fa47b12315f3eb5cdf47cb64518a68f3a476955e67fc87d"
+          },
+          {
             "key": "row:v2:20d53e007c5a4d72:0:GPT-6.1 Terra:0",
             "type": "table-row",
             "label": "GPT-6.1 Terra",
@@ -21130,6 +21501,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21139,6 +21511,7 @@
             "cells": [
               "GPT-6.1 Terra",
               "1.1M",
+              "51.4",
               "$1.00 + 1",
               "$5.00 + 1",
               "$0.05 + 1",
@@ -21159,6 +21532,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21168,6 +21542,7 @@
             "cells": [
               "Kimi K3.1 Pro",
               "1M",
+              "46.6",
               "$2.00",
               "$10.00",
               "$0.20",
@@ -21188,6 +21563,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21197,6 +21573,7 @@
             "cells": [
               "Ornith 1.5 122B",
               "262K",
+              "—",
               "$0.16",
               "$0.64",
               "$0.02",
@@ -21217,6 +21594,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21226,6 +21604,7 @@
             "cells": [
               "MiniMax M3.1 Flash",
               "1M",
+              "29.1",
               "$0.15",
               "$0.60",
               "$0.015",
@@ -21239,6 +21618,37 @@
             "hash": "76236d273006824f7bf9c96a9089165573f901eca19b01bbbf91b177949e7753"
           },
           {
+            "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+              "1M",
+              "32.4",
+              "$0.15 +1",
+              "$0.60 +1",
+              "$0.003 +1",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
+          },
+          {
             "key": "row:v2:20d53e007c5a4d72:0:Muse Spark Open:0",
             "type": "table-row",
             "label": "Muse Spark Open",
@@ -21246,6 +21656,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21255,6 +21666,7 @@
             "cells": [
               "Muse Spark Open",
               "1M",
+              "24.9",
               "$1.25",
               "$4.25",
               "$0.15",
@@ -21275,6 +21687,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21284,6 +21697,7 @@
             "cells": [
               "Nemotron 3.5 Super VL",
               "262K",
+              "13.6",
               "$0.20",
               "$0.50",
               "$0.04",
@@ -21304,6 +21718,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21313,6 +21728,7 @@
             "cells": [
               "Jev 1.14.0 Decision model · headless (cmd -p) and the API only, not in /model",
               "32K",
+              "—",
               "$0.042",
               "$0.00",
               "$0.00",
@@ -21334,6 +21750,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21343,6 +21760,7 @@
             "cells": [
               "Ling 3.1 Flash",
               "262K",
+              "—",
               "$0.30",
               "$0.90",
               "$0.06",
@@ -21363,6 +21781,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21372,6 +21791,7 @@
             "cells": [
               "Gemini 4 Argon",
               "1M",
+              "50.5",
               "$2.00",
               "$10.00",
               "$0.10",
@@ -21392,6 +21812,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21401,6 +21822,7 @@
             "cells": [
               "Claude Haiku 5.5",
               "1M",
+              "36.5",
               "$0.10 + 1",
               "$0.50 + 1",
               "$0.01 + 1",
@@ -21421,6 +21843,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21430,6 +21853,7 @@
             "cells": [
               "Glyph Cluster Free",
               "256K",
+              "—",
               "Free",
               "Free",
               "Free",
@@ -21443,35 +21867,6 @@
             "hash": "ce51135eb3a36808f609088f7f66ce59e1e7d2fc2099ce80a08f1eacc7d733a5"
           },
           {
-            "key": "row:v2:20d53e007c5a4d72:0:Mistral Large 4:0",
-            "type": "table-row",
-            "label": "Mistral Large 4",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "Mistral Large 4",
-              "524K",
-              "$1.36",
-              "$4.18",
-              "$0.14",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/pro",
-            "hash": "8a4d064cf7f9d0700fa47b12315f3eb5cdf47cb64518a68f3a476955e67fc87d"
-          },
-          {
             "key": "row:v2:20d53e007c5a4d72:0:Claude Sonnet 5.5:0",
             "type": "table-row",
             "label": "Claude Sonnet 5.5",
@@ -21479,6 +21874,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21488,6 +21884,7 @@
             "cells": [
               "Claude Sonnet 5.5",
               "1M",
+              "54.7",
               "$2.00",
               "$10.00",
               "$0.10",
@@ -21508,6 +21905,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21517,6 +21915,7 @@
             "cells": [
               "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "—",
               "$0.16 +1",
               "$0.58 +1",
               "$0.016 +1",
@@ -21537,6 +21936,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21546,6 +21946,7 @@
             "cells": [
               "GPT-6 Luna",
               "1.1M",
+              "27.9",
               "$0.10 + 1",
               "$0.50 + 1",
               "$0.01 + 1",
@@ -21566,6 +21967,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21575,6 +21977,7 @@
             "cells": [
               "GPT-6 Sol",
               "1.1M",
+              "44.1",
               "$2.00 + 1",
               "$10.00 + 1",
               "$0.20 + 1",
@@ -21595,6 +21998,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21604,6 +22008,7 @@
             "cells": [
               "Qwen 3.8 Max Prime",
               "1M",
+              "—",
               "$4.00",
               "$12.00",
               "$0.50",
@@ -21624,6 +22029,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21633,6 +22039,7 @@
             "cells": [
               "Jev Decision model · headless (cmd -p) and the API only, not in /model",
               "32K",
+              "—",
               "$0.042",
               "$0.00",
               "$0.00",
@@ -21654,6 +22061,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21663,6 +22071,7 @@
             "cells": [
               "MiMo V2.6 Flash",
               "1M",
+              "26.8",
               "$0.14",
               "$0.28",
               "$0.0028",
@@ -21683,6 +22092,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21692,6 +22102,7 @@
             "cells": [
               "MiMo V2.6 Pro",
               "1M",
+              "29.9",
               "$0.435",
               "$0.87",
               "$0.0036",
@@ -21712,6 +22123,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21721,6 +22133,7 @@
             "cells": [
               "MiMo V2.6 Pro UltraSpeed",
               "1M",
+              "—",
               "$4.35",
               "$8.70",
               "$0.036",
@@ -21741,6 +22154,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21750,6 +22164,7 @@
             "cells": [
               "Grok 4.7",
               "500K",
+              "35.4",
               "$2.00 + 1",
               "$6.00 + 1",
               "$0.50 + 1",
@@ -21770,6 +22185,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21779,6 +22195,7 @@
             "cells": [
               "GLM-5.3 FlashX",
               "1M",
+              "—",
               "$0.37",
               "$1.25",
               "$0.075",
@@ -21799,6 +22216,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21808,6 +22226,7 @@
             "cells": [
               "Qwen 3.8 Omni Flash",
               "1M",
+              "—",
               "$0.15",
               "$0.47",
               "$0.016",
@@ -21821,35 +22240,6 @@
             "hash": "cf6ce37b7417fb1fd9286c49e45a923213f9817a92e7a1a51105d4d12a26f129"
           },
           {
-            "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
-            "type": "table-row",
-            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-              "1M",
-              "$0.15 +1",
-              "$0.60 +1",
-              "$0.003 +1",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/pro",
-            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
-          },
-          {
             "key": "row:v2:20d53e007c5a4d72:0:Gemini 3.8 Flash:0",
             "type": "table-row",
             "label": "Gemini 3.8 Flash",
@@ -21857,6 +22247,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21866,6 +22257,7 @@
             "cells": [
               "Gemini 3.8 Flash",
               "1M",
+              "30.7",
               "$1.50",
               "$7.50",
               "$0.15",
@@ -21886,6 +22278,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21895,6 +22288,7 @@
             "cells": [
               "Muse Spark 1.3",
               "1M",
+              "36.6",
               "$1.25",
               "$4.25",
               "$0.15",
@@ -21915,6 +22309,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21924,6 +22319,7 @@
             "cells": [
               "Muse Spark 1.3 Contributor",
               "1M",
+              "—",
               "$0.10",
               "$0.20",
               "$0.002",
@@ -21944,6 +22340,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21953,6 +22350,7 @@
             "cells": [
               "Qwen 3.8 Max 0902",
               "1M",
+              "33.7",
               "$2.00",
               "$6.00",
               "$0.25",
@@ -21973,6 +22371,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -21982,6 +22381,7 @@
             "cells": [
               "Tencent Hy4 Preview",
               "1M",
+              "—",
               "$0.834",
               "$2.501",
               "$0.042",
@@ -22002,6 +22402,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22011,6 +22412,7 @@
             "cells": [
               "GLM-5.3 Flash",
               "1M",
+              "27.7",
               "$0.15",
               "$0.50",
               "$0.03",
@@ -22031,6 +22433,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22040,6 +22443,7 @@
             "cells": [
               "LongCat 2.0",
               "1M",
+              "—",
               "$0.30",
               "$1.20",
               "$0.006",
@@ -22060,6 +22464,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22069,6 +22474,7 @@
             "cells": [
               "Qwen 3.8 Flash",
               "1M",
+              "—",
               "$0.16",
               "$0.47",
               "$0.016",
@@ -22089,6 +22495,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22098,6 +22505,7 @@
             "cells": [
               "DeepSeek V4 Flash Fast",
               "1M",
+              "—",
               "$0.28",
               "$0.56",
               "$0.07",
@@ -22118,6 +22526,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22127,6 +22536,7 @@
             "cells": [
               "DeepSeek V4 Flash Vision (exp) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "—",
               "$0.15 +1",
               "$0.60 +1",
               "$0.003 +1",
@@ -22147,6 +22557,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22156,6 +22567,7 @@
             "cells": [
               "GLM-5.3",
               "1M",
+              "31.6",
               "$1.40",
               "$4.40",
               "$0.26",
@@ -22176,6 +22588,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22185,6 +22598,7 @@
             "cells": [
               "Qwen 3.8 27B",
               "262K",
+              "20.1",
               "$0.40",
               "$3.00",
               "$0.04",
@@ -22205,6 +22619,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22214,6 +22629,7 @@
             "cells": [
               "DeepSeek V4 Pro (latest) Off-peak shown (17h/day) · peak $1.32 / $3.96 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "23.1",
               "$0.66 +1",
               "$1.98 +1",
               "$0.022 +1",
@@ -22234,6 +22650,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22243,6 +22660,7 @@
             "cells": [
               "Gemini 3.7 Flash",
               "1M",
+              "—",
               "$1.50",
               "$7.50",
               "$0.15",
@@ -22263,6 +22681,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22272,6 +22691,7 @@
             "cells": [
               "Grok 4.6",
               "500K",
+              "—",
               "$2.00 + 1",
               "$6.00 + 1",
               "$0.50 + 1",
@@ -22292,6 +22712,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22301,6 +22722,7 @@
             "cells": [
               "Muse Spark 1.2",
               "1M",
+              "—",
               "$1.25",
               "$4.25",
               "$0.15",
@@ -22321,6 +22743,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22330,6 +22753,7 @@
             "cells": [
               "Muse Spark 1.2 Contributor",
               "1M",
+              "—",
               "$0.10",
               "$0.20",
               "$0.002",
@@ -22350,6 +22774,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22359,6 +22784,7 @@
             "cells": [
               "Qwen 3.8 Max",
               "1M",
+              "—",
               "$2.00",
               "$6.00",
               "$0.25",
@@ -22379,6 +22805,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22388,6 +22815,7 @@
             "cells": [
               "DeepSeek V4 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
+              "—",
               "$0.15 +1",
               "$0.60 +1",
               "$0.003 +1",
@@ -22408,6 +22836,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22417,6 +22846,7 @@
             "cells": [
               "Inkling Small",
               "1M",
+              "12.9",
               "$0.50",
               "$1.20",
               "$0.10",
@@ -22437,6 +22867,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22446,6 +22877,7 @@
             "cells": [
               "Qwen 3.7 Flash",
               "1M",
+              "—",
               "$0.03 + 2",
               "$0.13 + 2",
               "$0.006 + 2",
@@ -22466,6 +22898,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22475,6 +22908,7 @@
             "cells": [
               "Gemini 3.5 Flash Lite",
               "1M",
+              "11.7",
               "$0.30",
               "$2.50",
               "$0.03",
@@ -22495,6 +22929,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22504,6 +22939,7 @@
             "cells": [
               "Gemini 3.6 Flash",
               "1M",
+              "—",
               "$1.50",
               "$7.50",
               "$0.15",
@@ -22524,6 +22960,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22533,6 +22970,7 @@
             "cells": [
               "Inkling",
               "256K",
+              "12.5",
               "$1.00",
               "$4.05",
               "$0.17",
@@ -22553,6 +22991,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22562,6 +23001,7 @@
             "cells": [
               "Kimi K3",
               "1M",
+              "—",
               "$3.00",
               "$15.00",
               "$0.30",
@@ -22582,6 +23022,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22591,6 +23032,7 @@
             "cells": [
               "Muse Spark 1.1",
               "1M",
+              "—",
               "$1.25",
               "$4.25",
               "$0.15",
@@ -22611,6 +23053,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22620,6 +23063,7 @@
             "cells": [
               "GPT-5.6 Luna",
               "1.1M",
+              "23.8",
               "$0.20 + 1",
               "$1.20 + 1",
               "$0.02 + 1",
@@ -22640,6 +23084,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22649,6 +23094,7 @@
             "cells": [
               "GPT-5.6 Sol",
               "1.1M",
+              "—",
               "$5.00 + 1",
               "$30.00 + 1",
               "$0.50 + 1",
@@ -22669,6 +23115,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22678,6 +23125,7 @@
             "cells": [
               "GPT-5.6 Terra",
               "1.1M",
+              "32.2",
               "$2.00 + 1",
               "$12.00 + 1",
               "$0.20 + 1",
@@ -22698,6 +23146,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22707,6 +23156,7 @@
             "cells": [
               "Grok 4.5",
               "500K",
+              "—",
               "$2.00",
               "$6.00",
               "$0.50",
@@ -22727,6 +23177,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22736,6 +23187,7 @@
             "cells": [
               "Tencent Hy3",
               "262K",
+              "—",
               "$0.14",
               "$0.58",
               "$0.035",
@@ -22756,6 +23208,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22765,6 +23218,7 @@
             "cells": [
               "Claude Sonnet 5",
               "1M",
+              "—",
               "$2.00",
               "$10.00",
               "$0.20",
@@ -22785,6 +23239,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22794,6 +23249,7 @@
             "cells": [
               "GLM-5.2 Fast",
               "1M",
+              "—",
               "$3.00",
               "$10.25",
               "$0.50",
@@ -22814,6 +23270,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22823,6 +23280,7 @@
             "cells": [
               "GLM-5.2",
               "1M",
+              "—",
               "$1.40",
               "$4.40",
               "$0.26",
@@ -22843,6 +23301,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22852,6 +23311,7 @@
             "cells": [
               "Kimi K2.7 Code HighSpeed",
               "262K",
+              "—",
               "$1.90",
               "$8.00",
               "$0.38",
@@ -22872,6 +23332,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22881,6 +23342,7 @@
             "cells": [
               "Kimi K2.7 Code",
               "256K",
+              "—",
               "$0.95",
               "$4.00",
               "$0.19",
@@ -22901,6 +23363,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22910,6 +23373,7 @@
             "cells": [
               "Nemotron 3 Ultra",
               "1M",
+              "11.8",
               "$0.60",
               "$2.40",
               "$0.12",
@@ -22930,6 +23394,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22939,6 +23404,7 @@
             "cells": [
               "MiniMax M3 -50%",
               "1M",
+              "19.0",
               "$0.60 $0.30 + 1",
               "$2.40 $1.20 + 1",
               "$0.12 $0.06 + 1",
@@ -22959,6 +23425,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22968,6 +23435,7 @@
             "cells": [
               "Qwen 3.7 Plus",
               "1M",
+              "—",
               "$0.40 + 1",
               "$1.60 + 1",
               "$0.08 + 1",
@@ -22988,6 +23456,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -22997,6 +23466,7 @@
             "cells": [
               "Step 3.7 Flash",
               "256K",
+              "—",
               "$0.20",
               "$1.15",
               "$0.04",
@@ -23017,6 +23487,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23026,6 +23497,7 @@
             "cells": [
               "Qwen 3.7 Max",
               "1M",
+              "—",
               "$2.50",
               "$7.50",
               "$0.50",
@@ -23046,6 +23518,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23055,6 +23528,7 @@
             "cells": [
               "Gemini 3.5 Flash",
               "1M",
+              "—",
               "$1.50",
               "$9.00",
               "$0.15",
@@ -23075,6 +23549,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23084,6 +23559,7 @@
             "cells": [
               "Gemini 3.1 Flash Lite",
               "1M",
+              "6.2",
               "$0.25",
               "$1.50",
               "$0.03",
@@ -23104,6 +23580,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23113,6 +23590,7 @@
             "cells": [
               "Step 3.5 Flash",
               "262K",
+              "—",
               "$0.09",
               "$0.30",
               "$0.02",
@@ -23133,6 +23611,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23142,6 +23621,7 @@
             "cells": [
               "GLM-5.1",
               "200K",
+              "—",
               "$1.40",
               "$4.40",
               "$0.26",
@@ -23162,6 +23642,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23171,6 +23652,7 @@
             "cells": [
               "GPT-5.5",
               "400K",
+              "—",
               "$5.00",
               "$30.00",
               "$0.50",
@@ -23191,6 +23673,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23200,6 +23683,7 @@
             "cells": [
               "MiniMax M2.7",
               "200K",
+              "—",
               "$0.30",
               "$1.20",
               "$0.06",
@@ -23220,6 +23704,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23229,6 +23714,7 @@
             "cells": [
               "Qwen 3.6 Max Preview",
               "200K",
+              "—",
               "$1.30",
               "$7.80",
               "$0.26",
@@ -23249,6 +23735,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23258,6 +23745,7 @@
             "cells": [
               "Qwen 3.6 Plus",
               "200K",
+              "—",
               "$0.50 + 1",
               "$3.00 + 1",
               "$0.10 + 1",
@@ -23278,6 +23766,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23287,6 +23776,7 @@
             "cells": [
               "Kimi K2.6",
               "256K",
+              "—",
               "$0.95",
               "$4.00",
               "$0.16",
@@ -23307,6 +23797,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23316,6 +23807,7 @@
             "cells": [
               "GPT-5.4 Mini",
               "400K",
+              "—",
               "$0.75",
               "$4.50",
               "$0.075",
@@ -23336,6 +23828,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23345,6 +23838,7 @@
             "cells": [
               "GLM-5",
               "200K",
+              "—",
               "$1.00",
               "$3.20",
               "$0.20",
@@ -23365,6 +23859,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23374,6 +23869,7 @@
             "cells": [
               "GPT-5.3 Codex",
               "400K",
+              "—",
               "$2.00",
               "$8.00",
               "$0.50",
@@ -23394,6 +23890,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23403,6 +23900,7 @@
             "cells": [
               "GPT-5.4",
               "400K",
+              "—",
               "$2.50",
               "$15.00",
               "$0.25",
@@ -23423,6 +23921,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23432,6 +23931,7 @@
             "cells": [
               "Kimi K2.5",
               "256K",
+              "—",
               "$0.60",
               "$3.00",
               "$0.10",
@@ -23452,6 +23952,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23461,6 +23962,7 @@
             "cells": [
               "MiniMax M2.5",
               "200K",
+              "—",
               "$0.30",
               "$1.20",
               "$0.03",
@@ -23481,6 +23983,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23490,6 +23993,7 @@
             "cells": [
               "Claude Haiku 4.5",
               "200K",
+              "—",
               "$1.00",
               "$5.00",
               "$0.10",
@@ -23510,6 +24014,7 @@
             "columns": [
               "Model ↕",
               "Context ↕",
+              "Intelligence ↕",
               "Input ↕",
               "Output ↕",
               "Cache read ↕",
@@ -23519,6 +24024,7 @@
             "cells": [
               "Claude Sonnet 4.6",
               "1M",
+              "—",
               "$3.00",
               "$15.00",
               "$0.30",
@@ -28352,14 +28858,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "d32d9bb61122f853051ea89c139f79e817bb15334749ede0f551faa751c7d128",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "501c8a6af417fb2f57a2f198b7971e32b733e6ab559e8132340e535c353a147b",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -34954,14 +35460,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "f648af26578896f36dd479edac55b0500a71901b5759eeae42a37e1e8e2017b2",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "8e9fbcdd6c80281187c49af6658d455754c9f5226d535545ef1bf591f5e09a85",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -37873,14 +38379,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "665a8b46ed4dd03ec42d3ad19443f59f63260b24f5aac7f044d1c00701f23738",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "a188788d3b4c1ebb71db846bccf151ddc5bc10a041d676d36ce4e7281c5873a7",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -43485,14 +43991,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "75fd4653934dbb5523d39668b3ca589d5b18a829a5126fdcabba911507a3ec52",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "e3a1f4ec5a33cfeed27aba5ed7ecf94b9e57c81a1c917a33f727ec54517ee90a",
         "records": [
           {
             "key": "text:bd8dd4dffb1815aee0594f932f11f97d5d8c758be925e2b3ca3d2274d31060a6",
@@ -43504,6 +44010,43 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/launch"
+          },
+          {
+            "key": "text:a56c6d1ec63525b5860785c9a52363f200695c7bc0fd4d74992ca7925c2b2ee9",
+            "hash": "a56c6d1ec63525b5860785c9a52363f200695c7bc0fd4d74992ca7925c2b2ee9",
+            "type": "announcement",
+            "signals": [
+              "availability"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/changelog"
+          },
+          {
+            "key": "text:3e1421fc81d0d067bde8b122c60768cdaf1c49648730d73316b5fa5e308e2bb0",
+            "hash": "3e1421fc81d0d067bde8b122c60768cdaf1c49648730d73316b5fa5e308e2bb0",
+            "type": "announcement",
+            "signals": [
+              "version",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/changelog"
+          },
+          {
+            "key": "text:e2b9334ba015abed9ac49fd55430f7cb682d2bc6278ef10668035fa4d7aee7a0",
+            "hash": "e2b9334ba015abed9ac49fd55430f7cb682d2bc6278ef10668035fa4d7aee7a0",
+            "type": "announcement",
+            "signals": [],
+            "models": [],
+            "url": "https://commandcode.ai/changelog"
+          },
+          {
+            "key": "text:095d4ec89cf7f6382495840bea62476a3bfb548b51a79cc2429c836726e468b2",
+            "hash": "095d4ec89cf7f6382495840bea62476a3bfb548b51a79cc2429c836726e468b2",
+            "type": "announcement",
+            "signals": [],
+            "models": [],
+            "url": "https://commandcode.ai/changelog"
           },
           {
             "key": "text:226a9b5904d719b46a7ea15d7196e9be3523c05c474b45c17f884a8cdffa3cc0",
@@ -43523,6 +44066,18 @@
               "pricing"
             ],
             "models": [],
+            "url": "https://commandcode.ai/changelog"
+          },
+          {
+            "key": "text:5a30dd65b5c9dc7a71a0aed8f1d0bb957cba41ae13987ff52126993b2be3d08c",
+            "hash": "5a30dd65b5c9dc7a71a0aed8f1d0bb957cba41ae13987ff52126993b2be3d08c",
+            "type": "announcement",
+            "signals": [
+              "promotion"
+            ],
+            "models": [
+              "beam until you type"
+            ],
             "url": "https://commandcode.ai/changelog"
           },
           {
@@ -47787,7 +48342,7 @@
             "url": "https://commandcode.ai/changelog"
           }
         ],
-        "hash": "c986f271a53925522fc1a85560ce3cfa99410df68d7aa146f3218a3048f0797a"
+        "hash": "47b8fcda4dfe682ae5478d88457a95da0458a9b0a02578219bc01d0154349202"
       }
     },
     "ollama-pricing": {
@@ -47795,14 +48350,14 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "29c21e807b0d879cf8e9f61922e46b9d868e1673da0b88e9079130571c1fc009",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "c150238a7999730016c8b1e9307f538b405a3fe7edb6302b3a91ff0c4cd83a5e",
         "records": [
           {
             "key": "text:dfe95783edfef7918760312f94edd764f4ce3ffd38b90c2c955a0cc3b250f040",
@@ -48923,14 +49478,14 @@
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "46b9d7e146336e107b7f90b181e2e5474d3bdfcc2e74ab3a2381fe6bea3cb680",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "a17cb23e14e34c0dd2b8f613bb7d5c6184184864df09eea610cb17e3bfda6aaa",
         "records": [
           {
             "key": "text:ab3c438e769e5ab5a3d07b57c25a52b9c414b88a7334e486dcf6c70f96b0073c",
@@ -49522,14 +50077,14 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "e51783bf578589eb84cfff176b858bca03f7704e33337a958eaeb4055e56cc80",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "9584457e6fcdb8eb57f9701a8ca9f571c35f9d4078c5bfd14c631061508ff730",
         "records": [
           {
             "key": "text:0b28deb982605f12b721a450cd577fb09cb57b68ebe576202b079d4053c492d0",
@@ -50582,9 +51137,9 @@
             "url": "https://docs.factory.com/models.md"
           },
           {
-            "key": "row:v2:823f3bfa47a96e44:0:Gemini 4 Neon<sup>†</sup>:0",
+            "key": "row:v2:823f3bfa47a96e44:0:Gemini 4 Neon:0",
             "type": "table-row",
-            "label": "Gemini 4 Neon<sup>†</sup>",
+            "label": "Gemini 4 Neon",
             "heading": "<span className=\"provider-heading\"><img src=\"/docs-assets/images/model-icons/google.ico\" alt=\"Google logo\" className=\"provider-icon\" />Google</span>",
             "columns": [
               "Model",
@@ -50593,14 +51148,14 @@
               "Reasoning"
             ],
             "cells": [
-              "Gemini 4 Neon<sup>†</sup>",
+              "Gemini 4 Neon",
               "`gemini-4-neon`",
-              "0.84×",
+              "1.2×",
               "`low`, `medium`, `high` (default), `xhigh`"
             ],
             "signals": [],
             "url": "https://docs.factory.com/models.md",
-            "hash": "c2db687f505a88ceebba2351e6822dff7b44505de1fa3b68a7acdc612ca3e778"
+            "hash": "102f5cf5bae73767595b6bbe4a3e70bbdb98a1fb050be31454cc47ae75a5e2b1"
           },
           {
             "key": "row:v2:823f3bfa47a96e44:0:Gemini 4 Hydrogen:0",
@@ -50790,19 +51345,6 @@
             "signals": [],
             "url": "https://docs.factory.com/models.md",
             "hash": "5a030b37a7e59d53302df07def53a5c937acf68ec1c3c7d9a9ac22b3acddcd88"
-          },
-          {
-            "key": "text:788012f8cbe7be67fa6b4ca53ae0d8c2830e828c0e22296c5dceb2acb27de4c5",
-            "hash": "788012f8cbe7be67fa6b4ca53ae0d8c2830e828c0e22296c5dceb2acb27de4c5",
-            "type": "announcement",
-            "signals": [
-              "pricing",
-              "promotion"
-            ],
-            "models": [
-              "Gemini 4 Neon bills at 0.84"
-            ],
-            "url": "https://docs.factory.com/models.md"
           },
           {
             "key": "text:a75b72a2fceca6bda2c3f459a51cc2949fa4fc30c4b6e55c4cedcaa305497266",
@@ -51474,7 +52016,7 @@
             "url": "https://docs.factory.com/models.md"
           }
         ],
-        "hash": "92e089eafbaccbaa8823bb5288cfaae7b9c754209e55c9175e8b4a1b87dd3ed6"
+        "hash": "b6fa7be026b31904bd1b2a0bd78605aef0e33a9aad7162821af43a39a3bc7ac4"
       }
     },
     "factory-plans": {
@@ -51482,13 +52024,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
         "bodySha256": "9789b1dca2967612587ad6be0a7714fcb6cd2dd9749c0e883a10fb23773cfa7c",
         "records": [
           {
@@ -51737,15 +52279,47 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "d8db9a15d7c76972bf3830dbf58d2a3d9520a86a65d371bf3793794512cf9952",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "5f2be3b8f0733857ca55b91650cfe9777699bdea4e5b1b54966d204014d58a7c",
         "records": [
+          {
+            "key": "text:17b605a78d5e336764738a67c483977408ea1cb963b6fa4e98fac99d4d41e172",
+            "hash": "17b605a78d5e336764738a67c483977408ea1cb963b6fa4e98fac99d4d41e172",
+            "type": "announcement",
+            "signals": [],
+            "models": [],
+            "url": "https://docs.factory.com/changelog/release-notes.md"
+          },
+          {
+            "key": "text:0a193b548134b4e4ef5da2bec47239d548ad47496f91263be4a457878431aa06",
+            "hash": "0a193b548134b4e4ef5da2bec47239d548ad47496f91263be4a457878431aa06",
+            "type": "announcement",
+            "signals": [],
+            "models": [],
+            "url": "https://docs.factory.com/changelog/release-notes.md"
+          },
+          {
+            "key": "text:920600aad1085c42bcfec770968bda9db549fb59e45f34efcad15f5a07449639",
+            "hash": "920600aad1085c42bcfec770968bda9db549fb59e45f34efcad15f5a07449639",
+            "type": "announcement",
+            "signals": [],
+            "models": [],
+            "url": "https://docs.factory.com/changelog/release-notes.md"
+          },
+          {
+            "key": "text:c4208f580f31c43fee4b50ab9ac58a291348a77524fe50f322a9e06d6f5d90d2",
+            "hash": "c4208f580f31c43fee4b50ab9ac58a291348a77524fe50f322a9e06d6f5d90d2",
+            "type": "announcement",
+            "signals": [],
+            "models": [],
+            "url": "https://docs.factory.com/changelog/release-notes.md"
+          },
           {
             "key": "text:7296b8bb495ccf815903eea73343686e9f056893a2f1a77c1eace1670ad16e50",
             "hash": "7296b8bb495ccf815903eea73343686e9f056893a2f1a77c1eace1670ad16e50",
@@ -57478,7 +58052,7 @@
             "url": "https://docs.factory.com/changelog/release-notes.md"
           }
         ],
-        "hash": "01822c96f8ab7acb5e5a3cded0b8fff9457be2ff1c67651e817329cc6a5b7a14"
+        "hash": "f3dfba77342df044d5ca1f9ed639ecb21b2649ba3e40df3ecabb91da2a717b0a"
       }
     },
     "cursor-pricing": {
@@ -57486,14 +58060,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "d89bc8a431ec6ccf22896eb2235af5ca1f4eec8ac98f2468535de7c86225b438",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "9bec70cd035f3887a9ea4622079df06f03546b4d1519e41368506cd6df09d2b3",
         "records": [
           {
             "key": "text:d17d2d78d76e6a6cd13048de225e107ac73de4aa5f8914e58a0cfaa9698c373e",
@@ -62552,14 +63126,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "85c44883de8d3a4f6f37c2f0dd37c810b6494437ba4f602b09cba581b65e2580",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "153f0e192634fcd19a90abe3e77becb88b972dfd173c7fe07d20eda58b53caf2",
         "records": [
           {
             "key": "text:4b6928ce6cac2ac0ceb96310e8f373ccfde46581a8d00524c088ed04f08ce7f9",
@@ -62700,14 +63274,14 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "3fabc32e4627213c6345df705c2622cdd3f1cc137ada68a394e4d31de1cd25c8",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "54cd4b8d95a6777d19824e23db680e5499d509c3d62e4c05fbeab3319ff941a0",
         "records": [
           {
             "key": "text:8f188bc90439c5b341aca73eb4d84c3dd04eb3bbd57acda295334fbde1178a0f",
@@ -62730,6 +63304,16 @@
             "url": "https://docs.devin.ai/release-notes/overview"
           },
           {
+            "key": "text:be0db3dc26a70ec3024b922a5028ef01501ae0ea478761479934696a025e9e7f",
+            "hash": "be0db3dc26a70ec3024b922a5028ef01501ae0ea478761479934696a025e9e7f",
+            "type": "announcement",
+            "signals": [
+              "availability"
+            ],
+            "models": [],
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
+          },
+          {
             "key": "text:f0331aa4957587af1a4ef958b21a82285b5971fdbb6627535df85421a7968653",
             "hash": "f0331aa4957587af1a4ef958b21a82285b5971fdbb6627535df85421a7968653",
             "type": "announcement",
@@ -62737,7 +63321,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-2"
           },
           {
             "key": "text:2162741702919313269e3da65eb1af8987d80307aa0c2346ceaef747de9d890e",
@@ -62748,7 +63332,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-2"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-3"
           },
           {
             "key": "text:509d717c784bda4fd0ae3a7a335bb0fe3ffd16a15b6b27b4dfc3eba4bd66d596",
@@ -62759,7 +63343,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-3"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-4"
           },
           {
             "key": "text:953b86ada268eee538250e2e70eb223f3693fe97318f59df2bef5888ab080672",
@@ -62769,7 +63353,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-4"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-5"
           },
           {
             "key": "text:97068789947cc43ffb4a6d96de676cbdd34efb883e2b6af678835f1b2ae42ea9",
@@ -62782,14 +63366,14 @@
             "url": "https://docs.devin.ai/release-notes/overview#bots"
           },
           {
-            "key": "text:edef281102fd1e7fdd3450dbf57e9474574bdad3cf496d90697a8e3246d52807",
-            "hash": "edef281102fd1e7fdd3450dbf57e9474574bdad3cf496d90697a8e3246d52807",
+            "key": "text:b2001cfcff559c38819136d819d5841d4029108b8ce0c8d97a2cc7464599a854",
+            "hash": "b2001cfcff559c38819136d819d5841d4029108b8ce0c8d97a2cc7464599a854",
             "type": "announcement",
             "signals": [
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-5"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-6"
           },
           {
             "key": "text:d6ae5de9a51c08ac907eb442f98d3db4e69e47451401b60c0346974775673d6d",
@@ -62810,7 +63394,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-7"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-8"
           },
           {
             "key": "text:b0982dd952daa0a3478d3080c207a3d34abd9930cac7314da9b7cb9f1a0dedd6",
@@ -62841,7 +63425,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-11"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-12"
           },
           {
             "key": "text:7497ad08bfcd2d18461ae3239c58a54330377887b6442830b0d301544a8b29f4",
@@ -62852,7 +63436,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-13"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-14"
           },
           {
             "key": "text:cf763f731d432f15a78d5fd1e331c434596f1fb7e0a8c6d91b4c69a0e14cfe4f",
@@ -62874,7 +63458,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-14"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-15"
           },
           {
             "key": "text:a4153734e95e97bb2f87aaad2ac3234dd705623f0ea4666975f2ddeaba757fef",
@@ -63627,7 +64211,7 @@
             "url": "https://docs.devin.ai/release-notes/overview"
           }
         ],
-        "hash": "3dcf334e5a17a6652390ff0d81aae48be042873369f52646eab0bc7bfd45592b"
+        "hash": "29df071d3210175d37865e28f66f1a64461fd36cc3179dacf65caa78334a2cbb"
       }
     },
     "alibaba-coding-global": {
@@ -63635,14 +64219,14 @@
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "f3e55e5567053fe30a2270838dc48cc910f1377acca798eac05d0f2978120c0a",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "88a515abfa8f83f1f5692d6a37d95e2696023031d11c8dcfed6ee8afaca316b1",
         "records": [
           {
             "key": "text:0686d515f782875e3d4496656bed3259cca990eb3f6893deb942abc5bd278f24",
@@ -64128,14 +64712,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "d751390086c582bfc12c99c6f1775c3019ac57a8b88dc67fb3de5ca20a78a4a9",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "3d0822893f28450bd073f605fb73519c61845a90410f4ec54c5560bee106106c",
         "records": [
           {
             "key": "text:775eabf14c55f66ea3e7ef7b3737a001f72434663b87e260b4d68fe798af9495",
@@ -64581,14 +65165,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-07T08:37:04.126Z",
-        "bodySha256": "09126084256cf158e3c047471b2fa616236f0a241bbd6748d127a8c83e061278",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
+        "bodySha256": "18179cd8005b4ee6c198f45ca98f553a936840ad229d68c16cc50874555909f5",
         "records": [
           {
             "key": "text:c6331a8c511a8bcbc3875d6eab0b268db2d55d5b5e18db81347f58611f6c7435",
@@ -64733,8 +65317,8 @@
             "hash": "557a30bd75404e17779036c7e0ac276e1febbab00c87c6f1b8b93a50a929bad7"
           },
           {
-            "key": "text:f53d3e4cc798066f73008ed670e62746e167db176934f180f948d50280fe8815",
-            "hash": "f53d3e4cc798066f73008ed670e62746e167db176934f180f948d50280fe8815",
+            "key": "text:dfb93987946d0d3009802aba17440f5dd7bd4f42c4aa20f69a25b56d6c907560",
+            "hash": "dfb93987946d0d3009802aba17440f5dd7bd4f42c4aa20f69a25b56d6c907560",
             "type": "announcement",
             "signals": [
               "pricing"
@@ -65316,6 +65900,23 @@
             "hash": "c0b1d1be049219e6509a3bc0bdbb65b16a31cb3547bf6eaf34589d69dc1a0c3b"
           },
           {
+            "key": "row:v2:54c6785678718ffb:0:happywan:0",
+            "type": "table-row",
+            "label": "happywan",
+            "heading": "HappyWan",
+            "columns": [
+              "模型 ID（Model ID）",
+              "模型能力"
+            ],
+            "cells": [
+              "happywan",
+              "视频生成"
+            ],
+            "signals": [],
+            "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview#happywan",
+            "hash": "9a6b7f6a040dbf650554b256f426c5a24d39d4c429c0f4105f5068f13c28f7a1"
+          },
+          {
             "key": "text:42e716c27f4f67cd0aaca45f51ea0416f73014651d47d822342b80665d467d3b",
             "hash": "42e716c27f4f67cd0aaca45f51ea0416f73014651d47d822342b80665d467d3b",
             "type": "announcement",
@@ -65523,7 +66124,7 @@
             "url": "https://help.aliyun.com/zh/model-studio/token-plan-usage-quota#tpuq-h-reset"
           }
         ],
-        "hash": "5c93d1448081465872b1a6c0ebffb3d9ba30d324fd38da6e996f2e061f32eb21"
+        "hash": "684113672881754d041180cf07830d7423903f2d789085b216b51fef2559c64b"
       }
     },
     "opencode-social": {
@@ -65531,13 +66132,26 @@
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
+          {
+            "key": "post:2129969714910884194",
+            "type": "announcement",
+            "hash": "dc5c4e90576560ccd29d0842f9c6a984d719788c0a552cd135ce15352a7029de",
+            "signals": [
+              "pricing"
+            ],
+            "models": [
+              "Step5 usage on OpenCode Go for the next two weeks "
+            ],
+            "url": "https://x.com/opencode/status/2129969714910884194",
+            "relevant": true
+          },
           {
             "key": "post:2129650503659483168",
             "type": "announcement",
@@ -65658,19 +66272,10 @@
             ],
             "url": "https://x.com/opencode/status/2127435851017916564",
             "relevant": true
-          },
-          {
-            "key": "post:2127112496519528559",
-            "type": "announcement",
-            "hash": "b9271eb4be3cfb0c03473b16667debb90eff5fa9868a29eda55c810e3d754653",
-            "signals": [],
-            "models": [],
-            "url": "https://x.com/opencode/status/2127112496519528559",
-            "relevant": false
           }
         ],
-        "hash": "d0651d9a58b0f90667fc15faabb9c2be1cf5a24384ba58ec8c48307cc38c826d",
-        "checkedAt": "2026-12-07T08:37:04.126Z",
+        "hash": "8e528d6adf09a5260d8600773289ce30bc4957afcd496f52e7c6dfb5da2c2212",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
         "discoveredVia": "https://teapawt.net/opencode"
       }
     },
@@ -65679,13 +66284,34 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-07T08:37:04.126Z",
-      "lastSuccessAt": "2026-12-07T08:37:04.126Z",
+      "attemptedAt": "2026-12-08T11:02:09.318Z",
+      "lastSuccessAt": "2026-12-08T11:02:09.318Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
+          {
+            "key": "post:2130129916960399833",
+            "type": "announcement",
+            "hash": "388346a682674f82b76552b55efaa0f14303f04cdc2055924d3f6ffa8d8c90d1",
+            "signals": [
+              "promotion",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://x.com/CommandCodeAI/status/2130129916960399833",
+            "relevant": true
+          },
+          {
+            "key": "post:2130063765387563129",
+            "type": "announcement",
+            "hash": "6b952f9e871d3cf85886862b9a39f7c2457de80f09eb8b93e18da88b3c416d06",
+            "signals": [],
+            "models": [],
+            "url": "https://x.com/CommandCodeAI/status/2130063765387563129",
+            "relevant": true
+          },
           {
             "key": "post:2129842659992977504",
             "type": "announcement",
@@ -65744,57 +66370,6 @@
             "relevant": false
           },
           {
-            "key": "post:2129396441714237945",
-            "type": "announcement",
-            "hash": "d53a0d27e52d6cd97a30b3c7b32675108f28cdc451c8220bb9ec3aa562a7a6b7",
-            "signals": [
-              "pricing",
-              "promotion",
-              "availability"
-            ],
-            "models": [
-              "GLM-5.4: 25"
-            ],
-            "url": "https://x.com/CommandCodeAI/status/2129396441714237945",
-            "relevant": true
-          },
-          {
-            "key": "post:2129231752799695162",
-            "type": "announcement",
-            "hash": "dff2a4ce8c342f0cf27c6974b95724c8b5194d0137f3f58f4c4425d2c57a1a22",
-            "signals": [
-              "pricing",
-              "promotion",
-              "availability"
-            ],
-            "models": [],
-            "url": "https://x.com/CommandCodeAI/status/2129231752799695162",
-            "relevant": true
-          },
-          {
-            "key": "post:2129036883749732859",
-            "type": "announcement",
-            "hash": "b490662578e3fc79019dbbb1a7a5958cff50a3d7ab24022eee10c0647a78c9b5",
-            "signals": [
-              "promotion",
-              "availability"
-            ],
-            "models": [],
-            "url": "https://x.com/CommandCodeAI/status/2129036883749732859",
-            "relevant": true
-          },
-          {
-            "key": "post:2128888163498360845",
-            "type": "announcement",
-            "hash": "bd0dc897feef63ceb32e40f33fef3f28d86485e4e202ef7cfa02ccb70d21eb2e",
-            "signals": [],
-            "models": [
-              "GLM-5.4 now 25"
-            ],
-            "url": "https://x.com/CommandCodeAI/status/2128888163498360845",
-            "relevant": true
-          },
-          {
             "key": "post:2128702119431819432",
             "type": "announcement",
             "hash": "c975c291928a1cd24dc1e026f944446fc47e8916cc78be86f5c2c4544b3181b3",
@@ -65830,10 +66405,32 @@
             "models": [],
             "url": "https://x.com/CommandCodeAI/status/2128563256860320107",
             "relevant": true
+          },
+          {
+            "key": "post:2127386915922186557",
+            "type": "announcement",
+            "hash": "5dd58293227e6920742743074502174b2cfcaff1e7e523b1db2d469e846504e1",
+            "signals": [],
+            "models": [
+              "DeepSeek V4.1 Flash now 80"
+            ],
+            "url": "https://x.com/CommandCodeAI/status/2127386915922186557",
+            "relevant": true
+          },
+          {
+            "key": "post:2124891250138730562",
+            "type": "announcement",
+            "hash": "9fff96a739d736b3f05f27ad6fb947f10eebf27fce997b5634731f4a0d2d6677",
+            "signals": [
+              "availability"
+            ],
+            "models": [],
+            "url": "https://x.com/CommandCodeAI/status/2124891250138730562",
+            "relevant": false
           }
         ],
-        "hash": "70c89bb0e824e26687a29d1e234753c46597a096c1557a0a61095a87610e6a41",
-        "checkedAt": "2026-12-07T08:37:04.126Z",
+        "hash": "d1824ef363ba39d83631a877cf5a74add6b9173a37af0613567455f285c90361",
+        "checkedAt": "2026-12-08T11:02:09.318Z",
         "discoveredVia": "https://teapawt.net/CommandCodeAI"
       }
     }
@@ -130371,7 +130968,434 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "c8d9772f3bd6c5fdf5f98b25af02a0468bbfde66f0d419213e380922f17158fd",
+      "sourceId": "opencode-releases",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://github.com/anomalyco/opencode/pull/68384",
+      "before": null,
+      "after": {
+        "key": "text:ab249995d9a8cc393af58a4178091fbed89a8ded8856347e2c429021db42ba03",
+        "hash": "ab249995d9a8cc393af58a4178091fbed89a8ded8856347e2c429021db42ba03",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Gemini native APIs "
+        ],
+        "url": "https://github.com/anomalyco/opencode/pull/68384"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f6c2db71c6aeae827c552190730d4d1ac6afb02f8509b283453d868c328153d6",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:a56c6d1ec63525b5860785c9a52363f200695c7bc0fd4d74992ca7925c2b2ee9",
+        "hash": "a56c6d1ec63525b5860785c9a52363f200695c7bc0fd4d74992ca7925c2b2ee9",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "050d492576df7b76678e3047428e5b0d7052c421fb738b970773776a17e456f2",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:3e1421fc81d0d067bde8b122c60768cdaf1c49648730d73316b5fa5e308e2bb0",
+        "hash": "3e1421fc81d0d067bde8b122c60768cdaf1c49648730d73316b5fa5e308e2bb0",
+        "type": "announcement",
+        "signals": [
+          "version",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "299c5deaf9dcd37db4ce835798d5761ace5c0d250b00fd37bc6fb21fd0949b69",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:e2b9334ba015abed9ac49fd55430f7cb682d2bc6278ef10668035fa4d7aee7a0",
+        "hash": "e2b9334ba015abed9ac49fd55430f7cb682d2bc6278ef10668035fa4d7aee7a0",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5c966123b25ee0523a3173cafaf3dd226ec5c7011305076645a4aa873ee486b7",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:095d4ec89cf7f6382495840bea62476a3bfb548b51a79cc2429c836726e468b2",
+        "hash": "095d4ec89cf7f6382495840bea62476a3bfb548b51a79cc2429c836726e468b2",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "812b7c4449ca581be7d81be36e23acbb7824dab901ffa3b717591e42dfb85671",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:5a30dd65b5c9dc7a71a0aed8f1d0bb957cba41ae13987ff52126993b2be3d08c",
+        "hash": "5a30dd65b5c9dc7a71a0aed8f1d0bb957cba41ae13987ff52126993b2be3d08c",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [
+          "beam until you type"
+        ],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4ee581a96151753b126945a25554085d175f8d8d0fb784f3e739759276765ff4",
+      "sourceId": "factory-models",
+      "channel": "Factory",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://docs.factory.com/models.md",
+      "before": null,
+      "after": {
+        "key": "row:v2:823f3bfa47a96e44:0:Gemini 4 Neon:0",
+        "type": "table-row",
+        "label": "Gemini 4 Neon",
+        "heading": "<span className=\"provider-heading\"><img src=\"/docs-assets/images/model-icons/google.ico\" alt=\"Google logo\" className=\"provider-icon\" />Google</span>",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Multiplier",
+          "Reasoning"
+        ],
+        "cells": [
+          "Gemini 4 Neon",
+          "`gemini-4-neon`",
+          "1.2×",
+          "`low`, `medium`, `high` (default), `xhigh`"
+        ],
+        "signals": [],
+        "url": "https://docs.factory.com/models.md",
+        "hash": "102f5cf5bae73767595b6bbe4a3e70bbdb98a1fb050be31454cc47ae75a5e2b1"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "81320bd8573cccb170ae8863e0fb7a659af90dc73c005125e9b8e5fdf94d4560",
+      "sourceId": "factory-models",
+      "channel": "Factory",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://docs.factory.com/models.md",
+      "before": {
+        "key": "row:v2:823f3bfa47a96e44:0:Gemini 4 Neon<sup>†</sup>:0",
+        "type": "table-row",
+        "label": "Gemini 4 Neon<sup>†</sup>",
+        "heading": "<span className=\"provider-heading\"><img src=\"/docs-assets/images/model-icons/google.ico\" alt=\"Google logo\" className=\"provider-icon\" />Google</span>",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Multiplier",
+          "Reasoning"
+        ],
+        "cells": [
+          "Gemini 4 Neon<sup>†</sup>",
+          "`gemini-4-neon`",
+          "0.84×",
+          "`low`, `medium`, `high` (default), `xhigh`"
+        ],
+        "signals": [],
+        "url": "https://docs.factory.com/models.md",
+        "hash": "c2db687f505a88ceebba2351e6822dff7b44505de1fa3b68a7acdc612ca3e778"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "891442ad92ee4b6cf9bd0a5f4eb05db5f0702a4ea1cc28ad1ebd3846c08e6ac3",
+      "sourceId": "factory-releases",
+      "channel": "Factory",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://docs.factory.com/changelog/release-notes.md",
+      "before": null,
+      "after": {
+        "key": "text:17b605a78d5e336764738a67c483977408ea1cb963b6fa4e98fac99d4d41e172",
+        "hash": "17b605a78d5e336764738a67c483977408ea1cb963b6fa4e98fac99d4d41e172",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://docs.factory.com/changelog/release-notes.md"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7c64eeceeee5b46ce3a217897617280b39f93230163d22c87ac0f6a2c23112ae",
+      "sourceId": "factory-releases",
+      "channel": "Factory",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://docs.factory.com/changelog/release-notes.md",
+      "before": null,
+      "after": {
+        "key": "text:0a193b548134b4e4ef5da2bec47239d548ad47496f91263be4a457878431aa06",
+        "hash": "0a193b548134b4e4ef5da2bec47239d548ad47496f91263be4a457878431aa06",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://docs.factory.com/changelog/release-notes.md"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0561d94fbfd73a2c480b05da095adab7d10d63f18c4a6f4b1a7eedbb81e26a12",
+      "sourceId": "factory-releases",
+      "channel": "Factory",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://docs.factory.com/changelog/release-notes.md",
+      "before": null,
+      "after": {
+        "key": "text:920600aad1085c42bcfec770968bda9db549fb59e45f34efcad15f5a07449639",
+        "hash": "920600aad1085c42bcfec770968bda9db549fb59e45f34efcad15f5a07449639",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://docs.factory.com/changelog/release-notes.md"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8c8248749d8cde64124d692ed76265b6aa94b771365679b687197fd125e4f73d",
+      "sourceId": "factory-releases",
+      "channel": "Factory",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://docs.factory.com/changelog/release-notes.md",
+      "before": null,
+      "after": {
+        "key": "text:c4208f580f31c43fee4b50ab9ac58a291348a77524fe50f322a9e06d6f5d90d2",
+        "hash": "c4208f580f31c43fee4b50ab9ac58a291348a77524fe50f322a9e06d6f5d90d2",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://docs.factory.com/changelog/release-notes.md"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3d2ebdcf19d9a941e2eb10ba159f14e32d11654c67bdcda1b854552b536496ab",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace",
+      "before": null,
+      "after": {
+        "key": "text:be0db3dc26a70ec3024b922a5028ef01501ae0ea478761479934696a025e9e7f",
+        "hash": "be0db3dc26a70ec3024b922a5028ef01501ae0ea478761479934696a025e9e7f",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ec2f4c1e3e4f3d145f973aeb220d9b0c7f5d6d231d1d4641e2bb31685bb7932c",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-6",
+      "before": null,
+      "after": {
+        "key": "text:b2001cfcff559c38819136d819d5841d4029108b8ce0c8d97a2cc7464599a854",
+        "hash": "b2001cfcff559c38819136d819d5841d4029108b8ce0c8d97a2cc7464599a854",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-6"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "32d82c690bebb8a4ab5860bbfc390581789a4a7931a49db2ffe62da4132c8d5a",
+      "sourceId": "alibaba-token-personal",
+      "channel": "Alibaba",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-faq#tpf-h-new-user-promo",
+      "before": null,
+      "after": {
+        "key": "text:dfb93987946d0d3009802aba17440f5dd7bd4f42c4aa20f69a25b56d6c907560",
+        "hash": "dfb93987946d0d3009802aba17440f5dd7bd4f42c4aa20f69a25b56d6c907560",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://help.aliyun.com/zh/model-studio/token-plan-faq#tpf-h-new-user-promo"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "95a45d2d9ebc9d4ef95662b1f42ccb888bdddb714f36772d51d1d2615519e947",
+      "sourceId": "alibaba-token-personal",
+      "channel": "Alibaba",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview#happywan",
+      "before": null,
+      "after": {
+        "key": "row:v2:54c6785678718ffb:0:happywan:0",
+        "type": "table-row",
+        "label": "happywan",
+        "heading": "HappyWan",
+        "columns": [
+          "模型 ID（Model ID）",
+          "模型能力"
+        ],
+        "cells": [
+          "happywan",
+          "视频生成"
+        ],
+        "signals": [],
+        "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview#happywan",
+        "hash": "9a6b7f6a040dbf650554b256f426c5a24d39d4c429c0f4105f5068f13c28f7a1"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0ac238f2771310ff7d1dd8a7cb2d2e59aa4e34c628f3f2f9727f3da5da697763",
+      "sourceId": "opencode-social",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://x.com/opencode/status/2129969714910884194",
+      "before": null,
+      "after": {
+        "key": "post:2129969714910884194",
+        "type": "announcement",
+        "hash": "dc5c4e90576560ccd29d0842f9c6a984d719788c0a552cd135ce15352a7029de",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "Step5 usage on OpenCode Go for the next two weeks "
+        ],
+        "url": "https://x.com/opencode/status/2129969714910884194",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a10c690add91361c79a9e98b29f198658d72e567b568cb7a1317c648eb53a70e",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://x.com/CommandCodeAI/status/2130129916960399833",
+      "before": null,
+      "after": {
+        "key": "post:2130129916960399833",
+        "type": "announcement",
+        "hash": "388346a682674f82b76552b55efaa0f14303f04cdc2055924d3f6ffa8d8c90d1",
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2130129916960399833",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "76a158df700f701e24f9a77502c9a9d106342def9af4854b80812a5b5fee90cf",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://x.com/CommandCodeAI/status/2130063765387563129",
+      "before": null,
+      "after": {
+        "key": "post:2130063765387563129",
+        "type": "announcement",
+        "hash": "6b952f9e871d3cf85886862b9a39f7c2457de80f09eb8b93e18da88b3c416d06",
+        "signals": [],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2130063765387563129",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "124efc24c15d291d6a0ce8c4b9699a9ba0f9483551d92a4ff970f9d99dcd1789",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-08T11:02:09.318Z",
+      "url": "https://x.com/CommandCodeAI/status/2127386915922186557",
+      "before": null,
+      "after": {
+        "key": "post:2127386915922186557",
+        "type": "announcement",
+        "hash": "5dd58293227e6920742743074502174b2cfcaff1e7e523b1db2d469e846504e1",
+        "signals": [],
+        "models": [
+          "DeepSeek V4.1 Flash now 80"
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2127386915922186557",
+        "relevant": true
+      },
+      "status": "pending"
     }
   ],
-  "checkedAt": "2026-12-07T08:37:04.126Z"
+  "checkedAt": "2026-12-08T11:02:09.318Z"
 }
