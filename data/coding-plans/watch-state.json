@@ -6,10 +6,10 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/v2/docs/console/go/",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
       "lastSuccessAt": "2026-11-16T06:49:25.500Z",
       "status": "failed",
-      "consecutiveFailures": 24,
+      "consecutiveFailures": 25,
       "retrieval": "http",
       "snapshot": {
         "checkedAt": "2026-11-16T06:49:25.500Z",
@@ -8248,14 +8248,14 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "a04eb99b48d2a2e7fbe63f2e5997d37944fc3f2601f84bed181b6c13111e2182",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "4d1c018d86b7316bbb25116c3341eff1085b86898d76e3baaebdb967c130e936",
         "records": [
           {
             "key": "text:2df5d22b40da4a358e4deed7345ddae828b253ec6c59265bfe5a98c6dbb0711f",
@@ -8496,14 +8496,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "66ab38ca4dcdbb5cc2795cb89da5fd13db2e4cd3f0ab9fe48ae2e7972b16843a",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "ff61f6ea7d1ab8c28f8e956aed7b812340463af84e349d5712a8decabc5e3477",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -8618,6 +8618,17 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/go"
+          },
+          {
+            "key": "text:a57d481b233635d5a245710aaeef999f3e65528fb3707b80e25479da65042c87",
+            "hash": "a57d481b233635d5a245710aaeef999f3e65528fb3707b80e25479da65042c87",
+            "type": "announcement",
+            "signals": [
+              "pricing",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/provider"
           },
           {
             "key": "text:f79e0caefa96c57f74242fa22a8696be6b4d05dfe02cf733a0d9f52858885e56",
@@ -13836,6 +13847,17 @@
             "url": "https://commandcode.ai/docs/plans/go"
           },
           {
+            "key": "text:55a0160ac546ac20f8edce728a3b2120da5dbc8e7137d2d4fdd8acf27b1b9d5f",
+            "hash": "55a0160ac546ac20f8edce728a3b2120da5dbc8e7137d2d4fdd8acf27b1b9d5f",
+            "type": "announcement",
+            "signals": [
+              "pricing",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/plans/go#api-support"
+          },
+          {
             "key": "text:02c7488eb40dbf39d2ecae2cbfc0a7e81c67d0edd8d047b1eb552576baa2f166",
             "hash": "02c7488eb40dbf39d2ecae2cbfc0a7e81c67d0edd8d047b1eb552576baa2f166",
             "type": "announcement",
@@ -13923,14 +13945,27 @@
             "url": "https://commandcode.ai/docs/plans/goat"
           },
           {
-            "key": "text:b28aa1e34a4a702fd26bcba8d332ecc9ba2d3ead3d9d9a3b09e99f477f3ce647",
-            "hash": "b28aa1e34a4a702fd26bcba8d332ecc9ba2d3ead3d9d9a3b09e99f477f3ce647",
+            "key": "text:4ed68345655af5cdc1a593179c9fe0e72af60f35bba2ef99cea763eb180059cd",
+            "hash": "4ed68345655af5cdc1a593179c9fe0e72af60f35bba2ef99cea763eb180059cd",
             "type": "announcement",
             "signals": [
-              "pricing"
+              "pricing",
+              "promotion",
+              "availability"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/provider"
+          },
+          {
+            "key": "text:c07cca88eb0417956583369e1a7193cb2eaba37b20651b8f7a0be4eaea0c72c3",
+            "hash": "c07cca88eb0417956583369e1a7193cb2eaba37b20651b8f7a0be4eaea0c72c3",
+            "type": "announcement",
+            "signals": [
+              "version",
+              "pricing"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/plans/goat"
           },
           {
             "key": "text:e7bae84c7d18d24b2e8594da03bffaaf07afa38771c00278f6a7993cf2097f88",
@@ -14002,7 +14037,7 @@
             "url": "https://commandcode.ai/docs/plans/goat"
           }
         ],
-        "hash": "060bc4cd451d1c2801e5e1979cbde53ae5696e1abda538a4299eb87ec10fd7fa"
+        "hash": "3a4277dc0e0c7a2d127c59a80868e58d69a9d0588e6f427fed7337c0a6c8a6d2"
       }
     },
     "command-code-goat": {
@@ -14010,14 +14045,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "c17f1779c42c3bf957c95b1abf24035530777867e8372c0d9e36fc92fc4361b8",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "2947874e10e8dd5d894cf4d7497aef6073bdeb9e82169560a1b996c593b523fa",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -20826,15 +20861,16 @@
             "url": "https://commandcode.ai/billing"
           },
           {
-            "key": "text:ab62f948b09cd876de4ed7f70398fd642aed1364a8f97e6145d0331981a5bd6f",
-            "hash": "ab62f948b09cd876de4ed7f70398fd642aed1364a8f97e6145d0331981a5bd6f",
+            "key": "text:de33063cb0456de1d026d2ab590af6544ca185e3ac2f0e6d501253e388112600",
+            "hash": "de33063cb0456de1d026d2ab590af6544ca185e3ac2f0e6d501253e388112600",
             "type": "announcement",
             "signals": [
               "pricing",
-              "promotion"
+              "promotion",
+              "availability"
             ],
             "models": [],
-            "url": "https://commandcode.ai/docs/provider"
+            "url": "https://commandcode.ai/docs/plans/go#api-support"
           },
           {
             "key": "text:ce40dfc0d0a06561fb9543d5fa424e318dfb7ab42101cc4967c6e2bb473cf71c",
@@ -20858,7 +20894,7 @@
             "url": "https://commandcode.ai/docs/resources/zdr#what-zdr-costs"
           }
         ],
-        "hash": "24e230c643554af7e8d67aa4e45c19f35b51d6f04f08602aa5e2768e824269cf"
+        "hash": "3b6a551f3cff7925a082eb89d92bb30da947f1e94348b1ed2ac3c34282f32604"
       }
     },
     "command-code-pro": {
@@ -20866,14 +20902,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "ca2a648b2a984c95f948932aa7db6e8b9c4f539888b3414b442ecf829159215c",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "565c2328c49403c55f6871926602a59a5d4b925393bd4839a8cbaeaa6ed1cda5",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -29212,15 +29248,16 @@
             "url": "https://commandcode.ai/billing"
           },
           {
-            "key": "text:21293506133f5a897222dc143e365ac33eb505f4d95ce5adc601f7fa88b71b0f",
-            "hash": "21293506133f5a897222dc143e365ac33eb505f4d95ce5adc601f7fa88b71b0f",
+            "key": "text:ce7264bedaf0b66b147206417618d19091dac631791d070569344ee591f4cb83",
+            "hash": "ce7264bedaf0b66b147206417618d19091dac631791d070569344ee591f4cb83",
             "type": "announcement",
             "signals": [
               "pricing",
-              "promotion"
+              "promotion",
+              "availability"
             ],
             "models": [],
-            "url": "https://commandcode.ai/docs/provider"
+            "url": "https://commandcode.ai/docs/plans/go#api-support"
           },
           {
             "key": "text:ce40dfc0d0a06561fb9543d5fa424e318dfb7ab42101cc4967c6e2bb473cf71c",
@@ -29255,7 +29292,7 @@
             "url": "https://commandcode.ai/billing?plan=pro"
           }
         ],
-        "hash": "6efd2a823b8a8ebbdb68fcbcd1922f6e21e89a4cebca9de7b941c65b0d411e9d"
+        "hash": "ef8374b6ccbc39a00998015086354d39067c09f949928fb8ef9436957762d5e5"
       }
     },
     "command-code-max": {
@@ -29263,14 +29300,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "a2c0ef39925228fdf157ff21f3e9be758a09412681c3c989908b6968590581cb",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "e50453b1fb3bf1a3213a953057ee4838fa04b9f9122e4710e0dec8503907ddec",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -29526,8 +29563,8 @@
             "url": "https://commandcode.ai/docs/plans/max#subq-savant-1-4-free"
           },
           {
-            "key": "text:b369d7eea92a65897ff5506715a0eb0271ec8a5c5ef265cc350524a41efa9ebc",
-            "hash": "b369d7eea92a65897ff5506715a0eb0271ec8a5c5ef265cc350524a41efa9ebc",
+            "key": "text:9016cf9cd6aa7c41be5a04f154079ded6a55585074a25e8a914c72cc7b313c32",
+            "hash": "9016cf9cd6aa7c41be5a04f154079ded6a55585074a25e8a914c72cc7b313c32",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -35979,15 +36016,16 @@
             "url": "https://commandcode.ai/docs/plans/max"
           },
           {
-            "key": "text:6b80f7c20dd3e99aa1965addf178a9ec74b23dba60e9ca12756a55bec89887e4",
-            "hash": "6b80f7c20dd3e99aa1965addf178a9ec74b23dba60e9ca12756a55bec89887e4",
+            "key": "text:75a6bb29a941907322933f25f8163e1dc1b1ebf14b949db9c5248de21e46f41f",
+            "hash": "75a6bb29a941907322933f25f8163e1dc1b1ebf14b949db9c5248de21e46f41f",
             "type": "announcement",
             "signals": [
               "pricing",
-              "promotion"
+              "promotion",
+              "availability"
             ],
             "models": [],
-            "url": "https://commandcode.ai/docs/provider"
+            "url": "https://commandcode.ai/docs/plans/go#api-support"
           },
           {
             "key": "text:ce40dfc0d0a06561fb9543d5fa424e318dfb7ab42101cc4967c6e2bb473cf71c",
@@ -36023,7 +36061,7 @@
             "url": "https://commandcode.ai/billing"
           }
         ],
-        "hash": "a521a07d43b1de6b0ce52fc7dc9683264bf6dc903471fed6da768a9fd06930d3"
+        "hash": "a873570fa1e2ed1eaab4a5373a872a75ef52060164d4ee4a966be22065eb6f61"
       }
     },
     "command-code-models": {
@@ -36031,14 +36069,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "dde125dcfde1afe7df0bf3988882881c80e59a4c496e5490a055c86d08a764dc",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "183b6ab91464ee5d89e6a2d84d1f6ee3ea86f562232c32a031d7efaf7c20a756",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -39021,14 +39059,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "cb0283b7bf1d5740a656b12f50999bfefd9b05b0169e438ccd828601c2b145ff",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "69636d8ed390ac90662c01b83e2e5191755659a40b417baa7e6378d4a1710f03",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -39272,8 +39310,8 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free"
           },
           {
-            "key": "text:b369d7eea92a65897ff5506715a0eb0271ec8a5c5ef265cc350524a41efa9ebc",
-            "hash": "b369d7eea92a65897ff5506715a0eb0271ec8a5c5ef265cc350524a41efa9ebc",
+            "key": "text:9016cf9cd6aa7c41be5a04f154079ded6a55585074a25e8a914c72cc7b313c32",
+            "hash": "9016cf9cd6aa7c41be5a04f154079ded6a55585074a25e8a914c72cc7b313c32",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -44858,7 +44896,7 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           }
         ],
-        "hash": "dd944d806b6548e96f5c1be34f3aece881d55823516f008874aceda8d1e5fda8"
+        "hash": "be50b2bdda3c65377d2fe80710513b8479382caf6192b7c9adfcc883de224f9a"
       }
     },
     "command-code-releases": {
@@ -44866,14 +44904,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "83a973cd883ef24b6ea8b33be4f52eb68b831bb6e2c4f20cd5041536d69d926b",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "c12a11888d1b06bd3ef9e74b114e06773b445843efff1e781a8ee9f3a121af02",
         "records": [
           {
             "key": "text:bd8dd4dffb1815aee0594f932f11f97d5d8c758be925e2b3ca3d2274d31060a6",
@@ -44899,6 +44937,36 @@
           {
             "key": "text:61e457b26999e7775fd9b879e50dd3ccc7ab209c67457b78e610fc8470bb2a08",
             "hash": "61e457b26999e7775fd9b879e50dd3ccc7ab209c67457b78e610fc8470bb2a08",
+            "type": "announcement",
+            "signals": [],
+            "models": [],
+            "url": "https://commandcode.ai/changelog"
+          },
+          {
+            "key": "text:977970a592230b8ef4e84d755fe4bbabcad7432ef4a8bd9eb4fac371505d2588",
+            "hash": "977970a592230b8ef4e84d755fe4bbabcad7432ef4a8bd9eb4fac371505d2588",
+            "type": "announcement",
+            "signals": [
+              "availability"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/changelog"
+          },
+          {
+            "key": "text:d0b1324ca09ec1e1c31fcb8ba4ba8c3b2a891d7cd35df95b58e1f26fe1f0f8c2",
+            "hash": "d0b1324ca09ec1e1c31fcb8ba4ba8c3b2a891d7cd35df95b58e1f26fe1f0f8c2",
+            "type": "announcement",
+            "signals": [
+              "availability"
+            ],
+            "models": [
+              "Claude"
+            ],
+            "url": "https://commandcode.ai/changelog"
+          },
+          {
+            "key": "text:701d252da407e2e972734f61723e453b8ae7c1c1a3f478a4ac3d2b7e7dd8a70b",
+            "hash": "701d252da407e2e972734f61723e453b8ae7c1c1a3f478a4ac3d2b7e7dd8a70b",
             "type": "announcement",
             "signals": [],
             "models": [],
@@ -49263,7 +49331,7 @@
             "url": "https://commandcode.ai/changelog"
           }
         ],
-        "hash": "80b92bc4c8c2609c71bd78d32e3b8edc381575c2304d8f868c0a16a0cd3a3d11"
+        "hash": "0b7f00ad8b0733633f10bae4db196487d42ecb4cefba48c6431248f606577b31"
       }
     },
     "ollama-pricing": {
@@ -49271,14 +49339,14 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "fbe7324b44444db368ff47d576fc1f98c0d6a89b91e5f11a02a8726a6b56afc0",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "b5edc7d3ba48102bd25e05b3c23b8541b8a7ec6acbbe9d1191dc70ab95cf1a1f",
         "records": [
           {
             "key": "text:dfe95783edfef7918760312f94edd764f4ce3ffd38b90c2c955a0cc3b250f040",
@@ -50399,14 +50467,14 @@
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "fe0833275ac1f6855b8a37fc4c7b6d8d05a3e11e547849d3b87c912f89e43c18",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "57ec4868c795da2d11ec11d6997f3423d6ace92486983baf3458f86996913fc0",
         "records": [
           {
             "key": "text:ab3c438e769e5ab5a3d07b57c25a52b9c414b88a7334e486dcf6c70f96b0073c",
@@ -50998,13 +51066,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
         "bodySha256": "9584457e6fcdb8eb57f9701a8ca9f571c35f9d4078c5bfd14c631061508ff730",
         "records": [
           {
@@ -52945,13 +53013,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
         "bodySha256": "9789b1dca2967612587ad6be0a7714fcb6cd2dd9749c0e883a10fb23773cfa7c",
         "records": [
           {
@@ -53200,15 +53268,25 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "8e5e8a9cc3242587d3dc28e37aede9f2b74fe8a75cf9bdd0efb7972eef6d5b7e",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "b28c282ff7f3a061891887cfedc04c5dbe396dddcfef0d2df3a43ef85d90beb8",
         "records": [
+          {
+            "key": "text:c57176957c0dc80992b9bf32651db280ae54c81e4c240e92ec0fc70d7d6953c4",
+            "hash": "c57176957c0dc80992b9bf32651db280ae54c81e4c240e92ec0fc70d7d6953c4",
+            "type": "announcement",
+            "signals": [
+              "availability"
+            ],
+            "models": [],
+            "url": "https://docs.factory.com/changelog/release-notes.md"
+          },
           {
             "key": "text:5ba868202179b02f7966f9be906371d5f72bf1c79b49308965bf6c1f839df383",
             "hash": "5ba868202179b02f7966f9be906371d5f72bf1c79b49308965bf6c1f839df383",
@@ -59003,7 +59081,7 @@
             "url": "https://docs.factory.com/changelog/release-notes.md"
           }
         ],
-        "hash": "fb165464ae8b7a00cfd1ba4b284d7666a75422132318b17db9c8a6e59d561f6f"
+        "hash": "829f49b7567e4a46566a1c1a6a7ef6f3085bba08dc5eba8082816b09f5c60420"
       }
     },
     "cursor-pricing": {
@@ -59011,14 +59089,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "fa7631adb4ae67dd85b456a14c58f78fe9a19a373b5d64ac9265d91e3dfeb2c6",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "bbe8566fb9267fd42fdc3d4b161578e73ec5ec9ce45a7f01ea7b018a7ab63be0",
         "records": [
           {
             "key": "text:255c516ca1c11b5d1b920ef0a5cfcfb4169666481ba9ce651bc5796b0c44ee54",
@@ -59119,6 +59197,16 @@
               "Muse Wonder"
             ],
             "url": "https://cursor.com/build/agents-window/models/muse-wonder"
+          },
+          {
+            "key": "text:d94eb3ae5fe8951246b25532d9164c5d2c60bbffaf718c12baa63df10c60b130",
+            "hash": "d94eb3ae5fe8951246b25532d9164c5d2c60bbffaf718c12baa63df10c60b130",
+            "type": "announcement",
+            "signals": [],
+            "models": [
+              "Muse Ember 1.1"
+            ],
+            "url": "https://cursor.com/build/agents-window/models/muse-ember-1-1"
           },
           {
             "key": "text:e2f742f77199e3c34462635242fef1e8aef5b4ca8defce70733ae69c7d89469a",
@@ -60420,6 +60508,35 @@
             "hash": "b7cd41de1a10d9c533efcdceab874f140898b498abbfaf086687cd9d40726e17"
           },
           {
+            "key": "row:v2:056c36d7e31b2e4a:0:Muse Ember 1.1:0",
+            "type": "table-row",
+            "label": "Muse Ember 1.1",
+            "heading": "Model pricing",
+            "columns": [
+              "Name",
+              "Provider",
+              "Input",
+              "Cache write",
+              "Cache read",
+              "Output",
+              "US data residency"
+            ],
+            "cells": [
+              "Muse Ember 1.1",
+              "Meta",
+              "Free",
+              "-",
+              "Free",
+              "Free",
+              "No"
+            ],
+            "signals": [
+              "promotion"
+            ],
+            "url": "https://cursor.com/docs/models-and-pricing",
+            "hash": "33069d4b2129fd56f841c7046e613b26d1b2a8470565386ec6aef458bf7902ff"
+          },
+          {
             "key": "row:v2:056c36d7e31b2e4a:0:Muse Wonder:0",
             "type": "table-row",
             "label": "Muse Wonder",
@@ -60751,11 +60868,25 @@
             "url": "https://cursor.com/docs/models-and-pricing"
           },
           {
-            "key": "text:9eeee5c2ba279369c2649afc9f1ca52676f4981fc04b3df10c8494353981de81",
-            "hash": "9eeee5c2ba279369c2649afc9f1ca52676f4981fc04b3df10c8494353981de81",
+            "key": "text:fc20c7bbf5e6ed9ee8d859b894b0123fd41d7ef93d1da328fa0b64dbaa521773",
+            "hash": "fc20c7bbf5e6ed9ee8d859b894b0123fd41d7ef93d1da328fa0b64dbaa521773",
+            "type": "announcement",
+            "signals": [
+              "pricing",
+              "promotion"
+            ],
+            "models": [
+              "Muse Ember 1.1 : Free promotional pricing through December 15"
+            ],
+            "url": "https://cursor.com/docs/models-and-pricing"
+          },
+          {
+            "key": "text:8cf1b96f801eb1f0e9e7e46c689c6da95d073722c4834f35a8bba2b891e46af5",
+            "hash": "8cf1b96f801eb1f0e9e7e46c689c6da95d073722c4834f35a8bba2b891e46af5",
             "type": "announcement",
             "signals": [],
             "models": [
+              "Muse Ember 1.1",
               "Muse Wonder : Up to 1M tokens in Max Mode at the same per-token rates"
             ],
             "url": "https://cursor.com/docs/models-and-pricing"
@@ -63271,7 +63402,7 @@
             "url": "https://cursor.com/terms/pricing"
           }
         ],
-        "hash": "2e2e38e7642ff20a6b472dc495805abb0ac25d4f5e2af5587ac62c79ab2fdb9a"
+        "hash": "6835d3a6e8cb13d2f72cf92e64bb96ba04072e30a50bb5aa13254d1502f62bff"
       }
     },
     "cursor-releases": {
@@ -63279,14 +63410,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "cec459ed0671f860962bb2dded6faf9ff20271ccb850f26a6c012624bf6ba1b8",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "d5d035481000fb8ce3de1e254a1f89d09cbd4ed75ceecc120276b77352f332ed",
         "records": [
           {
             "key": "text:4b6928ce6cac2ac0ceb96310e8f373ccfde46581a8d00524c088ed04f08ce7f9",
@@ -63427,14 +63558,14 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "23d23c315190a3cf0fe2ff2b96faa014724d3d49037f1de0ed06cb94c938a7e7",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "16b2cfe2e9ff0c17579ef0b5db941a64e9df6ae93ed94482da462466cb1d91dd",
         "records": [
           {
             "key": "text:8f188bc90439c5b341aca73eb4d84c3dd04eb3bbd57acda295334fbde1178a0f",
@@ -63457,6 +63588,17 @@
             "url": "https://docs.devin.ai/release-notes/overview"
           },
           {
+            "key": "text:bad75891d97a97368bab6087931d941f90d0e994884908b81f95e7de8f72cff2",
+            "hash": "bad75891d97a97368bab6087931d941f90d0e994884908b81f95e7de8f72cff2",
+            "type": "announcement",
+            "signals": [
+              "pricing",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
+          },
+          {
             "key": "text:06a4996b1a93a24336b415f67a2f130e6adc29ce414a6b7a26ee49e493fb9017",
             "hash": "06a4996b1a93a24336b415f67a2f130e6adc29ce414a6b7a26ee49e493fb9017",
             "type": "announcement",
@@ -63467,7 +63609,7 @@
             "models": [
               "step logs when diagnosing CI"
             ],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-3"
           },
           {
             "key": "text:be0db3dc26a70ec3024b922a5028ef01501ae0ea478761479934696a025e9e7f",
@@ -63477,7 +63619,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-2"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-4"
           },
           {
             "key": "text:f0331aa4957587af1a4ef958b21a82285b5971fdbb6627535df85421a7968653",
@@ -63487,7 +63629,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-3"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-5"
           },
           {
             "key": "text:2162741702919313269e3da65eb1af8987d80307aa0c2346ceaef747de9d890e",
@@ -63498,7 +63640,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-4"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-6"
           },
           {
             "key": "text:509d717c784bda4fd0ae3a7a335bb0fe3ffd16a15b6b27b4dfc3eba4bd66d596",
@@ -63509,7 +63651,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-5"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-7"
           },
           {
             "key": "text:953b86ada268eee538250e2e70eb223f3693fe97318f59df2bef5888ab080672",
@@ -63519,7 +63661,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-6"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-8"
           },
           {
             "key": "text:97068789947cc43ffb4a6d96de676cbdd34efb883e2b6af678835f1b2ae42ea9",
@@ -63539,7 +63681,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-7"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-9"
           },
           {
             "key": "text:d6ae5de9a51c08ac907eb442f98d3db4e69e47451401b60c0346974775673d6d",
@@ -63560,7 +63702,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-9"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-11"
           },
           {
             "key": "text:b0982dd952daa0a3478d3080c207a3d34abd9930cac7314da9b7cb9f1a0dedd6",
@@ -63591,7 +63733,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-13"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-15"
           },
           {
             "key": "text:7497ad08bfcd2d18461ae3239c58a54330377887b6442830b0d301544a8b29f4",
@@ -63602,7 +63744,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-15"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-17"
           },
           {
             "key": "text:cf763f731d432f15a78d5fd1e331c434596f1fb7e0a8c6d91b4c69a0e14cfe4f",
@@ -63624,7 +63766,7 @@
               "availability"
             ],
             "models": [],
-            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-16"
+            "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-18"
           },
           {
             "key": "text:a4153734e95e97bb2f87aaad2ac3234dd705623f0ea4666975f2ddeaba757fef",
@@ -64377,7 +64519,7 @@
             "url": "https://docs.devin.ai/release-notes/overview"
           }
         ],
-        "hash": "962a81891cbd95fb4f7e655613fdf9f9ae120bb27cf056ed2732b7af8eb60a95"
+        "hash": "6dbcc1fbe032dd1ca2cdc137010571340c45c1d26a3dcbbeb0a294f3c9524345"
       }
     },
     "alibaba-coding-global": {
@@ -64385,14 +64527,14 @@
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "6f432c0c53dd61cf2702abeb926df40252a0e449ad6104da66b4e5ed5e0da222",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "4d1d12f9cda926db3fbfc2134cef7e0a1dc07ef6cbf670d19402d51cb4cd9ee2",
         "records": [
           {
             "key": "text:0686d515f782875e3d4496656bed3259cca990eb3f6893deb942abc5bd278f24",
@@ -64878,14 +65020,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "e119bb74a8bbf8207c66de821302e0de0007babee0af602b9078d1d30971da08",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "419ff8b9153ad6f594678fac551e66832b7c017584cdb98ca939432efcf50fb5",
         "records": [
           {
             "key": "text:775eabf14c55f66ea3e7ef7b3737a001f72434663b87e260b4d68fe798af9495",
@@ -65331,14 +65473,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
-      "lastSuccessAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
+      "lastSuccessAt": "2026-12-11T15:28:57.059Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-10T14:37:24.548Z",
-        "bodySha256": "971f943008d78daedcd3b289e0964101d030a106dc874ed66bb7461b5935227a",
+        "checkedAt": "2026-12-11T15:28:57.059Z",
+        "bodySha256": "c6e5ab0d3fbdaa661ba162a2e6789b224f2f9f2cbeb1cff3690e671529cb426e",
         "records": [
           {
             "key": "text:c6331a8c511a8bcbc3875d6eab0b268db2d55d5b5e18db81347f58611f6c7435",
@@ -66298,10 +66440,10 @@
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
       "lastSuccessAt": "2026-12-10T14:37:24.548Z",
-      "status": "checked",
-      "consecutiveFailures": 0,
+      "status": "failed",
+      "consecutiveFailures": 1,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
@@ -66448,17 +66590,18 @@
         "hash": "a5b64c6fe4f0903da8e7c0184c231527ff25c0cfc0c1cc612f3df76a29446342",
         "checkedAt": "2026-12-10T14:37:24.548Z",
         "discoveredVia": "https://teapawt.net/opencode"
-      }
+      },
+      "error": "Announcement discovery unavailable; official social coverage is incomplete"
     },
     "command-code-social": {
       "id": "command-code-social",
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-10T14:37:24.548Z",
+      "attemptedAt": "2026-12-11T15:28:57.059Z",
       "lastSuccessAt": "2026-12-10T14:37:24.548Z",
-      "status": "checked",
-      "consecutiveFailures": 0,
+      "status": "failed",
+      "consecutiveFailures": 1,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
@@ -66608,7 +66751,8 @@
         "hash": "75759b8188252e6960e7bebafe3ce1e472961d512f0792d4c5f134b1e9de3148",
         "checkedAt": "2026-12-10T14:37:24.548Z",
         "discoveredVia": "https://teapawt.net/CommandCodeAI"
-      }
+      },
+      "error": "Announcement discovery unavailable; official social coverage is incomplete"
     }
   },
   "events": [
@@ -137297,7 +137441,410 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "07f7291061cf8f0870e3e8fd0bef0a90987e76ef88e758c771414a49622846e2",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/docs/provider",
+      "before": null,
+      "after": {
+        "key": "text:a57d481b233635d5a245710aaeef999f3e65528fb3707b80e25479da65042c87",
+        "hash": "a57d481b233635d5a245710aaeef999f3e65528fb3707b80e25479da65042c87",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/provider"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5b9ba84c7d347dbe01cda3b6194491a93e82c9786f87baf4b984cb2b6be7d2a5",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/docs/plans/go#api-support",
+      "before": null,
+      "after": {
+        "key": "text:55a0160ac546ac20f8edce728a3b2120da5dbc8e7137d2d4fdd8acf27b1b9d5f",
+        "hash": "55a0160ac546ac20f8edce728a3b2120da5dbc8e7137d2d4fdd8acf27b1b9d5f",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go#api-support"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "73cd6d275574258ed6d195a777ff907ad856d503d8575dffddd26d464aea9cac",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/docs/provider",
+      "before": null,
+      "after": {
+        "key": "text:4ed68345655af5cdc1a593179c9fe0e72af60f35bba2ef99cea763eb180059cd",
+        "hash": "4ed68345655af5cdc1a593179c9fe0e72af60f35bba2ef99cea763eb180059cd",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/provider"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "66c0c64cdd02431834a5bbec0ea14e3ba8bd09066f13bf54edeed24c5148c7d4",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:c07cca88eb0417956583369e1a7193cb2eaba37b20651b8f7a0be4eaea0c72c3",
+        "hash": "c07cca88eb0417956583369e1a7193cb2eaba37b20651b8f7a0be4eaea0c72c3",
+        "type": "announcement",
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "688f05c9c7bf1543f202998e663f16fda0a6e8597ed091badae01bc95216505c",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/docs/plans/go#api-support",
+      "before": null,
+      "after": {
+        "key": "text:de33063cb0456de1d026d2ab590af6544ca185e3ac2f0e6d501253e388112600",
+        "hash": "de33063cb0456de1d026d2ab590af6544ca185e3ac2f0e6d501253e388112600",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go#api-support"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c42051df7320de9096dfef0063bf31471f5c08d52119c4867e1c672f6b0ba9fa",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/docs/plans/go#api-support",
+      "before": null,
+      "after": {
+        "key": "text:ce7264bedaf0b66b147206417618d19091dac631791d070569344ee591f4cb83",
+        "hash": "ce7264bedaf0b66b147206417618d19091dac631791d070569344ee591f4cb83",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go#api-support"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ac1d3b4a5477f1652ef5c982a307bab54aa20ebb469c4d43ab260617b5a2a588",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/docs/plans/max#muse-ember-1-1-free",
+      "before": null,
+      "after": {
+        "key": "text:9016cf9cd6aa7c41be5a04f154079ded6a55585074a25e8a914c72cc7b313c32",
+        "hash": "9016cf9cd6aa7c41be5a04f154079ded6a55585074a25e8a914c72cc7b313c32",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [
+          "muse-ember-1.1:free is free until December 15"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max#muse-ember-1-1-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fc8996b0bfd559e54b212f5294050b1fede29562a24c4cf3697219e586f8255b",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/docs/plans/go#api-support",
+      "before": null,
+      "after": {
+        "key": "text:75a6bb29a941907322933f25f8163e1dc1b1ebf14b949db9c5248de21e46f41f",
+        "hash": "75a6bb29a941907322933f25f8163e1dc1b1ebf14b949db9c5248de21e46f41f",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go#api-support"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "bb5e77ef987c6e2f471c0f761735aec7f51024cd6c13515c36ce8107f3d230af",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#muse-ember-1-1-free",
+      "before": null,
+      "after": {
+        "key": "text:9016cf9cd6aa7c41be5a04f154079ded6a55585074a25e8a914c72cc7b313c32",
+        "hash": "9016cf9cd6aa7c41be5a04f154079ded6a55585074a25e8a914c72cc7b313c32",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [
+          "muse-ember-1.1:free is free until December 15"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#muse-ember-1-1-free"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e164a528a4f45afc0befd923b93efe120962554b92f22d66a663cdbf0c55b318",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:977970a592230b8ef4e84d755fe4bbabcad7432ef4a8bd9eb4fac371505d2588",
+        "hash": "977970a592230b8ef4e84d755fe4bbabcad7432ef4a8bd9eb4fac371505d2588",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "29a182f3a230d44fd42c0b92d0f17759a3be2069a53db80a43d77b7ce622ca75",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:d0b1324ca09ec1e1c31fcb8ba4ba8c3b2a891d7cd35df95b58e1f26fe1f0f8c2",
+        "hash": "d0b1324ca09ec1e1c31fcb8ba4ba8c3b2a891d7cd35df95b58e1f26fe1f0f8c2",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Claude"
+        ],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "65e0341813682187933f546fe923aca70559e6e735fe0f0b4bb4f6db5d9b3175",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:701d252da407e2e972734f61723e453b8ae7c1c1a3f478a4ac3d2b7e7dd8a70b",
+        "hash": "701d252da407e2e972734f61723e453b8ae7c1c1a3f478a4ac3d2b7e7dd8a70b",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "abae22c4833d338ee04fd528a7503500bb4ee8e188b30e55d74809cb0eb47436",
+      "sourceId": "factory-releases",
+      "channel": "Factory",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://docs.factory.com/changelog/release-notes.md",
+      "before": null,
+      "after": {
+        "key": "text:c57176957c0dc80992b9bf32651db280ae54c81e4c240e92ec0fc70d7d6953c4",
+        "hash": "c57176957c0dc80992b9bf32651db280ae54c81e4c240e92ec0fc70d7d6953c4",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://docs.factory.com/changelog/release-notes.md"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "66bb56b023ae53acd4a0862238cd17ec08ed56154f4990c2e382cd31b68534f6",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://cursor.com/build/agents-window/models/muse-ember-1-1",
+      "before": null,
+      "after": {
+        "key": "text:d94eb3ae5fe8951246b25532d9164c5d2c60bbffaf718c12baa63df10c60b130",
+        "hash": "d94eb3ae5fe8951246b25532d9164c5d2c60bbffaf718c12baa63df10c60b130",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Muse Ember 1.1"
+        ],
+        "url": "https://cursor.com/build/agents-window/models/muse-ember-1-1"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "28ade45d320b603f0e7a5d0c117c3674bc292626d0487eb452d4cf03f0f93b66",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:Muse Ember 1.1:0",
+        "type": "table-row",
+        "label": "Muse Ember 1.1",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Muse Ember 1.1",
+          "Meta",
+          "Free",
+          "-",
+          "Free",
+          "Free",
+          "No"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "33069d4b2129fd56f841c7046e613b26d1b2a8470565386ec6aef458bf7902ff"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5b63c5c64086f9a7ef0928461f875d8b2e5e10b5cad907fd8d272f6e8597abaf",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:fc20c7bbf5e6ed9ee8d859b894b0123fd41d7ef93d1da328fa0b64dbaa521773",
+        "hash": "fc20c7bbf5e6ed9ee8d859b894b0123fd41d7ef93d1da328fa0b64dbaa521773",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "models": [
+          "Muse Ember 1.1 : Free promotional pricing through December 15"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "06d5532b9e90f7f98d58a736ca1e193267ba8e39b085ff5781cdb807f66620a8",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:8cf1b96f801eb1f0e9e7e46c689c6da95d073722c4834f35a8bba2b891e46af5",
+        "hash": "8cf1b96f801eb1f0e9e7e46c689c6da95d073722c4834f35a8bba2b891e46af5",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Muse Ember 1.1",
+          "Muse Wonder : Up to 1M tokens in Max Mode at the same per-token rates"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ee87ae84d15e7c70afcbdcb6ed1a07a1ac8fdc6f4ebb0a503f95d4e867f16962",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-11T15:28:57.059Z",
+      "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace",
+      "before": null,
+      "after": {
+        "key": "text:bad75891d97a97368bab6087931d941f90d0e994884908b81f95e7de8f72cff2",
+        "hash": "bad75891d97a97368bab6087931d941f90d0e994884908b81f95e7de8f72cff2",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
+      },
+      "status": "pending"
     }
   ],
-  "checkedAt": "2026-12-10T14:37:24.548Z"
+  "checkedAt": "2026-12-11T15:28:57.059Z"
 }
