@@ -605,7 +605,8 @@ const breadcrumbs = (items) => ({
 function page({ lang, section, path: urlPath, alts, title, description, keywords, h1, kicker, lead, body, crumbs, graph, ogType = "website", byline, published, tags = [], image, bare = false, fingerprint }) {
   const t = (en, cn, ja) => tr(lang, en, cn, ja);
   const url = abs(urlPath);
-  pageUpdates.set(urlPath, graph.modified ?? updated);
+  const pageDate = graph.modified ?? updated;
+  pageUpdates.set(urlPath, pageDate);
   if (fingerprint !== undefined) pageFingerprints.set(urlPath, hashFingerprint(fingerprint));
   const og = image ?? {
     url: abs(OG[lang].path),
@@ -713,7 +714,7 @@ ${
       ? ""
       : `${kicker ? `<p class="kicker">${kicker}</p>\n` : ""}<h1>${esc(h1)}</h1>
 <p class="lead">${lead}</p>
-<p class="updated">${byline ?? `${t("Plan & benchmark data snapshot", "套餐与榜单数据快照", "プラン・ベンチマークデータスナップショット")} <time datetime="${updated}">${updated}</time> · <a href="${U.method(lang)}">${t("How real prices are computed", "真实单价的计算方法", "実質単価の算出方法")}</a>`}</p>
+<p class="updated">${byline ?? `${t("Page updated", "页面更新", "ページ更新日")} <time datetime="${pageDate}">${pageDate}</time> · <a href="${U.method(lang)}">${t("How real prices are computed", "真实单价的计算方法", "実質単価の算出方法")}</a>`}</p>
 `
   }${body}
 </main>
@@ -1376,6 +1377,7 @@ function makerPage(v, lang) {
     return pool.map((b) => ({ m, b }));
   });
   const topBenchEntry = benchEntries.sort((a, b) => a.b.rank / a.b.of - b.b.rank / b.b.of || b.b.best.score - a.b.best.score)[0] ?? null;
+  const makerModified = latest(...v.models.map((m) => m.modified), ...newsFor.maker(v).map((a) => isoDay(a.updated)));
   const makerComparisons = comparisons.filter((c) => c.a.maker === v.name || c.b.maker === v.name);
   const description = clip(
     v.points.length > 0
@@ -1393,15 +1395,15 @@ function makerPage(v, lang) {
   );
   const answer = best
     ? zh
-      ? `截至 ${updated}，本站收录 ${vName} 的 ${n} 个模型、${v.points.length} 个套餐/渠道组合。真实单价最低的是 ${best.name}，通过「${planName(best.cheapest, lang)}」约 ${usd(best.cheapest.real_usd_per_mtok)} / 百万 token。`
+      ? `截至 ${makerModified}，本站收录 ${vName} 的 ${n} 个模型、${v.points.length} 个套餐/渠道组合。真实单价最低的是 ${best.name}，通过「${planName(best.cheapest, lang)}」约 ${usd(best.cheapest.real_usd_per_mtok)} / 百万 token。`
       : ja
-        ? `${updated} 時点で、${vName} の ${n} モデル・${v.points.length} 件のプラン／チャネルを収録しています。実質単価が最も安いのは ${best.name}（「${planName(best.cheapest, lang)}」）で約 ${usd(best.cheapest.real_usd_per_mtok)} / 100万トークンです。`
-        : `As of ${updated}, we track ${n} ${isOther ? "" : `${v.name} `}model${n === 1 ? "" : "s"} across ${plural(v.points.length, "plan/channel combination")}. The lowest real price is ${best.name} via ${planName(best.cheapest, lang)} at about ${usd(best.cheapest.real_usd_per_mtok)} per million tokens.`
+        ? `${makerModified} 時点で、${vName} の ${n} モデル・${v.points.length} 件のプラン／チャネルを収録しています。実質単価が最も安いのは ${best.name}（「${planName(best.cheapest, lang)}」）で約 ${usd(best.cheapest.real_usd_per_mtok)} / 100万トークンです。`
+        : `As of ${makerModified}, we track ${n} ${isOther ? "" : `${v.name} `}model${n === 1 ? "" : "s"} across ${plural(v.points.length, "plan/channel combination")}. The lowest real price is ${best.name} via ${planName(best.cheapest, lang)} at about ${usd(best.cheapest.real_usd_per_mtok)} per million tokens.`
     : zh
-      ? `截至 ${updated}，本站收录 ${vName} 的 ${n} 个模型${scored ? `，其中 ${scored} 个有独立榜单成绩（代表成绩：${topBenchEntry.m.name} 在 ${boardName(topBenchEntry.b.board, lang)} 取得 ${fmt(topBenchEntry.b.best.score, lang, 2)}，第 ${topBenchEntry.b.rank}/${topBenchEntry.b.of} 名）` : ""}${withApiRef ? `，${withApiRef} 个模型收录了官方 API 参考标价` : ""}。${v.points.some(unmetered) ? "当前收录渠道均不计额度（≈$0/MTok）。" : "订阅额度与真实单价尚未收录。"}`
+      ? `截至 ${makerModified}，本站收录 ${vName} 的 ${n} 个模型${scored ? `，其中 ${scored} 个有独立榜单成绩（代表成绩：${topBenchEntry.m.name} 在 ${boardName(topBenchEntry.b.board, lang)} 取得 ${fmt(topBenchEntry.b.best.score, lang, 2)}，第 ${topBenchEntry.b.rank}/${topBenchEntry.b.of} 名）` : ""}${withApiRef ? `，${withApiRef} 个模型收录了官方 API 参考标价` : ""}。${v.points.some(unmetered) ? "当前收录渠道均不计额度（≈$0/MTok）。" : "订阅额度与真实单价尚未收录。"}`
       : ja
-        ? `${updated} 時点で、${vName} の ${n} モデルを収録しています${scored ? `（うち ${scored} モデルに独立ベンチマーク成績があり、最高実績は ${topBenchEntry.m.name} の ${boardName(topBenchEntry.b.board, lang)} ${fmt(topBenchEntry.b.best.score, lang, 2)}、${topBenchEntry.b.of} 件中 ${topBenchEntry.b.rank} 位）` : ""}${withApiRef ? `。${withApiRef} モデルで公式 API 参考定価を収録しています` : ""}。${v.points.some(unmetered) ? "収録中のチャネルは現在すべて上限なし（≈$0/MTok）です。" : "サブスクリプションの上限枠と実質単価は未収録です。"}`
-        : `As of ${updated}, we track ${plural(n, `${isOther ? "" : v.name + " "}model`)}${scored ? `, including ${scored} with independent leaderboard scores (strongest placement: ${topBenchEntry.m.name} at ${fmt(topBenchEntry.b.best.score, lang, 2)} on ${boardName(topBenchEntry.b.board, lang)}, #${topBenchEntry.b.rank} of ${topBenchEntry.b.of})` : ""}${withApiRef ? `; ${plural(withApiRef, "model")} ${withApiRef === 1 ? "has" : "have"} official API list price references` : ""}. ${v.points.some(unmetered) ? "Tracked channels are currently unmetered (≈$0/MTok)." : "Subscription allowances and real per-token prices have not yet been recorded."}`;
+        ? `${makerModified} 時点で、${vName} の ${n} モデルを収録しています${scored ? `（うち ${scored} モデルに独立ベンチマーク成績があり、最高実績は ${topBenchEntry.m.name} の ${boardName(topBenchEntry.b.board, lang)} ${fmt(topBenchEntry.b.best.score, lang, 2)}、${topBenchEntry.b.of} 件中 ${topBenchEntry.b.rank} 位）` : ""}${withApiRef ? `。${withApiRef} モデルで公式 API 参考定価を収録しています` : ""}。${v.points.some(unmetered) ? "収録中のチャネルは現在すべて上限なし（≈$0/MTok）です。" : "サブスクリプションの上限枠と実質単価は未収録です。"}`
+        : `As of ${makerModified}, we track ${plural(n, `${isOther ? "" : v.name + " "}model`)}${scored ? `, including ${scored} with independent leaderboard scores (strongest placement: ${topBenchEntry.m.name} at ${fmt(topBenchEntry.b.best.score, lang, 2)} on ${boardName(topBenchEntry.b.board, lang)}, #${topBenchEntry.b.rank} of ${topBenchEntry.b.of})` : ""}${withApiRef ? `; ${plural(withApiRef, "model")} ${withApiRef === 1 ? "has" : "have"} official API list price references` : ""}. ${v.points.some(unmetered) ? "Tracked channels are currently unmetered (≈$0/MTok)." : "Subscription allowances and real per-token prices have not yet been recorded."}`;
   const rows = v.models.map((m) => {
     const lp = listPrice(m.apiReference?.prices);
     const top = m.benchmarks.find((b) => b.board === "aa_intelligence_index_v5_0_1") ?? m.benchmarks[0];
@@ -1519,7 +1521,6 @@ ${v.points.length ? `<p><a class="button" href="${
       : ja
         ? `${vName}：モデルと実質料金`
         : `${v.name} ${n === 1 ? "model" : "models"} & real pricing`;
-  const makerModified = latest(...v.models.map((m) => m.modified), ...newsFor.maker(v).map((a) => isoDay(a.updated)));
   return page({
     section: "makers",
     lang,
@@ -1783,11 +1784,12 @@ function comparePage(c, lang) {
 
   const q = c.comparablePlans.length;
   const ties = q - c.plansWon.a - c.plansWon.b;
+  const comparisonDate = latest(a.modified, b.modified);
   const priceSentence = zh
-    ? `截至 ${updated}，${n} 个共同订阅套餐中有 ${q} 个使用相同的已归一化负载：${a.name} 的记录单价在 ${c.plansWon.a} 个中较低，${b.name} 在 ${c.plansWon.b} 个中较低，${ties} 个持平。`
+    ? `截至 ${comparisonDate}，${n} 个共同订阅套餐中有 ${q} 个使用相同的已归一化负载：${a.name} 的记录单价在 ${c.plansWon.a} 个中较低，${b.name} 在 ${c.plansWon.b} 个中较低，${ties} 个持平。`
     : ja
-      ? `${updated} 時点で、${n} 件の共通サブスクリプションのうち ${q} 件が同一の正規化ワークロードを採用しています。記録実質単価が低いのは ${a.name} が ${c.plansWon.a} 件、${b.name} が ${c.plansWon.b} 件、同率が ${ties} 件です。`
-      : `As of ${updated}, ${q} of ${n} shared subscriptions use matching normalized workloads: ${a.name} has a lower recorded token cost on ${c.plansWon.a}, ${b.name} on ${c.plansWon.b}, with ${ties} tied.`;
+      ? `${comparisonDate} 時点で、${n} 件の共通サブスクリプションのうち ${q} 件が同一の正規化ワークロードを採用しています。記録実質単価が低いのは ${a.name} が ${c.plansWon.a} 件、${b.name} が ${c.plansWon.b} 件、同率が ${ties} 件です。`
+      : `As of ${comparisonDate}, ${q} of ${n} shared subscriptions use matching normalized workloads: ${a.name} has a lower recorded token cost on ${c.plansWon.a}, ${b.name} on ${c.plansWon.b}, with ${ties} tied.`;
   // The broadest leaderboard both are on, as one citable head-to-head figure.
   const lead = boards.find((r) => r.board === "aa_intelligence_index_v5_0_1") ?? boards[0];
   const boardSentence = zh
@@ -1966,7 +1968,7 @@ ${
       [t("Comparisons", "模型对比", "モデル比較"), U.compares(lang)],
       [name, U.compare(c, lang)],
     ],
-    graph: { modified: latest(a.modified, b.modified, ...cmpNews.map((x) => isoDay(x.updated))), about: [a, b].map((m) => ({ "@id": `${abs(U.model(m, "en"))}#model` })) },
+    graph: { modified: comparisonDate, about: [a, b].map((m) => ({ "@id": `${abs(U.model(m, "en"))}#model` })) },
     fingerprint: {
       title,
       description,
@@ -2077,7 +2079,7 @@ ${
   mentioned.length
     ? `<section aria-labelledby="mentioned"><h2 id="mentioned">Models in this article</h2>
 ${table(
-  `Current real prices (data updated ${updated})`,
+  `Current real prices (latest price check ${latest(...mentioned.flatMap(m => [isoDay(m.apiReference?.checkedAt), ...m.points.map(p => isoDay(p.data_date))]))})`,
   ["Model", "Maker", "Lowest real $/MTok", "Cheapest plan", "API list (reference mix)"],
   mentioned.map((m) => [
     modelLink(m, lang),
