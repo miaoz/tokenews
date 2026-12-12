@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync,mkdtempSync,writeFileSync,rmSync} from 'node:fs';
+import {readFileSync,mkdtempSync,writeFileSync,rmSync,copyFileSync,mkdirSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {spawnSync} from 'node:child_process';
@@ -34,6 +34,19 @@ test('CLI exits nonzero for missing and malformed files, and writes summary',()=
  const result=spawnSync(process.execPath,['scripts/check-leaderboard-health.mjs',file],{env:{...process.env,GITHUB_STEP_SUMMARY:summary},encoding:'utf8'});
  assert.equal(result.status,1);assert.match(readFileSync(summary,'utf8'),/Cannot read refresh report/);
  }
+ }finally{rmSync(dir,{recursive:true,force:true});}
+});
+test('source health checker runs in a clean checkout without collector packages',()=>{
+ const dir=mkdtempSync(join(tmpdir(),'health-no-deps-'));
+ try{
+  mkdirSync(join(dir,'scripts/lib'),{recursive:true});
+  mkdirSync(join(dir,'data/leaderboards'),{recursive:true});
+  for(const path of ['scripts/check-leaderboard-health.mjs','scripts/lib/leaderboard-health.mjs',
+    'scripts/lib/leaderboard-manifest.mjs','data/leaderboards/audit-sources.json','data/leaderboards/sources.json'])
+    copyFileSync(path,join(dir,path));
+  const result=spawnSync(process.execPath,['scripts/check-leaderboard-health.mjs','missing.json'],{cwd:dir,env:{},encoding:'utf8'});
+  assert.equal(result.status,1);
+  assert.match(result.stdout,/Cannot read refresh report/,result.stderr);
  }finally{rmSync(dir,{recursive:true,force:true});}
 });
 test('health job and deploy depend independently on update; evidence is run-specific',()=>{

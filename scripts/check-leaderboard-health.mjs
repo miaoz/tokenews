@@ -1,5 +1,5 @@
 import {readFile,appendFile} from 'node:fs/promises';
-import {publicationSources} from './lib/current-leaderboards.mjs';
+import {publicationSources} from './lib/leaderboard-manifest.mjs';
 import {checkLeaderboardHealth,checkIndividualLeaderboardHealth,formatLeaderboardHealth} from './lib/leaderboard-health.mjs';
 const reportPath=process.argv[2]??new URL('../data/leaderboards/refresh-status.json',import.meta.url);
 const manifest=JSON.parse(await readFile(new URL('../data/leaderboards/audit-sources.json',import.meta.url),'utf8'));
