@@ -40,7 +40,11 @@ test('New Ollama credits are separate from legacy samples; original source value
 });
 test('New third-party points join current benchmarks by exact identity; officially upgraded aliases join only 1017',()=>{
   const d=mergeCurrentLeaderboards(result,read('data/leaderboards/current.json'));
-  for(const id of ['opencode_go::kimi-k3.1-pro','opencode_go_plus::minimax-m3.1-flash','command_code_goat::ling-3.1-flash-1019','command_code_goat::muse-spark-open','ollama_pro_credits::deepseek-v4.1-flash-1017']) assert.ok(d.mappings.some(m=>m.point_id===id),id);
+  for(const id of ['opencode_go::kimi-k3.1-pro','opencode_go_plus::minimax-m3.1-flash','command_code_max_10::gpt-6.3-astra','command_code_goat::muse-spark-open','ollama_pro_credits::deepseek-v4.1-flash-1017']) assert.ok(d.mappings.some(m=>m.point_id===id),id);
+  const archived=mergeCurrentLeaderboards(result,read('data/leaderboards/history/e3efab9095c4cafd.json'));
+  assert.ok(archived.mappings.some(m=>m.point_id==='command_code_goat::ling-3.1-flash-1019'));
+  const lingIds=new Set(d.configurations.filter(c=>c.model==='ling-3.1-flash-1019').map(c=>c.configuration_id));
+  assert.ok(d.mappings.filter(m=>m.point_id==='command_code_goat::ling-3.1-flash-1019').every(m=>lingIds.has(m.configuration_id)));
   const upgraded=result.points.filter(p=>p.price_origin==='maintained-plan'&&['OpenCode','Command Code'].includes(p.channel)&&p.id.includes('::deepseek-v4.1-flash')&&!p.id.endsWith('-ultrafast'));
   assert.equal(upgraded.length,16);
   const ultrafast=result.points.filter(p=>p.price_origin==='maintained-plan'&&p.id.endsWith('::deepseek-v4.1-flash-ultrafast'));

@@ -339,6 +339,39 @@
         "min": 0,
         "max": 4000000
       }
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "variant": "standard-short-30m",
+      "inputBilling": "cache-write",
+      "context": {
+        "min": 0,
+        "max": 272000
+      }
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "variant": "standard-long-30m",
+      "inputBilling": "cache-write",
+      "context": {
+        "min": 272001,
+        "max": null
+      }
+    },
+    {
+      "model": "muse-ember-1.1",
+      "variant": "standard",
+      "inputBilling": "input-only"
+    },
+    {
+      "model": "solar-mini-4.5",
+      "variant": "standard-launch",
+      "inputBilling": "input-only"
+    },
+    {
+      "model": "solar-mini-4.5",
+      "variant": "standard-dec16",
+      "inputBilling": "input-only"
     }
   ]
 }

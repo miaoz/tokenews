@@ -1,3 +1,4 @@
+import { isDeepStrictEqual } from 'node:util';
 import { pageText } from './leaderboards.mjs';
 import { parseArenaData } from './arena.mjs';
 
@@ -88,7 +89,7 @@ export function parseAuditSource(adapter, body, board) {
         ...(!legacy ? {sourceIdKind:'local-release-name-key'} : {}), label: m.name, score: score * (adapter === 'aa-terminal' ? 100 : 1),
         fallbackEnabled: /\bDefault Fallback\b/i.test(m.name),
         maker: release.creator.name, releaseDate: release.releaseDate, releaseSlug: release.slug,
-        effort: m.name.match(/\((Max|Xhigh|High|Medium|Low|Non-reasoning|Reasoning)\b/i)?.[1]?.toLowerCase() ?? null,
+        effort: m.name.match(/\((Persistent|Max|Xhigh|High|Medium|Low|Non-reasoning|Reasoning)\b/i)?.[1]?.toLowerCase() ?? null,
         source: legacy ? `https://artificialanalysis.ai/models/${m.slug}` : `https://artificialanalysis.ai/models/releases/${release.slug}` }];
     });
     if (!version) throw new Error('AA version missing');
@@ -108,10 +109,17 @@ export function parseAuditSource(adapter, body, board) {
       if (!r.displayLabel || !Object.hasOwn(r,'indexScore')) continue;
       if (!Number.isFinite(r.indexScore) || r.indexScore < 0 || r.indexScore > 1 || !r.id || !r.agentName) throw new Error('Invalid AA agent configuration');
       if (rawRows.has(r.id)) {
-        if (rawRows.get(r.id) !== JSON.stringify(r)) throw new Error('Conflicting AA agent configuration');
+        // AA also embeds a compact row without the detail panel's optional fields.
+        // Compare every shared field and remember details for later duplicates.
+        const previous = rawRows.get(r.id);
+        for (const key of ['harnessSlug', 'hasReasoningNote', 'toolCalls']) {
+          if (!Object.hasOwn(previous, key) && Object.hasOwn(r, key)) previous[key] = r[key];
+          if (!Object.hasOwn(r, key) && Object.hasOwn(previous, key)) r[key] = previous[key];
+        }
+        if (!isDeepStrictEqual(previous, r)) throw new Error('Conflicting AA agent configuration');
         continue;
       }
-      rawRows.set(r.id,JSON.stringify(r));
+      rawRows.set(r.id,r);
       if (version === '2.1') {
         const expected=['frontiercode-v2.0','swe-atlas-qna','terminal-bench-v4'];
         if (r.indexComponentCount !== 3 || r.evalCount !== 3 || !Array.isArray(r.evals) || r.evals.length !== 3

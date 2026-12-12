@@ -116,21 +116,22 @@ test("HF Arena provenance and synthetic AutoEval / TB regrade provenance stay vi
   }
 });
 
-test("GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Neon publish reviewed prices and current leaderboard coverage", () => {
-  const expected: Record<string, [boolean, boolean, boolean]> = {
-    aa_intelligence_index_v5_0_2: [true, true, true],
-    terminal_bench_v4_1: [true, true, true],
-    aa_terminal_bench_v4_1: [true, true, true],
-    arena_code_current: [true, true, true],
-    arena_agent_mode_current: [true, true, true],
-    aa_coding_agent_index_v2_1: [true, true, true],
-  };
-  for (const [board, present] of Object.entries(expected)) {
+test("GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Neon publish reviewed prices and current leaderboard coverage", () => {
+  // Independent boards add new models and retire old ones at different times.
+  const current = JSON.parse(readFileSync(new URL("../../data/leaderboards/current.json", import.meta.url), "utf8"));
+  for (const source of current.sources) {
+    const board = source.id;
     const rows = rowsFor(data, { ...state, board });
-    for (const [i, model] of ["gpt-6.2-astra", "gpt-6.2-sol", "gemini-4-neon"].entries()) {
-      assert.equal(rows.some(r => r.point.model === model && r.mapping), present[i], `${board}: ${model}`);
+    for (const model of ["gpt-6.3-astra", "gpt-6.2-astra", "gpt-6.2-sol", "gemini-4-neon"]) {
+      const present = source.rows.some((r: { model: string | null; exclusion: string | null }) =>
+        r.model === model && (!r.exclusion || r.exclusion === "fallback-enabled"));
+      assert.equal(rows.some(r => r.point.model === model && r.mapping), present, `${board}: ${model}`);
     }
   }
+  const persistent = rowsFor(data, { ...state, effort: ["persistent"] }).filter(r => r.point.model === "gpt-6.3-astra");
+  assert.ok(persistent.some(r => r.point.id === "command_code_max_10::gpt-6.3-astra"));
+  assert.ok(persistent.some(r => r.point.price_origin === "maintained-api"));
+  assert.ok(persistent.every(r => r.mapping?.reasoning_effort === "persistent"));
   assert.ok(data.points.some(p => p.id === "command_code_max_10::gpt-6.2-astra"));
   assert.ok(data.points.some(p => p.id === "command_code_pro::gpt-6.2-sol"));
   assert.ok(data.points.some(p => p.id === "command_code_pro::gemini-4-neon"));

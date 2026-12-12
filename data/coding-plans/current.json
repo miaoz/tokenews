@@ -5794,6 +5794,114 @@
         "en": "Ollama Cloud library (inkling-2-small:cloud) and official pricing table list this model under shared monthly credit plans.",
         "zh": "Ollama Cloud 模型库（inkling-2-small:cloud）与官方价表列出该模型及对应共享月信用额度套餐。"
       }
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "gpt-6.3-astra",
+      "endpoint": "gpt-6.3-astra",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 8,
+        "output": 40,
+        "cache": 0.4,
+        "cacheWrite": 10
+      },
+      "monthlyCreditsUsd": 100,
+      "scope": {
+        "en": "≤272K tokens",
+        "zh": "输入 ≤272K token，按缓存写入计费。",
+        "ja": "入力 ≤272K トークン、キャッシュ書込課金。"
+      },
+      "checkedAt": "2026-12-11",
+      "id": "command_code_max_10::gpt-6.3-astra",
+      "identityNote": {
+        "en": "Command Code lists gpt-6.3-astra as a premium model. Both context bands draw on the same cap.",
+        "zh": "Command Code 将 gpt-6.3-astra 列入高级模型，两个上下文档共用同一额度。",
+        "ja": "Command Code では gpt-6.3-astra はプレミアムモデルです。両方の入力長区分で同じ枠を共有します。"
+      },
+      "freshInputBilling": "cache-write"
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "gpt-6.3-astra",
+      "endpoint": "gpt-6.3-astra",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 16,
+        "output": 60,
+        "cache": 0.8,
+        "cacheWrite": 20
+      },
+      "monthlyCreditsUsd": 100,
+      "scope": {
+        "en": ">272K tokens",
+        "zh": "输入 >272K token，按缓存写入计费。",
+        "ja": "入力 >272K トークン、キャッシュ書込課金。"
+      },
+      "checkedAt": "2026-12-11",
+      "id": "command_code_max_10::gpt-6.3-astra::long-context",
+      "identityNote": {
+        "en": "Command Code lists gpt-6.3-astra as a premium model. Both context bands draw on the same cap.",
+        "zh": "Command Code 将 gpt-6.3-astra 列入高级模型，两个上下文档共用同一额度。",
+        "ja": "Command Code では gpt-6.3-astra はプレミアムモデルです。両方の入力長区分で同じ枠を共有します。"
+      },
+      "freshInputBilling": "cache-write"
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "gpt-6.3-astra",
+      "endpoint": "gpt-6.3-astra",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 8,
+        "output": 40,
+        "cache": 0.4,
+        "cacheWrite": 10
+      },
+      "monthlyCreditsUsd": 200,
+      "scope": {
+        "en": "≤272K tokens",
+        "zh": "输入 ≤272K token，按缓存写入计费。",
+        "ja": "入力 ≤272K トークン、キャッシュ書込課金。"
+      },
+      "checkedAt": "2026-12-11",
+      "id": "command_code_max_20::gpt-6.3-astra",
+      "identityNote": {
+        "en": "Command Code lists gpt-6.3-astra as a premium model. Both context bands draw on the same cap.",
+        "zh": "Command Code 将 gpt-6.3-astra 列入高级模型，两个上下文档共用同一额度。",
+        "ja": "Command Code では gpt-6.3-astra はプレミアムモデルです。両方の入力長区分で同じ枠を共有します。"
+      },
+      "freshInputBilling": "cache-write"
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "gpt-6.3-astra",
+      "endpoint": "gpt-6.3-astra",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 16,
+        "output": 60,
+        "cache": 0.8,
+        "cacheWrite": 20
+      },
+      "monthlyCreditsUsd": 200,
+      "scope": {
+        "en": ">272K tokens",
+        "zh": "输入 >272K token，按缓存写入计费。",
+        "ja": "入力 >272K トークン、キャッシュ書込課金。"
+      },
+      "checkedAt": "2026-12-11",
+      "id": "command_code_max_20::gpt-6.3-astra::long-context",
+      "identityNote": {
+        "en": "Command Code lists gpt-6.3-astra as a premium model. Both context bands draw on the same cap.",
+        "zh": "Command Code 将 gpt-6.3-astra 列入高级模型，两个上下文档共用同一额度。",
+        "ja": "Command Code では gpt-6.3-astra はプレミアムモデルです。両方の入力長区分で同じ枠を共有します。"
+      },
+      "freshInputBilling": "cache-write"
     }
   ],
   "legacyPlanIds": [
@@ -6068,6 +6176,20 @@
         "zh": "Mythos 5.2 须获网络安全验证批准，符合条件的个人与组织可申请；获批 Pro 用户使用 credits，获批 Max／Ultra 用户共享相应额度。付费订阅本身不代表已获访问权限，不推定月 token 额度或榜单成绩。",
         "ja": "Mythos 5.2 の利用には Cyber Verification の承認が必要です。対象となる個人・組織が申請でき、承認された Pro ユーザーはクレジットを、承認された Max／Ultra ユーザーは該当枠を共有して利用します。有料サブスクリプションのみではアクセス権は付与されず、月間トークン枠やベンチマーク成績は推定していません。"
       }
+    },
+    {
+      "channel": "OpenAI",
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "status": "available",
+      "checkedAt": "2026-12-11",
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "note": {
+        "en": "GPT-6.3 Astra is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise. OpenAI reports three times the GPT-6.2 Astra usage on Plus, Pro and Business. The announcement gives no fixed monthly token allowance. Codex adds Persistent mode for long tasks and accepts audio and video recordings for analysis.",
+        "zh": "GPT-6.3 Astra 正向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu 和 Enterprise 用户逐步开放。OpenAI 表示，Plus、Pro 和 Business 同档套餐的可用量提升至 GPT-6.2 Astra 的 3 倍，未公布固定月度 token 额度。在 Codex 中可用持续推理模式处理长任务，也可上传音视频供模型分析。",
+        "ja": "ChatGPT と Codex の Plus、Pro、Business、Edu、Enterprise に順次提供されます。OpenAI によると、Plus、Pro、Business の利用枠は同じプランの GPT-6.2 Astra の3倍です。固定の月間トークン数は公表されていません。Codex では長時間の作業向けの持続推論モードや録音・動画の分析も利用できます。"
+      }
     }
   ],
   "evidenceFiles": [
@@ -6082,6 +6204,7 @@
     "evidence-2026-11-15.json",
     "evidence-2026-11-18.json",
     "evidence-2026-11-22.json",
-    "evidence-2026-12-04.json"
+    "evidence-2026-12-04.json",
+    "evidence-2026-12-11.json"
   ]
 }

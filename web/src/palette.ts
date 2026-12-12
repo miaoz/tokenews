@@ -3,6 +3,7 @@ import palette from "../../upstream/config/channel-colors.json";
 /** Channel colours shared with the Python charts (config/channel-colors.json). */
 export const channelColors: Record<string, string> = {
   ...palette.colors,
+  Upstage: '#6B45E2',
   Meta: '#0866FF',
   Baseten: '#198A65',
   'Thinking Machines': '#6366F1',

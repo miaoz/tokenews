@@ -158,6 +158,13 @@ test('modern AA keeps distinct efforts and fallback configurations separate',()=
  assert.equal(rows[1].effort,'high');assert.equal(rows[1].fallbackEnabled,true);
 });
 
+test('AA distinguishes persistent reasoning from a fixed effort',()=>{
+ const p=modernAA(), name='GPT-6.3 Astra (Persistent)';
+ p.releases[0]={slug:'gpt-6-3-astra',name:'GPT-6.3 Astra',creator:{name:'OpenAI'},modelNames:[name]};
+ p.initialModels[0]={release:{slug:p.releases[0].slug},name,intelligenceIndex:62.96};
+ assert.equal(parseModernAA(p).rows[0].effort,'persistent');
+});
+
 test('modern AA permits releases without optional variant lists while retaining exact row identity',()=>{
  for(const modelNames of [undefined,[]]) {const p=modernAA();p.releases[0].modelNames=modelNames;assert.equal(parseModernAA(p).rows.length,1);}
 });
@@ -173,6 +180,12 @@ test('AA agent 2.1 validates components and preserves measured fallback, harness
  assert.match(row.recordNote.en,/Not comparable with 2.0/);assert.match(row.recordNote.en,/not subscription/);assert.deepEqual(row.recordNote,p.recordNote);
  assert.equal(parse21([r,r]).rows.length,1,'identical repeated serialized payload is not a second configuration');
  const router={...r,id:'router',isRouter:true,model:null};assert.equal(parse21([router]).rows[0].router,true);
+});
+test('AA agent compact and detailed duplicates agree on all shared fields',()=>{
+ const compact=agent21(), detail={...compact,harnessSlug:'claude-code',hasReasoningNote:false,toolCalls:{calls:5}};
+ for(const pair of [[compact,detail],[detail,compact]]) assert.equal(parse21(pair).rows.length,1);
+ assert.throws(()=>parse21([compact,detail,{...detail,harnessSlug:'codex'}]),/Conflicting/);
+ assert.throws(()=>parse21([detail,{...compact,model:null}]),/Conflicting/);
 });
 test('AA agent 2.1 rejects component changes, unknown shapes and conflicting repeated IDs',()=>{
  for(const mutate of [r=>r.evals.pop(),r=>r.evals[0].datasetIndexName='frontiercode-v1.1',r=>r.evals[0].weight=.5,

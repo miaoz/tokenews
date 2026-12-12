@@ -845,6 +845,7 @@ const EFFORT: Record<string, [string, string, string]> = {
   high: ["High", "高", "高"],
   xhigh: ["xhigh", "超高", "超高"],
   max: ["Max", "最高", "最大"],
+  persistent: ["Persistent", "持续推理", "持続推論"],
   thinking: ["Thinking", "思考", "思考"],
   reasoning: ["Reasoning", "推理", "推論"],
   "non-reasoning": ["Non-reasoning", "非推理", "非推論"],

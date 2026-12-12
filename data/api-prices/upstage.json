@@ -84,6 +84,66 @@
         "en": "Standard list is $0.10 / $0.01 cached / $0.40 per 1M tokens; Upstage Pricing applies an ongoing 50% discount phase ($0.05 / $0.005 / $0.20) starting October 11, 2026 UTC with no published end date.",
         "zh": "常规标价为 $0.10 / $0.01（缓存） / $0.40 每百万 tokens；Upstage 官网自 2026 年 10 月 11 日（UTC）起执行无明确截止日的五折优惠（$0.05 / $0.005 / $0.20）。"
       }
+    },
+    {
+      "id": "solar-mini-4.5",
+      "source": "https://www.upstage.ai/pricing/api?model=solar-mini-4-5",
+      "additionalSources": [
+        "https://console.upstage.ai/docs/models/solar-mini-4-5",
+        "https://www.upstage.ai/blog/en/solar-mini-4-5"
+      ],
+      "checkedAt": "2026-12-11",
+      "defaultVariant": "standard-launch",
+      "variants": [
+        {
+          "id": "standard-launch",
+          "label": {
+            "en": "90% off through Dec 15, 2026 UTC",
+            "zh": "首发一折至 2026 年 12 月 15 日（UTC）",
+            "ja": "2026年12月15日まで90%割引（UTC）"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.01,
+            "cachedInput": 0.001,
+            "output": 0.04
+          },
+          "validFrom": "2026-12-03",
+          "validUntil": "2026-12-15"
+        },
+        {
+          "id": "standard-dec16",
+          "label": {
+            "en": "From Dec 16, 2026 UTC",
+            "zh": "2026 年 12 月 16 日起（UTC）",
+            "ja": "2026年12月16日以降（UTC）"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.05,
+            "cachedInput": 0.005,
+            "output": 0.2
+          },
+          "validFrom": "2026-12-16"
+        }
+      ],
+      "notes": {
+        "en": "Upstage lists base rates of $0.10 input, $0.01 cached input and $0.40 output per million tokens. The dated tiers follow its API pricing schedule.",
+        "zh": "Upstage 公布的每百万 token 原价为输入 $0.10、缓存输入 $0.01、输出 $0.40。分时段费率以官方 API 价表为准。",
+        "ja": "Upstage の基本料金は100万トークンあたり入力 $0.10、キャッシュ入力 $0.01、出力 $0.40 です。期間別料金は公式 API 価格表に基づきます。"
+      }
     }
   ]
 }

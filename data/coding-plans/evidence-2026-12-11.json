@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-11",
+  "sources": [
+    "https://commandcode.ai/docs/plans/max",
+    "https://commandcode.ai/docs/reference/cli/models",
+    "https://commandcode.ai/docs/resources/pricing-limits",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://developers.openai.com/codex/pricing"
+  ],
+  "endpoint": "gpt-6.3-astra",
+  "category": "premium",
+  "monthlyCreditsUsd": {
+    "command_code_max_10": 100,
+    "command_code_max_20": 200
+  },
+  "inputThreshold": 272000,
+  "short": {
+    "input": 8,
+    "output": 40,
+    "cache": 0.4,
+    "cacheWrite": 10
+  },
+  "long": {
+    "input": 16,
+    "output": 60,
+    "cache": 0.8,
+    "cacheWrite": 20
+  },
+  "scope": "Command Code lists two alternative rates against each Max premium credit pool. The comparison assumes cache writes replace uncached input for the fresh share. ChatGPT usage multipliers and Codex message ranges do not establish monthly tokens."
+}

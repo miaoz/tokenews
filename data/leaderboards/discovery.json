@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-11",
   "source": "https://artificialanalysis.ai/models/releases",
   "note": "Unmapped source entries requiring identity/configuration review; these may already exist under another catalog ID. Not automatically published.",
   "candidates": [
@@ -13,7 +13,7 @@
     },
     {
       "url": "https://artificialanalysis.ai/models/amazon-ergo",
-      "label": "Amazon Ergo Amazon · Dec 2026 · 1 effort level Open weights Healthcare & Medical (#16) Strategy & Ops (#17) Intelligence 38 Cost / task $1.67 Context 1M",
+      "label": "Amazon Ergo Amazon · Dec 2026 · 1 effort level Open weights Healthcare & Medical (#16) Strategy & Ops (#18) Intelligence 38 Cost / task $1.67 Context 1M",
       "possibleCatalogMatches": []
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "url": "https://artificialanalysis.ai/models/claude-haiku-5-5",
-      "label": "Claude Haiku 5.5 Anthropic · Oct 2026 · 5 effort levels Image Engineering (#18) Economics (#19) Intelligence 37 19–37 Cost / task $0.0438 $0.0438–$0.41 Context 1M",
+      "label": "Claude Haiku 5.5 Anthropic · Oct 2026 · 5 effort levels Image Engineering (#20) Economics (#21) Intelligence 37 19–37 Cost / task $0.12 $0.12–$1.87 Context 1M",
       "possibleCatalogMatches": [
         "claude-haiku-5.5"
       ]
@@ -46,7 +46,7 @@
     },
     {
       "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
-      "label": "Claude Sonnet 5.5 Anthropic · Sep 2026 · 5 effort levels Image Healthcare & Medical (#6) Strategy & Ops (#7) Intelligence 55 26–55 Cost / task $0.51 $0.51–$10.02 Context 1M",
+      "label": "Claude Sonnet 5.5 Anthropic · Sep 2026 · 5 effort levels Image Healthcare & Medical (#5) Strategy & Ops (#7) Intelligence 55 26–55 Cost / task $0.51 $0.51–$10.02 Context 1M",
       "possibleCatalogMatches": [
         "claude-sonnet-5.5"
       ]
@@ -68,7 +68,7 @@
     },
     {
       "url": "https://artificialanalysis.ai/models/ernie-5-5-flash",
-      "label": "ERNIE 5.5 Flash Preview Baidu · Nov 2026 · 1 effort level Open weights Strategy & Ops (#20) Finance & Accounting (#22) Intelligence 31 Cost / task $1.14 Context 1M",
+      "label": "ERNIE 5.5 Flash Preview Baidu · Nov 2026 · 1 effort level Open weights Strategy & Ops (#22) Finance & Accounting (#24) Intelligence 31 Cost / task $1.14 Context 1M",
       "possibleCatalogMatches": [
         "ernie-5.5-flash-preview"
       ]
@@ -137,22 +137,10 @@
       ]
     },
     {
-      "url": "https://artificialanalysis.ai/models/glm-5-3",
-      "label": "GLM-5.3 Z AI · Aug 2026 · 2 effort levels Open weights Healthcare & Medical (#22) Engineering (#23) Intelligence 32 23–32 Cost / task $1.57 $1.57–$5.01 Context 1M",
-      "possibleCatalogMatches": []
-    },
-    {
       "url": "https://artificialanalysis.ai/models/glm-5-4",
-      "label": "GLM-5.4 Z AI · Dec 2026 · 1 effort level Image Video Engineering (#15) Finance & Accounting (#16) Intelligence 42 Cost / task $5.08 Context 1M",
+      "label": "GLM-5.4 Z AI · Dec 2026 · 3 effort levels Image Video Engineering (#16) Finance & Accounting (#17) Intelligence 42 31–42 Cost / task $2.71 $2.71–$5.08 Context 1M",
       "possibleCatalogMatches": [
         "glm-5.4"
-      ]
-    },
-    {
-      "url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
-      "label": "GPT-6.2 Astra OpenAI · Nov 2026 · 5 effort levels Image Strategy & Ops (#3) Engineering (#3) Intelligence 62 46–62 Cost / task $0.66 $0.66–$4.00 Context 1M",
-      "possibleCatalogMatches": [
-        "gpt-6.2-astra"
       ]
     },
     {
@@ -163,8 +151,15 @@
       ]
     },
     {
+      "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "label": "GPT-6.3 Astra OpenAI · Dec 2026 · 6 effort levels Image Video Audio Engineering (#2) Economics (#2) Intelligence 64 43–64 Cost / task $0.39 $0.39–$18.53 Context 1M",
+      "possibleCatalogMatches": [
+        "gpt-6.3-astra"
+      ]
+    },
+    {
       "url": "https://artificialanalysis.ai/models/gpt-6-luna",
-      "label": "GPT-6 Luna OpenAI · Sep 2026 · 6 effort levels Image Intelligence 28 9–28 Cost / task $0.0051 $0.0051–$0.15 Context 1M",
+      "label": "GPT-6 Luna OpenAI · Sep 2026 · 6 effort levels Image Intelligence 28 9–28 Cost / task $0.0056 $0.0056–$0.20 Context 1M",
       "possibleCatalogMatches": [
         "gpt-6-luna"
       ]
@@ -185,7 +180,7 @@
     },
     {
       "url": "https://artificialanalysis.ai/models/grok-4-7",
-      "label": "Grok 4.7 SpaceXAI · Sep 2026 · 3 effort levels Image Strategy & Ops (#13) Legal (#13) Intelligence 35 31–35 Cost / task $2.92 $2.92–$7.77 Context 500k",
+      "label": "Grok 4.7 SpaceXAI · Sep 2026 · 3 effort levels Image Legal (#13) Strategy & Ops (#14) Intelligence 35 31–35 Cost / task $3.72 $3.72–$12.43 Context 500k",
       "possibleCatalogMatches": [
         "grok-4.7"
       ]
@@ -214,7 +209,7 @@
     },
     {
       "url": "https://artificialanalysis.ai/models/inkling-2-small",
-      "label": "Inkling 2 Small Thinking Machines · Nov 2026 · 1 effort level Open weights Image Economics (#18) Legal (#19) Intelligence 31 Cost / task $1.18 Context 1M",
+      "label": "Inkling 2 Small Thinking Machines · Nov 2026 · 1 effort level Open weights Image Legal (#20) Economics (#20) Intelligence 31 Cost / task $1.18 Context 1M",
       "possibleCatalogMatches": [
         "inkling",
         "inkling-2-small"
@@ -222,14 +217,14 @@
     },
     {
       "url": "https://artificialanalysis.ai/models/joyai-vl",
-      "label": "JoyAI-VL-Preview Joy Future Academy · Nov 2026 · 1 effort level Image Video Legal (#26) Strategy & Ops (#28) Intelligence 28 Cost / task — Context 1M",
+      "label": "JoyAI-VL-Preview Joy Future Academy · Nov 2026 · 1 effort level Image Video Legal (#28) Strategy & Ops (#29) Intelligence 28 Cost / task — Context 1M",
       "possibleCatalogMatches": [
         "joyai-vl-preview"
       ]
     },
     {
       "url": "https://artificialanalysis.ai/models/jt-4-1-flash-236b-a21b",
-      "label": "JT-4.1 Flash 236B A21B China Mobile · Nov 2026 · 1 effort level Intelligence 19 Cost / task — Context 262k",
+      "label": "JT-4.1 Flash 236B A21B China Mobile · Nov 2026 · 1 effort level Image Intelligence 19 Cost / task — Context 262k",
       "possibleCatalogMatches": [
         "jt-4.1-flash-236b-a21b"
       ]
@@ -312,6 +307,11 @@
       ]
     },
     {
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "label": "MiniMax-M4 MiniMax · Dec 2026 · 5 effort levels Image Economics (#12) Finance & Accounting (#13) Intelligence 47 40–47 Cost / task $1.32 $1.32–$1.81 Context 1M",
+      "possibleCatalogMatches": []
+    },
+    {
       "url": "https://artificialanalysis.ai/models/mistral-small-4",
       "label": "Mistral Small 4 Mistral · Mar 2026 · 2 effort levels Open weights Image Intelligence 4 Cost / task $0.0399 Context 256k",
       "possibleCatalogMatches": [
@@ -326,10 +326,18 @@
       ]
     },
     {
-      "url": "https://artificialanalysis.ai/models/muse-ember",
-      "label": "Muse Ember Meta · Nov 2026 · 2 effort levels Image Finance & Accounting (#19) Engineering (#19) Intelligence 36 34–36 Cost / task $0.12 $0.12–$0.14 Context 1M",
+      "url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+      "label": "Muse Ember 1.1 Meta · Dec 2026 · 1 effort level Image Engineering (#18) Strategy & Ops (#19) Intelligence 41 Cost / task $0.0773 Context 1M",
       "possibleCatalogMatches": [
-        "muse-ember"
+        "muse-ember",
+        "muse-ember-1.1"
+      ]
+    },
+    {
+      "url": "https://artificialanalysis.ai/models/nanbeige4-3-3b",
+      "label": "Nanbeige4.3-3B Nanbeige · Dec 2026 · 1 effort level Open weights Intelligence 15 Cost / task — Context 524k",
+      "possibleCatalogMatches": [
+        "nanbeige4.3-3b"
       ]
     },
     {
@@ -436,13 +444,6 @@
       ]
     },
     {
-      "url": "https://artificialanalysis.ai/models/qwen3-6-35b-a3b",
-      "label": "Qwen3.6 35B A3B Alibaba · Apr 2026 · 2 effort levels Open weights Image Video Intelligence — Cost / task — Context 262k",
-      "possibleCatalogMatches": [
-        "qwen3.6-35b-a3b"
-      ]
-    },
-    {
       "url": "https://artificialanalysis.ai/models/qwen3-next-80b-a3b",
       "label": "Qwen3 Next 80B A3B (Reasoning) Alibaba · Sep 2025 · 1 effort level Open weights Intelligence — Cost / task — Context 262k",
       "possibleCatalogMatches": [
@@ -458,7 +459,7 @@
     },
     {
       "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-      "label": "Qwen4 35B A3B Alibaba · Dec 2026 · 1 effort level Open weights Image Video Finance & Accounting (#28) Intelligence 25 Cost / task $0.55 Context 984k",
+      "label": "Qwen4 35B A3B Alibaba · Dec 2026 · 4 effort levels Open weights Image Video Finance & Accounting (#28) Intelligence 25 14–25 Cost / task $0.39 $0.39–$0.65 Context 984k",
       "possibleCatalogMatches": [
         "qwen4-35b-a3b"
       ]
@@ -468,6 +469,13 @@
       "label": "Qwen4 Max Alibaba · Nov 2026 · 1 effort level Image Video Finance & Accounting (#11) Legal (#11) Intelligence 43 Cost / task $3.27 Context 984k",
       "possibleCatalogMatches": [
         "qwen4-max"
+      ]
+    },
+    {
+      "url": "https://artificialanalysis.ai/models/solar-mini-4-5",
+      "label": "Solar Mini 4.5 Upstage · Dec 2026 · 1 effort level Finance & Accounting (#29) Intelligence 24 Cost / task $1.02 Context 524k",
+      "possibleCatalogMatches": [
+        "solar-mini-4.5"
       ]
     },
     {
@@ -493,7 +501,7 @@
     },
     {
       "url": "https://artificialanalysis.ai/models/tencent-hy4",
-      "label": "Tencent Hy4 Tencent · Nov 2026 · 1 effort level Open weights Image Healthcare & Medical (#18) Engineering (#21) Intelligence 35 Cost / task $1.03 Context 1M",
+      "label": "Tencent Hy4 Tencent · Nov 2026 · 1 effort level Open weights Image Healthcare & Medical (#20) Engineering (#22) Intelligence 35 Cost / task $1.03 Context 1M",
       "possibleCatalogMatches": []
     },
     {

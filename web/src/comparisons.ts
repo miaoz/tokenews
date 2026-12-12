@@ -3,6 +3,8 @@ import type { Configuration, Point } from "./types";
 // Curated comparisons only. A data sync must still leave each pair with a
 // comparable subscription and three shared leaderboard snapshots.
 export const COMPARISON_PAIRS: readonly (readonly [string, string])[] = [
+  ["gpt-6.3-astra", "gpt-6.2-sol"],
+  ["gpt-6.3-astra", "gemini-4-neon"],
   ["gpt-6.2-astra", "gemini-4-neon"],
   ["gpt-6.2-astra", "gpt-6.2-sol"],
   ["gpt-6.2-sol", "gemini-4-neon"],

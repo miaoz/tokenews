@@ -1852,6 +1852,276 @@
         "en": "Released March 17, 2026 (API ID: gpt-5.4-mini). Flat rates across context window; no separate cache-write fee published.",
         "zh": "2026 年 3 月 17 日发布（API ID：gpt-5.4-mini）。全上下文窗口统一费率；未单列缓存写入费。"
       }
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "additionalSources": [
+        "https://developers.openai.com/api/docs/pricing",
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "checkedAt": "2026-12-11",
+      "defaultVariant": "standard-short-30m",
+      "referenceInput": "cacheWrite",
+      "variants": [
+        {
+          "id": "standard-short-30m",
+          "label": {
+            "en": "OpenAI API · Standard · ≤272K input · 30m cache",
+            "zh": "OpenAI API · 标准 · ≤272K 输入 · 30 分钟缓存",
+            "ja": "OpenAI API · 標準 · 入力 ≤272K · 30 分キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 272000
+          },
+          "rates": {
+            "input": 8,
+            "cachedInput": 0.4,
+            "output": 40,
+            "cacheWrite": 10
+          }
+        },
+        {
+          "id": "standard-short-12h",
+          "label": {
+            "en": "OpenAI API · Standard · ≤272K input · 12h cache",
+            "zh": "OpenAI API · 标准 · ≤272K 输入 · 12 小时缓存",
+            "ja": "OpenAI API · 標準 · 入力 ≤272K · 12 時間キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 272000
+          },
+          "rates": {
+            "input": 8,
+            "cachedInput": 0.4,
+            "output": 40,
+            "cacheWrite": 20
+          }
+        },
+        {
+          "id": "standard-long-30m",
+          "label": {
+            "en": "OpenAI API · Standard · >272K input · 30m cache",
+            "zh": "OpenAI API · 标准 · >272K 输入 · 30 分钟缓存",
+            "ja": "OpenAI API · 標準 · 入力 >272K · 30 分キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 272001,
+            "max": null
+          },
+          "rates": {
+            "input": 16,
+            "cachedInput": 0.8,
+            "output": 60,
+            "cacheWrite": 20
+          }
+        },
+        {
+          "id": "standard-long-12h",
+          "label": {
+            "en": "OpenAI API · Standard · >272K input · 12h cache",
+            "zh": "OpenAI API · 标准 · >272K 输入 · 12 小时缓存",
+            "ja": "OpenAI API · 標準 · 入力 >272K · 12 時間キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 272001,
+            "max": null
+          },
+          "rates": {
+            "input": 16,
+            "cachedInput": 0.8,
+            "output": 60,
+            "cacheWrite": 40
+          }
+        },
+        {
+          "id": "batch-short-30m",
+          "label": {
+            "en": "OpenAI API · Batch · ≤272K input · 30m cache",
+            "zh": "OpenAI API · 批处理 · ≤272K 输入 · 30 分钟缓存",
+            "ja": "OpenAI API · バッチ · 入力 ≤272K · 30 分キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "batch",
+          "context": {
+            "min": 0,
+            "max": 272000
+          },
+          "rates": {
+            "input": 4,
+            "cachedInput": 0.2,
+            "output": 20,
+            "cacheWrite": 5
+          }
+        },
+        {
+          "id": "batch-short-12h",
+          "label": {
+            "en": "OpenAI API · Batch · ≤272K input · 12h cache",
+            "zh": "OpenAI API · 批处理 · ≤272K 输入 · 12 小时缓存",
+            "ja": "OpenAI API · バッチ · 入力 ≤272K · 12 時間キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "batch",
+          "context": {
+            "min": 0,
+            "max": 272000
+          },
+          "rates": {
+            "input": 4,
+            "cachedInput": 0.2,
+            "output": 20,
+            "cacheWrite": 10
+          }
+        },
+        {
+          "id": "batch-long-30m",
+          "label": {
+            "en": "OpenAI API · Batch · >272K input · 30m cache",
+            "zh": "OpenAI API · 批处理 · >272K 输入 · 30 分钟缓存",
+            "ja": "OpenAI API · バッチ · 入力 >272K · 30 分キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "batch",
+          "context": {
+            "min": 272001,
+            "max": null
+          },
+          "rates": {
+            "input": 8,
+            "cachedInput": 0.4,
+            "output": 30,
+            "cacheWrite": 10
+          }
+        },
+        {
+          "id": "batch-long-12h",
+          "label": {
+            "en": "OpenAI API · Batch · >272K input · 12h cache",
+            "zh": "OpenAI API · 批处理 · >272K 输入 · 12 小时缓存",
+            "ja": "OpenAI API · バッチ · 入力 >272K · 12 時間キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "batch",
+          "context": {
+            "min": 272001,
+            "max": null
+          },
+          "rates": {
+            "input": 8,
+            "cachedInput": 0.4,
+            "output": 30,
+            "cacheWrite": 20
+          }
+        },
+        {
+          "id": "fast-short-30m",
+          "label": {
+            "en": "OpenAI API · Fast · ≤272K input · 30m cache",
+            "zh": "OpenAI API · 快速 · ≤272K 输入 · 30 分钟缓存",
+            "ja": "OpenAI API · 高速 · 入力 ≤272K · 30 分キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "fast",
+          "context": {
+            "min": 0,
+            "max": 272000
+          },
+          "rates": {
+            "input": 16,
+            "cachedInput": 0.8,
+            "output": 80,
+            "cacheWrite": 20
+          }
+        },
+        {
+          "id": "fast-short-12h",
+          "label": {
+            "en": "OpenAI API · Fast · ≤272K input · 12h cache",
+            "zh": "OpenAI API · 快速 · ≤272K 输入 · 12 小时缓存",
+            "ja": "OpenAI API · 高速 · 入力 ≤272K · 12 時間キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "fast",
+          "context": {
+            "min": 0,
+            "max": 272000
+          },
+          "rates": {
+            "input": 16,
+            "cachedInput": 0.8,
+            "output": 80,
+            "cacheWrite": 40
+          }
+        },
+        {
+          "id": "fast-long-30m",
+          "label": {
+            "en": "OpenAI API · Fast · >272K input · 30m cache",
+            "zh": "OpenAI API · 快速 · >272K 输入 · 30 分钟缓存",
+            "ja": "OpenAI API · 高速 · 入力 >272K · 30 分キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "fast",
+          "context": {
+            "min": 272001,
+            "max": null
+          },
+          "rates": {
+            "input": 32,
+            "cachedInput": 1.6,
+            "output": 120,
+            "cacheWrite": 40
+          }
+        },
+        {
+          "id": "fast-long-12h",
+          "label": {
+            "en": "OpenAI API · Fast · >272K input · 12h cache",
+            "zh": "OpenAI API · 快速 · >272K 输入 · 12 小时缓存",
+            "ja": "OpenAI API · 高速 · 入力 >272K · 12 時間キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "fast",
+          "context": {
+            "min": 272001,
+            "max": null
+          },
+          "rates": {
+            "input": 32,
+            "cachedInput": 1.6,
+            "output": 120,
+            "cacheWrite": 80
+          }
+        }
+      ],
+      "notes": {
+        "en": "GPT-6.3 Astra accepts up to 922,000 input tokens and produces up to 128,000 output tokens in a 1,050,000-token window. Above 272,000 input tokens the whole request uses long-context rates. Our reference assumes 97% cache reads, 2.5% writes (30 minutes) in place of ordinary input, and 0.5% output. Eligible 2h and 8h background requests save 30% and 40% respectively. No Flex or Ultrafast. Regional processing and FedRAMP add 10% in total, even together.",
+        "zh": "GPT-6.3 Astra 上下文窗口为 105 万 token，最多输入 92.2 万、输出 12.8 万。输入超过 27.2 万时，整次请求按长上下文计费。参考价按 97% 缓存读、2.5% 写入（30 分钟）和 0.5% 输出计算，写入替代普通输入计费。符合条件的 2 小时和 8 小时后台请求分别优惠 30% 和 40%。不支持 Flex 和 Ultrafast。区域处理和 FedRAMP 同时适用时也只加收 10%。",
+        "ja": "コンテキストは105万トークンで、入力は最大92.2万、出力は最大12.8万です。入力が27.2万を超えるとリクエスト全体に長文料金を適用します。参考価格はキャッシュ読込97%、通常入力に代わる30分書込2.5%、出力0.5%で計算します。対象のバックグラウンド処理は2時間で30%、8時間で40%割引です。Flex と Ultrafast は非対応です。リージョン処理と FedRAMP の加算は併用時も合計10%です。"
+      }
     }
   ]
 }

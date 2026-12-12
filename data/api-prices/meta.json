@@ -263,6 +263,64 @@
         "en": "Endpoint muse-spark-1.1. Standard mode only; Contributor tier is only available for Muse Spark 1.2 and 1.3. No long-context surcharge; web search grounding costs $2.50 per 1,000 queries.",
         "zh": "端点 muse-spark-1.1，仅提供标准档（Contributor 档仅支持 Muse Spark 1.2 与 1.3）。无长上下文加价；联网搜索另计 $2.50 / 千次。"
       }
+    },
+    {
+      "id": "muse-ember-1.1",
+      "source": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "additionalSources": [
+        "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+      ],
+      "checkedAt": "2026-12-11",
+      "defaultVariant": "standard",
+      "variants": [
+        {
+          "id": "standard",
+          "label": {
+            "en": "Standard list price",
+            "zh": "标准标价",
+            "ja": "通常料金"
+          },
+          "currency": "USD",
+          "region": "Meta Model API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.07,
+            "cachedInput": 0.002,
+            "output": 0.35
+          }
+        },
+        {
+          "id": "launch",
+          "label": {
+            "en": "Launch offer · Dec 8–14, 2026",
+            "zh": "首发优惠 · 2026 年 12 月 8–14 日",
+            "ja": "公開記念 · 2026年12月8日〜14日"
+          },
+          "currency": "USD",
+          "region": "Meta Model API",
+          "serviceTier": "promotion",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0,
+            "cachedInput": 0,
+            "output": 0
+          },
+          "validFrom": "2026-12-08",
+          "validUntil": "2026-12-14"
+        }
+      ],
+      "notes": {
+        "en": "The chart uses regular rates for muse-ember-1.1. Meta announced free token usage for December 8–14. The same price applies at all context lengths. Only Standard mode is available.",
+        "zh": "图表采用 muse-ember-1.1 常规标价。Meta 公告列明 12 月 8 日至 14 日限时免收 token 费用。所有上下文长度统一定价，仅提供标准模式。",
+        "ja": "グラフは muse-ember-1.1 の通常料金を使用します。Meta の発表では12月8日から14日までトークン料金が無料です。全コンテキスト長で同一料金、標準モードのみです。"
+      }
     }
   ]
 }

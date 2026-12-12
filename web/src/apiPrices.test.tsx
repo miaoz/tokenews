@@ -124,6 +124,8 @@ test('a stale November bundle rolls Carbon chart price and mappings forward with
  const snapshot=structuredClone(data);
  const schedule=snapshot.apiPointSchedules!.find(s=>s.alternatives[0].point.model==='gemini-4-carbon')!;
  assert.ok(schedule,'build ships the reviewed schedule');
+ // Isolate this simulated November bundle from later launches.
+ snapshot.apiPointSchedules=[schedule];
  const intro=schedule.alternatives[0].point,regular=schedule.alternatives[1].point;
  const originalPoint=snapshot.points.find(p=>schedule.pointIds.includes(p.id))!;
  snapshot.points=snapshot.points.map(p=>p.id===originalPoint.id?intro:p);
@@ -261,4 +263,25 @@ test('December 2026 enrichment records official rates for glm-5.4, minimax-m4, s
   const qwen35b = apiPriceReference(data, 'qwen4-35b-a3b', '2026-12-04')!;
   assert.equal(qwen35b.origin, 'maintained');
   assert.deepEqual(qwen35b.variant.rates, { input: 0.06, cachedInput: null, output: 0.36 });
+});
+
+test('GPT-6.3 Astra keeps exact context and cache rates without inheriting Ultrafast', () => {
+  const a = apiPriceReference(data, 'gpt-6.3-astra', '2026-12-11')!;
+  assert.deepEqual(a.variant.rates, { input: 8, cachedInput: .4, output: 40, cacheWrite: 10 });
+  assert.equal(a.variant.context?.max, 272000);
+  assert.ok(Math.abs(a.blended! - .838) < 1e-10);
+  assert.deepEqual(new Set(a.variants.map(v => v.serviceTier)), new Set(['standard', 'fast', 'batch']));
+  const long = a.variants.find(v => v.id === 'standard-long-12h')!;
+  assert.equal(long.context?.min, 272001);
+  assert.deepEqual(long.rates, { input: 16, cachedInput: .8, output: 60, cacheWrite: 40 });
+});
+
+test('Solar Mini 4.5 switches rates at the UTC launch discount boundary', async () => {
+  const { unpackData } = await import('./loadData');
+  for (const [date, input] of [['2026-12-15', .01], ['2026-12-16', .05]] as const) {
+    const point = unpackData(data, date).points.filter(p => p.model === 'solar-mini-4.5' && p.price_origin === 'maintained-api');
+    assert.equal(point.length, 1);
+    assert.equal(point[0].list_price?.input, input);
+    assert.equal(apiPriceReference(data, 'solar-mini-4.5', date)?.prices.input, input);
+  }
 });

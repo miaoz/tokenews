@@ -38,8 +38,12 @@ test('unpriced models, dated releases and composite agents never borrow another 
   if(c.price_mapping_exclusion||!baseline.points.some(p=>p.model===c.model))assert.ok(!ids.has(c.configuration_id));
  }
  const coverage=merged.leaderboardCoverage.aa_coding_agent_index_v2_1;
- assert.equal(coverage.excluded.filter(r=>r.reason==='router').length,1);
- assert.equal(coverage.excluded.filter(r=>r.reason==='multi-model-fallback').length,9);
+ const agents=snapshot.sources.find(s=>s.board==='aa_coding_agent_index').rows;
+ for(const [reason,flag] of [['router','router'],['multi-model-fallback','fallback']]){
+  const expected=agents.filter(r=>r[flag] && (flag==='router'||!r.router)).map(r=>r.sourceId);
+  assert.ok(expected.length);
+  assert.deepEqual(coverage.excluded.filter(r=>r.reason===reason).map(r=>r.sourceId),expected);
+ }
  assert.ok(merged.leaderboardCoverage.aa_intelligence_index_v5_0_2.unpriced.some(r=>r.model==='muse-wonder-full'));
  assert.notEqual(identities.aaReleases['deepseek-v4-pro'],'deepseek-v4-pro');
  assert.notEqual(identities.arenaConfigurations['NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)'],'nemotron-3.5-super-vl');
@@ -151,7 +155,7 @@ test('reused AA release slugs require exact reviewed release names and never cro
  assert.equal(rows[0].model,'ling-3.1-flash');assert.equal(rows[1].model,'ling-3.1-flash-1019');
  assert.equal(rows[2].model,null);assert.equal(rows[2].exclusion,'identity-review-required');
  const current=snapshot.sources.find(s=>s.board==='aa_terminal_bench_4');
- assert.equal(current.rows.find(r=>r.label==='Ling 3.1 Flash 1019').model,'ling-3.1-flash-1019');
+ assert.equal(current.rows.find(r=>r.label==='Ling 3.2 Flash').model,'ling-3.2-flash');
  const oldLing=current.rows.find(r=>r.label==='Ling 3.1 Flash');
  if(oldLing)assert.equal(oldLing.model,'ling-3.1-flash');
 });
