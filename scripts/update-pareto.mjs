@@ -2,7 +2,8 @@ import {readFile,writeFile,rename,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {parseAuditSource} from './lib/leaderboard-audit.mjs';
 import {parseArenaParquet} from './lib/arena.mjs';
-import {prepareCurrentSource} from './lib/current-leaderboards.mjs';
+import {prepareCurrentSource,publicationSources} from './lib/current-leaderboards.mjs';
+import {valsPage,parseVals} from './lib/leaderboard-vals.mjs';
 import {sourceDate,validateBrowserCapture} from './lib/leaderboard-refresh.mjs';
 const root=new URL('../',import.meta.url);
 const read=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
@@ -23,10 +24,16 @@ try{previous=await read('data/leaderboards/current.json');}catch(e){if(e.code!==
 const checkedAt=sourceDate(new Date());
 const fetches=new Map();
 const get=url=>{if(!fetches.has(url))fetches.set(url,fetch(url,{signal:AbortSignal.timeout(45000)}).then(async r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.text();}));return fetches.get(url);};
-const results=await Promise.all(manifest.sources.map(async source=>{
+const results=await Promise.all(publicationSources(manifest).map(async source=>{
  try{
   let body,parsed,imported=false,sourceCheckedAt=checkedAt,capturedAt;
-  if(imports.has(source.board)){
+  if(source.adapter==='vals'){
+   const page=valsPage(source,await get(source.url));
+   parsed=parseVals(source.board,page,JSON.parse(await get(page.asset)));
+   const prior=previous.sources.find(s=>s.board===source.board);
+   if(parsed.sourceUpdatedAt>checkedAt || parsed.sourceUpdatedAt<prior?.sourceUpdatedAt)
+     throw Error('Vals AI source date outside publication window');
+  }else if(imports.has(source.board)){
    const capture=JSON.parse(await readFile(imports.get(source.board),'utf8'));
    const validated=validateBrowserCapture(capture,source,previous.sources.find(s=>s.board===source.board));
    body=validated.html;sourceCheckedAt=validated.checkedAt;capturedAt=validated.capturedAt;imported=true;
@@ -47,11 +54,6 @@ const results=await Promise.all(manifest.sources.map(async source=>{
      }
     }else throw primaryError;
    }
-  }
-  if(source.versionCheckUrl){
-   const text=await get(source.versionCheckUrl);
-   const versions=[...text.matchAll(/\bv(\d+(?:\.\d+)+)/g)].map(m=>m[1]);
-   if(!versions.includes(parsed.version)||versions.some(v=>v.localeCompare(parsed.version,'en',{numeric:true})>0))throw Error('New DeepSWE version requires review');
   }
   const snapshot=prepareCurrentSource(source,parsed,sourceCheckedAt,catalog,identities);
   if(capturedAt)snapshot.capturedAt=capturedAt;

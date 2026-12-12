@@ -74,12 +74,13 @@ test("Coverage shows actual remaining gaps and precise refresh failures in all l
 });
 
 
-test("all eight current boards distinguish published Fable, Carbon and Hydrogen scores from source absences", () => {
+test("all nine current boards distinguish published Fable, Carbon and Hydrogen scores from source absences", () => {
   const expected: Record<string, [boolean,boolean,boolean]> = {
     aa_intelligence_index_v5_0_2:[true,true,true], terminal_bench_v4_1:[true,true,true],
     aa_terminal_bench_v4_1:[true,true,true], arena_code_current:[true,true,true],
     arena_agent_mode_current:[true,true,true], aa_coding_agent_index_v2_1:[false,true,true],
-    open_design_arena_current:[false,false,false], deepswe_v1_1:[false,false,false],
+    open_design_arena_current:[false,false,false], vals_vibe_code_v1_1_1:[true,true,true],
+    vals_programbench_v1:[true,false,false],
   };
   assert.deepEqual(new Set(data.currentBoards),new Set(Object.keys(expected)));
   for(const [board, present] of Object.entries(expected)) {
@@ -184,5 +185,22 @@ test("December quota records separate direct samples, plan proxies, raw usage an
     const step=point(id+"::step-5");
     assert.equal(step.data_date_kind,"official");
     assert.ok(Math.abs(step.monthly_tokens!-credit/.1355*1e6)<1);
+  }
+});
+
+test("Vals comparisons preserve three ProgramBench metrics and measured token counts in every locale",async()=>{
+  const {default:TaskResults}=await import("./TaskResults");
+  const configs=data.configurations.filter(c=>c.board==="vals_programbench_v1");
+  const astra=configs.find(c=>c.model==="gpt-6.3-astra")!;
+  assert.equal(astra.reasoning_effort,"max");
+  assert.ok(astra.task_metrics?.tokens && astra.task_metrics.almost!=null && astra.task_metrics.strict!=null);
+  assert.ok(!data.currentBoards!.some(id=>id.startsWith("deepswe")));
+  assert.equal(data.boards.deepswe_1_1.current,false);
+  for(const lang of ["zh","en","ja"] as const) {
+    const html=renderToStaticMarkup(<TaskResults configs={configs} lang={lang}/>);
+    assert.match(html,/GPT-6.3 Astra/);
+    assert.match(html,/95%/);
+    assert.ok(!html.includes("NaN")&&!html.includes("Infinity"));
+    assert.equal((html.match(/<tr>/g)??[]).length,configs.length+1);
   }
 });

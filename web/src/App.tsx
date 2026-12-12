@@ -25,6 +25,7 @@ import { ThemeContext, type Theme } from "./theme";
 import BrandIcon from "./BrandIcon";
 import Chart from "./Chart";
 import LeaderboardCoverage from "./LeaderboardCoverage";
+import TaskResults from "./TaskResults";
 import CodingPlanWatch from "./CodingPlanWatch";
 import { loadNotes, unpackData } from "./loadData";
 import ResizeHandle from "./ResizeHandle";
@@ -107,6 +108,8 @@ const boardLabels: Record<string, string> = {
   arena_code_current: "Code Arena",
   arena_agent_mode_current: "Agent Arena",
   open_design_arena_current: "OpenDesign Arena",
+  vals_vibe_code_v1_1_1: "Vibe Code Bench",
+  vals_programbench_v1: "ProgramBench",
   deepswe_v1_1: "DeepSWE v1.1",
   arena_code: "Code Arena",
   arena_agent_mode: "Agent Arena",
@@ -129,6 +132,8 @@ const boardZh: Record<string, string> = {
   arena_code_current: "Code Arena · 网页开发",
   arena_agent_mode_current: "Agent Arena",
   open_design_arena_current: "OpenDesign 设计榜",
+  vals_vibe_code_v1_1_1: "Vibe Code Bench · 应用开发",
+  vals_programbench_v1: "ProgramBench · 程序重建",
   deepswe_v1_1: "DeepSWE v1.1",
   arena_code: "Code Arena · 网页开发",
   arena_agent_mode: "Agent Arena",
@@ -151,6 +156,8 @@ const boardJa: Record<string, string> = {
   arena_code_current: "Code Arena · Web開発",
   arena_agent_mode_current: "Agent Arena",
   open_design_arena_current: "OpenDesign Arena",
+  vals_vibe_code_v1_1_1: "Vibe Code Bench · アプリ開発",
+  vals_programbench_v1: "ProgramBench · プログラム再構築",
   deepswe_v1_1: "DeepSWE v1.1",
   arena_code: "Code Arena · Web開発",
   arena_agent_mode: "Agent Arena",
@@ -688,6 +695,8 @@ function Explorer({
     tableScroll,
   );
   const boardInfo = data.boards[state.board];
+  const boardIds = data.currentBoards ?? Object.keys(data.boards);
+  const boardTitle = (id: string) => (lang === "zh" ? boardZh : lang === "ja" ? boardJa : boardLabels)[id] || data.boards[id].name;
   const boardVersion = boardInfo.name.match(/\bv\d+(?:\.\d+)+/)?.[0];
   return (
     <>
@@ -816,15 +825,21 @@ function Explorer({
                 </div>
               </div>
               {scored && (
+                <select className="board-picker" aria-label={t("Leaderboard", "选择榜单", "リーダーボード選択")}
+                  value={state.board} onChange={event=>patch({board:event.target.value})}>
+                  {boardIds.map(id=><option key={id} value={id}>{boardTitle(id)}</option>)}
+                </select>
+              )}
+              {scored && (
                 <div className="board-tabs" role="group" aria-label={t("Leaderboards", "榜单", "リーダーボード")}>
-                  {Object.keys(data.boards).map((id) => (
+                  {boardIds.map((id) => (
                     <button
                       key={id}
                       className={state.board === id ? "board-tab selected" : "board-tab"}
                       aria-pressed={state.board === id}
                       onClick={() => patch({ board: id })}
                     >
-                      {(lang === "zh" ? boardZh : lang === "ja" ? boardJa : boardLabels)[id] || data.boards[id].name}
+                      {boardTitle(id)}
                     </button>
                   ))}
                 </div>
@@ -1163,6 +1178,9 @@ function Explorer({
                 />
               )}
               {state.view === "pareto" && <LeaderboardCoverage data={data} board={state.board} lang={state.lang} />}
+              {state.view === "pareto" && state.board.startsWith("vals_") && (
+                <TaskResults key={state.board} configs={data.configurations.filter(c=>c.board===state.board)} lang={state.lang} />
+              )}
               {state.view === "pareto" && <CodingPlanWatch data={data} lang={state.lang} />}
               {state.view === "pareto" && (
                 <div className="chart-foot">

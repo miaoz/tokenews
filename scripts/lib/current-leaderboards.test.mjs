@@ -12,7 +12,7 @@ const baseline={models:catalog.models,points:points.points,boards:points.boards,
 const merged=mergeCurrentLeaderboards(baseline,snapshot);
 
 test('every current board has real price references and only its own current configurations',()=>{
- assert.equal(merged.currentBoards.length,8);
+ assert.equal(merged.currentBoards.length,9);
  const byId=new Map(merged.configurations.map(c=>[c.configuration_id,c]));
  assert.equal(byId.size,merged.configurations.length);
  for(const board of merged.currentBoards){
@@ -85,7 +85,7 @@ test('original discovery queue is completely resolved or explicitly rejected, pl
  assert.equal(review.originalDiscovery.length,185);
  assert.ok(review.originalDiscovery.every(r=>r.status==='resolved'?catalog.models.some(m=>m.id===r.model):r.status==='excluded-navigation'));
  assert.notEqual(resolveModel('Command A+',catalog.models),resolveModel('Command A',catalog.models));
- assert.equal(Object.keys(CURRENT_BOARDS).length,8);
+ assert.equal(Object.keys(CURRENT_BOARDS).length,9);
 });
 
 test('enabled fallback is an explicit primary-model reference; unknown identity and observed fallback stay excluded',()=>{

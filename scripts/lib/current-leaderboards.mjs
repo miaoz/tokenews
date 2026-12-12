@@ -9,8 +9,17 @@ export const CURRENT_BOARDS = {
   arena_agent_mode: { id:'arena_agent_mode_current', version:null, name:'Agent Arena | Overall', metric:'Net Improvement %' },
   aa_coding_agent_index: { id:'aa_coding_agent_index_v2_1', version:'2.1', name:'Artificial Analysis Coding Agent Index v2.1', metric:'Coding Agent Index' },
   open_design_arena: { id:'open_design_arena_current', version:null, name:'OpenDesign Arena | Quality', metric:'Average task score' },
-  deepswe_1_1: { id:'deepswe_v1_1', version:'1.1', name:'DeepSWE v1.1', metric:'Pass@1 %' },
+  vals_vibe_code: { id:'vals_vibe_code_v1_1_1', version:'1.1.1', name:'Vals AI · Vibe Code Bench v1.1.1', metric:'Mean app test pass rate %' },
+  vals_programbench: { id:'vals_programbench_v1', version:'1', name:'Vals AI · ProgramBench', metric:'Raw Pass Rate %' },
 };
+const historicalBoards = new Set([...Object.keys(CURRENT_BOARDS),'deepswe_1_1']);
+export function publicationSources(manifest) {
+  const sources=[...manifest.sources.filter(s=>!s.auditOnly),...manifest.publicationOnly];
+  const names=new Set(sources.map(s=>s.board));
+  if(names.size!==sources.length || names.size!==Object.keys(CURRENT_BOARDS).length ||
+    sources.some(s=>!Object.hasOwn(CURRENT_BOARDS,s.board))) throw Error('Invalid published board manifest');
+  return sources;
+}
 const date = v => /^\d{4}-\d{2}-\d{2}$/.test(v) && new Date(v).toISOString().slice(0,10) === v;
 const url = v => { try { return new URL(v).protocol === 'https:'; } catch { return false; } };
 
@@ -25,7 +34,10 @@ export function prepareCurrentSource(source, parsed, checkedAt, catalog, identit
     if (row.score !== null && !Number.isFinite(row.score)) throw new Error(`Invalid score: ${row.label}`);
     // Some source release slugs are reused for a new checkpoint. Where reviewed,
     // require the exact release name too; an unknown name remains quarantined.
-    const resolved = row.router || row.unlinkedModel ? null : row.releaseSlug ? resolveAAReleaseIdentity(row,identities)
+    const vals = identities.vals?.[row.sourceId];
+    const resolved = row.router || row.unlinkedModel ? null
+      : source.adapter==='vals' ? (vals?.label===row.label ? vals.model : null)
+      : row.releaseSlug ? resolveAAReleaseIdentity(row,identities)
       : source.adapter === 'arena' ? (row.sourceId.startsWith('hf:') ? identities.arenaConfigurations?.[row.identity] : identities.arenaSources?.[row.sourceId])
       : resolveModel(row.identity, catalog.models, identities.aliases);
     const model = resolved && catalog.models.some(m=>m.id===resolved) ? resolved : null;
@@ -35,12 +47,14 @@ export function prepareCurrentSource(source, parsed, checkedAt, catalog, identit
   });
   return {board:source.board, id:board.id, version:parsed.version, source:source.url, checkedAt,
     sourceUpdatedAt:parsed.sourceUpdatedAt??null, retrievalMethod:parsed.retrievalMethod??'direct-public-source',
+    ...(parsed.asset?{asset:parsed.asset}:{}),
     coverage:parsed.coverage, ...(parsed.recordNote ? {recordNote:parsed.recordNote} : {}), ...(parsed.excludedSourceRows ? {excludedSourceRows:parsed.excludedSourceRows} : {}), rows};
 }
 
 export function mergeCurrentLeaderboards(data, snapshot) {
-  if (snapshot.version !== 1 || snapshot.sources?.length !== 8 || new Set(snapshot.sources.map(s=>s.board)).size!==8)
-    throw new Error('Current publication must contain all eight boards exactly once');
+  if (snapshot.version !== 1 || snapshot.sources?.length !== Object.keys(CURRENT_BOARDS).length ||
+      new Set(snapshot.sources.map(s=>s.board)).size!==snapshot.sources.length)
+    throw new Error('Current publication must contain every active board exactly once');
   const boards = {}, configs = [], mappings = [], coverage = {}, boardAliases = {};
   const models = new Set(data.models.map(m=>m.id));
   for (const source of snapshot.sources) {
@@ -72,6 +86,12 @@ export function mergeCurrentLeaderboards(data, snapshot) {
         ja:'最新の出典評価設定です。サブスクリプション単価はモデル単位の独立した参照であり、このエージェントやチャネルの実測性能ではありません。'
       };
       if (r.recordNote) {note.en+=' '+r.recordNote.en;note.zh+=' '+r.recordNote.zh;note.ja+=' '+(r.recordNote.ja??r.recordNote.en);}
+      if (r.taskMetrics?.strict!=null) {
+        const {almost,strict}=r.taskMetrics;
+        note.en+=` Ranked by raw pass rate. At least 95% of tests passed on ${almost}% of programs, and all tests passed on ${strict}%.`;
+        note.zh+=` 按平均测试通过率排序。通过至少 95% 测试的程序占 ${almost}%，完全解决率为 ${strict}%。`;
+        note.ja+=` 平均テスト通過率で比較。テストの95%以上に合格したプログラムは${almost}%、完全解決率は${strict}%です。`;
+      }
       if (source.board.startsWith('arena_')) {note.en+=` Source configuration: ${r.sourceId}.`;note.zh+=` 来源配置：${r.sourceId}。`;note.ja+=` 出典設定：${r.sourceId}。`;}
       if (fallbackReference) {note.en += ' The benchmark enables default refusal fallback. Actual fallback use is unverified; this is a primary-model price reference, not verified pure-model or same-plan performance.';note.zh += ' 评测启用默认拒绝回退，实际是否触发尚未核实；仅关联主模型价格作参考，不代表已核实的纯模型或同套餐实测表现。';note.ja += ' デフォルトの拒否時フォールバックが有効なベンチマークです。実際のフォールバック発動有無は未検証のため、純粋な単一モデルや同一プランの実測値ではなく主要モデル価格の参考値として扱われます。';}
       if (r.exclusion === 'multi-model-fallback') {note.en += ' This run uses fallback models and is excluded from single-model price mappings.';note.zh += ' 此运行包含回退模型，不关联单一模型价格。';note.ja += ' この実行にはフォールバックモデルが含まれるため、単一モデル価格との対応付けから除外されています。';}
@@ -85,6 +105,7 @@ export function mergeCurrentLeaderboards(data, snapshot) {
         source_rank:r.sourceRank,source_rank_scope:r.sourceRank?'leaderboard':undefined,source_total:r.sourceRank?source.rows.length:undefined,
         agent_harness:r.harness??null,reasoning_effort:r.effort??null,service_mode:r.serviceMode??null,
         mean_cost_usd_per_task:r.meanCost??null,median_cost_usd_per_task:r.medianCost??null,
+        ...(r.taskMetrics?{task_metrics:r.taskMetrics}:{}),
         source:r.source??source.source,checked_at:source.checkedAt,archive_url:'/data/current-leaderboards.json',
         record_note_en:note.en+(r.costBasis?` ${r.costBasis}`:''),record_note_zh:note.zh,record_note_ja:note.ja+(r.costBasis?` ${r.costBasis}`:''),
         price_mapping_exclusion:exclusion,fallback_enabled:!!r.fallbackEnabled,fallback_observed:typeof r.fallback==='boolean'?r.fallback:null});
@@ -107,7 +128,7 @@ export function mergeCurrentLeaderboards(data, snapshot) {
   const oldConfigs=data.configurations.filter(c=>!activeIds.has(c.board));
   const keepIds=new Set(oldConfigs.map(c=>c.configuration_id));
   const oldBoards=Object.fromEntries(Object.entries(data.boards).filter(([id])=>!activeIds.has(id)).map(([id,b])=>[id,
-    Object.hasOwn(CURRENT_BOARDS,id)?{...b,current:false,name:`${b.name} — snapshot ${b.snapshot}`} : b]));
+    historicalBoards.has(id)?{...b,current:false,name:`${b.name} — snapshot ${b.snapshot}`} : b]));
   return {...data,boards:{...boards,...oldBoards},configurations:[...configs,...oldConfigs],
     mappings:[...mappings,...data.mappings.filter(m=>keepIds.has(m.configuration_id))],
     currentBoards:[...activeIds],boardAliases,leaderboardCoverage:coverage,

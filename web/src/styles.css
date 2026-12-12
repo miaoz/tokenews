@@ -721,8 +721,10 @@ button:hover > .arrow {
   gap: 6px;
 }
 /* Level 2: leaderboards are a segmented control under the view tabs. */
+.board-picker { display: none; }
 .board-tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 2px;
   width: fit-content;
   max-width: calc(100% - 48px);
@@ -3422,8 +3424,10 @@ tbody tr.sentinel-row {
     margin-left: auto;
     padding-top: 8px;
   }
-  .board-tabs {
-    max-width: calc(100% - 28px);
+  .board-tabs { display: none; }
+  .board-picker {
+    display: block;
+    width: calc(100% - 28px);
     margin: 12px 14px 0;
   }
   .view-context {
@@ -3717,3 +3721,36 @@ tbody tr.sentinel-row {
   font-size: 13px;
 }
 .detail-qualifiers p { margin: 4px 0 0; font-weight: 400; }
+
+/* Independent evaluation runs, separated from subscription-price points. */
+.task-results {
+  padding: 14px clamp(14px, 2vw, 24px);
+  border-top: 1px solid var(--line-2);
+  color: var(--ink-2);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.task-results summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.task-results p { color: var(--muted); margin: 10px 0; line-height: 1.6; }
+.task-axes { display: flex; flex-wrap: wrap; gap: 6px; }
+.task-axes button { padding: 6px 10px; color: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius-s); }
+.task-axes button[aria-pressed=true] { background: var(--accent-soft); border-color: var(--accent-line); color: var(--accent); }
+.task-readout { margin-top: 14px; min-height: 2.8em; }
+.task-plot { position: relative; height: 208px; margin: 4px 24px 16px 44px; }
+.task-plot > div { position: absolute; width: 100%; border-top: 1px solid var(--line); }
+.task-plot span { position: absolute; right: calc(100% + 9px); transform: translateY(-50%); }
+.task-plot button, .task-plot button:active:not(:disabled) {
+  position: absolute; transform: translate(-50%,-50%); width: 11px; height: 11px; min-height: 0;
+  border: 1px solid var(--surface); border-radius: 50%; background: var(--accent); opacity: .62; padding: 0;
+}
+.task-plot button.focus { opacity: 1; box-shadow: 0 0 0 4px var(--accent-line); z-index: 1; }
+.task-plot span, .task-scale { font: 11px var(--font-mono); color: var(--muted); }
+.task-scale { display: flex; justify-content: space-between; margin: 0 10px 16px 32px; }
+.task-scroll { max-height: 360px; overflow: auto; }
+.task-results table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.task-results th, .task-results td { text-align: right; white-space: nowrap; padding: 8px; border-bottom: 1px solid var(--line-2); }
+.task-results th { position: sticky; top: 0; background: var(--surface-2); }
+.task-results th button { color: inherit; padding: 0; font: inherit; min-height: 24px; background: transparent; border: 0; }
+.task-results th:first-child, .task-results td:first-child { text-align: left; }
+.task-results th[aria-sort=ascending], .task-results th[aria-sort=descending], .task-results td a { color: var(--accent); }
+.task-results tr:hover { background: var(--accent-soft); }

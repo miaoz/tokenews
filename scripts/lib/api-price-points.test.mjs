@@ -21,7 +21,7 @@ test('reviewed API points preserve historical prices, calculate costs and join e
  const matches=joined.mappings.filter(m=>m.point_id===pro.id);
  assert.deepEqual(matches.map(m=>m.configuration_id.split(':')[1]).sort(),[
   'aa_coding_agent_index_v2_1','aa_intelligence_index_v5_0_2','aa_terminal_bench_v4_1','arena_agent_mode_current',
-  'arena_code_current','open_design_arena_current','terminal_bench_v4_1',
+  'arena_code_current','open_design_arena_current','terminal_bench_v4_1','vals_vibe_code_v1_1_1',
  ].sort(),'current AA Agent 2.1 without fallback, TB 4.1 and Arena rows join without borrowing other versions');
  assert.ok(matches.every(m=>m.quota_effort_matched===null));
  const fast=result.points.find(p=>p.model==='kimi-k3.1-pro-highspeed');

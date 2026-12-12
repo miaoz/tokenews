@@ -41,7 +41,12 @@ test('New Ollama credits are separate from legacy samples; original source value
 test('New third-party points join current benchmarks by exact identity; officially upgraded aliases join only 1017',()=>{
   const d=mergeCurrentLeaderboards(result,read('data/leaderboards/current.json'));
   for(const id of ['opencode_go::kimi-k3.1-pro','opencode_go_plus::minimax-m3.1-flash','command_code_max_10::gpt-6.3-astra','command_code_goat::muse-spark-open','ollama_pro_credits::deepseek-v4.1-flash-1017']) assert.ok(d.mappings.some(m=>m.point_id===id),id);
-  const archived=mergeCurrentLeaderboards(result,read('data/leaderboards/history/e3efab9095c4cafd.json'));
+  // Replay the historical AA inputs in the current board set. The archived
+  // publication as a whole predates both Vals boards.
+  const prior=read('data/leaderboards/history/e3efab9095c4cafd.json');
+  const replay=read('data/leaderboards/current.json');
+  replay.sources=replay.sources.map(s=>s.board.startsWith('aa_')?prior.sources.find(p=>p.id===s.id)??s:s);
+  const archived=mergeCurrentLeaderboards(result,replay);
   assert.ok(archived.mappings.some(m=>m.point_id==='command_code_goat::ling-3.1-flash-1019'));
   const lingIds=new Set(d.configurations.filter(c=>c.model==='ling-3.1-flash-1019').map(c=>c.configuration_id));
   assert.ok(d.mappings.filter(m=>m.point_id==='command_code_goat::ling-3.1-flash-1019').every(m=>lingIds.has(m.configuration_id)));

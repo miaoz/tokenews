@@ -827,6 +827,8 @@ const METRIC_ZH: Record<string, string> = {
   "Net Improvement %": "净提升 %",
   "Coding Agent Index": "编程 Agent 指数",
   "Average task score": "平均任务分",
+  "Mean app test pass rate %": "应用功能测试平均通过率 %",
+  "Raw Pass Rate %": "平均测试通过率 %",
   "Pass@1 %": "Pass@1 %",
 };
 const METRIC_JA: Record<string, string> = {
@@ -836,9 +838,12 @@ const METRIC_JA: Record<string, string> = {
   "Net Improvement %": "純改善率 %",
   "Coding Agent Index": "コーディング Agent 指数",
   "Average task score": "平均タスクスコア",
+  "Mean app test pass rate %": "アプリ機能テスト平均通過率 %",
+  "Raw Pass Rate %": "平均テスト通過率 %",
   "Pass@1 %": "Pass@1 %",
 };
 const EFFORT: Record<string, [string, string, string]> = {
+  "0.99": ["Effort 0.99", "推理强度 0.99", "推論強度 0.99"],
   none: ["None", "无推理", "推論なし"],
   low: ["Low", "低", "低"],
   medium: ["Medium", "中", "中"],

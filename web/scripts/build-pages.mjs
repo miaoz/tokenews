@@ -260,6 +260,8 @@ const BOARD_ZH = {
   aa_coding_agent_index: "AA 编程 Agent 指数榜",
   open_design_arena_current: "OpenDesign 设计榜",
   open_design_arena: "OpenDesign 设计榜",
+  vals_vibe_code_v1_1_1: "Vibe Code Bench · 应用开发",
+  vals_programbench_v1: "ProgramBench · 程序重建",
   deepswe_v1_1: "DeepSWE v1.1",
   deepswe_1_1: "DeepSWE v1.1",
 };
@@ -279,6 +281,8 @@ const BOARD_JA = {
   aa_coding_agent_index: "AA コーディング Agent 指数",
   open_design_arena_current: "OpenDesign デザイン",
   open_design_arena: "OpenDesign デザイン",
+  vals_vibe_code_v1_1_1: "Vibe Code Bench · アプリ開発",
+  vals_programbench_v1: "ProgramBench · プログラム再構築",
   deepswe_v1_1: "DeepSWE v1.1",
   deepswe_1_1: "DeepSWE v1.1",
   crusader_bench_v1_7: "Crusader Bench v1.7",
@@ -290,6 +294,8 @@ const METRIC_ZH = {
   "Net Improvement %": "净提升 %",
   "Coding Agent Index": "编程 Agent 指数",
   "Average task score": "平均任务分",
+  "Mean app test pass rate %": "应用功能测试平均通过率 %",
+  "Raw Pass Rate %": "平均测试通过率 %",
   "Pass@1 %": "Pass@1 %",
 };
 const METRIC_JA = {
@@ -299,6 +305,8 @@ const METRIC_JA = {
   "Net Improvement %": "純改善率 %",
   "Coding Agent Index": "コーディング Agent 指数",
   "Average task score": "平均タスクスコア",
+  "Mean app test pass rate %": "アプリ機能テスト平均通過率 %",
+  "Raw Pass Rate %": "平均テスト通過率 %",
   "Pass@1 %": "Pass@1 %",
 };
 const boardName = (b, lang) =>
@@ -900,12 +908,14 @@ function configTable(b, lang) {
     const src = firstUrl(zh ? c.source : lang === "ja" ? (c.source_ja ?? c.source_en ?? c.source) : (c.source_en ?? c.source)) ?? firstUrl(c.source);
     const note = zh ? c.record_note_zh : lang === "ja" ? (c.record_note_ja ?? c.record_note_en) : c.record_note_en;
     const vLabel = variantLabel(c.variant, lang);
+    const task = c.task_metrics;
+    const taskDetail = task ? `<small class="block">${t("Per task","每项任务","タスク平均")} · ${fmt(task.seconds / 60,lang,2)} min · ${task.tokens == null ? "—" : fmt(task.tokens/1e6,lang,2)+"M tokens"}</small>` : "";
     return [
       `${esc(vLabel)}${c.board_label && c.board_label !== c.variant ? `<small>${esc(c.board_label)}</small>` : ""}${note ? `<small class="original-text">${esc(note)}</small>` : ""}`,
       `<strong>${fmt(c.score, lang, 4)}</strong>${c.score_is_estimated ? ` <small>${t("AA estimate", "AA 估计值", "AA 推計値")}</small>` : ""}${c.score_is_self_reported ? ` <small>${t("vendor self-report", "厂商自报", "自己申告")}</small>` : ""}${currentScoreFlags(c, lang)}`,
       c.score_low == null && c.score_high == null ? "—" : `${fmt(c.score_low, lang)} – ${fmt(c.score_high, lang)}`,
       `${esc(c.agent_harness ?? "—")} / ${esc(effortLabel(c.reasoning_effort, lang) ?? "—")} / ${esc(c.service_mode ?? "—")}`,
-      `${c.mean_cost_usd_per_task == null ? "—" : price(c.mean_cost_usd_per_task)} / ${median == null ? "—" : price(median)}`,
+      `${c.mean_cost_usd_per_task == null ? "—" : price(c.mean_cost_usd_per_task)} / ${median == null ? "—" : price(median)}${taskDetail}`,
       esc(c.checked_at ?? "—"),
       [
         src && safeUrl(src) ? ext(src, t("Source", "来源", "出典"), t(`${bName} source for ${vLabel}`, `${vLabel} 在 ${bName} 的来源`, `${bName} における ${vLabel} の出典`)) : "",

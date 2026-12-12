@@ -53,7 +53,7 @@ remain configurations. A missing score or price is never manufactured.
 
 Publication and auditing have different scopes:
 
-- `npm run pareto:update` refreshes all eight current boards in `current.json`.
+- `npm run pareto:update` refreshes all nine current boards in `current.json`.
   The explorer uses those current configurations and exact-model price mappings.
   See [PARETO.md](PARETO.md) for versions, coverage, identity review and exclusions.
 - `sources.json` also refreshes individual AA model-page observations and Kimi's

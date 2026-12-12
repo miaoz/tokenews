@@ -50,12 +50,25 @@
       "adapter": "deepswe",
       "baselineVersion": "1.1",
       "url": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
-      "versionCheckUrl": "https://deepswe.datacurve.ai/"
+      "versionCheckUrl": "https://deepswe.datacurve.ai/",
+      "auditOnly": true
     }
   ],
   "aliases": {
     "MiMo 2.6 Flash": "mimo-v2.6-flash",
     "Hunyuan H4 Preview": "hy4-preview",
     "GLM-5.3 Flash-X": "glm-5.3-flashx"
-  }
+  },
+  "publicationOnly": [
+    {
+      "board": "vals_vibe_code",
+      "adapter": "vals",
+      "url": "https://www.vals.ai/benchmarks/vibe-code-v1-1-1"
+    },
+    {
+      "board": "vals_programbench",
+      "adapter": "vals",
+      "url": "https://www.vals.ai/benchmarks/programbench"
+    }
+  ]
 }

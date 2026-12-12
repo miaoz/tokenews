@@ -30,7 +30,8 @@ const SORTABLE_LIST_PAGES = new Set([
   "/models/", "/zh/models/", "/ja/models/",
   "/compare/", "/zh/compare/", "/ja/compare/",
 ]);
-const SPA_HASH_ALLOWLIST = /^\/#(?:lang|lock|channels|vendors|sel)=/;
+const SPA_HASH_ALLOWLIST = /^\/#(?:lang|lock|channels|vendors|sel|board)=/;
+const activeBoards = new Set(JSON.parse(await readFile(path.join(dist,"data/current-leaderboards.json"),"utf8")).sources.map(s=>s.id));
 const ISO_DATETIME = /^\d{4}-\d{2}(?:-\d{2})?(?:T\d{2}:\d{2}(?::\d{2})?Z?)?$/;
 const BAD_PLURAL = /(?<![.\d-])\b1 (models|plans|providers|makers|comparisons|subscriptions|configurations|articles|sources failed)\b/i;
 const BAD_ALL_1 = /\bAll 1 [A-Z][a-z]+s\b/;
@@ -117,6 +118,8 @@ for (const [url, { file, html }] of pages) {
     if (/^(https?:|mailto:)/.test(href)) continue;
     if (href.startsWith("/#")) {
       if (!SPA_HASH_ALLOWLIST.test(href)) fail(file, `unexpected SPA hash link ${href}`);
+      const board = new URLSearchParams(href.slice(2)).get("board");
+      if (board !== null && !activeBoards.has(board)) fail(file, `unknown active leaderboard ${board}`);
       continue;
     }
     const [target, anchor] = href.split("#");

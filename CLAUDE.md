@@ -54,14 +54,14 @@ GitHub Actions: `ci.yml` (PRs: build/test/check), `deploy.yml` (push to `main` â
 
 ## Conventions
 
-**Current Pareto publication:** `npm run pareto:update` maintains all eight boards
+**Current Pareto publication:** `npm run pareto:update` maintains all nine boards
 in `data/leaderboards/current.json`; `current-leaderboards.mjs` joins exact model
 IDs to existing prices. `identities.json` records reviewed source identities.
 Never borrow an older version's score/price or map router or observed cross-model
 fallback runs to one base model. Default-fallback-enabled runs with unknown actual
 use may join as explicitly qualified primary-model references, never as verified
 pure-model or same-plan measurements. `site.json` keeps upstream history; `explorer.json` contains only the
-eight current boards. Unknown source versions/identities fail refresh and retain
+nine current boards. Unknown source versions/identities fail refresh and retain
 the prior checked date. See `data/leaderboards/PARETO.md` for source limitations.
 
 - GEO: add content only when it tells the reader something the page does not already say (no FAQ sections that restate the answer panel, no unofficial AI meta tags); facts belong in visible text, with JSON-LD as a supplement.

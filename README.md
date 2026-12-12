@@ -53,7 +53,7 @@ primary-model references, while observed cross-model runs remain excluded.
 npm ci                 # once (root: Wrangler); `npm run build` installs web/
 npm run sync           # pull the latest upstream data (or: npm run sync -- <commit>)
 npm run leaderboards:audit  # audit all Pareto sources; unverified sources cause nonzero exit
-npm run pareto:update       # refresh all eight current boards; failed sources retain their previous snapshot
+npm run pareto:update       # refresh all nine current boards; failed sources retain their previous snapshot
 npm run leaderboards:update # refresh reviewed direct sources and the discovery queue
 npm run prices:check   # independently validate API pricing files; no upstream or web install needed
 npm run prices:report  # maintained / upstream-only / missing coverage and price differences

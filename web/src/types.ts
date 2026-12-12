@@ -103,6 +103,7 @@ export interface Configuration {
   record_note_ja?: string;
   /** Local URL of the copied score archive under /data/evidence/. */
   archive_url?: string;
+  task_metrics?: { seconds: number; tokens: number | null; tokenTasks: number | null; almost?: number; strict?: number };
   mean_cost_usd_per_task?: number | null;
   median_cost_per_task_usd?: number | null;
   median_cost_usd_per_task?: number | null;

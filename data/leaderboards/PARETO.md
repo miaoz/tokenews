@@ -1,13 +1,13 @@
 # Current Pareto data
 
-The explorer uses eight current source snapshots from `current.json`, not the
+The explorer uses nine current source snapshots from `current.json`, not the
 archived upstream benchmark mappings. Explicitly reviewed official API tiers in
 `data/api-price-points.json` additionally supply independent metered price points.
 All original price points and upstream
 scores remain unchanged in `site.json`; historical boards carry their snapshot
 dates and are not used to fill gaps in current charts.
 
-`npm run pareto:update` reads every source in `audit-sources.json`, validates the
+`npm run pareto:update` reads the active sources in `audit-sources.json`, validates the
 reviewed methodology in `scripts/lib/current-leaderboards.mjs`, and resolves
 identities through `identities.json`. Unknown releases, changed methodologies,
 missing scores or duplicate source IDs fail that source's update. Successfully
@@ -257,3 +257,33 @@ Crusader Bench is a separately configured Kimi-only observation, not a ninth
 homepage board. Its homepage now includes Fable 5.2 (68.4, medium, 2/13), while
 the configured Kimi detail page still describes 12 models. Full-board Crusader
 ingestion remains a separate expansion; the audit records this limitation.
+
+## 2026-12-11 · Vals AI publication and DeepSWE archive
+
+The nine active boards share the daily publication and health checks. The
+upstream comparison audit still checks the original eight upstream boards.
+In `audit-sources.json`, `auditOnly` keeps DeepSWE out of the active publication
+and `publicationOnly` contains the two Vals sources. The last 70-configuration
+independent DeepSWE snapshot is downloadable at
+`/data/deepswe-v1-1-2026-09-22.json` from history file 652be04687f9217e.
+The upstream historical board has its own provenance, including self-reports.
+
+- [Vals AI Vibe Code Bench v1.1.1](https://www.vals.ai/benchmarks/vibe-code-v1-1-1)
+  measures mean application test pass rate using OpenHands. At introduction,
+  56 configurations had results, of which 51 had exact-model price references.
+- [Vals AI ProgramBench](https://www.vals.ai/benchmarks/programbench) uses
+  mini-SWE-agent for 200 program reconstruction tasks. The chart uses the
+  partial series (Raw Pass Rate). The task table preserves the almost (≥95%)
+  and strict (100%) series, including zero scores. Vals defaults to strict.
+  Of 69 configurations, 57 had price references. Displayed model rankings
+  are calculated on the selected metric. Original task design by the
+  [ProgramBench team](https://programbench.com/).
+
+Vals AI publishes both datasets under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Tokenews selects metrics, calculates per-task token averages and links
+configurations by exact reviewed ID and label. Costs are USD per benchmark
+task. Token averages use input plus output divided by the number of tasks
+with token telemetry. Cached and reasoning tokens are already counted.
+Missing telemetry is preserved. Source files are selected from the official
+page's same-origin benchmark preload and checked for dataset version, task
+count, labels, score ranges and complete series before publication.

@@ -188,7 +188,14 @@ export default function Method({
       </section>
       <section className="method-sources">
         <h2>{t("Independent leaderboards", "独立榜单来源", "独立リーダーボード出典")}</h2>
-        {Object.entries(data.boards).map(([id, b]) => (
+        <p>{t(
+          "Vals AI runs Vibe Code Bench with OpenHands and ProgramBench with mini-SWE-agent. We use the mean hidden-test pass rate for ProgramBench. The task table also shows how many programs pass at least 95% or all tests. Task cost, time and tokens are benchmark averages.",
+          "Vals AI 使用 OpenHands 评测 Web 应用开发，使用 mini-SWE-agent 评测程序重建。ProgramBench 图表采用隐藏测试平均通过率。任务明细另列通过至少 95% 测试和通过全部测试的程序占比。成本、耗时和 token 均按评测任务取平均。",
+          "Vals AI は Web アプリ開発に OpenHands、プログラム再構築に mini-SWE-agent を使用します。ProgramBench のグラフは非公開テストの平均通過率を示し、詳細には95%以上合格と完全解決の割合も掲載。費用、時間、トークンは評価タスク当たりの平均です。"
+        )} <a href={explorerPath(activeLang,"board=vals_vibe_code_v1_1_1")}>Vibe Code Bench</a>{" · "}
+          <a href={explorerPath(activeLang,"board=vals_programbench_v1")}>ProgramBench</a>{" · "}
+          <a href="https://creativecommons.org/licenses/by/4.0/">Vals AI · CC BY 4.0</a></p>
+        {Object.entries(data.boards).filter(([id])=>!data.currentBoards || data.currentBoards.includes(id)).map(([id, b]) => (
           <a key={id} href={b.url} target="_blank" rel="noreferrer">
             <span>
               {b.name}
@@ -199,6 +206,9 @@ export default function Method({
             <ArrowUpRight size={18} />
           </a>
         ))}
+        <p id="deepswe-archive"><a href="/data/deepswe-v1-1-2026-09-22.json" download>
+          {t("DeepSWE v1.1 archive · 70 configurations", "DeepSWE v1.1 历史快照 · 70 个配置", "DeepSWE v1.1 アーカイブ · 70 設定")} · 2026-09-22 (JSON)
+        </a></p>
         <p>
           {t("Currency conversion: ", "货币换算：", "通貨換算：")}1 USD ={" "}
           {data.conventions.usdPerCny} CNY ·{" "}
