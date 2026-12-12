@@ -2343,6 +2343,7 @@
         "mistral-large-4",
         "mimo-v2.6-pro",
         "kimi-k3",
+        "ember-1",
         "hy4-preview",
         "mimo-v2.6-flash",
         "inkling-2-small",
@@ -2357,8 +2358,7 @@
         "inkling"
       ],
       "unresolvedIdentities": [
-        "Copilot Fusion",
-        "Ember-1"
+        "Copilot Fusion"
       ],
       "rows": [
         {
@@ -3608,8 +3608,8 @@
             "zh": "官方TB 4.1榜包含4.0产物重评分及无法或不宜重评分时沿用的4.0成绩；逐行来源未披露，不代表该配置重新运行了4.1。",
             "ja": "公式 TB 4.1 リーダーボードには TB 4.0 成果物の再採点および再採点が不可・不適切な場合に引き継がれた TB 4.0 スコアが含まれます。行ごとの来歴は非公開であり、4.1 での新規実行を示すものではありません。"
           },
-          "model": null,
-          "status": "identity-review"
+          "model": "ember-1",
+          "status": "missing-from-board"
         },
         {
           "identity": "GPT-5.6 Terra",
@@ -19229,16 +19229,6 @@
       "releaseDate": "2026-12-11",
       "source": "https://artificialanalysis.ai/models/releases/reflection-beam-2-0-pre-rl-checkpoint",
       "catalogModel": "beam-2.0-pre-rl-checkpoint",
-      "inUpstreamDirectory": false,
-      "inUpstreamBenchmarks": false
-    },
-    {
-      "name": "Nex N3-Flash-Preview",
-      "slug": "nex-n3-flash-preview",
-      "maker": "Nex AGI",
-      "releaseDate": "2026-12-11",
-      "source": "https://artificialanalysis.ai/models/releases/nex-n3-flash-preview",
-      "catalogModel": "nex-n3-flash-preview",
       "inUpstreamDirectory": false,
       "inUpstreamBenchmarks": false
     },
