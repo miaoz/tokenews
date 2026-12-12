@@ -20,7 +20,10 @@ test("Carbon and Fable are plotted; Fable keeps explicit estimate and default-fa
   assert.deepEqual(unplottedSearch(data, { ...state, find: "Fable 5.2" }, rows), []);
   const fable = rows.filter(r=>r.point.model==='claude-fable-5.2');
   const fableSubs = fable.filter(r=>r.point.billing==='subscription');
-  assert.equal(fableSubs.length,3);
+  assert.equal(fableSubs.length,6);
+  const factory = fableSubs.filter(r=>r.point.channel==="Factory");
+  assert.equal(factory.length,3);
+  assert.ok(factory.every(r=>r.point.quota_is_estimated && r.point.confidence==="low"));
   assert.ok(fable.some(r=>r.point.id==='anthropic_fable52_api::claude-fable-5.2'));
   assert.ok(fableSubs.some(r=>r.point.id==='devin_max::claude-fable-5.2' && !r.point.quota_is_estimated));
   const claudeSubs = fableSubs.filter(r=>r.point.channel==='Anthropic');
@@ -156,4 +159,30 @@ test("GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Neon publish review
     assert.ok(data.points.some(p => p.model === model), `coverage includes ${model}`);
   }
   assert.ok(data.points.some(p => p.channel === "OpenDesign"), "includes OpenDesign channel points");
+});
+
+test("December quota records separate direct samples, plan proxies, raw usage and official caps",()=>{
+  const point=(id:string)=>data.points.find(p=>p.id===id)!;
+  const sonnet=point("claude_pro::claude-sonnet-5.5");
+  assert.equal(sonnet.data_date_kind,"sample");
+  assert.equal(sonnet.monthly_yi?.toFixed(2),"38.26");
+  const neon=point("google_ai_pro_us::gemini-4-neon");
+  assert.equal(neon.monthly_yi?.toFixed(2),"7.10");
+  assert.ok(Math.abs(point("estimate:google-ai-pro:gemini-4-hydrogen").monthly_tokens!-2*neon.monthly_tokens!)<1);
+  const astra=data.points.filter(p=>p.model==="gpt-6.3-astra" && p.billing==="subscription" && ["OpenAI","Factory"].includes(p.channel));
+  assert.equal(astra.length,9);
+  assert.ok(astra.every(p=>p.data_date_kind==="derived" && p.confidence==="low" && p.quota_is_estimated));
+  assert.equal(point("estimate:chatgpt-plus:gpt-6.3-astra").monthly_tokens,318e6);
+  assert.equal(point("estimate:droid_plus:gpt-6.3-astra").monthly_tokens,537.5e6);
+  const m4=point("estimate:minimax-m-plan-explore-cn-annual:minimax-m4");
+  assert.equal(m4.monthly_tokens,276e6);
+  assert.equal(m4.workload,"measured");
+  assert.equal(m4.list_blended_usd_per_mtok,null);
+  assert.ok(m4.quota_is_estimated);
+  assert.ok(!data.points.some(p=>p.plan_id==="kimi_plus_cn" && p.model==="kimi-k3.1-pro-highspeed"));
+  for (const [id,credit] of Object.entries({opencode_go:60,opencode_go_plus:180,opencode_go_teams:65})) {
+    const step=point(id+"::step-5");
+    assert.equal(step.data_date_kind,"official");
+    assert.ok(Math.abs(step.monthly_tokens!-credit/.1355*1e6)<1);
+  }
 });

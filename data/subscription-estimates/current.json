@@ -1,11 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-11",
   "evidenceFiles": [
     "evidence-2026-11-13.json",
     "evidence-2026-11-18.json",
     "evidence-2026-11-22.json",
-    "evidence-2026-11-26.json"
+    "evidence-2026-11-26.json",
+    "evidence-2026-12-11.json"
   ],
   "archivedPointIds": [
     {
@@ -142,7 +143,7 @@
       "model": "gemini-4-hydrogen",
       "monthlyUsd": 19.99,
       "confidence": "low",
-      "sampleDate": "2026-11-20",
+      "sampleDate": "2026-12-03",
       "sampleFrom": "Google AI Pro · gemini-4-neon",
       "calibration": {
         "meter": "anchor-pool",
@@ -163,6 +164,10 @@
       },
       "sources": [
         {
+          "label": "google-ai-pro-neon-community-issue279-2026-12-02",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/google-ai-pro-neon-community-issue279-2026-12-02.json"
+        },
+        {
           "label": "Upstream Issue #248: Google AI Pro Gemini 4 Neon 37pp week sample",
           "url": "https://github.com/Fei2411/real-api-pricing/issues/248"
         },
@@ -180,8 +185,9 @@
         }
       ],
       "note": {
-        "en": "Available on paid Google AI Pro (non-trial) in Antigravity. Anchored to the directly measured Google AI Pro Gemini 4 Neon weekly sample (691M Gemini-mix tokens/mo, $342.05/mo worth under 90/9.5/0.5 mix) scaled by API worth under the 90/9.5/0.5 Gemini workload mix; not directly measured on Hydrogen.",
-        "zh": "Antigravity 中面向付费 Google AI Pro（非试用）开放。以实测 Google AI Pro Gemini 4 Neon 周样本（90/9.5/0.5 Gemini 负载下月 6.91 亿 tokens、月价值 $342.05）为锚，按 90/9.5/0.5 Gemini 负载与官方 API 单价等比折算；尚未独立实测 Hydrogen。"
+        "zh": "沿用同档 Neon 的合并周样本，按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
+        "en": "Uses pooled Neon weeks on this plan with 90% cache reads and regular API prices. No independent weekly log for the target model.",
+        "ja": "同じプランの Neon の週間記録を統合し、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
       }
     },
     {
@@ -195,7 +201,7 @@
       "model": "gemini-4-hydrogen",
       "monthlyUsd": 99.99,
       "confidence": "low",
-      "sampleDate": "2026-11-25",
+      "sampleDate": "2026-12-05",
       "sampleFrom": "Google AI Ultra 5x · gemini-4-neon",
       "calibration": {
         "meter": "anchor-pool",
@@ -216,6 +222,10 @@
       },
       "sources": [
         {
+          "label": "local-samples-round6-2026-12-05",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round6-2026-12-05.json"
+        },
+        {
           "label": "Upstream geminiTokenMix adoption (google_ai_ultra_5x_us::gemini-4-neon)",
           "url": "https://github.com/Fei2411/real-api-pricing/blob/cce3f28a1e02/data/research/gemini-token-mix-round1-2026-11-24.json"
         },
@@ -233,8 +243,9 @@
         }
       ],
       "note": {
-        "en": "Directly anchored to the upstream-adopted Google AI Ultra 5x Gemini 4 Neon measurement (4,306M Gemini-mix tokens/mo) without cross-plan 5x scaling, converted by API worth under the 90/9.5/0.5 Gemini workload mix; not directly measured on Hydrogen.",
-        "zh": "直接以并入上游的 Google AI Ultra 5x Gemini 4 Neon 实测（月 43.06 亿 Gemini 负载 tokens）为锚，按 90/9.5/0.5 Gemini 负载与官方 API 单价等比折算（不再跨套餐 5 倍外推）；未经 Hydrogen 独立实测。"
+        "zh": "沿用同档 Neon 的合并周样本，按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
+        "en": "Uses pooled Neon weeks on this plan with 90% cache reads and regular API prices. No independent weekly log for the target model.",
+        "ja": "同じプランの Neon の週間記録を統合し、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
       }
     },
     {
@@ -301,7 +312,7 @@
       "model": "gemini-4-carbon",
       "monthlyUsd": 99.99,
       "confidence": "low",
-      "sampleDate": "2026-11-25",
+      "sampleDate": "2026-12-05",
       "sampleFrom": "Google AI Ultra 5x · gemini-4-neon",
       "calibration": {
         "meter": "anchor-pool",
@@ -322,6 +333,10 @@
       },
       "sources": [
         {
+          "label": "local-samples-round6-2026-12-05",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round6-2026-12-05.json"
+        },
+        {
           "label": "Upstream geminiTokenMix adoption (google_ai_ultra_5x_us::gemini-4-neon)",
           "url": "https://github.com/Fei2411/real-api-pricing/blob/cce3f28a1e02/data/research/gemini-token-mix-round1-2026-11-24.json"
         },
@@ -339,8 +354,9 @@
         }
       ],
       "note": {
-        "en": "Gemini 4 Carbon requires Google AI Ultra (excluded from Pro). Directly anchored to the upstream-adopted Google AI Ultra 5x Gemini 4 Neon measurement (4,306M Gemini-mix tokens/mo) without cross-plan scaling, and conservatively valued at Carbon's post-December 1 regular API rates ($4/$20/$0.20) under 90/9.5/0.5 mix rather than introductory pricing; not directly measured on Carbon Ultra 5x.",
-        "zh": "Gemini 4 Carbon 仅限 Google AI Ultra（Pro 不可用）。直接以并入上游的 Google AI Ultra 5x Gemini 4 Neon 实测（月 43.06 亿 Gemini 负载 tokens）为锚，按 90/9.5/0.5 Gemini 负载保守采用 12 月 1 日后的常规 API 单价（$4/$20/$0.20）而非引入价折算（不再跨套餐放大）；未经 Ultra 5x Carbon 独立实测。"
+        "zh": "沿用同档 Neon 的合并周样本，按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
+        "en": "Uses pooled Neon weeks on this plan with 90% cache reads and regular API prices. No independent weekly log for the target model.",
+        "ja": "同じプランの Neon の週間記録を統合し、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
       }
     },
     {
@@ -429,11 +445,16 @@
         {
           "label": "OpenAI API pricing",
           "url": "https://developers.openai.com/api/docs/pricing"
+        },
+        {
+          "label": "Current Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
         }
       ],
       "note": {
-        "en": "GPT-6.2 Sol (launched November 17, 2026) keeps identical official API rates to GPT-6.1 Sol ($2/$0.10/$2.50/$10). Conservatively carries over the measured ChatGPT Plus GPT-6.1 Sol monthly allowance pending direct single-model GPT-6.2 telemetry and OpenAI's December 2026 unified token-meter transition.",
-        "zh": "GPT-6.2 Sol（2026 年 11 月 17 日发布）官方 API 单价与 GPT-6.1 Sol 完全一致（$2/$0.10/$2.50/$10）。在获得单模型独立实测及 2026 年 12 月统一 token 计量切换前，保守沿用实测 ChatGPT Plus GPT-6.1 Sol 月额度。"
+        "zh": "依据较早的同系列用量记录推算。Pro 的 10× 和 20× 是历史档位标记，目前没有可复核的单模型周额度倍率。未叠加额外优惠。",
+        "en": "Based on older usage records from the same family. Pro 10× and 20× are historical tier labels. Current single-model weekly ratios are unverified. No extra bonuses included.",
+        "ja": "同シリーズの過去の利用記録から推計。Pro の10倍と20倍は従来の区分。現行モデル単独の週枠倍率は未確認。追加特典は除外。"
       }
     },
     {
@@ -469,11 +490,16 @@
         {
           "label": "OpenAI ChatGPT Pro tiers",
           "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "Current Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
         }
       ],
       "note": {
-        "en": "Extrapolated from measured ChatGPT Plus GPT-6.1 Sol using OpenAI's official 10x Pro $100 multiplier; not directly measured for GPT-6.2 Sol.",
-        "zh": "基于实测 ChatGPT Plus GPT-6.1 Sol 按官方 Pro $100 的 10 倍档位外推；未经 GPT-6.2 Sol 独立实测。"
+        "zh": "依据较早的同系列用量记录推算。Pro 的 10× 和 20× 是历史档位标记，目前没有可复核的单模型周额度倍率。未叠加额外优惠。",
+        "en": "Based on older usage records from the same family. Pro 10× and 20× are historical tier labels. Current single-model weekly ratios are unverified. No extra bonuses included.",
+        "ja": "同シリーズの過去の利用記録から推計。Pro の10倍と20倍は従来の区分。現行モデル単独の週枠倍率は未確認。追加特典は除外。"
       }
     },
     {
@@ -509,11 +535,16 @@
         {
           "label": "OpenAI ChatGPT Pro tiers",
           "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "Current Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
         }
       ],
       "note": {
-        "en": "Extrapolated from measured ChatGPT Plus GPT-6.1 Sol using OpenAI's official 20x Pro $200 multiplier; not directly measured for GPT-6.2 Sol.",
-        "zh": "基于实测 ChatGPT Plus GPT-6.1 Sol 按官方 Pro $200 的 20 倍档位外推；未经 GPT-6.2 Sol 独立实测。"
+        "zh": "依据较早的同系列用量记录推算。Pro 的 10× 和 20× 是历史档位标记，目前没有可复核的单模型周额度倍率。未叠加额外优惠。",
+        "en": "Based on older usage records from the same family. Pro 10× and 20× are historical tier labels. Current single-model weekly ratios are unverified. No extra bonuses included.",
+        "ja": "同シリーズの過去の利用記録から推計。Pro の10倍と20倍は従来の区分。現行モデル単独の週枠倍率は未確認。追加特典は除外。"
       }
     },
     {
@@ -549,11 +580,16 @@
         {
           "label": "OpenAI API pricing",
           "url": "https://developers.openai.com/api/docs/pricing"
+        },
+        {
+          "label": "Current Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
         }
       ],
       "note": {
-        "en": "GPT-6.2 Astra (launched November 17, 2026) cuts API input/output by 20% and cached reads by 60% vs GPT-6 Astra. Conservatively carries over the measured ChatGPT Plus GPT-6 Astra token allowance without crediting the price cut pending direct single-model GPT-6.2 measurement or December unified token-meter data.",
-        "zh": "GPT-6.2 Astra（2026 年 11 月 17 日发布）较 GPT-6 Astra 输入输出降价 20%、缓存降价 60%。在获得单模型独立实测及 12 月统一 token 计量数据前，保守沿用实测 ChatGPT Plus GPT-6 Astra 月 token 额度，不预先计入降价红利。"
+        "zh": "依据较早的同系列用量记录推算。Pro 的 10× 和 20× 是历史档位标记，目前没有可复核的单模型周额度倍率。未叠加额外优惠。",
+        "en": "Based on older usage records from the same family. Pro 10× and 20× are historical tier labels. Current single-model weekly ratios are unverified. No extra bonuses included.",
+        "ja": "同シリーズの過去の利用記録から推計。Pro の10倍と20倍は従来の区分。現行モデル単独の週枠倍率は未確認。追加特典は除外。"
       }
     },
     {
@@ -589,11 +625,16 @@
         {
           "label": "OpenAI ChatGPT Pro tiers",
           "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "Current Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
         }
       ],
       "note": {
-        "en": "Conservatively carries over the ChatGPT Pro 10x GPT-6 Astra allowance without crediting GPT-6.2 Astra's API price reduction pending direct single-model measurement or December unified token-meter data.",
-        "zh": "在获得单模型独立实测及 12 月统一 token 计量数据前，保守沿用 ChatGPT Pro 10x GPT-6 Astra 月额度，不预先计入 GPT-6.2 Astra 的 API 降价红利。"
+        "zh": "依据较早的同系列用量记录推算。Pro 的 10× 和 20× 是历史档位标记，目前没有可复核的单模型周额度倍率。未叠加额外优惠。",
+        "en": "Based on older usage records from the same family. Pro 10× and 20× are historical tier labels. Current single-model weekly ratios are unverified. No extra bonuses included.",
+        "ja": "同シリーズの過去の利用記録から推計。Pro の10倍と20倍は従来の区分。現行モデル単独の週枠倍率は未確認。追加特典は除外。"
       }
     },
     {
@@ -629,12 +670,2709 @@
         {
           "label": "OpenAI ChatGPT Pro tiers",
           "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "Current Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
         }
       ],
       "note": {
-        "en": "Conservatively carries over the multi-source measured ChatGPT Pro 20x GPT-6 Astra token allowance without crediting GPT-6.2 Astra's API price reduction pending direct single-model measurement or December unified token-meter data.",
-        "zh": "在获得单模型独立实测及 12 月统一 token 计量数据前，保守沿用多源实测的 ChatGPT Pro 20x GPT-6 Astra 月 token 额度，不预先计入 GPT-6.2 Astra 的 API 降价红利。"
+        "zh": "依据较早的同系列用量记录推算。Pro 的 10× 和 20× 是历史档位标记，目前没有可复核的单模型周额度倍率。未叠加额外优惠。",
+        "en": "Based on older usage records from the same family. Pro 10× and 20× are historical tier labels. Current single-model weekly ratios are unverified. No extra bonuses included.",
+        "ja": "同シリーズの過去の利用記録から推計。Pro の10倍と20倍は従来の区分。現行モデル単独の週枠倍率は未確認。追加特典は除外。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-plus:gpt-6.3-astra",
+      "planId": "chatgpt_plus_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_plus"
+      ],
+      "name": "ChatGPT Plus",
+      "model": "gpt-6.3-astra",
+      "monthlyUsd": 20,
+      "confidence": "low",
+      "sampleDate": "2026-09-11",
+      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-astra",
+        "planRatio": 2
+      },
+      "rates": {
+        "cache": 0.4,
+        "input": 8,
+        "output": 40,
+        "cacheWrite": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "Codex user reports",
+          "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
+        },
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "gpt-6.3-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+        }
+      ],
+      "note": {
+        "zh": "同档 6.2 Astra 估值沿用 GPT-6 Astra。官方称可用量增至 3 倍，本站取不变与 3 倍之间的 2 倍情景。没有可核验的单模型整周 token 记录。",
+        "en": "The 6.2 baseline carries GPT-6 Astra forward. We model 2×, midway between flat usage and the announced 3× uplift. No verified single-model week.",
+        "ja": "6.2の基準は GPT-6 Astra から引き継ぎ。横ばいと公表値3倍の中間の2倍を仮定。単独モデルの週次記録は未確認。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-plus:gpt-6.1-terra",
+      "planId": "chatgpt_plus_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_plus"
+      ],
+      "name": "ChatGPT Plus",
+      "model": "gpt-6.1-terra",
+      "monthlyUsd": 20,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 1,
+        "output": 5,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "gpt-6.1-terra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-10x:gpt-6.3-astra",
+      "planId": "chatgpt_pro_10x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_10x"
+      ],
+      "name": "ChatGPT Pro 10x",
+      "model": "gpt-6.3-astra",
+      "monthlyUsd": 100,
+      "confidence": "low",
+      "sampleDate": "2026-10-30",
+      "sampleFrom": "ChatGPT Pro 10x · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_pro_10x::gpt-6-astra",
+        "planRatio": 2
+      },
+      "rates": {
+        "cache": 0.4,
+        "input": 8,
+        "output": 40,
+        "cacheWrite": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "Codex user reports",
+          "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
+        },
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.3-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+        }
+      ],
+      "note": {
+        "zh": "同档 6.2 Astra 估值沿用 GPT-6 Astra。官方称可用量增至 3 倍，本站取不变与 3 倍之间的 2 倍情景。没有可核验的单模型整周 token 记录。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "The 6.2 baseline carries GPT-6 Astra forward. We model 2×, midway between flat usage and the announced 3× uplift. No verified single-model week. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "6.2の基準は GPT-6 Astra から引き継ぎ。横ばいと公表値3倍の中間の2倍を仮定。単独モデルの週次記録は未確認。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-10x:gpt-6.1-terra",
+      "planId": "chatgpt_pro_10x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_10x"
+      ],
+      "name": "ChatGPT Pro 10x",
+      "model": "gpt-6.1-terra",
+      "monthlyUsd": 100,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 10
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 1,
+        "output": 5,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.1-terra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-10x:gpt-6.1-sol",
+      "planId": "chatgpt_pro_10x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_10x"
+      ],
+      "name": "ChatGPT Pro 10x",
+      "model": "gpt-6.1-sol",
+      "monthlyUsd": 100,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 10
+      },
+      "rates": {
+        "cache": 0.1,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.1-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-10x:gpt-6-luna",
+      "planId": "chatgpt_pro_10x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_10x"
+      ],
+      "name": "ChatGPT Pro 10x",
+      "model": "gpt-6-luna",
+      "monthlyUsd": 100,
+      "confidence": "low",
+      "sampleDate": "2026-09-28",
+      "sampleFrom": "ChatGPT Plus · gpt-6-luna",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-luna",
+        "planRatio": 10
+      },
+      "rates": {
+        "cache": 0.01,
+        "input": 0.1,
+        "output": 0.5,
+        "cacheWrite": 0.125
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6-luna",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-20x:gpt-6.3-astra",
+      "planId": "chatgpt_pro_20x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_20x"
+      ],
+      "name": "ChatGPT Pro 20x",
+      "model": "gpt-6.3-astra",
+      "monthlyUsd": 200,
+      "confidence": "low",
+      "sampleDate": "2026-09-21",
+      "sampleFrom": "ChatGPT Pro 20x · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_pro_20x::gpt-6-astra",
+        "planRatio": 2
+      },
+      "rates": {
+        "cache": 0.4,
+        "input": 8,
+        "output": 40,
+        "cacheWrite": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "Codex user reports",
+          "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
+        },
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.3-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+        }
+      ],
+      "note": {
+        "zh": "同档 6.2 Astra 估值沿用 GPT-6 Astra。官方称可用量增至 3 倍，本站取不变与 3 倍之间的 2 倍情景。没有可核验的单模型整周 token 记录。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "The 6.2 baseline carries GPT-6 Astra forward. We model 2×, midway between flat usage and the announced 3× uplift. No verified single-model week. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "6.2の基準は GPT-6 Astra から引き継ぎ。横ばいと公表値3倍の中間の2倍を仮定。単独モデルの週次記録は未確認。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-20x:gpt-6.1-terra",
+      "planId": "chatgpt_pro_20x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_20x"
+      ],
+      "name": "ChatGPT Pro 20x",
+      "model": "gpt-6.1-terra",
+      "monthlyUsd": 200,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 20
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 1,
+        "output": 5,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.1-terra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-20x:gpt-6.1-sol",
+      "planId": "chatgpt_pro_20x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_20x"
+      ],
+      "name": "ChatGPT Pro 20x",
+      "model": "gpt-6.1-sol",
+      "monthlyUsd": 200,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 20
+      },
+      "rates": {
+        "cache": 0.1,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.1-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-20x:gpt-6-luna",
+      "planId": "chatgpt_pro_20x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_20x"
+      ],
+      "name": "ChatGPT Pro 20x",
+      "model": "gpt-6-luna",
+      "monthlyUsd": 200,
+      "confidence": "low",
+      "sampleDate": "2026-09-28",
+      "sampleFrom": "ChatGPT Plus · gpt-6-luna",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-luna",
+        "planRatio": 20
+      },
+      "rates": {
+        "cache": 0.01,
+        "input": 0.1,
+        "output": 0.5,
+        "cacheWrite": 0.125
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6-luna",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-500:gpt-6.3-astra",
+      "planId": "chatgpt_pro_500_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_500"
+      ],
+      "name": "ChatGPT Pro 500",
+      "model": "gpt-6.3-astra",
+      "monthlyUsd": 500,
+      "confidence": "low",
+      "sampleDate": "2026-09-21",
+      "sampleFrom": "ChatGPT Pro 20x · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_pro_20x::gpt-6-astra",
+        "planRatio": 2
+      },
+      "rates": {
+        "cache": 0.4,
+        "input": 8,
+        "output": 40,
+        "cacheWrite": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "Codex user reports",
+          "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
+        },
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.3-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+        }
+      ],
+      "note": {
+        "zh": "同档 6.2 Astra 估值沿用 GPT-6 Astra。官方称可用量增至 3 倍，本站取不变与 3 倍之间的 2 倍情景。没有可核验的单模型整周 token 记录。 Pro 500 借用 $200 档的估值，不按价格放大。",
+        "en": "The 6.2 baseline carries GPT-6 Astra forward. We model 2×, midway between flat usage and the announced 3× uplift. No verified single-model week. Uses the $200 scenario without scaling by spend for Pro 500.",
+        "ja": "6.2の基準は GPT-6 Astra から引き継ぎ。横ばいと公表値3倍の中間の2倍を仮定。単独モデルの週次記録は未確認。 Pro 500 は価格比で増やさず、$200プランの推計を使用。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-500:gpt-6.2-astra",
+      "planId": "chatgpt_pro_500_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_500"
+      ],
+      "name": "ChatGPT Pro 500",
+      "model": "gpt-6.2-astra",
+      "monthlyUsd": 500,
+      "confidence": "low",
+      "sampleDate": "2026-09-21",
+      "sampleFrom": "ChatGPT Pro 20x · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_pro_20x::gpt-6-astra",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.4,
+        "input": 8,
+        "output": 40,
+        "cacheWrite": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.2-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Pro 500 借用 $200 档的估值，不按价格放大。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Uses the $200 scenario without scaling by spend for Pro 500.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Pro 500 は価格比で増やさず、$200プランの推計を使用。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-500:gpt-6.2-sol",
+      "planId": "chatgpt_pro_500_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_500"
+      ],
+      "name": "ChatGPT Pro 500",
+      "model": "gpt-6.2-sol",
+      "monthlyUsd": 500,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 20
+      },
+      "rates": {
+        "cache": 0.1,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.2-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Pro 500 借用 $200 档的估值，不按价格放大。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Uses the $200 scenario without scaling by spend for Pro 500.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Pro 500 は価格比で増やさず、$200プランの推計を使用。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-500:gpt-6.1-terra",
+      "planId": "chatgpt_pro_500_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_500"
+      ],
+      "name": "ChatGPT Pro 500",
+      "model": "gpt-6.1-terra",
+      "monthlyUsd": 500,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 20
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 1,
+        "output": 5,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.1-terra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Pro 500 借用 $200 档的估值，不按价格放大。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Uses the $200 scenario without scaling by spend for Pro 500.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Pro 500 は価格比で増やさず、$200プランの推計を使用。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-500:gpt-6.1-sol",
+      "planId": "chatgpt_pro_500_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_500"
+      ],
+      "name": "ChatGPT Pro 500",
+      "model": "gpt-6.1-sol",
+      "monthlyUsd": 500,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 20
+      },
+      "rates": {
+        "cache": 0.1,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6.1-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Pro 500 借用 $200 档的估值，不按价格放大。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Uses the $200 scenario without scaling by spend for Pro 500.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Pro 500 は価格比で増やさず、$200プランの推計を使用。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-500:gpt-6-luna",
+      "planId": "chatgpt_pro_500_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_500"
+      ],
+      "name": "ChatGPT Pro 500",
+      "model": "gpt-6-luna",
+      "monthlyUsd": 500,
+      "confidence": "low",
+      "sampleDate": "2026-09-28",
+      "sampleFrom": "ChatGPT Plus · gpt-6-luna",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-luna",
+        "planRatio": 20
+      },
+      "rates": {
+        "cache": 0.01,
+        "input": 0.1,
+        "output": 0.5,
+        "cacheWrite": 0.125
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6-luna",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Pro 500 借用 $200 档的估值，不按价格放大。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Uses the $200 scenario without scaling by spend for Pro 500.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Pro 500 は価格比で増やさず、$200プランの推計を使用。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-standard:gpt-6.3-astra",
+      "planId": "chatgpt_business_standard_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_standard"
+      ],
+      "name": "ChatGPT Business Standard",
+      "model": "gpt-6.3-astra",
+      "monthlyUsd": 25,
+      "confidence": "low",
+      "sampleDate": "2026-09-11",
+      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-astra",
+        "planRatio": 2
+      },
+      "rates": {
+        "cache": 0.4,
+        "input": 8,
+        "output": 40,
+        "cacheWrite": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "Codex user reports",
+          "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
+        },
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.3-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+        }
+      ],
+      "note": {
+        "zh": "同档 6.2 Astra 估值沿用 GPT-6 Astra。官方称可用量增至 3 倍，本站取不变与 3 倍之间的 2 倍情景。没有可核验的单模型整周 token 记录。 Business Standard 按月付每席计。因官方五小时消息区间与 Plus 相同，暂借 Plus 周用量，未验证整周相等。",
+        "en": "The 6.2 baseline carries GPT-6 Astra forward. We model 2×, midway between flat usage and the announced 3× uplift. No verified single-model week. Monthly per Standard seat. Matching five-hour message ranges motivate a Plus proxy. Weekly parity is unverified.",
+        "ja": "6.2の基準は GPT-6 Astra から引き継ぎ。横ばいと公表値3倍の中間の2倍を仮定。単独モデルの週次記録は未確認。 Standard の月払い1席分。5時間の目安が同じ Plus を仮採用。週枠の一致は未確認。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-standard:gpt-6.2-astra",
+      "planId": "chatgpt_business_standard_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_standard"
+      ],
+      "name": "ChatGPT Business Standard",
+      "model": "gpt-6.2-astra",
+      "monthlyUsd": 25,
+      "confidence": "low",
+      "sampleDate": "2026-09-11",
+      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-astra",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.4,
+        "input": 8,
+        "output": 40,
+        "cacheWrite": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.2-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Business Standard 按月付每席计。因官方五小时消息区间与 Plus 相同，暂借 Plus 周用量，未验证整周相等。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Monthly per Standard seat. Matching five-hour message ranges motivate a Plus proxy. Weekly parity is unverified.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Standard の月払い1席分。5時間の目安が同じ Plus を仮採用。週枠の一致は未確認。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-standard:gpt-6.2-sol",
+      "planId": "chatgpt_business_standard_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_standard"
+      ],
+      "name": "ChatGPT Business Standard",
+      "model": "gpt-6.2-sol",
+      "monthlyUsd": 25,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.1,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.2-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Business Standard 按月付每席计。因官方五小时消息区间与 Plus 相同，暂借 Plus 周用量，未验证整周相等。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Monthly per Standard seat. Matching five-hour message ranges motivate a Plus proxy. Weekly parity is unverified.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Standard の月払い1席分。5時間の目安が同じ Plus を仮採用。週枠の一致は未確認。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-standard:gpt-6.1-terra",
+      "planId": "chatgpt_business_standard_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_standard"
+      ],
+      "name": "ChatGPT Business Standard",
+      "model": "gpt-6.1-terra",
+      "monthlyUsd": 25,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 1,
+        "output": 5,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.1-terra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Business Standard 按月付每席计。因官方五小时消息区间与 Plus 相同，暂借 Plus 周用量，未验证整周相等。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Monthly per Standard seat. Matching five-hour message ranges motivate a Plus proxy. Weekly parity is unverified.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Standard の月払い1席分。5時間の目安が同じ Plus を仮採用。週枠の一致は未確認。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-standard:gpt-6.1-sol",
+      "planId": "chatgpt_business_standard_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_standard"
+      ],
+      "name": "ChatGPT Business Standard",
+      "model": "gpt-6.1-sol",
+      "monthlyUsd": 25,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.1,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.1-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Business Standard 按月付每席计。因官方五小时消息区间与 Plus 相同，暂借 Plus 周用量，未验证整周相等。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Monthly per Standard seat. Matching five-hour message ranges motivate a Plus proxy. Weekly parity is unverified.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Standard の月払い1席分。5時間の目安が同じ Plus を仮採用。週枠の一致は未確認。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-standard:gpt-6-luna",
+      "planId": "chatgpt_business_standard_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_standard"
+      ],
+      "name": "ChatGPT Business Standard",
+      "model": "gpt-6-luna",
+      "monthlyUsd": 25,
+      "confidence": "low",
+      "sampleDate": "2026-09-28",
+      "sampleFrom": "ChatGPT Plus · gpt-6-luna",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-luna",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.01,
+        "input": 0.1,
+        "output": 0.5,
+        "cacheWrite": 0.125
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6-luna",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Business Standard 按月付每席计。因官方五小时消息区间与 Plus 相同，暂借 Plus 周用量，未验证整周相等。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Monthly per Standard seat. Matching five-hour message ranges motivate a Plus proxy. Weekly parity is unverified.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Standard の月払い1席分。5時間の目安が同じ Plus を仮採用。週枠の一致は未確認。"
+      }
+    },
+    {
+      "id": "estimate:kimi-plus-cn:kimi-k3.1-pro",
+      "planId": "kimi_plus_cn",
+      "upstreamPlanIds": [
+        "kimi_plus_cn"
+      ],
+      "name": "Kimi Plus",
+      "model": "kimi-k3.1-pro",
+      "monthlyUsd": 19,
+      "confidence": "low",
+      "sampleDate": "2026-11-28",
+      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
+        "planRatio": 0.1
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
+        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
+        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
+      }
+    },
+    {
+      "id": "estimate:kimi-pro-cn:kimi-k3.1-pro",
+      "planId": "kimi_pro_cn",
+      "upstreamPlanIds": [
+        "kimi_pro_cn"
+      ],
+      "name": "Kimi Pro",
+      "model": "kimi-k3.1-pro",
+      "monthlyUsd": 39,
+      "confidence": "low",
+      "sampleDate": "2026-11-28",
+      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
+        "planRatio": 0.5
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
+        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
+        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
+      }
+    },
+    {
+      "id": "estimate:kimi-pro-cn:kimi-k3.1-pro-highspeed",
+      "planId": "kimi_pro_cn",
+      "upstreamPlanIds": [
+        "kimi_pro_cn"
+      ],
+      "name": "Kimi Pro",
+      "model": "kimi-k3.1-pro-highspeed",
+      "monthlyUsd": 39,
+      "confidence": "low",
+      "sampleDate": "2026-11-14",
+      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro-highspeed",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro-highspeed",
+        "planRatio": 0.5
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 4,
+        "output": 20
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
+        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
+        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
+      }
+    },
+    {
+      "id": "estimate:kimi-max-cn:kimi-k3.1-pro",
+      "planId": "kimi_max_cn",
+      "upstreamPlanIds": [
+        "kimi_max_cn"
+      ],
+      "name": "Kimi Max",
+      "model": "kimi-k3.1-pro",
+      "monthlyUsd": 99,
+      "confidence": "low",
+      "sampleDate": "2026-11-28",
+      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
+        "planRatio": 0.95
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
+        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
+        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
+      }
+    },
+    {
+      "id": "estimate:kimi-max-cn:kimi-k3.1-pro-highspeed",
+      "planId": "kimi_max_cn",
+      "upstreamPlanIds": [
+        "kimi_max_cn"
+      ],
+      "name": "Kimi Max",
+      "model": "kimi-k3.1-pro-highspeed",
+      "monthlyUsd": 99,
+      "confidence": "low",
+      "sampleDate": "2026-11-14",
+      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro-highspeed",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro-highspeed",
+        "planRatio": 0.95
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 4,
+        "output": 20
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
+        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
+        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
+      }
+    },
+    {
+      "id": "estimate:kimi-ultra-cn:kimi-k3.1-pro",
+      "planId": "kimi_ultra_cn",
+      "upstreamPlanIds": [
+        "kimi_ultra_cn"
+      ],
+      "name": "Kimi Ultra",
+      "model": "kimi-k3.1-pro",
+      "monthlyUsd": 199,
+      "confidence": "low",
+      "sampleDate": "2026-11-28",
+      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
+        "planRatio": 1.9
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
+        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
+        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
+      }
+    },
+    {
+      "id": "estimate:kimi-ultra-cn:kimi-k3.1-pro-highspeed",
+      "planId": "kimi_ultra_cn",
+      "upstreamPlanIds": [
+        "kimi_ultra_cn"
+      ],
+      "name": "Kimi Ultra",
+      "model": "kimi-k3.1-pro-highspeed",
+      "monthlyUsd": 199,
+      "confidence": "low",
+      "sampleDate": "2026-11-14",
+      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro-highspeed",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro-highspeed",
+        "planRatio": 1.9
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 4,
+        "output": 20
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
+        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
+        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
+      }
+    },
+    {
+      "id": "estimate:kimi-allegro-cn:kimi-k3.1-pro",
+      "planId": "kimi_allegro_cn",
+      "upstreamPlanIds": [
+        "kimi_allegro_cn"
+      ],
+      "name": "Kimi Allegro",
+      "model": "kimi-k3.1-pro",
+      "monthlyUsd": 99,
+      "confidence": "low",
+      "sampleDate": "2026-11-28",
+      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
+        "planRatio": 1.9
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
+        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
+        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
+      }
+    },
+    {
+      "id": "estimate:kimi-allegro-cn:kimi-k3.1-pro-highspeed",
+      "planId": "kimi_allegro_cn",
+      "upstreamPlanIds": [
+        "kimi_allegro_cn"
+      ],
+      "name": "Kimi Allegro",
+      "model": "kimi-k3.1-pro-highspeed",
+      "monthlyUsd": 99,
+      "confidence": "low",
+      "sampleDate": "2026-11-14",
+      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro-highspeed",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro-highspeed",
+        "planRatio": 1.9
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 4,
+        "output": 20
+      },
+      "sources": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
+        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
+        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
+      }
+    },
+    {
+      "id": "estimate:minimax-m-plan-go-cn:minimax-m4",
+      "planId": "minimax_m_plan_go_cn",
+      "upstreamPlanIds": [
+        "minimax_m_plan_go_cn"
+      ],
+      "name": "MiniMax M Plan Go (CN)",
+      "model": "minimax-m4",
+      "monthlyUsd": 7.23,
+      "confidence": "low",
+      "sampleDate": "2026-12-04",
+      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
+      "calibration": {
+        "meter": "m4-raw-week",
+        "weeklyTokens": 69000000,
+        "planRatio": 0.3333333333333333
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "sources": [
+        {
+          "label": "Explore weekly report",
+          "url": "https://linux.do/t/topic/3298656"
+        },
+        {
+          "label": "M Plan FAQ",
+          "url": "https://platform.minimax.cn/docs/m-plan/faq"
+        },
+        {
+          "label": "M Plan CN",
+          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
+        },
+        {
+          "label": "Scale CNY pricing",
+          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
+        }
+      ],
+      "note": {
+        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
+        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
+        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
+      },
+      "monthlyCny": 49
+    },
+    {
+      "id": "estimate:minimax-m-plan-go-cn-annual:minimax-m4",
+      "planId": "minimax_m_plan_go_cn_annual",
+      "upstreamPlanIds": [
+        "minimax_m_plan_go_cn_annual"
+      ],
+      "name": "MiniMax M Plan Go (CN Annual)",
+      "model": "minimax-m4",
+      "monthlyUsd": 6.02,
+      "confidence": "low",
+      "sampleDate": "2026-12-04",
+      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
+      "calibration": {
+        "meter": "m4-raw-week",
+        "weeklyTokens": 69000000,
+        "planRatio": 0.3333333333333333
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "sources": [
+        {
+          "label": "Explore weekly report",
+          "url": "https://linux.do/t/topic/3298656"
+        },
+        {
+          "label": "M Plan FAQ",
+          "url": "https://platform.minimax.cn/docs/m-plan/faq"
+        },
+        {
+          "label": "M Plan CN",
+          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
+        },
+        {
+          "label": "Scale CNY pricing",
+          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
+        }
+      ],
+      "note": {
+        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
+        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
+        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
+      },
+      "monthlyCny": 40.833333333333336
+    },
+    {
+      "id": "estimate:minimax-m-plan-explore-cn:minimax-m4",
+      "planId": "minimax_m_plan_explore_cn",
+      "upstreamPlanIds": [
+        "minimax_m_plan_explore_cn"
+      ],
+      "name": "MiniMax M Plan Explore (CN)",
+      "model": "minimax-m4",
+      "monthlyUsd": 17.55,
+      "confidence": "low",
+      "sampleDate": "2026-12-04",
+      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
+      "calibration": {
+        "meter": "m4-raw-week",
+        "weeklyTokens": 69000000,
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "sources": [
+        {
+          "label": "Explore weekly report",
+          "url": "https://linux.do/t/topic/3298656"
+        },
+        {
+          "label": "M Plan FAQ",
+          "url": "https://platform.minimax.cn/docs/m-plan/faq"
+        },
+        {
+          "label": "M Plan CN",
+          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
+        },
+        {
+          "label": "Scale CNY pricing",
+          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
+        }
+      ],
+      "note": {
+        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
+        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
+        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
+      },
+      "monthlyCny": 119
+    },
+    {
+      "id": "estimate:minimax-m-plan-explore-cn-annual:minimax-m4",
+      "planId": "minimax_m_plan_explore_cn_annual",
+      "upstreamPlanIds": [
+        "minimax_m_plan_explore_cn_annual"
+      ],
+      "name": "MiniMax M Plan Explore (CN Annual)",
+      "model": "minimax-m4",
+      "monthlyUsd": 14.63,
+      "confidence": "low",
+      "sampleDate": "2026-12-04",
+      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
+      "calibration": {
+        "meter": "m4-raw-week",
+        "weeklyTokens": 69000000,
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "sources": [
+        {
+          "label": "Explore weekly report",
+          "url": "https://linux.do/t/topic/3298656"
+        },
+        {
+          "label": "M Plan FAQ",
+          "url": "https://platform.minimax.cn/docs/m-plan/faq"
+        },
+        {
+          "label": "M Plan CN",
+          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
+        },
+        {
+          "label": "Scale CNY pricing",
+          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
+        }
+      ],
+      "note": {
+        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
+        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
+        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
+      },
+      "monthlyCny": 99.16666666666667
+    },
+    {
+      "id": "estimate:minimax-m-plan-build-cn:minimax-m4",
+      "planId": "minimax_m_plan_build_cn",
+      "upstreamPlanIds": [
+        "minimax_m_plan_build_cn"
+      ],
+      "name": "MiniMax M Plan Build (CN)",
+      "model": "minimax-m4",
+      "monthlyUsd": 69.19,
+      "confidence": "low",
+      "sampleDate": "2026-12-04",
+      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
+      "calibration": {
+        "meter": "m4-raw-week",
+        "weeklyTokens": 69000000,
+        "planRatio": 4
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "sources": [
+        {
+          "label": "Explore weekly report",
+          "url": "https://linux.do/t/topic/3298656"
+        },
+        {
+          "label": "M Plan FAQ",
+          "url": "https://platform.minimax.cn/docs/m-plan/faq"
+        },
+        {
+          "label": "M Plan CN",
+          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
+        },
+        {
+          "label": "Scale CNY pricing",
+          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
+        }
+      ],
+      "note": {
+        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
+        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
+        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
+      },
+      "monthlyCny": 469
+    },
+    {
+      "id": "estimate:minimax-m-plan-build-cn-annual:minimax-m4",
+      "planId": "minimax_m_plan_build_cn_annual",
+      "upstreamPlanIds": [
+        "minimax_m_plan_build_cn_annual"
+      ],
+      "name": "MiniMax M Plan Build (CN Annual)",
+      "model": "minimax-m4",
+      "monthlyUsd": 57.66,
+      "confidence": "low",
+      "sampleDate": "2026-12-04",
+      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
+      "calibration": {
+        "meter": "m4-raw-week",
+        "weeklyTokens": 69000000,
+        "planRatio": 4
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "sources": [
+        {
+          "label": "Explore weekly report",
+          "url": "https://linux.do/t/topic/3298656"
+        },
+        {
+          "label": "M Plan FAQ",
+          "url": "https://platform.minimax.cn/docs/m-plan/faq"
+        },
+        {
+          "label": "M Plan CN",
+          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
+        },
+        {
+          "label": "Scale CNY pricing",
+          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
+        }
+      ],
+      "note": {
+        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
+        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
+        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
+      },
+      "monthlyCny": 390.83333333333337
+    },
+    {
+      "id": "estimate:minimax-m-plan-scale-cn:minimax-m4",
+      "planId": "minimax_m_plan_scale_cn",
+      "upstreamPlanIds": [
+        "minimax_m_plan_scale_cn"
+      ],
+      "name": "MiniMax M Plan Scale (CN)",
+      "model": "minimax-m4",
+      "monthlyUsd": 191.63,
+      "confidence": "low",
+      "sampleDate": "2026-12-04",
+      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
+      "calibration": {
+        "meter": "m4-raw-week",
+        "weeklyTokens": 69000000,
+        "planRatio": 11
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "sources": [
+        {
+          "label": "Explore weekly report",
+          "url": "https://linux.do/t/topic/3298656"
+        },
+        {
+          "label": "M Plan FAQ",
+          "url": "https://platform.minimax.cn/docs/m-plan/faq"
+        },
+        {
+          "label": "M Plan CN",
+          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
+        },
+        {
+          "label": "Scale CNY pricing",
+          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
+        }
+      ],
+      "note": {
+        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
+        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
+        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
+      },
+      "monthlyCny": 1299
+    },
+    {
+      "id": "estimate:minimax-m-plan-scale-cn-annual:minimax-m4",
+      "planId": "minimax_m_plan_scale_cn_annual",
+      "upstreamPlanIds": [
+        "minimax_m_plan_scale_cn_annual"
+      ],
+      "name": "MiniMax M Plan Scale (CN Annual)",
+      "model": "minimax-m4",
+      "monthlyUsd": 159.69,
+      "confidence": "low",
+      "sampleDate": "2026-12-04",
+      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
+      "calibration": {
+        "meter": "m4-raw-week",
+        "weeklyTokens": 69000000,
+        "planRatio": 11
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "sources": [
+        {
+          "label": "Explore weekly report",
+          "url": "https://linux.do/t/topic/3298656"
+        },
+        {
+          "label": "M Plan FAQ",
+          "url": "https://platform.minimax.cn/docs/m-plan/faq"
+        },
+        {
+          "label": "M Plan CN",
+          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
+        },
+        {
+          "label": "Scale CNY pricing",
+          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
+        }
+      ],
+      "note": {
+        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
+        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
+        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
+      },
+      "monthlyCny": 1082.5
+    },
+    {
+      "id": "estimate:chatgpt-business-premium:gpt-6.3-astra",
+      "planId": "chatgpt_business_premium_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_premium"
+      ],
+      "name": "ChatGPT Business Premium",
+      "model": "gpt-6.3-astra",
+      "monthlyUsd": 125,
+      "confidence": "low",
+      "sampleDate": "2026-09-11",
+      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-astra",
+        "planRatio": 2
+      },
+      "rates": {
+        "cache": 0.4,
+        "input": 8,
+        "output": 40,
+        "cacheWrite": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "label": "Codex user reports",
+          "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
+        },
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.3-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+        }
+      ],
+      "note": {
+        "en": "Astra uses 2× the estimated 6.2 volume, midway between flat and the announced 3×. Monthly per Premium seat. Premium offers higher usage with no five-hour limit. Lacking a weekly ratio, we keep the Standard scenario with no uplift.",
+        "zh": "Astra 按 6.2 估值的 2 倍计算，介于不变和官方所述 3 倍之间。Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
+        "ja": "Astra は横ばいと公表の3倍の中間、6.2推計値の2倍で計算。Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-premium:gpt-6.2-astra",
+      "planId": "chatgpt_business_premium_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_premium"
+      ],
+      "name": "ChatGPT Business Premium",
+      "model": "gpt-6.2-astra",
+      "monthlyUsd": 125,
+      "confidence": "low",
+      "sampleDate": "2026-09-11",
+      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-astra",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.4,
+        "input": 8,
+        "output": 40,
+        "cacheWrite": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.2-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+        }
+      ],
+      "note": {
+        "en": "Monthly per Premium seat. Premium offers higher usage with no five-hour limit. Lacking a weekly ratio, we keep the Standard scenario with no uplift.",
+        "zh": "Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
+        "ja": "Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-premium:gpt-6.2-sol",
+      "planId": "chatgpt_business_premium_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_premium"
+      ],
+      "name": "ChatGPT Business Premium",
+      "model": "gpt-6.2-sol",
+      "monthlyUsd": 125,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.1,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.2-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+        }
+      ],
+      "note": {
+        "en": "Monthly per Premium seat. Premium offers higher usage with no five-hour limit. Lacking a weekly ratio, we keep the Standard scenario with no uplift.",
+        "zh": "Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
+        "ja": "Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-premium:gpt-6.1-terra",
+      "planId": "chatgpt_business_premium_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_premium"
+      ],
+      "name": "ChatGPT Business Premium",
+      "model": "gpt-6.1-terra",
+      "monthlyUsd": 125,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.05,
+        "input": 1,
+        "output": 5,
+        "cacheWrite": 1.25
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.1-terra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+        }
+      ],
+      "note": {
+        "en": "Monthly per Premium seat. Premium offers higher usage with no five-hour limit. Lacking a weekly ratio, we keep the Standard scenario with no uplift.",
+        "zh": "Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
+        "ja": "Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-premium:gpt-6.1-sol",
+      "planId": "chatgpt_business_premium_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_premium"
+      ],
+      "name": "ChatGPT Business Premium",
+      "model": "gpt-6.1-sol",
+      "monthlyUsd": 125,
+      "confidence": "low",
+      "sampleDate": "2026-11-09",
+      "sampleFrom": "ChatGPT Plus · gpt-6.1-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6.1-sol",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.1,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6.1-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+        }
+      ],
+      "note": {
+        "en": "Monthly per Premium seat. Premium offers higher usage with no five-hour limit. Lacking a weekly ratio, we keep the Standard scenario with no uplift.",
+        "zh": "Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
+        "ja": "Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-premium:gpt-6-luna",
+      "planId": "chatgpt_business_premium_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_premium"
+      ],
+      "name": "ChatGPT Business Premium",
+      "model": "gpt-6-luna",
+      "monthlyUsd": 125,
+      "confidence": "low",
+      "sampleDate": "2026-09-28",
+      "sampleFrom": "ChatGPT Plus · gpt-6-luna",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-luna",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.01,
+        "input": 0.1,
+        "output": 0.5,
+        "cacheWrite": 0.125
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6-luna",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+        }
+      ],
+      "note": {
+        "en": "Monthly per Premium seat. Premium offers higher usage with no five-hour limit. Lacking a weekly ratio, we keep the Standard scenario with no uplift.",
+        "zh": "Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
+        "ja": "Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-10x:gpt-6-sol",
+      "planId": "chatgpt_pro_10x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_10x"
+      ],
+      "name": "ChatGPT Pro 10x",
+      "model": "gpt-6-sol",
+      "monthlyUsd": 100,
+      "confidence": "low",
+      "sampleDate": "2026-09-24",
+      "sampleFrom": "ChatGPT Plus · gpt-6-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-sol",
+        "planRatio": 10
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-20x:gpt-6-sol",
+      "planId": "chatgpt_pro_20x_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_20x"
+      ],
+      "name": "ChatGPT Pro 20x",
+      "model": "gpt-6-sol",
+      "monthlyUsd": 200,
+      "confidence": "low",
+      "sampleDate": "2026-09-24",
+      "sampleFrom": "ChatGPT Plus · gpt-6-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-sol",
+        "planRatio": 20
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 10×/20× 是本站历史档名，未叠加临时翻倍。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. 10×/20× are historical labels. No extra bonus is assumed.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 10×/20×は従来の区分。追加の倍増分は含めない。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-500:gpt-6-sol",
+      "planId": "chatgpt_pro_500_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_500"
+      ],
+      "name": "ChatGPT Pro 500",
+      "model": "gpt-6-sol",
+      "monthlyUsd": 500,
+      "confidence": "low",
+      "sampleDate": "2026-09-24",
+      "sampleFrom": "ChatGPT Plus · gpt-6-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-sol",
+        "planRatio": 20
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Pro 500 借用 $200 档的估值，不按价格放大。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Uses the $200 scenario without scaling by spend for Pro 500.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Pro 500 は価格比で増やさず、$200プランの推計を使用。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-standard:gpt-6-sol",
+      "planId": "chatgpt_business_standard_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_standard"
+      ],
+      "name": "ChatGPT Business Standard",
+      "model": "gpt-6-sol",
+      "monthlyUsd": 25,
+      "confidence": "low",
+      "sampleDate": "2026-09-24",
+      "sampleFrom": "ChatGPT Plus · gpt-6-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-sol",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-sol"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Business Standard 按月付每席计。因官方五小时消息区间与 Plus 相同，暂借 Plus 周用量，未验证整周相等。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Monthly per Standard seat. Matching five-hour message ranges motivate a Plus proxy. Weekly parity is unverified.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Standard の月払い1席分。5時間の目安が同じ Plus を仮採用。週枠の一致は未確認。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-premium:gpt-6-sol",
+      "planId": "chatgpt_business_premium_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_premium"
+      ],
+      "name": "ChatGPT Business Premium",
+      "model": "gpt-6-sol",
+      "monthlyUsd": 125,
+      "confidence": "low",
+      "sampleDate": "2026-09-24",
+      "sampleFrom": "ChatGPT Plus · gpt-6-sol",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-sol",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 0.2,
+        "input": 2,
+        "output": 10,
+        "cacheWrite": 2.5
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6-sol",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-sol"
+        }
+      ],
+      "note": {
+        "en": "Monthly per Premium seat. Premium offers higher usage with no five-hour limit. Lacking a weekly ratio, we keep the Standard scenario with no uplift.",
+        "zh": "Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
+        "ja": "Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-pro-500:gpt-6-astra",
+      "planId": "chatgpt_pro_500_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_pro_500"
+      ],
+      "name": "ChatGPT Pro 500",
+      "model": "gpt-6-astra",
+      "monthlyUsd": 500,
+      "confidence": "low",
+      "sampleDate": "2026-09-21",
+      "sampleFrom": "ChatGPT Pro 20x · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_pro_20x::gpt-6-astra",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 1,
+        "input": 10,
+        "cacheWrite": 12.5,
+        "output": 50
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Pro tiers",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "label": "gpt-6-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-astra"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Pro 500 借用 $200 档的估值，不按价格放大。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Uses the $200 scenario without scaling by spend for Pro 500.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Pro 500 は価格比で増やさず、$200プランの推計を使用。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-standard:gpt-6-astra",
+      "planId": "chatgpt_business_standard_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_standard"
+      ],
+      "name": "ChatGPT Business Standard",
+      "model": "gpt-6-astra",
+      "monthlyUsd": 25,
+      "confidence": "low",
+      "sampleDate": "2026-09-11",
+      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-astra",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 1,
+        "input": 10,
+        "cacheWrite": 12.5,
+        "output": 50
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-astra"
+        }
+      ],
+      "note": {
+        "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 Business Standard 按月付每席计。因官方五小时消息区间与 Plus 相同，暂借 Plus 周用量，未验证整周相等。",
+        "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. Monthly per Standard seat. Matching five-hour message ranges motivate a Plus proxy. Weekly parity is unverified.",
+        "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 Standard の月払い1席分。5時間の目安が同じ Plus を仮採用。週枠の一致は未確認。"
+      }
+    },
+    {
+      "id": "estimate:chatgpt-business-premium:gpt-6-astra",
+      "planId": "chatgpt_business_premium_estimate",
+      "upstreamPlanIds": [
+        "chatgpt_business_premium"
+      ],
+      "name": "ChatGPT Business Premium",
+      "model": "gpt-6-astra",
+      "monthlyUsd": 125,
+      "confidence": "low",
+      "sampleDate": "2026-09-11",
+      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "chatgpt_plus::gpt-6-astra",
+        "planRatio": 1
+      },
+      "rates": {
+        "cache": 1,
+        "input": 10,
+        "cacheWrite": 12.5,
+        "output": 50
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Codex plan limits",
+          "url": "https://developers.openai.com/codex/pricing"
+        },
+        {
+          "label": "Business seats",
+          "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+        },
+        {
+          "label": "gpt-6-astra",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6-astra"
+        }
+      ],
+      "note": {
+        "en": "Monthly per Premium seat. Premium offers higher usage with no five-hour limit. Lacking a weekly ratio, we keep the Standard scenario with no uplift.",
+        "zh": "Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
+        "ja": "Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
       }
     }
-  ]
+  ],
+  "weeklySamples": [
+    {
+      "id": "claude_pro::claude-sonnet-5.5",
+      "expectedDate": "2026-09-22~2026-09-27",
+      "expectedTokens": 6108000000,
+      "start": "2026-12-06",
+      "end": "2026-12-08",
+      "confidence": "medium",
+      "expectedBlend": 0.2095,
+      "cacheWrite": 2.5,
+      "segments": [
+        {
+          "pp": 22,
+          "worthUsd": 44.088429
+        }
+      ],
+      "sources": [
+        {
+          "label": "claude-pro-sonnet55-maintainer-2026-12-08",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/claude-pro-sonnet55-maintainer-2026-12-08.json"
+        }
+      ],
+      "note": {
+        "zh": "Claude Desktop 的周表从 9% 到 31%。929 次 Sonnet 和 1 次 Opus（约 $0.22），实际写入按 1 小时计价，换算用 5 分钟写价。读数误差 ±1 个百分点对应约 36.6–40.1 亿。",
+        "en": "Claude Desktop weekly meter rose from 9% to 31% over 929 Sonnet calls and one Opus call (~$0.22). Observed writes used 1h pricing, normalized writes use 5m. A one-point reading error gives 3.66–4.01B.",
+        "ja": "Claude Desktop の週枠は9%から31%へ。Sonnet 929回と Opus 1回（約$0.22）。実測は1時間書込、換算は5分書込。読み取り誤差±1ポイントで36.6〜40.1億。"
+      }
+    },
+    {
+      "id": "google_ai_pro_us::gemini-4-neon",
+      "expectedDate": "2026-11-20",
+      "expectedTokens": 691000000,
+      "start": "2026-11-20",
+      "end": "2026-12-03",
+      "confidence": "medium",
+      "expectedBlend": 0.495,
+      "segments": [
+        {
+          "pp": 37,
+          "worthUsd": 31.631193
+        },
+        {
+          "pp": 72,
+          "worthUsd": 64.171645
+        }
+      ],
+      "sources": [
+        {
+          "label": "google-ai-pro-neon-community-issue279-2026-12-02",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/google-ai-pro-neon-community-issue279-2026-12-02.json"
+        },
+        {
+          "label": "local-samples-round2-2026-11-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round2-2026-11-20.json"
+        }
+      ],
+      "note": {
+        "zh": "两个账号分别用了周额度的 37% 和 72%。合并等价金额与用量，保持本站 90% 缓存读口径。",
+        "en": "Two accounts used 37% and 72% of their weekly meters. Pooled API value and usage retain the 90% cache-read mix.",
+        "ja": "2アカウントの週枠消費率は37%と72%。API相当額と消費率を合算し、キャッシュ読込90%で換算。"
+      }
+    },
+    {
+      "id": "google_ai_ultra_5x_us::gemini-4-neon",
+      "expectedDate": "2026-11-23~2026-11-25",
+      "expectedTokens": 4306000000,
+      "start": "2026-11-23",
+      "end": "2026-12-05",
+      "confidence": "high",
+      "expectedBlend": 0.495,
+      "segments": [
+        {
+          "pp": 36,
+          "worthUsd": 191.83576
+        },
+        {
+          "pp": 100,
+          "worthUsd": 529.317607
+        },
+        {
+          "pp": 72,
+          "worthUsd": 394.031176
+        }
+      ],
+      "sources": [
+        {
+          "label": "local-samples-round6-2026-12-05",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round6-2026-12-05.json"
+        },
+        {
+          "label": "local-samples-round5-2026-11-25",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round5-2026-11-25.json"
+        }
+      ],
+      "note": {
+        "zh": "合并三段周表截图与日志（36%、100%、72%），维持 90% 缓存读。排除重置前的调用及缺少云端记录的 Ultra 20× 样本。",
+        "en": "Three weekly meter captures and logs (36%, 100%, 72%) at a 90% cache-read mix. Excludes pre-reset calls and the incomplete Ultra 20× cloud log.",
+        "ja": "週枠の画像とログ3件（36%、100%、72%）を集計し、キャッシュ読込90%で換算。リセット前の呼び出しと不完全な Ultra 20× の記録は除外。"
+      }
+    }
+  ],
+  "factory": {
+    "multipliers": {
+      "claude-opus-5.5": 1.6,
+      "claude-fable-5.2": 3.2,
+      "claude-sonnet-5.5": 0.8,
+      "gpt-6.3-astra": 3.2,
+      "gpt-6.2-astra": 3.2,
+      "gpt-6.2-sol": 0.8,
+      "gpt-6.1-sol": 0.8,
+      "gpt-6.1-terra": 0.4,
+      "gemini-4-neon": 1.2,
+      "gemini-4-hydrogen": 0.6,
+      "gemini-4-carbon": 1.6,
+      "kimi-k3.1-pro": 0.8
+    },
+    "plans": [
+      {
+        "planId": "droid_pro",
+        "name": "Droid Pro",
+        "monthlyUsd": 20,
+        "models": [
+          "claude-fable-5.2",
+          "claude-sonnet-5.5",
+          "gpt-6.3-astra",
+          "gpt-6.2-astra",
+          "gpt-6.2-sol",
+          "gpt-6.1-sol",
+          "gpt-6.1-terra",
+          "gemini-4-neon",
+          "gemini-4-hydrogen",
+          "gemini-4-carbon",
+          "kimi-k3.1-pro"
+        ]
+      },
+      {
+        "planId": "droid_plus",
+        "name": "Droid Plus",
+        "monthlyUsd": 100,
+        "models": [
+          "claude-opus-5.5",
+          "claude-fable-5.2",
+          "claude-sonnet-5.5",
+          "gpt-6.3-astra",
+          "gpt-6.2-astra",
+          "gpt-6.2-sol",
+          "gpt-6.1-sol",
+          "gpt-6.1-terra",
+          "gemini-4-neon",
+          "gemini-4-hydrogen",
+          "gemini-4-carbon",
+          "kimi-k3.1-pro"
+        ]
+      },
+      {
+        "planId": "droid_max",
+        "name": "Droid Max",
+        "monthlyUsd": 200,
+        "models": [
+          "claude-fable-5.2",
+          "gpt-6.3-astra",
+          "gpt-6.2-astra",
+          "gpt-6.2-sol",
+          "gpt-6.1-sol",
+          "gpt-6.1-terra",
+          "gemini-4-neon",
+          "gemini-4-hydrogen",
+          "gemini-4-carbon",
+          "kimi-k3.1-pro"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Factory model multipliers",
+        "url": "https://docs.factory.com/docs/models"
+      },
+      {
+        "label": "Factory plan ratios",
+        "url": "https://factory.ai/pricing"
+      },
+      {
+        "label": "Droid Plus report",
+        "url": "https://linux.do/t/topic/3184325"
+      }
+    ],
+    "note": {
+      "zh": "沿用同档 Opus 月池与负载，模型共享额度，不能相加。未使用限时优惠。",
+      "en": "Same-plan Opus workload and shared monthly budget. Model totals cannot be added. No promotions included.",
+      "ja": "同一プランの Opus の負荷と月間共有枠で試算。モデルごとの合算不可。期間限定特典は除外。"
+    },
+    "plusNote": {
+      "zh": "Plus 用官方约 5 倍 Pro 估算，月池约合 $450 Opus 用量。单个用户自报约 $1,000，缺完整日志，取较低值。各模型共享。",
+      "en": "Plus uses the published ~5× Pro ratio (~$450 of Opus usage). One account reported ~$1,000 without a complete log. We use the lower shared pool.",
+      "ja": "Plus は公表値の Pro 約5倍（Opus 約$450相当）。1件の報告は約$1,000だが完全なログがなく、低い方を採用。全モデルで共有。"
+    }
+  }
 }

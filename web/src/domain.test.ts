@@ -764,6 +764,8 @@ test("Chart search AND-matches plan, channel and model fields and dedupes points
   const expected = adopted
     .filter((a) => a.plan_id.startsWith("kimi_") && a.currency === "CNY" && Number(a.price) === 199)
     .map((a) => `${a.plan_id}::${a.served_model}`)
+    .concat(data.points.filter(p=>p.price_origin==="maintained-estimate" && p.channel==="Kimi" &&
+      p.currency==="CNY" && p.original_price===199).map(p=>p.id))
     .filter((id) => scoredOnBoard.has(id))
     .sort();
   assert.ok(expected.length);

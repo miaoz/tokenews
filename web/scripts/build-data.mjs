@@ -54,6 +54,15 @@ for (const file of codingPlans.evidenceFiles) {
   await copyFile(path.resolve(root, '../data/coding-plans', file), path.join(out, 'evidence', `coding-plans-${file}`));
 }
 await writeFile(path.join(out, "subscription-estimates.json"), JSON.stringify(subscriptionEstimates));
+await writeFile(path.join(out, "subscription-coverage.json"), JSON.stringify({
+  checkedAt: subscriptionEstimates.checkedAt,
+  rows: data.points.filter(p=>p.billing==="subscription").map(p=>({
+    id:p.id,channel:p.channel,plan:p.plan,planId:p.plan_id,model:p.model,
+    basis:p.data_date_kind,date:p.data_date,anchor:p.data_date_from,
+    confidence:p.confidence,monthlyTokens:p.monthly_tokens,workload:p.workload,
+    sources:p.evidence
+  }))
+}));
 for (const file of subscriptionEstimates.evidenceFiles) {
   await copyFile(path.resolve(root, "../data/subscription-estimates", file), path.join(out, "evidence", `subscription-estimates-${file}`));
 }

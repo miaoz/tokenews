@@ -72,7 +72,8 @@ export function apiPriceReference(data: SiteData, model: string, asOf = new Date
         ? (mix.cache * cachedInput + mix.input * freshInput + mix.output * output) / conversion : null,
     };
   }
-  const points = data.points.filter((p) => p.model === model).sort((a, b) =>
+  // Quota scenarios carry calculation inputs, not independent API references.
+  const points = data.points.filter((p) => p.model === model && p.price_origin !== "maintained-estimate").sort((a, b) =>
     a.real_usd_per_mtok - b.real_usd_per_mtok || (a.price_usd ?? 0) - (b.price_usd ?? 0));
   const point = points.find((p) => p.billing === "metered" && p.list_price) ?? points.find((p) => p.list_price);
   if (!point?.list_price) return null;

@@ -120,7 +120,8 @@ export function priceCoverage(catalog, points, models = []) {
   const rows = [...groups].sort(([a], [b]) => a.localeCompare(b)).map(([model, records]) => {
     const local = Object.hasOwn(catalog.models, model) ? catalog.models[model] : undefined;
     const variant = local?.variants.find((v) => v.id === local.defaultVariant);
-    const upstream = [...new Map(records.filter((p) => p.list_price).map((p) => [JSON.stringify(p.list_price), p.list_price])).values()];
+    const upstream = [...new Map(records.filter((p) => p.list_price && p.price_origin !== "maintained-estimate")
+      .map((p) => [JSON.stringify(p.list_price), p.list_price])).values()];
     return {
       model, provider: local?.provider ?? records[0]?.vendor ?? makers.get(model) ?? null, records: records.length,
       status: local ? "maintained" : upstream.length ? "upstream-only" : "missing",

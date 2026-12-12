@@ -1,0 +1,310 @@
+{
+  "checkedAt": "2026-12-11",
+  "weeklySamples": [
+    {
+      "id": "claude_pro::claude-sonnet-5.5",
+      "expectedDate": "2026-09-22~2026-09-27",
+      "expectedTokens": 6108000000,
+      "start": "2026-12-06",
+      "end": "2026-12-08",
+      "confidence": "medium",
+      "expectedBlend": 0.2095,
+      "cacheWrite": 2.5,
+      "segments": [
+        {
+          "pp": 22,
+          "worthUsd": 44.088429
+        }
+      ],
+      "sources": [
+        {
+          "label": "claude-pro-sonnet55-maintainer-2026-12-08",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/claude-pro-sonnet55-maintainer-2026-12-08.json"
+        }
+      ],
+      "note": {
+        "zh": "Claude Desktop 的周表从 9% 到 31%。929 次 Sonnet 和 1 次 Opus（约 $0.22），实际写入按 1 小时计价，换算用 5 分钟写价。读数误差 ±1 个百分点对应约 36.6–40.1 亿。",
+        "en": "Claude Desktop weekly meter rose from 9% to 31% over 929 Sonnet calls and one Opus call (~$0.22). Observed writes used 1h pricing, normalized writes use 5m. A one-point reading error gives 3.66–4.01B.",
+        "ja": "Claude Desktop の週枠は9%から31%へ。Sonnet 929回と Opus 1回（約$0.22）。実測は1時間書込、換算は5分書込。読み取り誤差±1ポイントで36.6〜40.1億。"
+      }
+    },
+    {
+      "id": "google_ai_pro_us::gemini-4-neon",
+      "expectedDate": "2026-11-20",
+      "expectedTokens": 691000000,
+      "start": "2026-11-20",
+      "end": "2026-12-03",
+      "confidence": "medium",
+      "expectedBlend": 0.495,
+      "segments": [
+        {
+          "pp": 37,
+          "worthUsd": 31.631193
+        },
+        {
+          "pp": 72,
+          "worthUsd": 64.171645
+        }
+      ],
+      "sources": [
+        {
+          "label": "google-ai-pro-neon-community-issue279-2026-12-02",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/google-ai-pro-neon-community-issue279-2026-12-02.json"
+        },
+        {
+          "label": "local-samples-round2-2026-11-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round2-2026-11-20.json"
+        }
+      ],
+      "note": {
+        "zh": "两个账号分别用了周额度的 37% 和 72%。合并等价金额与用量，保持本站 90% 缓存读口径。",
+        "en": "Two accounts used 37% and 72% of their weekly meters. Pooled API value and usage retain the 90% cache-read mix.",
+        "ja": "2アカウントの週枠消費率は37%と72%。API相当額と消費率を合算し、キャッシュ読込90%で換算。"
+      }
+    },
+    {
+      "id": "google_ai_ultra_5x_us::gemini-4-neon",
+      "expectedDate": "2026-11-23~2026-11-25",
+      "expectedTokens": 4306000000,
+      "start": "2026-11-23",
+      "end": "2026-12-05",
+      "confidence": "high",
+      "expectedBlend": 0.495,
+      "segments": [
+        {
+          "pp": 36,
+          "worthUsd": 191.83576
+        },
+        {
+          "pp": 100,
+          "worthUsd": 529.317607
+        },
+        {
+          "pp": 72,
+          "worthUsd": 394.031176
+        }
+      ],
+      "sources": [
+        {
+          "label": "local-samples-round6-2026-12-05",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round6-2026-12-05.json"
+        },
+        {
+          "label": "local-samples-round5-2026-11-25",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round5-2026-11-25.json"
+        }
+      ],
+      "note": {
+        "zh": "合并三段周表截图与日志（36%、100%、72%），维持 90% 缓存读。排除重置前的调用及缺少云端记录的 Ultra 20× 样本。",
+        "en": "Three weekly meter captures and logs (36%, 100%, 72%) at a 90% cache-read mix. Excludes pre-reset calls and the incomplete Ultra 20× cloud log.",
+        "ja": "週枠の画像とログ3件（36%、100%、72%）を集計し、キャッシュ読込90%で換算。リセット前の呼び出しと不完全な Ultra 20× の記録は除外。"
+      }
+    }
+  ],
+  "openai": {
+    "sources": [
+      {
+        "label": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+        "label": "Codex plan limits",
+        "url": "https://developers.openai.com/codex/pricing"
+      },
+      {
+        "label": "Pro tiers",
+        "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+      },
+      {
+        "label": "Business seats",
+        "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business"
+      },
+      {
+        "label": "Codex user reports",
+        "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
+      },
+      {
+        "label": "Pro Lite mixed week",
+        "url": "https://linux.do/t/topic/3150323/7"
+      },
+      {
+        "label": "Plus windows",
+        "url": "https://community.openai.com/t/codex-quota-consumption-since-nov-26-a-documented-analysis-of-761-model-calls-on-plus/1422616"
+      }
+    ],
+    "note": "Astra 6.3 has short-window percentages without a matching single-model week. The 2x scenario is a judgment, not a measured uplift. Vary 1x to 3x the 6.2 baseline for sensitivity. A 99% Pro Lite report mixed 2.81B Sol 6.2 with 405.79M Sol 6.1 and others. No conversion to a pure-model week."
+  },
+  "factory": {
+    "multipliers": {
+      "claude-opus-5.5": 1.6,
+      "claude-fable-5.2": 3.2,
+      "claude-sonnet-5.5": 0.8,
+      "gpt-6.3-astra": 3.2,
+      "gpt-6.2-astra": 3.2,
+      "gpt-6.2-sol": 0.8,
+      "gpt-6.1-sol": 0.8,
+      "gpt-6.1-terra": 0.4,
+      "gemini-4-neon": 1.2,
+      "gemini-4-hydrogen": 0.6,
+      "gemini-4-carbon": 1.6,
+      "kimi-k3.1-pro": 0.8
+    },
+    "plans": [
+      {
+        "planId": "droid_pro",
+        "name": "Droid Pro",
+        "monthlyUsd": 20,
+        "models": [
+          "claude-fable-5.2",
+          "claude-sonnet-5.5",
+          "gpt-6.3-astra",
+          "gpt-6.2-astra",
+          "gpt-6.2-sol",
+          "gpt-6.1-sol",
+          "gpt-6.1-terra",
+          "gemini-4-neon",
+          "gemini-4-hydrogen",
+          "gemini-4-carbon",
+          "kimi-k3.1-pro"
+        ]
+      },
+      {
+        "planId": "droid_plus",
+        "name": "Droid Plus",
+        "monthlyUsd": 100,
+        "models": [
+          "claude-opus-5.5",
+          "claude-fable-5.2",
+          "claude-sonnet-5.5",
+          "gpt-6.3-astra",
+          "gpt-6.2-astra",
+          "gpt-6.2-sol",
+          "gpt-6.1-sol",
+          "gpt-6.1-terra",
+          "gemini-4-neon",
+          "gemini-4-hydrogen",
+          "gemini-4-carbon",
+          "kimi-k3.1-pro"
+        ]
+      },
+      {
+        "planId": "droid_max",
+        "name": "Droid Max",
+        "monthlyUsd": 200,
+        "models": [
+          "claude-fable-5.2",
+          "gpt-6.3-astra",
+          "gpt-6.2-astra",
+          "gpt-6.2-sol",
+          "gpt-6.1-sol",
+          "gpt-6.1-terra",
+          "gemini-4-neon",
+          "gemini-4-hydrogen",
+          "gemini-4-carbon",
+          "kimi-k3.1-pro"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Factory model multipliers",
+        "url": "https://docs.factory.com/docs/models"
+      },
+      {
+        "label": "Factory plan ratios",
+        "url": "https://factory.ai/pricing"
+      },
+      {
+        "label": "Droid Plus report",
+        "url": "https://linux.do/t/topic/3184325"
+      }
+    ],
+    "note": {
+      "zh": "沿用同档 Opus 月池与负载，模型共享额度，不能相加。未使用限时优惠。",
+      "en": "Same-plan Opus workload and shared monthly budget. Model totals cannot be added. No promotions included.",
+      "ja": "同一プランの Opus の負荷と月間共有枠で試算。モデルごとの合算不可。期間限定特典は除外。"
+    },
+    "plusNote": {
+      "zh": "Plus 用官方约 5 倍 Pro 估算，月池约合 $450 Opus 用量。单个用户自报约 $1,000，缺完整日志，取较低值。各模型共享。",
+      "en": "Plus uses the published ~5× Pro ratio (~$450 of Opus usage). One account reported ~$1,000 without a complete log. We use the lower shared pool.",
+      "ja": "Plus は公表値の Pro 約5倍（Opus 約$450相当）。1件の報告は約$1,000だが完全なログがなく、低い方を採用。全モデルで共有。"
+    }
+  },
+  "kimi": {
+    "sources": [
+      {
+        "label": "Kimi K3.1 Pro",
+        "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
+      },
+      {
+        "label": "Kimi membership",
+        "url": "https://www.kimi.com/help/membership/membership-pricing"
+      },
+      {
+        "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+        "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+      },
+      {
+        "label": "kimi-v2-plans-round1-2026-10-26",
+        "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+      },
+      {
+        "label": "Allegro tests",
+        "url": "https://linux.do/t/topic/3070992"
+      }
+    ],
+    "allegro5hPerMillion": {
+      "fresh": 0.144,
+      "cache": 0.00075,
+      "output": 1.156
+    },
+    "allegretto5hPerMillion": {
+      "fresh": 0.281,
+      "cache": 0.001407,
+      "output": 2.247
+    },
+    "note": "97/2.5/0.5 mix gives a ratio of ~1.94. Round down to 1.9. Use the existing K3 relative tier assumptions, including Moderato at 1/5 Allegretto. Exclude Plus Highspeed."
+  },
+  "miniMax": {
+    "sources": [
+      {
+        "label": "Explore weekly report",
+        "url": "https://linux.do/t/topic/3298656"
+      },
+      {
+        "label": "M Plan FAQ",
+        "url": "https://platform.minimax.cn/docs/m-plan/faq"
+      },
+      {
+        "label": "M Plan CN",
+        "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
+      },
+      {
+        "label": "Scale CNY pricing",
+        "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
+      }
+    ],
+    "annualExplore": {
+      "reportedM": 154,
+      "previousM": 10,
+      "otherM": 6,
+      "weeklyAllocations": 2,
+      "weeklyM": 69
+    },
+    "note": "Single user, mixed workload. Scale monthly CNY 1299 from secondary listing. Annual fee = ten months."
+  },
+  "openCode": {
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "step5": {
+      "monthly_usage": {
+        "go": 60,
+        "go-plus": 180,
+        "go-teams": 65
+      },
+      "training": false,
+      "zdr": true,
+      "limited_regions": false,
+      "featured": true
+    }
+  }
+}

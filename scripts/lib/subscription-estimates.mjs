@@ -25,9 +25,42 @@ export function mergeSubscriptionEstimates(data, manifest) {
     if ((data.supersededPoints ?? []).some(p=>p.id===a.id)) fail(`archive ID collision: ${a.id}`);
     archiveIds.add(a.id); archives.push(point);
   }
+  // Pool by consumed weekly percentage points before deriving sibling models.
+  // Preserve the original row for audit and the stable active ID for mappings.
+  for (const s of manifest.weeklySamples ?? []) {
+    const p = data.points.find(p=>p.id===s.id);
+    if (!p || p.billing!=='subscription' || p.id!==p.plan_id+'::'+p.model || p.data_date!==s.expectedDate || p.monthly_tokens!==s.expectedTokens ||
+        archiveIds.has(s.id) || (data.supersededPoints ?? []).some(a=>a.id===s.id) ||
+        !date(s.start) || !date(s.end) || s.start>s.end || s.end>manifest.checkedAt ||
+        !['medium','high'].includes(s.confidence) || !bilingual(s.note) ||
+        !Array.isArray(s.segments) || !s.segments.length || s.segments.some(a=>!positive(a.pp)||a.pp>100||!positive(a.worthUsd)) ||
+        !s.sources?.length || s.sources.some(a=>!https(a.url)||!text(a.label))) fail(`invalid weekly sample: ${s.id}`);
+    const gem = data.conventions.geminiTokenMix;
+    const rates = p.list_price;
+    const blend = p.workload==='gemini' && gem?.cache===.9 && gem.input===.095 && gem.output===.005
+      ? gem.cache*rates.cached + gem.input*rates.input + gem.output*rates.output
+      : p.workload==='anthropic' && positive(s.cacheWrite)
+        ? mix.cache*rates.cached + mix.cacheWrite*s.cacheWrite + mix.output*rates.output : null;
+    if (!positive(blend) || Math.abs(blend-s.expectedBlend)>1e-9 || !positive(s.expectedBlend)) fail(`sample pricing changed: ${s.id}`);
+    const pp = s.segments.reduce((n,a)=>n+a.pp,0);
+    const total = s.segments.reduce((n,a)=>n+a.worthUsd,0);
+    const worth = total * 100 / pp * data.conventions.monthWeeks;
+    const mt = worth / blend;
+    const formula = `$${total.toFixed(6)} ÷ ${pp}% × 4 ÷ $${blend.toFixed(4)}/MTok ≈ ${mt.toFixed(1)} MTok`;
+    const zh = `${s.note.zh} 按四周折算每月用量，${formula}。`;
+    const en = `${s.note.en} Four-week equivalent of weekly usage, ${formula}.`;
+    const ja = `${s.note.ja ?? s.note.en} 4週間換算で ${formula}。`;
+    const row = {...p, monthly_tokens:mt*1e6, monthly_yi:mt/100, real_usd_per_mtok:p.price_usd/mt,
+      list_blended_usd_per_mtok:blend, d:p.price_usd/worth, confidence:s.confidence,
+      data_date:s.start+'~'+s.end, data_date_kind:'sample', data_date_from:null,
+      source:s.sources[0].url, source_en:s.sources[0].url, evidence:s.sources,
+      note:zh, note_en:en, note_ja:ja, decision_note:zh, decision_note_en:en, decision_note_ja:ja};
+    archives.push(p);
+    data = {...data,points:data.points.map(a=>a===p ? row : a)};
+  }
   const pairs = new Set(data.points.map(p=>`${p.plan_id ?? p.id.split('::')[0]}::${p.model}`));
   const added = [];
-  for (const e of manifest.entries) {
+  for (const e of [...manifest.entries,...factoryEstimates(data,manifest.factory,fail)]) {
     const c=e.calibration, rates=e.rates, model=models.get(e.model);
     if (!text(e.id) || !text(e.planId) || !text(e.name) || !text(e.sampleFrom) || !model || !positive(e.monthlyUsd) ||
         (e.channel !== undefined && (!text(e.channel) || e.channel !== e.channel.trim())) ||
@@ -54,6 +87,34 @@ export function mergeSubscriptionEstimates(data, manifest) {
       en=`Sample-based quota estimate, not an official or guaranteed allowance. Fable weekly sub-meter already includes its allocation cap; no additional halving. Monthly normalized tokens = sample API worth $${c.sampleWorthUsd} / ${c.quotaFraction} × ${c.monthWeeks} weeks × plan ratio ${c.planRatio} / $${blend}/MTok × 1,000,000. Anthropic comparison mix: 97% cache reads, 2.5% 5-minute cache writes, 0.5% output; not raw tokens. Session limits, resets and cross-plan charging can reduce usable quota. ${e.note.en}`;
       zh=`基于样本推算的额度，不是官方或保证额度。Fable 子周表已含分配上限，不再次折半。月标准 token = 样本 API 价值 $${c.sampleWorthUsd} ÷ ${c.quotaFraction} × ${c.monthWeeks} 周 × 套餐倍率 ${c.planRatio} ÷ $${blend}/MTok × 1,000,000。Anthropic 比较负载：97% 缓存读、2.5% 五分钟缓存写、0.5% 输出；不是原始 token。会话限制、重置及跨套餐扣费差异可能降低实际可用量。${e.note.zh}`;
       ja=`サンプルに基づく上限推計であり、公式または保証された利用枠ではありません。Fable の週間サブメーターには割り当て上限が含まれているため、重ねて半減しません。月間標準換算トークン数 = サンプル API 相当額 $${c.sampleWorthUsd} ÷ ${c.quotaFraction} × ${c.monthWeeks} 週 × プラン倍率 ${c.planRatio} ÷ $${blend}/MTok × 1,000,000。Anthropic 比較負荷：キャッシュ読込 97%・5分キャッシュ書込 2.5%・出力 0.5%（生トークンではありません）。セッション制限やリセット、プラン横断課金により実際の利用可能量は下がる場合があります。${e.note.ja ?? e.note.en}`;
+    } else if (c?.meter === 'factory') {
+      const anchor = data.points.find(p=>p.id===c.anchorPointId);
+      if (anchor?.channel!=='Factory' || anchor.model!=='claude-opus-5.5' || anchor.data_date_kind!=='sample' ||
+          e.channel!=='Factory' || e.confidence!=='low' || !positive(c.multiplier) ||
+          (e.planId==='droid_plus' ? anchor.plan_id!=='droid_pro' : anchor.plan_id!==e.planId || anchor.price_usd!==e.monthlyUsd))
+        fail(`invalid Factory anchor: ${e.id}`);
+      const ratio=e.planId==='droid_plus' ? 5 : 1;
+      tokens=anchor.monthly_tokens*ratio*1.6/c.multiplier;
+      price=e.monthlyUsd*1e6/tokens;
+      workload=anchor.workload;
+      blend=null;
+      const formula=`${anchor.plan} Opus 5.5 (${anchor.monthly_tokens/1e6}M) × ${ratio} × 1.6 ÷ ${c.multiplier}`;
+      en=`Estimated from Factory usage multipliers, ${formula}. ${e.note.en}`;
+      zh=`按 Factory 模型消耗倍率估算，${formula}。${e.note.zh}`;
+      ja=`Factory の消費倍率による推計、${formula}。${e.note.ja}`;
+    } else if (c?.meter === 'm4-raw-week') {
+      if (e.model!=='minimax-m4' || e.confidence!=='low' || !positive(c.weeklyTokens) || !positive(c.planRatio) ||
+          Object.keys(c).some(k=>!['meter','weeklyTokens','planRatio'].includes(k)) ||
+          ![rates?.input,rates?.cache,rates?.output].every(positive)) fail(`invalid raw sample: ${e.id}`);
+      tokens=c.weeklyTokens*data.conventions.monthWeeks*c.planRatio;
+      workload='measured';
+      price=e.monthlyUsd*1e6/tokens;
+      // The report has no cache split. Do not imply a known API-equivalent value.
+      blend=null;
+      const calc=`${c.weeklyTokens/1e6}M × 4 × ${c.planRatio.toFixed(3)} ≈ ${(tokens/1e6).toFixed(0)}M`;
+      en=`${e.note.en} Estimated raw tokens per four weeks, ${calc}.`;
+      zh=`${e.note.zh} 四周原始 token 估算为 ${calc}。`;
+      ja=`${e.note.ja ?? e.note.en} 4週間の生トークン推計は ${calc}。`;
     } else if (c?.meter === 'anchor-pool') {
       const std = data.conventions?.standardTokenMix;
       if (std?.cache !== .97 || std.input !== .025 || std.output !== .005) fail('normalization conventions changed');
@@ -133,13 +194,15 @@ export function mergeSubscriptionEstimates(data, manifest) {
       fail(`invalid calibration: ${e.id}`);
     }
 
-    if (![worth,tokens,price].every(positive)) fail(`non-finite derived value: ${e.id}`);
+    if (![tokens,price].every(positive) || (blend!==null && !positive(worth))) fail(`non-finite derived value: ${e.id}`);
+    const local=localPlanPrice(data,e);
     added.push({id:e.id,plan_id:e.planId,plan:e.name,plan_en:e.name,model:e.model,model_display:model.name,
-      vendor:model.maker,channel:e.channel??model.maker,label:`${model.name} · ${e.name}`,billing:'subscription',
+      vendor:model.maker,channel:e.channel??model.maker,label:`${model.name} · ${local.plan??e.name}`,billing:'subscription',
       price_origin:'maintained-estimate',quota_is_estimated:true,confidence:e.confidence,tier:'main',
       price_usd:e.monthlyUsd,original_price:e.monthlyUsd,currency:'USD',monthly_tokens:tokens,monthly_yi:tokens/1e8,
-      real_usd_per_mtok:price,list_blended_usd_per_mtok:blend,list_price:{cached:rates.cache,input:rates.input,output:rates.output,currency:'USD'},
-      workload,d:e.monthlyUsd/worth,unmetered:false,promo_until:e.promoUntil??null,
+      real_usd_per_mtok:price,list_blended_usd_per_mtok:blend,list_price:rates ? {cached:rates.cache,input:rates.input,output:rates.output,currency:'USD'} : null,
+      ...local,
+      workload,d:blend===null ? null : e.monthlyUsd/worth,unmetered:false,promo_until:e.promoUntil??null,
       data_date:e.sampleDate,data_date_kind:'derived',data_date_from:e.sampleFrom,
       source:e.sources[0].url,source_en:e.sources[0].url,note:zh,note_en:en,note_ja:ja,decision_note:zh,decision_note_en:en,decision_note_ja:ja,
       evidence:[...e.sources.map(s=>({...s})),...manifest.evidenceFiles.map(f=>({label:f,url:`/data/evidence/subscription-estimates-${f}`}))]});
@@ -149,4 +212,34 @@ export function mergeSubscriptionEstimates(data, manifest) {
     supersededPoints:[...(data.supersededPoints ?? []),...archives],
     subscriptionEstimatesUpdatedAt:manifest.checkedAt,
     subscriptionEstimateArchiveReviews:manifest.archivedPointIds.map(a=>({...a,reason:{...a.reason}}))};
+}
+
+function localPlanPrice(data,e) {
+  const sibling = data.points.find(p=>p.plan_id===e.planId && p.currency==='CNY');
+  if (sibling && sibling.price_usd===e.monthlyUsd) return {
+    original_price:sibling.original_price,currency:sibling.currency,local_price:sibling.local_price,
+    plan:sibling.plan,plan_en:sibling.plan_en
+  };
+  if (e.calibration.meter==='m4-raw-week') {
+    if (!(e.monthlyCny>0) || Math.abs(e.monthlyCny/data.conventions.usdPerCny-e.monthlyUsd)>.005)
+      throw Error('Subscription estimate review required: M Plan currency');
+    return {original_price:e.monthlyCny,currency:'CNY'};
+  }
+  return {};
+}
+
+function factoryEstimates(data,factory,fail) {
+  if (!factory) return [];
+  if (factory.multipliers['claude-opus-5.5']!==1.6) fail('Factory reference multiplier changed');
+  return factory.plans.flatMap(({planId,name,monthlyUsd,models})=>{
+    const anchorPointId=(planId==='droid_plus'?'droid_pro':planId)+'::claude-opus-5.5';
+    const anchor=data.points.find(p=>p.id===anchorPointId);
+    if (!anchor) fail('missing Factory sample');
+    return models.map(model=>({
+      id:'estimate:'+planId+':'+model,planId,upstreamPlanIds:[planId],name,monthlyUsd,model,
+      channel:'Factory',confidence:'low',sampleDate:anchor.data_date.slice(-10),sampleFrom:anchor.label,
+      calibration:{meter:'factory',anchorPointId,multiplier:factory.multipliers[model]},
+      sources:factory.sources,note:planId==='droid_plus'?factory.plusNote:factory.note
+    }));
+  });
 }

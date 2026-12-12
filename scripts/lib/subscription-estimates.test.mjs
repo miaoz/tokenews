@@ -187,3 +187,26 @@ test('anchor-pool and direct-weekly support gemini workloadMix and enforce ancho
  const badAnchor=clone(m);badAnchor.entries[0].calibration.anchorPointId='google_ai_pro_us::gemini-3.6-flash';
  assert.throws(()=>mergeSubscriptionEstimates(d,badAnchor),/anchor workload mismatch/);
 });
+
+test('weekly usage is pooled by consumed points, keeps chart IDs and archives the prior sample',()=>{
+ const id='plan::neon';
+ const row={id,model:'neon',plan_id:'plan',billing:'subscription',price_usd:20,monthly_tokens:100e6,
+   data_date:'2026-11-01',workload:'gemini',list_price:{cached:.15,input:3,output:15}};
+ const d={...data,points:[row],mappings:[{point_id:id}],supersededPoints:[],
+   conventions:{...data.conventions,geminiTokenMix:{cache:.9,input:.095,output:.005}}};
+ const review={id,expectedTokens:100e6,expectedDate:row.data_date,start:'2026-11-01',end:'2026-11-11',
+   confidence:'medium',expectedBlend:.495,segments:[{pp:25,worthUsd:20},{pp:100,worthUsd:90}],
+   sources:[{label:'log',url:'https://example.com/log'}],note:{zh:'周表',en:'Weekly meter'}};
+ const m={...manifest,archivedPointIds:[],entries:[],weeklySamples:[review]};
+ const result=mergeSubscriptionEstimates(d,m);
+ assert.deepEqual(result.supersededPoints,[row]);
+ assert.deepEqual(result.mappings,d.mappings);
+ assert.equal(result.points[0].data_date_kind,'sample');
+ assert.equal(result.points[0].id,id);
+ assert.ok(Math.abs(result.points[0].monthly_tokens-110/1.25*4/.495*1e6)<1e-5);
+ assert.equal(row.monthly_tokens,100e6);
+ for(const change of [{expectedTokens:1},{expectedDate:'2026-10-01'},{expectedBlend:.381},
+   {segments:[{pp:101,worthUsd:90}]},{sources:[]},{end:'2026-12-01'}]){
+   assert.throws(()=>mergeSubscriptionEstimates(d,{...m,weeklySamples:[{...review,...change}]}),/review required/);
+ }
+});

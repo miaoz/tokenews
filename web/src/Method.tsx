@@ -2,7 +2,7 @@
 // evidence work. Rendered by the explorer's method view and, through
 // build-pages.mjs, as the static /methodology/ pages, so both say the same.
 import { ArrowUpRight } from "@phosphor-icons/react";
-import { metricLabel, number, tr } from "./domain";
+import { displayPlan, metricLabel, number, tr } from "./domain";
 import { explorerPath } from "./pageLinks";
 import { REPO } from "./SiteChrome";
 import type { Lang, SiteData } from "./types";
@@ -155,7 +155,7 @@ export default function Method({
           "上限推計では標準キャッシュ負荷やモデル固有の上限（週間 50% 上限など）を含む基準と換算前提を明記しています。上限は追加枠ではありません。単発のリセットや別途付与の Console API クレジットは本推計に含めません。より精度の高い実測データが得られ次第、推計は見直されます。",
         )}</p>
       </section>
-      <p><a href="/data/subscription-estimates.json">{t("Reviewed quota estimates (JSON)", "已审核额度估算（JSON）", "検証済み上限推計データ（JSON）")}</a></p>
+      <SubscriptionCoverage data={data} lang={activeLang} />
       <section className="method-sources">
         <h2>{t("Reviewed coding plans", "独立核实的编程套餐", "検証済みコーディングプラン")}</h2>
         <CodingPlanWatch data={data} lang={activeLang} />
@@ -244,4 +244,48 @@ export default function Method({
       )}
     </section>
   );
+}
+
+function SubscriptionCoverage({data,lang}: {data:SiteData;lang:Lang}) {
+  const t = (en:string,zh:string,ja:string) => tr(lang,en,zh,ja);
+  const rows = data.points.filter(p=>p.billing==="subscription");
+  type Rows = typeof rows;
+  const groups = (points:Rows,key:(p:Rows[number])=>string) => {
+    const result = new Map<string,Rows>();
+    for (const p of points) {
+      const name = key(p);
+      if (!result.has(name)) result.set(name,[]);
+      result.get(name)!.push(p);
+    }
+    return [...result].sort(([a],[b])=>a.localeCompare(b,"en",{numeric:true}));
+  };
+  const kinds = ["sample","official","derived"];
+  const labels = [t("Sample","样本","実測"),t("Official","官方","公式"),t("Estimated","推算","推計")];
+  const counts = (points:Rows) => kinds.map((kind,i)=>
+    <span key={kind} aria-label={labels[i]}>{points.filter(p=>p.data_date_kind===kind).length}</span>);
+  return <section className="method-sources" id="subscription-coverage">
+    <h2>{t("Subscription sample coverage","各套餐用量样本覆盖情况","プラン別の利用量サンプル")}</h2>
+    <p>{t(
+      "Each row counts plan and model combinations, including rate variants. Expand a provider to see which models have usage samples, official rules or estimates. Models on a shared plan draw from the same pool.",
+      "按套餐、模型和计费档位组合计数，不代表独立用户数。展开渠道可查看哪些模型有用量样本、哪些按官方规则换算、哪些依赖推算。共享额度的模型不可相加。",
+      "プラン、モデル、料金区分の組み合わせ数です。各社を開くと実測、公式条件、推計の内訳を確認できます。共有枠の合算はできません。"
+    )}</p>
+    <div className="quota-coverage">
+      <div><strong>{t("Provider","渠道","提供元")}</strong>{labels.map(label=><span key={label}>{label}</span>)}</div>
+      {groups(rows,p=>p.channel).map(([channel,points])=>
+        <details key={channel}>
+          <summary><strong>{channel}</strong>{counts(points)}</summary>
+          {groups(points,p=>displayPlan(lang==="zh"?p.plan:p.plan_en||p.plan,lang)).map(([name,ps])=>
+            <section key={name}><strong>{name}</strong>
+              {kinds.map((kind,i)=>{
+                const models=ps.filter(p=>p.data_date_kind===kind).map(p=>p.model_display);
+                return models.length>0 && <p key={kind}><b>{labels[i]}</b> {models.join(" · ")}</p>;
+              })}
+            </section>)}
+        </details>)}
+      <div><strong>{t("Total","合计","合計")} · {rows.length}</strong>{counts(rows)}</div>
+    </div>
+    <p><a href="/data/subscription-coverage.json">{t("Plan breakdown (JSON)","套餐明细（JSON）","プラン内訳（JSON）")}</a>{" · "}
+      <a href="/data/subscription-estimates.json">{t("Reviewed quota estimates (JSON)", "已审核额度估算（JSON）", "検証済み上限推計データ（JSON）")}</a></p>
+  </section>;
 }

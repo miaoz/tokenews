@@ -47,3 +47,27 @@ meters and token categories, not just task counts or plan marketing multipliers.
 Prefer directly auditable same-window records. Document a rejected alternative
 when its normalisation or source cannot be verified. Keep point notes bilingual.
 Run adapter tests, web tests, typecheck, full build and static-page checks.
+
+## December 11, 2026 usage review
+
+`weeklySamples` keeps each consumed weekly percentage and observed API-equivalent
+amount. Sum the amounts, divide by the sum of percentages as a fraction, then
+multiply by four and divide by the local workload price per million tokens.
+The original row remains in `superseded-points.json`. Its replacement retains
+the chart ID. Recheck any changes to prior dates, volumes or blend prices.
+Gemini stays at the site's 90% cache-read share. Dependent Hydrogen and Carbon
+estimates use the newly pooled Neon volumes.
+
+The December evidence file links to the measurements and lists excluded
+observations. The 2× Astra scenario is a judgment between flat and 3× usage.
+Pro 500 and Premium are held at the Pro 200 and Standard scenarios respectively
+until there are usable weekly ratios. Factory uses the same Standard Usage pool
+across model makers and a 1.6× Opus 5.5 baseline. MiniMax M4 uses raw counts
+from one mixed report after removing prior usage, Flash and the extra reset.
+It has no workload-normalized API-worth comparison. Kimi uses historical
+Code coefficients and same-tier K3 assumptions.
+
+The methodology view and `/data/subscription-coverage.json` use the active
+subscription rows. Each model and rate variant counts separately. A single
+account can support several rows. Official credit schedules and estimates
+remain separate from sample-backed rows.
