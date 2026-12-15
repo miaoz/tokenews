@@ -6502,7 +6502,7 @@
       "id": "arena_code_current",
       "version": null,
       "source": "https://arena.ai/leaderboard/code/webdev",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "sourceUpdatedAt": "2026-12-13",
       "retrievalMethod": "official-hf-dataset",
       "coverage": "Official LMArena Hugging Face dataset (webdev/latest, overall): 169 ranked configurations validated (published 2026-12-13). Unranked Day-1 AutoEval entries are omitted by the official dataset.",
@@ -10064,7 +10064,7 @@
       "id": "arena_agent_mode_current",
       "version": null,
       "source": "https://arena.ai/leaderboard/agent",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "sourceUpdatedAt": "2026-12-12",
       "retrievalMethod": "official-hf-dataset",
       "coverage": "Official LMArena Hugging Face dataset (agent/latest, overall): 76 ranked configurations validated (published 2026-12-12). Unranked Day-1 AutoEval entries are omitted by the official dataset.",
@@ -17005,7 +17005,7 @@
       "id": "open_design_arena_current",
       "version": null,
       "source": "https://open-design.ai/zh/llm-arena-for-design/",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "sourceUpdatedAt": null,
       "retrievalMethod": "direct-public-source",
       "coverage": "Quality score dataset, not the weighted quality/cost/speed recommendation ranking. No semantic version published on the source page.",
@@ -17224,11 +17224,11 @@
       "id": "vals_vibe_code_v1_1_1",
       "version": "1.1.1",
       "source": "https://www.vals.ai/benchmarks/vibe-code-v1-1-1",
-      "checkedAt": "2026-12-14",
-      "sourceUpdatedAt": "2026-12-11",
+      "checkedAt": "2026-12-15",
+      "sourceUpdatedAt": "2026-12-14",
       "retrievalMethod": "direct-public-source",
-      "asset": "https://www.vals.ai/_astro/benchmark_view_vibe_code_bench_v1_1_1.CEY9gSCO.json",
-      "coverage": "Vals AI · Vibe Code Bench v1.1.1 · Score · 57 configurations",
+      "asset": "https://www.vals.ai/_astro/benchmark_view_vibe_code_bench_v1_1_1.BBN9Datv.json",
+      "coverage": "Vals AI · Vibe Code Bench v1.1.1 · Score · 58 configurations",
       "recordNote": {
         "en": "OpenHands builds web apps from scratch. Each workflow must pass every step. The score averages the test pass rates of the apps.",
         "zh": "OpenHands 从零开发 Web 应用。每条流程须通过全部步骤，分数为各应用功能测试通过率的平均值。",
@@ -17248,7 +17248,7 @@
             "tokens": 21688911.54,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 1,
           "model": "gpt-6.3-astra",
           "exclusion": null
@@ -17266,7 +17266,7 @@
             "tokens": 34705332.02,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 2,
           "model": "claude-fable-5.2",
           "exclusion": null
@@ -17284,7 +17284,7 @@
             "tokens": 116968365.16,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 3,
           "model": "claude-sonnet-5.5",
           "exclusion": null
@@ -17302,7 +17302,7 @@
             "tokens": 18459909.72,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 4,
           "model": "gemini-4-neon",
           "exclusion": null
@@ -17320,7 +17320,7 @@
             "tokens": 13910831.04,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 5,
           "model": "gpt-6.2-sol",
           "exclusion": null
@@ -17338,7 +17338,7 @@
             "tokens": 57392115.38,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 6,
           "model": "claude-fable-5.1",
           "exclusion": null
@@ -17356,7 +17356,7 @@
             "tokens": 7110279.68,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 7,
           "model": "gpt-6.2-astra",
           "exclusion": null
@@ -17374,7 +17374,7 @@
             "tokens": 112326118.52,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 8,
           "model": "claude-opus-5.5",
           "exclusion": null
@@ -17392,7 +17392,7 @@
             "tokens": 16432698.58,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 9,
           "model": "gpt-6-astra",
           "exclusion": null
@@ -17410,7 +17410,7 @@
             "tokens": 92490555.9,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 10,
           "model": "claude-haiku-5.5",
           "exclusion": null
@@ -17428,7 +17428,7 @@
             "tokens": 47873875.24,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 11,
           "model": "minimax-m4",
           "exclusion": null
@@ -17446,7 +17446,7 @@
             "tokens": 17303540.08,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 12,
           "model": "gemini-4-hydrogen",
           "exclusion": null
@@ -17464,7 +17464,7 @@
             "tokens": 16861964.64,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 13,
           "model": "gemini-4-carbon",
           "exclusion": null
@@ -17482,7 +17482,7 @@
             "tokens": 49205073.56,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 14,
           "model": "gpt-6.1-terra",
           "exclusion": null
@@ -17500,7 +17500,7 @@
             "tokens": 9146021.12,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 15,
           "model": "gemini-4-argon",
           "exclusion": null
@@ -17518,7 +17518,7 @@
             "tokens": null,
             "tokenTasks": null
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 16,
           "model": "claude-fable-5",
           "exclusion": null
@@ -17536,7 +17536,7 @@
             "tokens": 21673785.12,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 17,
           "model": "gpt-6.1-sol",
           "exclusion": null
@@ -17554,7 +17554,7 @@
             "tokens": 43651450.12,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 18,
           "model": "deepseek-v4.1-flash-1017",
           "exclusion": null
@@ -17572,10 +17572,28 @@
             "tokens": 31213656.26,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
+          "sourceUpdatedAt": "2026-12-14",
           "metricRank": 19,
           "model": "qwen4-max",
           "exclusion": null
+        },
+        {
+          "sourceId": "deepseek/deepseek-v4.1-flash-1214",
+          "identity": "DeepSeek V4.1 Flash 1214",
+          "label": "DeepSeek V4.1 Flash 1214",
+          "score": 72.927,
+          "harness": "OpenHands",
+          "effort": "max",
+          "meanCost": 0.563603,
+          "taskMetrics": {
+            "seconds": 748.738,
+            "tokens": 40508330.68,
+            "tokenTasks": 50
+          },
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 20,
+          "model": null,
+          "exclusion": "identity-review-required"
         },
         {
           "sourceId": "openai/gpt-6-sol",
@@ -17590,8 +17608,8 @@
             "tokens": 63981178.18,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 20,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 21,
           "model": "gpt-6-sol",
           "exclusion": null
         },
@@ -17608,8 +17626,8 @@
             "tokens": 28138289.4,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 21,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 22,
           "model": "kimi-k3.1-pro",
           "exclusion": null
         },
@@ -17626,8 +17644,8 @@
             "tokens": 7949082.86,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 22,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 23,
           "model": "muse-ember-1.1",
           "exclusion": null
         },
@@ -17644,8 +17662,8 @@
             "tokens": 50674184.06,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 23,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 24,
           "model": "claude-opus-5",
           "exclusion": null
         },
@@ -17662,8 +17680,8 @@
             "tokens": 15501235.08,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 24,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 25,
           "model": "grok-4.7",
           "exclusion": null
         },
@@ -17680,8 +17698,8 @@
             "tokens": 34756630.18,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 25,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 26,
           "model": "hy4",
           "exclusion": null
         },
@@ -17698,8 +17716,8 @@
             "tokens": 4499464.46,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 26,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 27,
           "model": "muse-wonder-full",
           "exclusion": null
         },
@@ -17716,8 +17734,8 @@
             "tokens": 19717252.66,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 27,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 28,
           "model": "ember-1",
           "exclusion": null
         },
@@ -17734,8 +17752,8 @@
             "tokens": 42133538.98,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 28,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 29,
           "model": null,
           "exclusion": "identity-review-required"
         },
@@ -17752,8 +17770,8 @@
             "tokens": 25332884.38,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 29,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 30,
           "model": "kimi-k3",
           "exclusion": null
         },
@@ -17770,8 +17788,8 @@
             "tokens": 28732361.86,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 30,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 31,
           "model": "deepseek-v4.1-flash",
           "exclusion": null
         },
@@ -17788,8 +17806,8 @@
             "tokens": 2926970.38,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 31,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 32,
           "model": "muse-wonder",
           "exclusion": null
         },
@@ -17806,8 +17824,8 @@
             "tokens": 51079288.58,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 32,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 33,
           "model": "inkling-2-small",
           "exclusion": null
         },
@@ -17824,8 +17842,8 @@
             "tokens": 39592898.32,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 33,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 34,
           "model": "glm-5.3",
           "exclusion": null
         },
@@ -17842,8 +17860,8 @@
             "tokens": 34116001.8,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 34,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 35,
           "model": "ergo-1.0",
           "exclusion": null
         },
@@ -17860,8 +17878,8 @@
             "tokens": 63914356.22,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 35,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 36,
           "model": "gpt-6-luna",
           "exclusion": null
         },
@@ -17878,8 +17896,8 @@
             "tokens": 13095760.82,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 36,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 37,
           "model": "muse-spark-1.3-max",
           "exclusion": null
         },
@@ -17896,8 +17914,8 @@
             "tokens": 21681465.18,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 37,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 38,
           "model": "mimo-v2.6-pro",
           "exclusion": null
         },
@@ -17914,8 +17932,8 @@
             "tokens": 36755498.28,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 38,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 39,
           "model": "deepseek-v4-pro-0813",
           "exclusion": null
         },
@@ -17932,8 +17950,8 @@
             "tokens": 38079568.88,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 39,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 40,
           "model": "qwen3.8-max-0902",
           "exclusion": null
         },
@@ -17950,8 +17968,8 @@
             "tokens": 43844736.9,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 40,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 41,
           "model": "glm-5.4",
           "exclusion": null
         },
@@ -17968,8 +17986,8 @@
             "tokens": 5395660.94,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 41,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 42,
           "model": "muse-ember",
           "exclusion": null
         },
@@ -17986,8 +18004,8 @@
             "tokens": 24439081.92,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 42,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 43,
           "model": "mistral-large-4",
           "exclusion": null
         },
@@ -18004,8 +18022,8 @@
             "tokens": 33097744.28,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 43,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 44,
           "model": "hy4-preview",
           "exclusion": null
         },
@@ -18022,8 +18040,8 @@
             "tokens": 19952918.2,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 44,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 45,
           "model": "hy4-flash",
           "exclusion": null
         },
@@ -18040,8 +18058,8 @@
             "tokens": 8091026.14,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 45,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 46,
           "model": "muse-spark-1.3",
           "exclusion": null
         },
@@ -18058,8 +18076,8 @@
             "tokens": 23113317.92,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 46,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 47,
           "model": "gemini-3.8-flash",
           "exclusion": null
         },
@@ -18076,8 +18094,8 @@
             "tokens": 60523640.14,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 47,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 48,
           "model": "inkling-2-mini",
           "exclusion": null
         },
@@ -18094,8 +18112,8 @@
             "tokens": 66864268.98,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 48,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 49,
           "model": "minimax-m3.1-flash",
           "exclusion": null
         },
@@ -18112,8 +18130,8 @@
             "tokens": 27492442.666666668,
             "tokenTasks": 48
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 49,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 50,
           "model": "mimo-v2.6-flash",
           "exclusion": null
         },
@@ -18130,8 +18148,8 @@
             "tokens": 50259970.46,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 50,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 51,
           "model": "step-5-preview",
           "exclusion": null
         },
@@ -18148,8 +18166,8 @@
             "tokens": 8650661.9,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 51,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 52,
           "model": "beam-1.0",
           "exclusion": null
         },
@@ -18166,8 +18184,8 @@
             "tokens": 4555434.62,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 52,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 53,
           "model": "muse-spark-open",
           "exclusion": null
         },
@@ -18184,8 +18202,8 @@
             "tokens": 28570002.32,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 53,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 54,
           "model": "mercury-3",
           "exclusion": null
         },
@@ -18202,8 +18220,8 @@
             "tokens": 146415365.44,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 54,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 55,
           "model": "glm-5.3-flash",
           "exclusion": null
         },
@@ -18220,8 +18238,8 @@
             "tokens": 7885315.24,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 55,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 56,
           "model": "inkling",
           "exclusion": null
         },
@@ -18238,8 +18256,8 @@
             "tokens": 5930865.88,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 56,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 57,
           "model": "inkling-small",
           "exclusion": null
         },
@@ -18256,8 +18274,8 @@
             "tokens": 8453718.74,
             "tokenTasks": 50
           },
-          "sourceUpdatedAt": "2026-12-11",
-          "metricRank": 57,
+          "sourceUpdatedAt": "2026-12-14",
+          "metricRank": 58,
           "model": "nemotron-3.5-super-vl",
           "exclusion": null
         }
@@ -18268,7 +18286,7 @@
       "id": "vals_programbench_v1",
       "version": "1",
       "source": "https://www.vals.ai/benchmarks/programbench",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "sourceUpdatedAt": "2026-12-09",
       "retrievalMethod": "direct-public-source",
       "asset": "https://www.vals.ai/_astro/benchmark_view_programbench.CSccUraC.json",
