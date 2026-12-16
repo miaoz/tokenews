@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-15",
+  "attemptedAt": "2026-12-16",
   "results": [
     {
       "board": "aa_intelligence_index",
@@ -23,7 +23,7 @@
     {
       "board": "arena_code",
       "status": "updated",
-      "reviewRequired": 2,
+      "reviewRequired": 4,
       "identityReview": [
         {
           "label": "GPT-6.3 Astra (Max)",
@@ -34,22 +34,37 @@
           "label": "MAI-Code-2.1",
           "sourceId": "hf:webdev:MAI-Code-2.1",
           "releaseSlug": null
+        },
+        {
+          "label": "DeepSeek-V4.1-Flash-20261214 (Max)",
+          "sourceId": "hf:webdev:DeepSeek-V4.1-Flash-20261214 (Max)",
+          "releaseSlug": null
+        },
+        {
+          "label": "Hy4 Flash",
+          "sourceId": "hf:webdev:Hy4 Flash",
+          "releaseSlug": null
         }
       ],
-      "retainedCheckedAt": "2026-12-15"
+      "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "arena_agent_mode",
       "status": "updated",
-      "reviewRequired": 1,
+      "reviewRequired": 2,
       "identityReview": [
         {
           "label": "GPT-6.3 Astra (Max)",
           "sourceId": "hf:agent:GPT-6.3 Astra (Max)",
           "releaseSlug": null
+        },
+        {
+          "label": "Hy4 Flash",
+          "sourceId": "hf:agent:Hy4 Flash",
+          "releaseSlug": null
         }
       ],
-      "retainedCheckedAt": "2026-12-15"
+      "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "aa_coding_agent_index",
@@ -62,7 +77,7 @@
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-15"
+      "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "vals_vibe_code",
@@ -80,14 +95,14 @@
           "releaseSlug": null
         }
       ],
-      "retainedCheckedAt": "2026-12-15"
+      "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "vals_programbench",
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-15"
+      "retainedCheckedAt": "2026-12-16"
     }
   ]
 }
