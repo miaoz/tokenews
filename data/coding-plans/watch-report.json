@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-15T19:40:39.791Z",
+  "checkedAt": "2026-12-16T11:48:41.241Z",
   "intervalHours": 24,
-  "newEvents": 109,
+  "newEvents": 35,
   "pending": [
     {
       "id": "4533c6040aa95efeaf575f7486523b4550c1a1975e7ba1df4f0cfa6f888e5935",
@@ -55426,6 +55426,892 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "bf2631c68c1b2a6a7f0b84286641a71a05e3b486f19e4f2148a0a82ed3c70d8e",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:541f30b3f52720c8f9feb4965d06212490ba771d11eb569194309a7ee4a2640e",
+        "hash": "541f30b3f52720c8f9feb4965d06212490ba771d11eb569194309a7ee4a2640e",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "583a354dc760d1cb8adaec26a2042e92dfd47e552c4d6f1ddb1052601f34aff3",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "afb902f060f323c97221183782bf4f02e90aea93af4eca38a409b47c6350a0bd",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:8d8207ca87b7df09b364cc019dc801f04870e274cf1ad443fa4c9a5712035c5a",
+        "hash": "8d8207ca87b7df09b364cc019dc801f04870e274cf1ad443fa4c9a5712035c5a",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "57a1a5e74f2ccc2bb10b2dda4e0c4833b290da0785c5964f58a086f4776113ff",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "7,690",
+          "15,400",
+          "25,600"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "b2d1871827e0c270ad51e9dc7499bedfbc4d5a0e7d9e5976358d4cc7cfa39a3e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ec1f50ce96f500761ff3bbe503190c73e265fee4e89e49fbdc69c2870f4ed5f5",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:1:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$10"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "091a410d6008dab62e8fbd9aec4cb3a660234e8adaceabaf0b3494f0d2f68329"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7ca5b48a7df9c6e93346a479281cc3bcfdc4225ecf01bc761afbb7fe34822fad",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:0711e6a3fc5ea47702f7c4f64c33e2a822911d2ff04ad47573c2186103de2217",
+        "hash": "0711e6a3fc5ea47702f7c4f64c33e2a822911d2ff04ad47573c2186103de2217",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "98e149df2ad72577921f643556be208903b5df414c609b0e1270662bfdfd77b7",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9bfb15248d82735996f7f72acd38f24de2020d13efc5eb4d85f4e3090f6feb19",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:1ed409b3542e126c44de7a5c3f7d62f886626a5cdde4069776b2e6a567e20f58",
+        "hash": "1ed409b3542e126c44de7a5c3f7d62f886626a5cdde4069776b2e6a567e20f58",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3c484c260f050eb90c0278c6dbdf200ae94ee6df5ecd3bfed00b03d0eff75f30",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "51,300",
+          "128,000",
+          "256,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "bb22cdb25e2a3fffc8694881e8de3681dd338465c4746c77ec68ebfafa3a7e75"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1fa530f04977efd4cb5a38f514fe50436f4b1b7bf85c1ce4c483f80b30247e81",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$100"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "d2f2fc97c4eaacf4f60df69b1bc6a4d48a20b43ad706ff93e4fbf66d8741abe8"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8648ad85997738f7457a80cd4dd2add5bdd954c560d781ca1ca65573be6275b0",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:a35cbe89a234ff78426a91f6bc0142030eeff4ee7eca0fdd4cd0a6d484a793fa",
+        "hash": "a35cbe89a234ff78426a91f6bc0142030eeff4ee7eca0fdd4cd0a6d484a793fa",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "19913626eddf1d8d94266e595405b61312854f0803660101172d5413378692f9",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3c31d2684e4682c7f253533d7e2199b8f16977b45ae1dd5670ec9a74cf5a3c34",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:24606561d6cdb293f93d43e9f626cbf0ac4e8968d3d6f7e2c1a9ccd8072aafe7",
+        "hash": "24606561d6cdb293f93d43e9f626cbf0ac4e8968d3d6f7e2c1a9ccd8072aafe7",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "262553193faac5204d163ee0fe65d2709d106c7cac3a3f7bc75f34199659b6f1",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "56,400",
+          "141,000",
+          "282,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "bf458850fae41c5bde7a7ad7087a6c9123dac537204f28f6c3b159d2c68633e8"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f8f5f1ea01249dcda1fd5d56433a3b9974e7234354e934a4e8bd3dec2f32e30f",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Model credits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$110"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "ee4e3b015a8d980b2d3f000a7f3dc28be3b3fd654e5557af1a66e3718f0f020b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1f22ea924f1cfc9e94d0a92fa0a41dc9539940db9555787eb35a9ed00f945f38",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/models",
+      "before": null,
+      "after": {
+        "key": "text:0ce9c960e0f1328b9e969e390a7d0d4372143422dcf5af9e426d1a649d5b55d1",
+        "hash": "0ce9c960e0f1328b9e969e390a7d0d4372143422dcf5af9e426d1a649d5b55d1",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Claude Opus",
+          "Claude Fable"
+        ],
+        "url": "https://commandcode.ai/models"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7cd2daa04506d28d022ffae67264b839b95cd63301175aee3e4eb8f55ac5fde6",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "115,000",
+          "231,000",
+          "385,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "fc8486d35197cd748f0d7d6c61f867e10ec1126e7f662c00b91e88ed1e7e4934"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "10b649fc5ffcb4f66b2cf41785d9705270ba4084b5214de15040f3036f36ce70",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "2a539b02e585783233bb621ed3a6c62b9338cd0cbcc68786c63da76df2d4bfa0"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "664a2ff3e6efe723846070bed3f8a8792219d504e7618d78736b2d74323018af",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:fd9778e6e2b1c763bcac0b81e5d244a26e6f8b9d916765447614960bdc89b4f5",
+        "hash": "fd9778e6e2b1c763bcac0b81e5d244a26e6f8b9d916765447614960bdc89b4f5",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e325349afd0558b62ae30c04a5addd1cbc8ce31edeaa3efceb8c7b67ae2e7928",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:70c4c675e7ba8bdac3e572649316981e2683e6520531b3eb31b383f5bda26252",
+        "hash": "70c4c675e7ba8bdac3e572649316981e2683e6520531b3eb31b383f5bda26252",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fa252d99e6ecd10355da4fd74cce01923dc9aed79aa42b9b5cfd8882f70d5c36",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:3cd78ee763742ea252526411a58952b6d0510b1af3c0680682e5eb6f478879a2",
+        "hash": "3cd78ee763742ea252526411a58952b6d0510b1af3c0680682e5eb6f478879a2",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "DeepSeek V4.1 Flash 1214"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "60aabec632da5df7fd8359004a00fcac306519f040daca6401701885b82be506",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:60c302d7bbc403251beb002b02ed3f6324a62ce05566a37107e995a56293e946",
+        "hash": "60c302d7bbc403251beb002b02ed3f6324a62ce05566a37107e995a56293e946",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c55ea160991e66a544ce6ce33513213ed64cae1623cd00c2303cad2f353a0762",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:331fd15a36f2a96da6402c72417697ed6c680cf7412f9fa2aefd06abcbb22397",
+        "hash": "331fd15a36f2a96da6402c72417697ed6c680cf7412f9fa2aefd06abcbb22397",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1d8bbe1accf52b0996cbdfb30950c4ed7b99dbaa2ea8b668c0cbc8c1a16ea5a8",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:118c1ae5da6f585442d0f2dbc6d77be189a91712716f43797bb77a66f1efbca8",
+        "hash": "118c1ae5da6f585442d0f2dbc6d77be189a91712716f43797bb77a66f1efbca8",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "38740ce6fb34c702eee4be32e871e884bbe603a899aeb2277445537da72076ee",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:8b466c3387fbac34a4cd6e31e080e95eade5c59139e83a1c15a4941635654836",
+        "hash": "8b466c3387fbac34a4cd6e31e080e95eade5c59139e83a1c15a4941635654836",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7fae1610cfe40de5203cf97d3c94077be07c1bb0579e92dde2cdf433013bcf02",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:21285cc91c0f048f3d5c4449eb5d453d1d75071c71755d83e7259aa4f35a5d49",
+        "hash": "21285cc91c0f048f3d5c4449eb5d453d1d75071c71755d83e7259aa4f35a5d49",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "322980e652d468e5df43790a7c89f4804cd52fad66f9d3460cbe518b32a2df10",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:bd03b03d59de6e0d45c9cc99b14cb5c5edcbf34340fbf137c884b5c79a0b1231",
+        "hash": "bd03b03d59de6e0d45c9cc99b14cb5c5edcbf34340fbf137c884b5c79a0b1231",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ad7245fafb7b5dcadbec3762aaee4f14cb32190b78209df81d94d08f22cbcfd9",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:100102b4f46be6eda85dedb039275a082c765587d94c3a30a8478d071b09de8b",
+        "hash": "100102b4f46be6eda85dedb039275a082c765587d94c3a30a8478d071b09de8b",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "de7830ee4d22018f9cbe704713ed20202f6e24e8c1f2b1e1d9d4d81604ecf50a",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:06b2af783aa8306632c80b6b222cb5f2272236cf2af31a0f3fd5e3479333ec48",
+        "hash": "06b2af783aa8306632c80b6b222cb5f2272236cf2af31a0f3fd5e3479333ec48",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "16f33564f38065f34cbd6d9ee26a25c25f69db74e69e4fd3cd4f3b7df1c9338c",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:ea5f99bf3804f6bdca1d29be48d595f3524391b83b2ea889a3e4d220e4685b4c",
+        "hash": "ea5f99bf3804f6bdca1d29be48d595f3524391b83b2ea889a3e4d220e4685b4c",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e18cc40929edefe4c08ba6e053c4af36b3c474f821cb89a5a9c26ca6e0530fb3",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/search?c=cloud",
+      "before": null,
+      "after": {
+        "key": "text:115bfae8547a7961806f126868b96436f31953099ce4791044bf32cee0d66f18",
+        "hash": "115bfae8547a7961806f126868b96436f31953099ce4791044bf32cee0d66f18",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://ollama.com/search?c=cloud"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "caf5cdcc817121774bb97f57d0e12ee1981ba67a79504eece4ad48fb8f7e6118",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/settings",
+      "before": null,
+      "after": {
+        "key": "text:e35e91d8ca91d19d93fb43c617f59801d6630748f117bfabe97ca133cfa7721c",
+        "hash": "e35e91d8ca91d19d93fb43c617f59801d6630748f117bfabe97ca133cfa7721c",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://ollama.com/settings"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "30286f40b608a0c86bbef4c87fcea98b875f2820ef03db57962c3e430d7b6589",
+      "sourceId": "opencode-social",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://x.com/opencode/status/2132967743993352201",
+      "before": null,
+      "after": {
+        "key": "post:2132967743993352201",
+        "type": "announcement",
+        "hash": "cd6e84fb4655d5281ff3c9be23c1807335980ffd6c3a944154e7a5cee0b6fdea",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "DeepSeek V4.1 Flash FAST yes FAST 1214 now available in Go "
+        ],
+        "url": "https://x.com/opencode/status/2132967743993352201",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "24ac2feb5e7a2c958b92edbb876184749c67c4344c22e25d86a18058596bc7e6",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://x.com/CommandCodeAI/status/2133041492109434920",
+      "before": null,
+      "after": {
+        "key": "post:2133041492109434920",
+        "type": "announcement",
+        "hash": "d0403b39d05c0b3387b618fdbfee94fc3456aed80dc492e9f8e3a717587fd57f",
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2133041492109434920",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "28c8685bf2e5264c2f0dd00410802d623e3c7758f1132f4aa865ef65262db39c",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://x.com/CommandCodeAI/status/2131111340878286974",
+      "before": null,
+      "after": {
+        "key": "post:2131111340878286974",
+        "type": "announcement",
+        "hash": "8eab262f7654e1c2e2f1d13df2a57f9d9a192e00c155bc4db88fb4e24156bd4d",
+        "signals": [
+          "version",
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2131111340878286974",
+        "relevant": true
+      },
+      "status": "pending"
     }
   ],
   "resolvedCount": 433,
@@ -55435,10 +56321,10 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/v2/docs/console/go/",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
       "lastSuccessAt": "2026-11-16T06:49:25.500Z",
       "status": "failed",
-      "consecutiveFailures": 29,
+      "consecutiveFailures": 30,
       "retrieval": "http",
       "error": "Source structure changed: 58 records, expected at least 60; fallback: Source structure changed: 58 records, expected at least 60",
       "recordCount": 419
@@ -55448,8 +56334,8 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55460,56 +56346,56 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 252
+      "recordCount": 255
     },
     {
       "id": "command-code-goat",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 295
+      "recordCount": 298
     },
     {
       "id": "command-code-pro",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 354
+      "recordCount": 357
     },
     {
       "id": "command-code-max",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 309
+      "recordCount": 311
     },
     {
       "id": "command-code-models",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55520,20 +56406,20 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 506
+      "recordCount": 507
     },
     {
       "id": "command-code-releases",
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55544,20 +56430,20 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 76
+      "recordCount": 78
     },
     {
       "id": "ollama-announcements",
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55568,8 +56454,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55580,8 +56466,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55592,8 +56478,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55604,8 +56490,8 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55616,8 +56502,8 @@
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55628,8 +56514,8 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55640,8 +56526,8 @@
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55652,8 +56538,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55664,8 +56550,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -55676,8 +56562,8 @@
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
@@ -55688,8 +56574,8 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",

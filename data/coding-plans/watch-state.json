@@ -6,10 +6,10 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/v2/docs/console/go/",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
       "lastSuccessAt": "2026-11-16T06:49:25.500Z",
       "status": "failed",
-      "consecutiveFailures": 29,
+      "consecutiveFailures": 30,
       "retrieval": "http",
       "snapshot": {
         "checkedAt": "2026-11-16T06:49:25.500Z",
@@ -8248,14 +8248,14 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "235a914f77c677cf1bfb34165b09a59fad0df66355dcf9b0084534bcbf67bab8",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "b9474df9155ace58e9cae4caf128eecf5c775e5dc531b86519eba07762e50814",
         "records": [
           {
             "key": "text:2df5d22b40da4a358e4deed7345ddae828b253ec6c59265bfe5a98c6dbb0711f",
@@ -8496,14 +8496,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "a6e5b34f63b4298963370a4172d47457335cc00713c89e31e27a54293a0fba75",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "09b02320a2a97480448c3c1e238fd7db931f5af8903df9d292a66ff6e749847b",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -8693,14 +8693,76 @@
             "url": "https://commandcode.ai/docs/plans/goat"
           },
           {
-            "key": "text:35148618788d096974b5c8c8daae00b961bb7f2d031eee0c8c58c4e6fb167abd",
-            "hash": "35148618788d096974b5c8c8daae00b961bb7f2d031eee0c8c58c4e6fb167abd",
+            "key": "text:541f30b3f52720c8f9feb4965d06212490ba771d11eb569194309a7ee4a2640e",
+            "hash": "541f30b3f52720c8f9feb4965d06212490ba771d11eb569194309a7ee4a2640e",
             "type": "announcement",
             "signals": [
               "promotion"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/go"
+          },
+          {
+            "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+              "1M",
+              "32.4",
+              "$0.15 +1",
+              "$0.60 +1",
+              "$0.003 +1",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
+          },
+          {
+            "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+              "1M",
+              "40.6",
+              "$0.15 +1",
+              "$0.60 +1",
+              "$0.003 +1",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
           },
           {
             "key": "row:v2:e9602f4baf5bb37d:0:Muse Ember 1.1:0",
@@ -9292,37 +9354,6 @@
             ],
             "url": "https://commandcode.ai/docs/plans/go",
             "hash": "76236d273006824f7bf9c96a9089165573f901eca19b01bbbf91b177949e7753"
-          },
-          {
-            "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
-            "type": "table-row",
-            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Intelligence ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-              "1M",
-              "32.4",
-              "$0.15 +1",
-              "$0.60 +1",
-              "$0.003 +1",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/go",
-            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
           },
           {
             "key": "row:v2:e9602f4baf5bb37d:0:Muse Spark Open:0",
@@ -10844,8 +10875,8 @@
             "hash": "7c12b5f472ef6a5905482e80a798fc3aa488b62504e104ccb2baca674e066b37"
           },
           {
-            "key": "text:2ae30abbb890f68c89320971607abb26a3da0d79051d4370861c6d4b4229cb86",
-            "hash": "2ae30abbb890f68c89320971607abb26a3da0d79051d4370861c6d4b4229cb86",
+            "key": "text:8d8207ca87b7df09b364cc019dc801f04870e274cf1ad443fa4c9a5712035c5a",
+            "hash": "8d8207ca87b7df09b364cc019dc801f04870e274cf1ad443fa4c9a5712035c5a",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -10923,6 +10954,27 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/resources/usage-limits"
+          },
+          {
+            "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash 1214:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Requests / 5 hours",
+              "Requests / week",
+              "Requests / month"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214",
+              "7,690",
+              "15,400",
+              "25,600"
+            ],
+            "signals": [],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "b2d1871827e0c270ad51e9dc7499bedfbc4d5a0e7d9e5976358d4cc7cfa39a3e"
           },
           {
             "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4 Flash (latest):0",
@@ -12148,6 +12200,33 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/go"
+          },
+          {
+            "key": "row:v2:0630e53ae39d0083:1:DeepSeek V4.1 Flash 1214:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Input",
+              "Output",
+              "Cache Read",
+              "Cache Write",
+              "Monthly credits"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214",
+              "$0.15",
+              "$0.60",
+              "$0.003",
+              "-",
+              "$10"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "091a410d6008dab62e8fbd9aec4cb3a660234e8adaceabaf0b3494f0d2f68329"
           },
           {
             "key": "row:v2:0630e53ae39d0083:1:DeepSeek V4.1 Flash (latest):0",
@@ -14084,7 +14163,7 @@
             "url": "https://commandcode.ai/docs/plans/go"
           }
         ],
-        "hash": "bab5ec47fc4a3f6a2b5881093aa191892a75e7788c7349e584a7a82482b36d15"
+        "hash": "e3f12fd61a00e4dd05e971a0048a1caca27bd88c2d9e62540dffe05d1e39ebee"
       }
     },
     "command-code-goat": {
@@ -14092,14 +14171,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "a8fdd0fe1bfea01673c5102baaa1eaac3fb22b537f76ad167b61394ebfda2baf",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "d15d8c0fce453428805bba340c118dc70e41bae778e993710df30fc2e814c287",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -14336,14 +14415,76 @@
             "url": "https://commandcode.ai/docs/plans/pro"
           },
           {
-            "key": "text:2c36139022c8b30248c6d8450afb7b7fbf93e542400b4ca3dcb6b2a7ac50330f",
-            "hash": "2c36139022c8b30248c6d8450afb7b7fbf93e542400b4ca3dcb6b2a7ac50330f",
+            "key": "text:0711e6a3fc5ea47702f7c4f64c33e2a822911d2ff04ad47573c2186103de2217",
+            "hash": "0711e6a3fc5ea47702f7c4f64c33e2a822911d2ff04ad47573c2186103de2217",
             "type": "announcement",
             "signals": [
               "promotion"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/goat"
+          },
+          {
+            "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+              "1M",
+              "32.4",
+              "$0.15 +1",
+              "$0.60 +1",
+              "$0.003 +1",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
+          },
+          {
+            "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+              "1M",
+              "40.6",
+              "$0.15 +1",
+              "$0.60 +1",
+              "$0.003 +1",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
           },
           {
             "key": "row:v2:5fc247816328732d:0:Muse Ember 1.1:0",
@@ -15028,37 +15169,6 @@
             ],
             "url": "https://commandcode.ai/docs/plans/goat",
             "hash": "76236d273006824f7bf9c96a9089165573f901eca19b01bbbf91b177949e7753"
-          },
-          {
-            "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
-            "type": "table-row",
-            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Intelligence ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-              "1M",
-              "32.4",
-              "$0.15 +1",
-              "$0.60 +1",
-              "$0.003 +1",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/goat",
-            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
           },
           {
             "key": "row:v2:5fc247816328732d:0:Muse Spark Open:0",
@@ -16985,8 +17095,8 @@
             "hash": "7c12b5f472ef6a5905482e80a798fc3aa488b62504e104ccb2baca674e066b37"
           },
           {
-            "key": "text:5d4013c82728305ba4d823e238191c3efe50139479897f29e61c290a3350c2d9",
-            "hash": "5d4013c82728305ba4d823e238191c3efe50139479897f29e61c290a3350c2d9",
+            "key": "text:1ed409b3542e126c44de7a5c3f7d62f886626a5cdde4069776b2e6a567e20f58",
+            "hash": "1ed409b3542e126c44de7a5c3f7d62f886626a5cdde4069776b2e6a567e20f58",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -17055,6 +17165,27 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/resources/pricing-limits#usage-estimates"
+          },
+          {
+            "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash 1214:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Requests / 5 hours",
+              "Requests / week",
+              "Requests / month"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214",
+              "51,300",
+              "128,000",
+              "256,000"
+            ],
+            "signals": [],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "bb22cdb25e2a3fffc8694881e8de3681dd338465c4746c77ec68ebfafa3a7e75"
           },
           {
             "key": "row:v2:ba75eaf2cac81cb2:0:GPT-5.6 Sol:0",
@@ -18601,6 +18732,33 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/goat"
+          },
+          {
+            "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash 1214:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Input",
+              "Output",
+              "Cache Read",
+              "Cache Write",
+              "Monthly credits"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214",
+              "$0.15",
+              "$0.60",
+              "$0.003",
+              "-",
+              "$100"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "d2f2fc97c4eaacf4f60df69b1bc6a4d48a20b43ad706ff93e4fbf66d8741abe8"
           },
           {
             "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash (latest):0",
@@ -20908,7 +21066,7 @@
             "url": "https://commandcode.ai/docs/resources/zdr#what-zdr-costs"
           }
         ],
-        "hash": "0fd26b8318a796f8594de46c17ecfe383b3714b035e0e3acba994bf373d10eca"
+        "hash": "aff40b8e35dac3b94defc86779e32c50e3c4acf6afea887aec535f2b4413e031"
       }
     },
     "command-code-pro": {
@@ -20916,14 +21074,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "0d8858a871000f6595163ee86dbf4e1d29491c746e319dd543d13b781d2f5227",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "daee1ba767964cb75b93f018517764b9614231ada4fa964bc8ed49ac631a30c6",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -21178,14 +21336,76 @@
             "url": "https://commandcode.ai/models"
           },
           {
-            "key": "text:2147808da84c54cadda269f5adf39bebc554c9b2e82462ebdec3443d67edd85a",
-            "hash": "2147808da84c54cadda269f5adf39bebc554c9b2e82462ebdec3443d67edd85a",
+            "key": "text:a35cbe89a234ff78426a91f6bc0142030eeff4ee7eca0fdd4cd0a6d484a793fa",
+            "hash": "a35cbe89a234ff78426a91f6bc0142030eeff4ee7eca0fdd4cd0a6d484a793fa",
             "type": "announcement",
             "signals": [
               "promotion"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/pro"
+          },
+          {
+            "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+              "1M",
+              "32.4",
+              "$0.15 +1",
+              "$0.60 +1",
+              "$0.003 +1",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
+          },
+          {
+            "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+              "1M",
+              "40.6",
+              "$0.15 +1",
+              "$0.60 +1",
+              "$0.003 +1",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
           },
           {
             "key": "row:v2:20d53e007c5a4d72:0:Muse Ember 1.1:0",
@@ -21994,37 +22214,6 @@
             ],
             "url": "https://commandcode.ai/docs/plans/pro",
             "hash": "76236d273006824f7bf9c96a9089165573f901eca19b01bbbf91b177949e7753"
-          },
-          {
-            "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
-            "type": "table-row",
-            "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-            "heading": "Models included",
-            "columns": [
-              "Model ↕",
-              "Context ↕",
-              "Intelligence ↕",
-              "Input ↕",
-              "Output ↕",
-              "Cache read ↕",
-              "Cache write ↕",
-              "Caps"
-            ],
-            "cells": [
-              "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
-              "1M",
-              "32.4",
-              "$0.15 +1",
-              "$0.60 +1",
-              "$0.003 +1",
-              "—",
-              "+ 1"
-            ],
-            "signals": [
-              "pricing"
-            ],
-            "url": "https://commandcode.ai/docs/plans/pro",
-            "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
           },
           {
             "key": "row:v2:20d53e007c5a4d72:0:Muse Spark Open:0",
@@ -24416,8 +24605,8 @@
             "hash": "03f581c211c9e38fb50ca42f7a28c6442b7157bad768f52a5874f3758e1d8682"
           },
           {
-            "key": "text:ab9e2b4272292953efd5820706bad5bd921a7adcd6c62d96bc2178ea76b29e42",
-            "hash": "ab9e2b4272292953efd5820706bad5bd921a7adcd6c62d96bc2178ea76b29e42",
+            "key": "text:24606561d6cdb293f93d43e9f626cbf0ac4e8968d3d6f7e2c1a9ccd8072aafe7",
+            "hash": "24606561d6cdb293f93d43e9f626cbf0ac4e8968d3d6f7e2c1a9ccd8072aafe7",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -24485,6 +24674,27 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/resources/pricing-limits#usage-estimates"
+          },
+          {
+            "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash 1214:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Requests / 5 hours",
+              "Requests / week",
+              "Requests / month"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214",
+              "56,400",
+              "141,000",
+              "282,000"
+            ],
+            "signals": [],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "bf458850fae41c5bde7a7ad7087a6c9123dac537204f28f6c3b159d2c68633e8"
           },
           {
             "key": "row:v2:00a20accdbd25290:0:GPT-5.6 Sol:0",
@@ -26431,6 +26641,33 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/pro"
+          },
+          {
+            "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash 1214:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214",
+            "heading": "Model credits",
+            "columns": [
+              "Model",
+              "Input",
+              "Output",
+              "Cache Read",
+              "Cache Write",
+              "Monthly credits"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214",
+              "$0.15",
+              "$0.60",
+              "$0.003",
+              "-",
+              "$110"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "ee4e3b015a8d980b2d3f000a7f3dc28be3b3fd654e5557af1a66e3718f0f020b"
           },
           {
             "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash (latest):0",
@@ -29274,7 +29511,7 @@
             "url": "https://commandcode.ai/billing?plan=pro"
           }
         ],
-        "hash": "e96fbb3d8d7ab29bfef26b2e55a72f031748a255e6abb3dd557718e6e4452e9c"
+        "hash": "1ac752df82fc7e0e7b27cb8439b02a7a21ef273293740293fb274430d86a1b0b"
       }
     },
     "command-code-max": {
@@ -29282,14 +29519,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "b6945f40e519e328394f92a0af6935828b03c3b816b44c0c9789f78cc2abeda5",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "9172540a8fc64e2a31da2149447523b7968ae240380d73c01c4f34b132eb4bbf",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -29716,8 +29953,8 @@
             "url": "https://commandcode.ai/docs/plans/max"
           },
           {
-            "key": "text:249dac17a20e145121e66882b58a87f5e6cd9ca6a6d08748b056b7cd17704c20",
-            "hash": "249dac17a20e145121e66882b58a87f5e6cd9ca6a6d08748b056b7cd17704c20",
+            "key": "text:0ce9c960e0f1328b9e969e390a7d0d4372143422dcf5af9e426d1a649d5b55d1",
+            "hash": "0ce9c960e0f1328b9e969e390a7d0d4372143422dcf5af9e426d1a649d5b55d1",
             "type": "announcement",
             "signals": [
               "availability"
@@ -29831,6 +30068,27 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/resources/pricing-limits#usage-estimates"
+          },
+          {
+            "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash 1214:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Requests / 5 hours",
+              "Requests / week",
+              "Requests / month"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214",
+              "115,000",
+              "231,000",
+              "385,000"
+            ],
+            "signals": [],
+            "url": "https://commandcode.ai/docs/plans/max",
+            "hash": "fc8486d35197cd748f0d7d6c61f867e10ec1126e7f662c00b91e88ed1e7e4934"
           },
           {
             "key": "row:v2:49da236506327215:0:Glyph Cluster:0",
@@ -32322,6 +32580,35 @@
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/max"
+          },
+          {
+            "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash 1214:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Input",
+              "Output",
+              "Cache Read",
+              "Cache Write",
+              "Max 10× credits",
+              "Max 20× credits"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214",
+              "$0.15",
+              "$0.60",
+              "$0.003",
+              "-",
+              "$150",
+              "$300"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/max",
+            "hash": "2a539b02e585783233bb621ed3a6c62b9338cd0cbcc68786c63da76df2d4bfa0"
           },
           {
             "key": "row:v2:49da236506327215:1:Glyph Cluster:0",
@@ -36037,7 +36324,7 @@
             "url": "https://commandcode.ai/billing"
           }
         ],
-        "hash": "b2ec1aecc1e800f0dffc0bd76f65b74a30f513c5b16e98b777ca4107442b4ac2"
+        "hash": "cba7ad40669003b836c5b2c1029f7fb33e73d51f750c02063a8ad239d0a4783e"
       }
     },
     "command-code-models": {
@@ -36045,14 +36332,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "e98cc5c37c48c672f6f1735b7f4381d6657751a447a3ee2cffcc701a46d9cc95",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "677806cab6ce9f50282a4f890805c93f114da45b705ee38afb23f99fdeaa9f13",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -39034,14 +39321,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "41b4b7edf7b319a24fdfeb26468a3c262a3fdc3eb4952e1deb57a19085cb356a",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "7f61ca3e0afdbd9005c0567677e158239bf1445f07b43c7642cb601e229b08bc",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -40022,8 +40309,8 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:aa0357bbf5e4113e5edd9bbb158790a5ea3b5f724369ccd9a30b7802d2b78023",
-            "hash": "aa0357bbf5e4113e5edd9bbb158790a5ea3b5f724369ccd9a30b7802d2b78023",
+            "key": "text:fd9778e6e2b1c763bcac0b81e5d244a26e6f8b9d916765447614960bdc89b4f5",
+            "hash": "fd9778e6e2b1c763bcac0b81e5d244a26e6f8b9d916765447614960bdc89b4f5",
             "type": "announcement",
             "signals": [],
             "models": [],
@@ -40230,11 +40517,61 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:723cf56e7ed390a2b32daf4e3a2dafa5b58473d4249bc99363d2831986655323",
-            "hash": "723cf56e7ed390a2b32daf4e3a2dafa5b58473d4249bc99363d2831986655323",
+            "key": "text:70c4c675e7ba8bdac3e572649316981e2683e6520531b3eb31b383f5bda26252",
+            "hash": "70c4c675e7ba8bdac3e572649316981e2683e6520531b3eb31b383f5bda26252",
             "type": "announcement",
             "signals": [
               "promotion"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:3cd78ee763742ea252526411a58952b6d0510b1af3c0680682e5eb6f478879a2",
+            "hash": "3cd78ee763742ea252526411a58952b6d0510b1af3c0680682e5eb6f478879a2",
+            "type": "announcement",
+            "signals": [],
+            "models": [
+              "DeepSeek V4.1 Flash 1214"
+            ],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:b6213e89f56b101e073221e4b3a9711c4002df2221c8c1130092c20747140113",
+            "hash": "b6213e89f56b101e073221e4b3a9711c4002df2221c8c1130092c20747140113",
+            "type": "announcement",
+            "signals": [
+              "pricing"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:149a74e14abaae4f89094cfdcc0142c8b43bf200f6b544a07a026eda8011ee7f",
+            "hash": "149a74e14abaae4f89094cfdcc0142c8b43bf200f6b544a07a026eda8011ee7f",
+            "type": "announcement",
+            "signals": [
+              "pricing"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:404a6b4a15eaf6d67b6c093fb32bb61f9ed9afa43e959ebd87ea7dfbc759e217",
+            "hash": "404a6b4a15eaf6d67b6c093fb32bb61f9ed9afa43e959ebd87ea7dfbc759e217",
+            "type": "announcement",
+            "signals": [
+              "pricing"
+            ],
+            "models": [],
+            "url": "https://commandcode.ai/docs/resources/pricing-limits"
+          },
+          {
+            "key": "text:9d89a10163ca58fd77d7647560b730a0b88928ce03366d6390fb6a8330d59ab8",
+            "hash": "9d89a10163ca58fd77d7647560b730a0b88928ce03366d6390fb6a8330d59ab8",
+            "type": "announcement",
+            "signals": [
+              "pricing"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
@@ -40336,16 +40673,6 @@
           {
             "key": "text:d01f6506b4348a059d988d50a7ffc7d0646a4a7bc70c02da06cb3a36ca35eb36",
             "hash": "d01f6506b4348a059d988d50a7ffc7d0646a4a7bc70c02da06cb3a36ca35eb36",
-            "type": "announcement",
-            "signals": [
-              "pricing"
-            ],
-            "models": [],
-            "url": "https://commandcode.ai/docs/resources/pricing-limits"
-          },
-          {
-            "key": "text:404a6b4a15eaf6d67b6c093fb32bb61f9ed9afa43e959ebd87ea7dfbc759e217",
-            "hash": "404a6b4a15eaf6d67b6c093fb32bb61f9ed9afa43e959ebd87ea7dfbc759e217",
             "type": "announcement",
             "signals": [
               "pricing"
@@ -40594,16 +40921,6 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:149a74e14abaae4f89094cfdcc0142c8b43bf200f6b544a07a026eda8011ee7f",
-            "hash": "149a74e14abaae4f89094cfdcc0142c8b43bf200f6b544a07a026eda8011ee7f",
-            "type": "announcement",
-            "signals": [
-              "pricing"
-            ],
-            "models": [],
-            "url": "https://commandcode.ai/docs/resources/pricing-limits"
-          },
-          {
             "key": "text:975c7d15b77977bf1a22c97288e97c40fce46e0cff47f4f44daa11a7a5524cd8",
             "hash": "975c7d15b77977bf1a22c97288e97c40fce46e0cff47f4f44daa11a7a5524cd8",
             "type": "announcement",
@@ -40661,16 +40978,6 @@
             "models": [
               "GLM-5.3 Flash"
             ],
-            "url": "https://commandcode.ai/docs/resources/pricing-limits"
-          },
-          {
-            "key": "text:b6213e89f56b101e073221e4b3a9711c4002df2221c8c1130092c20747140113",
-            "hash": "b6213e89f56b101e073221e4b3a9711c4002df2221c8c1130092c20747140113",
-            "type": "announcement",
-            "signals": [
-              "pricing"
-            ],
-            "models": [],
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
@@ -41041,16 +41348,6 @@
             "models": [
               "DeepSeek V4 Flash "
             ],
-            "url": "https://commandcode.ai/docs/resources/pricing-limits"
-          },
-          {
-            "key": "text:9d89a10163ca58fd77d7647560b730a0b88928ce03366d6390fb6a8330d59ab8",
-            "hash": "9d89a10163ca58fd77d7647560b730a0b88928ce03366d6390fb6a8330d59ab8",
-            "type": "announcement",
-            "signals": [
-              "pricing"
-            ],
-            "models": [],
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
@@ -42571,8 +42868,8 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:52e05b3067c772bc72f4db424ab9f3062418dcceb61c0a62141eb71935e47823",
-            "hash": "52e05b3067c772bc72f4db424ab9f3062418dcceb61c0a62141eb71935e47823",
+            "key": "text:60c302d7bbc403251beb002b02ed3f6324a62ce05566a37107e995a56293e946",
+            "hash": "60c302d7bbc403251beb002b02ed3f6324a62ce05566a37107e995a56293e946",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -44869,7 +45166,7 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           }
         ],
-        "hash": "8f8285d589d730e16f69f01562cdd8027a6a37c44de092c15ac187d9eb5f2f4b"
+        "hash": "c986cdb3835283bf82c8be6788469b9e6f49af7155f62d013086476b6b676871"
       }
     },
     "command-code-releases": {
@@ -44877,14 +45174,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "c1476766cc4d0aeb9cc02f8fe48c9aefae610283a9f94647629c2bc595bc2898",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "1b28c6fe57ef4af16dfc38801e62909e5d332b3e2a9765ce36f22a42e633b8c8",
         "records": [
           {
             "key": "text:bd8dd4dffb1815aee0594f932f11f97d5d8c758be925e2b3ca3d2274d31060a6",
@@ -49312,28 +49609,18 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "153b7fb64943e86884e1c1406f42f7f54229b06bcc4e9ef04ede18f21dd23277",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "5a4a77775b68c232ba0c5be37264ec297c6a2125de8ec5341c36f235978a43b8",
         "records": [
           {
             "key": "text:dfe95783edfef7918760312f94edd764f4ce3ffd38b90c2c955a0cc3b250f040",
             "hash": "dfe95783edfef7918760312f94edd764f4ce3ffd38b90c2c955a0cc3b250f040",
-            "type": "announcement",
-            "signals": [
-              "pricing"
-            ],
-            "models": [],
-            "url": "https://ollama.com/pricing"
-          },
-          {
-            "key": "text:ce66470e18f3579ac7665d2a660da03089cd89698b57c5e900e8ba608bb394ee",
-            "hash": "ce66470e18f3579ac7665d2a660da03089cd89698b57c5e900e8ba608bb394ee",
             "type": "announcement",
             "signals": [
               "pricing"
@@ -49347,6 +49634,16 @@
             "type": "announcement",
             "signals": [
               "availability"
+            ],
+            "models": [],
+            "url": "https://ollama.com/pricing"
+          },
+          {
+            "key": "text:ce66470e18f3579ac7665d2a660da03089cd89698b57c5e900e8ba608bb394ee",
+            "hash": "ce66470e18f3579ac7665d2a660da03089cd89698b57c5e900e8ba608bb394ee",
+            "type": "announcement",
+            "signals": [
+              "pricing"
             ],
             "models": [],
             "url": "https://ollama.com/pricing"
@@ -49370,18 +49667,28 @@
             "url": "https://ollama.com/pricing"
           },
           {
-            "key": "text:0dc1253af09d0d2592e53f341b049453cad1acfbd897efa76e16f6352d1267c6",
-            "hash": "0dc1253af09d0d2592e53f341b049453cad1acfbd897efa76e16f6352d1267c6",
+            "key": "text:331fd15a36f2a96da6402c72417697ed6c680cf7412f9fa2aefd06abcbb22397",
+            "hash": "331fd15a36f2a96da6402c72417697ed6c680cf7412f9fa2aefd06abcbb22397",
             "type": "announcement",
             "signals": [
               "pricing"
             ],
             "models": [],
-            "url": "https://ollama.com/upgrade?plan=pro&interval=year"
+            "url": "https://ollama.com/pricing"
           },
           {
-            "key": "text:bb1fcfcca84c796fd7103a38e82cc2932753d11bed52938096dc0af51d0dc956",
-            "hash": "bb1fcfcca84c796fd7103a38e82cc2932753d11bed52938096dc0af51d0dc956",
+            "key": "text:118c1ae5da6f585442d0f2dbc6d77be189a91712716f43797bb77a66f1efbca8",
+            "hash": "118c1ae5da6f585442d0f2dbc6d77be189a91712716f43797bb77a66f1efbca8",
+            "type": "announcement",
+            "signals": [
+              "pricing"
+            ],
+            "models": [],
+            "url": "https://ollama.com/pricing"
+          },
+          {
+            "key": "text:8b466c3387fbac34a4cd6e31e080e95eade5c59139e83a1c15a4941635654836",
+            "hash": "8b466c3387fbac34a4cd6e31e080e95eade5c59139e83a1c15a4941635654836",
             "type": "announcement",
             "signals": [
               "pricing"
@@ -49410,6 +49717,16 @@
             "url": "https://ollama.com/pricing"
           },
           {
+            "key": "text:21285cc91c0f048f3d5c4449eb5d453d1d75071c71755d83e7259aa4f35a5d49",
+            "hash": "21285cc91c0f048f3d5c4449eb5d453d1d75071c71755d83e7259aa4f35a5d49",
+            "type": "announcement",
+            "signals": [
+              "pricing"
+            ],
+            "models": [],
+            "url": "https://ollama.com/pricing"
+          },
+          {
             "key": "text:d2ce15107222d1ed308dd27229aeee08b18be5c6a3457b9bcd9e585b0a84a706",
             "hash": "d2ce15107222d1ed308dd27229aeee08b18be5c6a3457b9bcd9e585b0a84a706",
             "type": "announcement",
@@ -49430,21 +49747,19 @@
             "url": "https://ollama.com/pricing"
           },
           {
-            "key": "text:d168744ac92d5fc5fffbb10f2f0e1b7a832090749c9e9bd0518261a6867e4043",
-            "hash": "d168744ac92d5fc5fffbb10f2f0e1b7a832090749c9e9bd0518261a6867e4043",
+            "key": "text:bd03b03d59de6e0d45c9cc99b14cb5c5edcbf34340fbf137c884b5c79a0b1231",
+            "hash": "bd03b03d59de6e0d45c9cc99b14cb5c5edcbf34340fbf137c884b5c79a0b1231",
             "type": "announcement",
-            "signals": [
-              "pricing"
-            ],
+            "signals": [],
             "models": [],
             "url": "https://ollama.com/pricing"
           },
           {
-            "key": "text:9d65d1ee0da3cb850fa4ba06b43ef2d25b0eab66a4ac7fe5214527f0a26bebf4",
-            "hash": "9d65d1ee0da3cb850fa4ba06b43ef2d25b0eab66a4ac7fe5214527f0a26bebf4",
+            "key": "text:100102b4f46be6eda85dedb039275a082c765587d94c3a30a8478d071b09de8b",
+            "hash": "100102b4f46be6eda85dedb039275a082c765587d94c3a30a8478d071b09de8b",
             "type": "announcement",
             "signals": [
-              "availability"
+              "pricing"
             ],
             "models": [],
             "url": "https://ollama.com/pricing"
@@ -49460,18 +49775,18 @@
             "url": "https://ollama.com/pricing"
           },
           {
-            "key": "text:7455c880cb5a56ec723ad5f38cd9f8429e4360828ef38fab6e6da51428728e94",
-            "hash": "7455c880cb5a56ec723ad5f38cd9f8429e4360828ef38fab6e6da51428728e94",
+            "key": "text:06b2af783aa8306632c80b6b222cb5f2272236cf2af31a0f3fd5e3479333ec48",
+            "hash": "06b2af783aa8306632c80b6b222cb5f2272236cf2af31a0f3fd5e3479333ec48",
             "type": "announcement",
             "signals": [
-              "pricing"
+              "availability"
             ],
             "models": [],
             "url": "https://ollama.com/pricing"
           },
           {
-            "key": "text:aad0eca99dcf7903028d53cb86c6cc0bb4bf26a2deb6f653ec98d4ed74de08b8",
-            "hash": "aad0eca99dcf7903028d53cb86c6cc0bb4bf26a2deb6f653ec98d4ed74de08b8",
+            "key": "text:ea5f99bf3804f6bdca1d29be48d595f3524391b83b2ea889a3e4d220e4685b4c",
+            "hash": "ea5f99bf3804f6bdca1d29be48d595f3524391b83b2ea889a3e4d220e4685b4c",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -50202,8 +50517,8 @@
             "url": "https://ollama.com/pricing"
           },
           {
-            "key": "text:c8e313f6ac33f5e2cc56aee0009a31f86e3d4f8eef757849f11e33ca65ab2fcb",
-            "hash": "c8e313f6ac33f5e2cc56aee0009a31f86e3d4f8eef757849f11e33ca65ab2fcb",
+            "key": "text:115bfae8547a7961806f126868b96436f31953099ce4791044bf32cee0d66f18",
+            "hash": "115bfae8547a7961806f126868b96436f31953099ce4791044bf32cee0d66f18",
             "type": "announcement",
             "signals": [
               "availability"
@@ -50353,8 +50668,8 @@
             "url": "https://ollama.com/pricing"
           },
           {
-            "key": "text:c3ed15d6a65851346367454f3e45230eb7deaa5f946fb1e5ab38e9b0a5448691",
-            "hash": "c3ed15d6a65851346367454f3e45230eb7deaa5f946fb1e5ab38e9b0a5448691",
+            "key": "text:e35e91d8ca91d19d93fb43c617f59801d6630748f117bfabe97ca133cfa7721c",
+            "hash": "e35e91d8ca91d19d93fb43c617f59801d6630748f117bfabe97ca133cfa7721c",
             "type": "announcement",
             "signals": [],
             "models": [],
@@ -50432,7 +50747,7 @@
             "url": "https://ollama.com/pricing"
           }
         ],
-        "hash": "6e0c22bd0c704597a598a14b5edf18262421eb8569441e41a75ace888727da12"
+        "hash": "0f8494870fc6f4e5b7ae2bf91266d1a130a4efda64ebfe9d6fb6467c21b8c523"
       }
     },
     "ollama-announcements": {
@@ -50440,14 +50755,14 @@
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "a0d1d34296e603265b5f83fd1e620bf1a21ea13e3ab002a01ea7724c846b3603",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "50473d490ce8a1b4225e5a677dc5ac2687c63f902022fcdb97a3c83035d7b72a",
         "records": [
           {
             "key": "text:ab3c438e769e5ab5a3d07b57c25a52b9c414b88a7334e486dcf6c70f96b0073c",
@@ -51039,13 +51354,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
         "bodySha256": "64c46d4b342a17b32ce65db0138de04d9d6cc2ae3f2a99635f4d0ae4a9e193c5",
         "records": [
           {
@@ -53030,13 +53345,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
         "bodySha256": "9789b1dca2967612587ad6be0a7714fcb6cd2dd9749c0e883a10fb23773cfa7c",
         "records": [
           {
@@ -53285,13 +53600,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
         "bodySha256": "ae2d121f9031c6f9e3e03a3af2347ffcd1e32b5e62351ac9db427524cf88385a",
         "records": [
           {
@@ -59144,14 +59459,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "7dfd4fd84ceaccdc6ef0a081a1ce819721a6e49ea96d8891091c8e61c3f658ef",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "72f88e8414e4c3b5bd41c8d1db2db200d7e8ffe77cb5f23d1938f9006acfa2b7",
         "records": [
           {
             "key": "text:255c516ca1c11b5d1b920ef0a5cfcfb4169666481ba9ce651bc5796b0c44ee54",
@@ -63520,14 +63835,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "a8489a3ff822a80112bca26ea951e2d6f5475a63e5ed45123cb87c2627f99ca9",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "28f0a83f2a7eda9b3a31107d5b71f50b3841f3e6198f8e43710c2d0e8c918ba8",
         "records": [
           {
             "key": "text:4b6928ce6cac2ac0ceb96310e8f373ccfde46581a8d00524c088ed04f08ce7f9",
@@ -63668,14 +63983,14 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "2d94268e7e65697b721abac59a8fcf0d6e61fc3d769f6bfc59111f799f1d3622",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "63857f78b938e1a4b87f38f9fdcef2528b3ffb0516e05ef880da76a150f3f934",
         "records": [
           {
             "key": "text:8f188bc90439c5b341aca73eb4d84c3dd04eb3bbd57acda295334fbde1178a0f",
@@ -64650,14 +64965,14 @@
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "eb0dd60ac09e3aa2ad72aaa4c5ee45845a5493cfd23bb1c7ba991b41fbca6860",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "8ee909c2f32c80af27de085f9927037a4e0950af508470a2de09e84573fb442a",
         "records": [
           {
             "key": "text:0686d515f782875e3d4496656bed3259cca990eb3f6893deb942abc5bd278f24",
@@ -65143,14 +65458,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "bb9b93bfc3c79b18cd48415d75df66439204ffb4933c88fbd08767ac59bbfa38",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "23921aa97595fc4b7966b27070f68d986d9d635a089a94bf37f113c11ec5070f",
         "records": [
           {
             "key": "text:775eabf14c55f66ea3e7ef7b3737a001f72434663b87e260b4d68fe798af9495",
@@ -65596,14 +65911,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-15T19:40:39.791Z",
-        "bodySha256": "0de1e522e8e963fab29233e817254d85c0b56fd423b0f1d735cdecf19ae4d5fb",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
+        "bodySha256": "90d9513423039850ab50f244d72a98b6ebb4e079462868f472570e3d790a9a4e",
         "records": [
           {
             "key": "text:c6331a8c511a8bcbc3875d6eab0b268db2d55d5b5e18db81347f58611f6c7435",
@@ -66552,13 +66867,26 @@
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
+          {
+            "key": "post:2132967743993352201",
+            "type": "announcement",
+            "hash": "cd6e84fb4655d5281ff3c9be23c1807335980ffd6c3a944154e7a5cee0b6fdea",
+            "signals": [
+              "availability"
+            ],
+            "models": [
+              "DeepSeek V4.1 Flash FAST yes FAST 1214 now available in Go "
+            ],
+            "url": "https://x.com/opencode/status/2132967743993352201",
+            "relevant": true
+          },
           {
             "key": "post:2132813611437314179",
             "type": "announcement",
@@ -66603,6 +66931,17 @@
             "signals": [],
             "models": [],
             "url": "https://x.com/opencode/status/2131442151129018728",
+            "relevant": false
+          },
+          {
+            "key": "post:2130823822714527851",
+            "type": "announcement",
+            "hash": "6d71e7b6938f1adba1150e0439a34b14ae7ed6ac2e64d5dd2408065f56bad8cd",
+            "signals": [
+              "availability"
+            ],
+            "models": [],
+            "url": "https://x.com/opencode/status/2130823822714527851",
             "relevant": false
           },
           {
@@ -66677,32 +67016,10 @@
             "models": [],
             "url": "https://x.com/opencode/status/2129350779769348567",
             "relevant": false
-          },
-          {
-            "key": "post:2129061559817076877",
-            "type": "announcement",
-            "hash": "fb1cd0c9f1ebe697ce910cc3e116f21833c121c364ca1602b70f162463c161a3",
-            "signals": [
-              "pricing",
-              "promotion",
-              "availability"
-            ],
-            "models": [],
-            "url": "https://x.com/opencode/status/2129061559817076877",
-            "relevant": true
-          },
-          {
-            "key": "post:2127483593572139374",
-            "type": "announcement",
-            "hash": "b4a1ac6f02ef3671f4b1a45bd611c99d3c375c16d8fcdbaebd76dcd3b6a233b4",
-            "signals": [],
-            "models": [],
-            "url": "https://x.com/opencode/status/2127483593572139374",
-            "relevant": false
           }
         ],
-        "hash": "6d853c6c4b521d264e0c93dd7f93016f7fb094bee3939495b47539d281d4abb3",
-        "checkedAt": "2026-12-15T19:40:39.791Z",
+        "hash": "0ef001fd8bc43fd69c057a2a0e5132ae8d367b7b850325ea1f2321b0889aaba8",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
         "discoveredVia": "https://teapawt.net/opencode"
       }
     },
@@ -66711,13 +67028,25 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-15T19:40:39.791Z",
-      "lastSuccessAt": "2026-12-15T19:40:39.791Z",
+      "attemptedAt": "2026-12-16T11:48:41.241Z",
+      "lastSuccessAt": "2026-12-16T11:48:41.241Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
+          {
+            "key": "post:2133041492109434920",
+            "type": "announcement",
+            "hash": "d0403b39d05c0b3387b618fdbfee94fc3456aed80dc492e9f8e3a717587fd57f",
+            "signals": [
+              "promotion",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://x.com/CommandCodeAI/status/2133041492109434920",
+            "relevant": true
+          },
           {
             "key": "post:2132754533931470962",
             "type": "announcement",
@@ -66820,50 +67149,29 @@
             "relevant": true
           },
           {
-            "key": "post:2132328139124834547",
+            "key": "post:2131895976457572851",
             "type": "announcement",
-            "hash": "e4998dc1c10afb9a6cb328c7d6192fd23c010b275f22bb86eba3aab48f2eb274",
+            "hash": "dce4c662f84e14be0a2e0ed9879d2265908b698a0b8602847c49877dd7934952",
             "signals": [],
             "models": [],
-            "url": "https://x.com/CommandCodeAI/status/2132328139124834547",
+            "url": "https://x.com/CommandCodeAI/status/2131895976457572851",
             "relevant": false
           },
           {
-            "key": "post:2132323667552121229",
+            "key": "post:2131111340878286974",
             "type": "announcement",
-            "hash": "f1475624ed9b519ae2c06910ae62d64092adab8a8d9d19fbc794b6458585bb61",
+            "hash": "8eab262f7654e1c2e2f1d13df2a57f9d9a192e00c155bc4db88fb4e24156bd4d",
             "signals": [
-              "pricing"
+              "version",
+              "promotion"
             ],
-            "models": [
-              "GLM-5.3 Flash 70",
-              "GLM-5.3 65",
-              "DeepSeek V4.1 Flash 60",
-              "Ling 3.1 Flash 60",
-              "Kimi K3.1 Pro 50",
-              "Ling 3.1 Flash 50",
-              "Kimi K3 40",
-              "GLM-5.4 25"
-            ],
-            "url": "https://x.com/CommandCodeAI/status/2132323667552121229",
-            "relevant": true
-          },
-          {
-            "key": "post:2131949058734633383",
-            "type": "announcement",
-            "hash": "9602327d9c3a7e93a5bb743408429d5f541cb3a12de7259b3e006492a1c1273a",
-            "signals": [
-              "pricing"
-            ],
-            "models": [
-              "Kimi K3.1 Pro is now 50"
-            ],
-            "url": "https://x.com/CommandCodeAI/status/2131949058734633383",
+            "models": [],
+            "url": "https://x.com/CommandCodeAI/status/2131111340878286974",
             "relevant": true
           }
         ],
-        "hash": "60f37c470a860da82a1cf487b36ec97b1456d24486089ed053910bdab97a762f",
-        "checkedAt": "2026-12-15T19:40:39.791Z",
+        "hash": "3bab9a4a1fb515ccc06f30b89ff3897606d5d2e0f1a8d8c1daa6eb99465afc0c",
+        "checkedAt": "2026-12-16T11:48:41.241Z",
         "discoveredVia": "https://teapawt.net/CommandCodeAI"
       }
     }
@@ -142206,7 +142514,893 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "bf2631c68c1b2a6a7f0b84286641a71a05e3b486f19e4f2148a0a82ed3c70d8e",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:541f30b3f52720c8f9feb4965d06212490ba771d11eb569194309a7ee4a2640e",
+        "hash": "541f30b3f52720c8f9feb4965d06212490ba771d11eb569194309a7ee4a2640e",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "583a354dc760d1cb8adaec26a2042e92dfd47e552c4d6f1ddb1052601f34aff3",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "afb902f060f323c97221183782bf4f02e90aea93af4eca38a409b47c6350a0bd",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:8d8207ca87b7df09b364cc019dc801f04870e274cf1ad443fa4c9a5712035c5a",
+        "hash": "8d8207ca87b7df09b364cc019dc801f04870e274cf1ad443fa4c9a5712035c5a",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "57a1a5e74f2ccc2bb10b2dda4e0c4833b290da0785c5964f58a086f4776113ff",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "7,690",
+          "15,400",
+          "25,600"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "b2d1871827e0c270ad51e9dc7499bedfbc4d5a0e7d9e5976358d4cc7cfa39a3e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ec1f50ce96f500761ff3bbe503190c73e265fee4e89e49fbdc69c2870f4ed5f5",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:1:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$10"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "091a410d6008dab62e8fbd9aec4cb3a660234e8adaceabaf0b3494f0d2f68329"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7ca5b48a7df9c6e93346a479281cc3bcfdc4225ecf01bc761afbb7fe34822fad",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:0711e6a3fc5ea47702f7c4f64c33e2a822911d2ff04ad47573c2186103de2217",
+        "hash": "0711e6a3fc5ea47702f7c4f64c33e2a822911d2ff04ad47573c2186103de2217",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "98e149df2ad72577921f643556be208903b5df414c609b0e1270662bfdfd77b7",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9bfb15248d82735996f7f72acd38f24de2020d13efc5eb4d85f4e3090f6feb19",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:1ed409b3542e126c44de7a5c3f7d62f886626a5cdde4069776b2e6a567e20f58",
+        "hash": "1ed409b3542e126c44de7a5c3f7d62f886626a5cdde4069776b2e6a567e20f58",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3c484c260f050eb90c0278c6dbdf200ae94ee6df5ecd3bfed00b03d0eff75f30",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "51,300",
+          "128,000",
+          "256,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "bb22cdb25e2a3fffc8694881e8de3681dd338465c4746c77ec68ebfafa3a7e75"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1fa530f04977efd4cb5a38f514fe50436f4b1b7bf85c1ce4c483f80b30247e81",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$100"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "d2f2fc97c4eaacf4f60df69b1bc6a4d48a20b43ad706ff93e4fbf66d8741abe8"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8648ad85997738f7457a80cd4dd2add5bdd954c560d781ca1ca65573be6275b0",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:a35cbe89a234ff78426a91f6bc0142030eeff4ee7eca0fdd4cd0a6d484a793fa",
+        "hash": "a35cbe89a234ff78426a91f6bc0142030eeff4ee7eca0fdd4cd0a6d484a793fa",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "19913626eddf1d8d94266e595405b61312854f0803660101172d5413378692f9",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3c31d2684e4682c7f253533d7e2199b8f16977b45ae1dd5670ec9a74cf5a3c34",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:24606561d6cdb293f93d43e9f626cbf0ac4e8968d3d6f7e2c1a9ccd8072aafe7",
+        "hash": "24606561d6cdb293f93d43e9f626cbf0ac4e8968d3d6f7e2c1a9ccd8072aafe7",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "262553193faac5204d163ee0fe65d2709d106c7cac3a3f7bc75f34199659b6f1",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "56,400",
+          "141,000",
+          "282,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "bf458850fae41c5bde7a7ad7087a6c9123dac537204f28f6c3b159d2c68633e8"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f8f5f1ea01249dcda1fd5d56433a3b9974e7234354e934a4e8bd3dec2f32e30f",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Model credits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$110"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "ee4e3b015a8d980b2d3f000a7f3dc28be3b3fd654e5557af1a66e3718f0f020b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1f22ea924f1cfc9e94d0a92fa0a41dc9539940db9555787eb35a9ed00f945f38",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/models",
+      "before": null,
+      "after": {
+        "key": "text:0ce9c960e0f1328b9e969e390a7d0d4372143422dcf5af9e426d1a649d5b55d1",
+        "hash": "0ce9c960e0f1328b9e969e390a7d0d4372143422dcf5af9e426d1a649d5b55d1",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Claude Opus",
+          "Claude Fable"
+        ],
+        "url": "https://commandcode.ai/models"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7cd2daa04506d28d022ffae67264b839b95cd63301175aee3e4eb8f55ac5fde6",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "115,000",
+          "231,000",
+          "385,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "fc8486d35197cd748f0d7d6c61f867e10ec1126e7f662c00b91e88ed1e7e4934"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "10b649fc5ffcb4f66b2cf41785d9705270ba4084b5214de15040f3036f36ce70",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "2a539b02e585783233bb621ed3a6c62b9338cd0cbcc68786c63da76df2d4bfa0"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "664a2ff3e6efe723846070bed3f8a8792219d504e7618d78736b2d74323018af",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:fd9778e6e2b1c763bcac0b81e5d244a26e6f8b9d916765447614960bdc89b4f5",
+        "hash": "fd9778e6e2b1c763bcac0b81e5d244a26e6f8b9d916765447614960bdc89b4f5",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e325349afd0558b62ae30c04a5addd1cbc8ce31edeaa3efceb8c7b67ae2e7928",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:70c4c675e7ba8bdac3e572649316981e2683e6520531b3eb31b383f5bda26252",
+        "hash": "70c4c675e7ba8bdac3e572649316981e2683e6520531b3eb31b383f5bda26252",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fa252d99e6ecd10355da4fd74cce01923dc9aed79aa42b9b5cfd8882f70d5c36",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:3cd78ee763742ea252526411a58952b6d0510b1af3c0680682e5eb6f478879a2",
+        "hash": "3cd78ee763742ea252526411a58952b6d0510b1af3c0680682e5eb6f478879a2",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "DeepSeek V4.1 Flash 1214"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "60aabec632da5df7fd8359004a00fcac306519f040daca6401701885b82be506",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:60c302d7bbc403251beb002b02ed3f6324a62ce05566a37107e995a56293e946",
+        "hash": "60c302d7bbc403251beb002b02ed3f6324a62ce05566a37107e995a56293e946",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c55ea160991e66a544ce6ce33513213ed64cae1623cd00c2303cad2f353a0762",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:331fd15a36f2a96da6402c72417697ed6c680cf7412f9fa2aefd06abcbb22397",
+        "hash": "331fd15a36f2a96da6402c72417697ed6c680cf7412f9fa2aefd06abcbb22397",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1d8bbe1accf52b0996cbdfb30950c4ed7b99dbaa2ea8b668c0cbc8c1a16ea5a8",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:118c1ae5da6f585442d0f2dbc6d77be189a91712716f43797bb77a66f1efbca8",
+        "hash": "118c1ae5da6f585442d0f2dbc6d77be189a91712716f43797bb77a66f1efbca8",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "38740ce6fb34c702eee4be32e871e884bbe603a899aeb2277445537da72076ee",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:8b466c3387fbac34a4cd6e31e080e95eade5c59139e83a1c15a4941635654836",
+        "hash": "8b466c3387fbac34a4cd6e31e080e95eade5c59139e83a1c15a4941635654836",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7fae1610cfe40de5203cf97d3c94077be07c1bb0579e92dde2cdf433013bcf02",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:21285cc91c0f048f3d5c4449eb5d453d1d75071c71755d83e7259aa4f35a5d49",
+        "hash": "21285cc91c0f048f3d5c4449eb5d453d1d75071c71755d83e7259aa4f35a5d49",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "322980e652d468e5df43790a7c89f4804cd52fad66f9d3460cbe518b32a2df10",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:bd03b03d59de6e0d45c9cc99b14cb5c5edcbf34340fbf137c884b5c79a0b1231",
+        "hash": "bd03b03d59de6e0d45c9cc99b14cb5c5edcbf34340fbf137c884b5c79a0b1231",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ad7245fafb7b5dcadbec3762aaee4f14cb32190b78209df81d94d08f22cbcfd9",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:100102b4f46be6eda85dedb039275a082c765587d94c3a30a8478d071b09de8b",
+        "hash": "100102b4f46be6eda85dedb039275a082c765587d94c3a30a8478d071b09de8b",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "de7830ee4d22018f9cbe704713ed20202f6e24e8c1f2b1e1d9d4d81604ecf50a",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:06b2af783aa8306632c80b6b222cb5f2272236cf2af31a0f3fd5e3479333ec48",
+        "hash": "06b2af783aa8306632c80b6b222cb5f2272236cf2af31a0f3fd5e3479333ec48",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "16f33564f38065f34cbd6d9ee26a25c25f69db74e69e4fd3cd4f3b7df1c9338c",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/pricing",
+      "before": null,
+      "after": {
+        "key": "text:ea5f99bf3804f6bdca1d29be48d595f3524391b83b2ea889a3e4d220e4685b4c",
+        "hash": "ea5f99bf3804f6bdca1d29be48d595f3524391b83b2ea889a3e4d220e4685b4c",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://ollama.com/pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e18cc40929edefe4c08ba6e053c4af36b3c474f821cb89a5a9c26ca6e0530fb3",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/search?c=cloud",
+      "before": null,
+      "after": {
+        "key": "text:115bfae8547a7961806f126868b96436f31953099ce4791044bf32cee0d66f18",
+        "hash": "115bfae8547a7961806f126868b96436f31953099ce4791044bf32cee0d66f18",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://ollama.com/search?c=cloud"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "caf5cdcc817121774bb97f57d0e12ee1981ba67a79504eece4ad48fb8f7e6118",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://ollama.com/settings",
+      "before": null,
+      "after": {
+        "key": "text:e35e91d8ca91d19d93fb43c617f59801d6630748f117bfabe97ca133cfa7721c",
+        "hash": "e35e91d8ca91d19d93fb43c617f59801d6630748f117bfabe97ca133cfa7721c",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://ollama.com/settings"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "30286f40b608a0c86bbef4c87fcea98b875f2820ef03db57962c3e430d7b6589",
+      "sourceId": "opencode-social",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://x.com/opencode/status/2132967743993352201",
+      "before": null,
+      "after": {
+        "key": "post:2132967743993352201",
+        "type": "announcement",
+        "hash": "cd6e84fb4655d5281ff3c9be23c1807335980ffd6c3a944154e7a5cee0b6fdea",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "DeepSeek V4.1 Flash FAST yes FAST 1214 now available in Go "
+        ],
+        "url": "https://x.com/opencode/status/2132967743993352201",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "24ac2feb5e7a2c958b92edbb876184749c67c4344c22e25d86a18058596bc7e6",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://x.com/CommandCodeAI/status/2133041492109434920",
+      "before": null,
+      "after": {
+        "key": "post:2133041492109434920",
+        "type": "announcement",
+        "hash": "d0403b39d05c0b3387b618fdbfee94fc3456aed80dc492e9f8e3a717587fd57f",
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2133041492109434920",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "28c8685bf2e5264c2f0dd00410802d623e3c7758f1132f4aa865ef65262db39c",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-16T11:48:41.241Z",
+      "url": "https://x.com/CommandCodeAI/status/2131111340878286974",
+      "before": null,
+      "after": {
+        "key": "post:2131111340878286974",
+        "type": "announcement",
+        "hash": "8eab262f7654e1c2e2f1d13df2a57f9d9a192e00c155bc4db88fb4e24156bd4d",
+        "signals": [
+          "version",
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2131111340878286974",
+        "relevant": true
+      },
+      "status": "pending"
     }
   ],
-  "checkedAt": "2026-12-15T19:40:39.791Z"
+  "checkedAt": "2026-12-16T11:48:41.241Z"
 }
