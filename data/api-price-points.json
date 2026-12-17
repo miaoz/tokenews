@@ -34,12 +34,14 @@
     {
       "model": "deepseek-v4.1-flash-1017",
       "variant": "peak",
-      "inputBilling": "input-only"
+      "inputBilling": "input-only",
+      "channel": "Ollama"
     },
     {
       "model": "deepseek-v4.1-flash-1017",
       "variant": "off-peak",
-      "inputBilling": "input-only"
+      "inputBilling": "input-only",
+      "channel": "Ollama"
     },
     {
       "model": "beam-1.0",
@@ -371,6 +373,16 @@
     {
       "model": "solar-mini-4.5",
       "variant": "standard-dec16",
+      "inputBilling": "input-only"
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "variant": "peak",
+      "inputBilling": "input-only"
+    },
+    {
+      "model": "deepseek-v4.1-flash-1214",
+      "variant": "off-peak",
       "inputBilling": "input-only"
     }
   ]

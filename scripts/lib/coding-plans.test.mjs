@@ -38,7 +38,7 @@ test('New Ollama credits are separate from legacy samples; original source value
   assert.ok(Math.abs(p.real_usd_per_mtok-.00644)<1e-12);
   assert.ok(Math.abs(p.monthly_tokens-60/.01932*1e6)<1e-6);
 });
-test('New third-party points join current benchmarks by exact identity; officially upgraded aliases join only 1017',()=>{
+test('New third-party points join current benchmarks by exact identity; officially upgraded aliases join only 1214',()=>{
   const d=mergeCurrentLeaderboards(result,read('data/leaderboards/current.json'));
   for(const id of ['opencode_go::kimi-k3.1-pro','opencode_go_plus::minimax-m3.1-flash','command_code_max_10::gpt-6.3-astra','command_code_goat::muse-spark-open','ollama_pro_credits::deepseek-v4.1-flash-1017']) assert.ok(d.mappings.some(m=>m.point_id===id),id);
   // Replay the historical AA inputs in the current board set. The archived
@@ -51,18 +51,18 @@ test('New third-party points join current benchmarks by exact identity; official
   const lingIds=new Set(d.configurations.filter(c=>c.model==='ling-3.1-flash-1019').map(c=>c.configuration_id));
   assert.ok(d.mappings.filter(m=>m.point_id==='command_code_goat::ling-3.1-flash-1019').every(m=>lingIds.has(m.configuration_id)));
   const upgraded=result.points.filter(p=>p.price_origin==='maintained-plan'&&['OpenCode','Command Code'].includes(p.channel)&&p.id.includes('::deepseek-v4.1-flash')&&!p.id.endsWith('-ultrafast'));
-  assert.equal(upgraded.length,16);
+  assert.equal(upgraded.length,22);
   const ultrafast=result.points.filter(p=>p.price_origin==='maintained-plan'&&p.id.endsWith('::deepseek-v4.1-flash-ultrafast'));
-  assert.equal(ultrafast.length,3);
+  assert.equal(ultrafast.length,4);
   assert.ok(ultrafast.every(p=>p.model==='deepseek-v4.1-flash-ultrafast'));
   assert.ok(!result.points.some(p=>p.id==='command_code_go::deepseek-v4.1-flash-ultrafast'));
   for(const p of upgraded){
-    assert.equal(p.model,'deepseek-v4.1-flash-1017');
+    assert.equal(p.model,'deepseek-v4.1-flash-1214');
     assert.ok(p.evidence.some(e=>e.url.startsWith('https://x.com/')));
     const configIds=new Set(d.mappings.filter(m=>m.point_id===p.id).map(m=>m.configuration_id));
     assert.ok(configIds.size>0);
-    assert.ok(d.configurations.filter(c=>configIds.has(c.configuration_id)).every(c=>c.model==='deepseek-v4.1-flash-1017'));
-    const expected=d.configurations.filter(c=>c.model==='deepseek-v4.1-flash-1017'&&!c.price_mapping_exclusion);
+    assert.ok(d.configurations.filter(c=>configIds.has(c.configuration_id)).every(c=>c.model==='deepseek-v4.1-flash-1214'));
+    const expected=d.configurations.filter(c=>c.model==='deepseek-v4.1-flash-1214'&&!c.price_mapping_exclusion);
     assert.equal(configIds.size,expected.length);
   }
   assert.ok(!result.points.some(p=>p.price_origin==='maintained-plan'&&p.model==='mistral-large-4'));
@@ -103,7 +103,7 @@ test('Missing rates, identity evidence, unreviewed collisions and newer upstream
   for(const mutate of [m=>m.entries[0].rates.cache=null,m=>m.entries[0].identitySource='',m=>m.entries[0].rates.cacheWrite=999,m=>m.entries[0].monthlyCreditsUsd=0,m=>m.entries.push(m.entries[0])]){
     const m=structuredClone(manifest);mutate(m);assert.throws(()=>mergeCodingPlans(base,m));
   }
-  const newer=structuredClone(base);newer.points.find(p=>p.id==='opencode_go::deepseek-v4.1-flash').data_date='2026-11-05';
+  const newer=structuredClone(base);newer.points.find(p=>p.id==='opencode_go::deepseek-v4.1-flash').data_date='2026-12-17';
   assert.throws(()=>mergeCodingPlans(newer,manifest),/Newer upstream/);
   const collision=structuredClone(manifest);collision.entries.find(e=>e.replaces?.includes('opencode_go::deepseek-v4.1-flash')).replaces=[];
   assert.throws(()=>mergeCodingPlans(base,collision),/overwrite/);
@@ -115,6 +115,7 @@ test('Checkpoint upgrades remove stale mappings while preserving unrelated and o
   const source={...base,configurations:history,mappings:originalMappings};
   const merged=mergeCodingPlans(source,manifest);
   const changed=new Set(['opencode_go::deepseek-v4.1-flash','command_code_goat::deepseek-v4.1-flash']);
+  for(const entry of manifest.retiredUpstream)changed.add(entry.id);
   assert.ok(originalMappings.some(m=>changed.has(m.point_id)));
   assert.ok(!merged.mappings.some(m=>changed.has(m.point_id)));
   assert.deepEqual(merged.mappings,originalMappings.filter(m=>!changed.has(m.point_id)));
@@ -144,17 +145,17 @@ test('New upstream OpenCode Kimi and MiniMax rows are explicitly reviewed and ar
 
 test('GOAT GLM-5.3 boost uses proportional windows, not a flat shared dollar pool',()=>{
  const p=result.points.find(p=>p.id==='command_code_goat::glm-5.3');
- assert.ok(Math.abs(p.monthly_tokens-226390685.64036226)<1e-6);
- assert.ok(Math.abs(p.real_usd_per_mtok-.04417142857142857)<1e-12);
+ assert.ok(Math.abs(p.monthly_tokens-60/.3092*1e6)<1e-6);
+ assert.ok(Math.abs(p.real_usd_per_mtok-(10*.3092/60))<1e-12);
  assert.deepEqual(p.quota_pool_fractions,{monthly:1,fiveHour:.2,weekly:.5});
- assert.deepEqual(p.single_model_window_usd,{fiveHour:14,weekly:35});
+ assert.deepEqual(p.single_model_window_usd,{fiveHour:12,weekly:30});
  const full=result.points.find(p=>p.plan_id==='command_code_goat'&&p.single_model_window_usd?.fiveHour===20);
  assert.ok(full);assert.equal(full.single_model_window_usd.weekly,50);
- assert.equal(35/70+50/100,1);
+ assert.equal(30/60+50/100,1);
  assert.match(p.note_en,/not additive/);assert.match(p.note,/不可相加/);
  assert.doesNotMatch(p.note_en,/\$100 shared monthly pool/);
  assert.doesNotMatch(p.note,/共享月池上限/);
- assert.equal(p.data_date,'2026-11-13');
+ assert.equal(p.data_date,'2026-12-16');
  assert.deepEqual(result.supersededPoints.find(p=>p.id==='command_code_goat::glm-5.3'),base.points.find(p=>p.id==='command_code_goat::glm-5.3'));
 });
 test('proportional metadata fails closed without affecting other plans',()=>{
@@ -202,12 +203,12 @@ test('GOAT base Ling uses its reviewed $100 allowance without inheriting the 101
  assert.equal(result.points.find(p=>p.id===`${id}-1019`).model,'ling-3.1-flash-1019');
 });
 
-test('Pro non-Flash GLM-5.3 uses $80 and all Pro models share proportional windows',()=>{
+test('Pro non-Flash GLM-5.3 uses $70 and all Pro models share proportional windows',()=>{
  const p=result.points.find(p=>p.id==='command_code_pro::glm-5.3');
- assert.ok(Math.abs(p.monthly_tokens-80/.3092*1e6)<1e-6);
- assert.ok(Math.abs(p.real_usd_per_mtok-.0773)<1e-12);
- assert.deepEqual(p.single_model_window_usd,{fiveHour:16,weekly:40});
- assert.equal(p.data_date,'2026-11-15');
+ assert.ok(Math.abs(p.monthly_tokens-70/.3092*1e6)<1e-6);
+ assert.ok(Math.abs(p.real_usd_per_mtok-(20*.3092/70))<1e-12);
+ assert.deepEqual(p.single_model_window_usd,{fiveHour:14,weekly:35});
+ assert.equal(p.data_date,'2026-12-16');
  for(const p of result.points.filter(p=>p.plan_id==='command_code_pro')) {
   assert.equal(p.quota_pool,'proportional');
   assert.deepEqual(p.quota_pool_fractions,{monthly:1,fiveHour:.2,weekly:.5});
@@ -216,7 +217,7 @@ test('Pro non-Flash GLM-5.3 uses $80 and all Pro models share proportional windo
  }
  const flash=result.points.find(p=>p.id==='command_code_pro::glm-5.3-flash');
  assert.deepEqual(flash.single_model_window_usd,{fiveHour:22,weekly:55});
- assert.equal(40/80+55/110,1);
+ assert.equal(35/70+55/110,1);
  for(const mutate of [p=>p.sharedCreditsUsd=110,p=>p.poolFractions.weekly=.6,p=>delete p.poolFractions]) {
   const m=structuredClone(manifest);mutate(m.plans.find(p=>p.id==='command_code_pro'));
   assert.throws(()=>mergeCodingPlans(base,m),/pool/i);

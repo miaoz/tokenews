@@ -1808,7 +1808,9 @@ function comparePage(c, lang) {
       ? `${boardName(lead.board, lang)} における両モデルの最高評価設定スコアは ${fmt(lead.a.best.score, lang, 2)} と ${fmt(lead.b.best.score, lang, 2)} で、下表に全 ${k} 件の共通リーダーボード設定と出典を掲載しています。`
       : `Their highest archived configurations score ${fmt(lead.a.best.score, lang, 2)} and ${fmt(lead.b.best.score, lang, 2)} on ${boardName(lead.board, lang)}; all ${k} shared leaderboard snapshots, configurations and sources appear below.`;
 
-  const title = t(`${name}: Price & Benchmarks`, `${name} 价格与榜单对比`, `${name} 価格・性能比較`);
+  // Keep both checkpoint dates while spelling out the shared model name once.
+  const titleName = name.replace(/^(.+ )([0-9]{4}) vs \1([0-9]{4})$/, "$1$2 vs $3");
+  const title = t(`${titleName}: Price & Benchmarks`, `${titleName} 价格与榜单对比`, `${titleName} 価格・性能比較`);
   const description = clip(
     zh
       ? `${name} 深度对比：覆盖 ${n} 个同时包含两者的共同订阅套餐（其中 ${q} 个负载口径一致，可直接比较真实每百万 token 单价）以及 ${k} 个共同独立榜单快照。在 Tokenews 逐项查看套餐月费、可用额度、官方 API 标价、最高存档评测配置、采样日期与原始证据来源。`
@@ -2640,6 +2642,16 @@ const comparisonRedirects = comparisons.flatMap((c) => LANGS.flatMap((lang) => {
   const reverse = `${U.compares(lang)}${[slug(c.a.id), slug(c.b.id)].sort().reverse().join("-vs-")}/`;
   return [`${reverse} ${canonical} 301`, `${reverse.slice(0, -1)} ${canonical} 301`];
 }));
+// These retired pairs no longer share a verified plan. Preserve the requested
+// checkpoint, including its measurements, when following a legacy bookmark.
+for (const lang of LANGS) for (const other of ["qwen4-max","inkling-2-mini"]) {
+  const checkpoint="deepseek-v4.1-flash-1017";
+  for (const [a,b] of [[checkpoint,other],[other,checkpoint]]) {
+    const oldPath=`${U.compares(lang)}${slug(a)}-vs-${slug(b)}`;
+    const target=modelPagePath(checkpoint,lang);
+    comparisonRedirects.push(`${oldPath}/ ${target} 301`,`${oldPath} ${target} 301`);
+  }
+}
 await writeFile(path.join(dist, "_redirects"), `# One canonical URL per comparison, regardless of naming order.\n${comparisonRedirects.join("\n")}\n`);
 const pairs = [
   [U.method, "0.8"],

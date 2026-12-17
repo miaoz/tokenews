@@ -6,6 +6,25 @@ const config={version:1,sources:[source]};
 const empty={version:1,sources:{},events:[]};
 const manifest={entries:[],plans:[]};
 const now='2026-11-04T12:00:00Z';
+test('OpenCode catalog tracks checkpoint, price and limits, including free endpoints',()=>{
+  const row={id:'flash',name:'Flash',canonical_id:'flash-1017',cost:{text:{input:{price:1},output:{price:2}}},
+    go:{monthly_usage:{go:1,'go-plus':2,'go-teams':3},limited_regions:false}};
+  const observe=()=>observePage({...source,format:'opencode-models'},JSON.stringify({data:[row]}),now).hash;
+  const initial=observe();
+  row.canonical_id='flash-1214';
+  const revised=observe();
+  assert.notEqual(initial,revised);
+  row.go.monthly_usage.go=4;
+  assert.notEqual(observe(),revised);
+  delete row.cost.text.output.price;
+  assert.throws(observe,/Unverified/);
+  row.cost.text.output.price=0;
+  row.go.monthly_usage=null;
+  delete row.canonical_id;
+  assert.throws(observe,/Unverified/);
+  row.cost.text.input.price=0;
+  assert.doesNotThrow(observe);
+});
 const html=(n=20,name='Model One')=>`<main><h2>Plans</h2><table><tr><th>Model</th><th>Credits</th></tr><tr><td>${name}</td><td>$${n}</td></tr></table><p>Monthly credits reset.</p></main>`;
 const result=body=>[{id:'plans',observation:observePage(source,body,now),retrieval:'http'}];
 const reconcile=(prev,rs,reviews=[],m=manifest,date=now)=>reconcileWatch(config,prev,rs,reviews,m,date);

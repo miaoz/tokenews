@@ -44,6 +44,24 @@ export function validateSources(config) {
 // must not create changes. Unknown structures fail rather than becoming empty snapshots.
 export function observePage(source, body, checkedAt) {
   if(typeof body!=='string'||body.length>12_000_000)throw Error('Invalid source response size');
+  if(source.format==='opencode-models'){
+    const models=JSON.parse(body).data;
+    if(!Array.isArray(models)||models.length<source.minRecords||new Set(models.map(m=>m.id)).size!==models.length)
+      throw Error('Incomplete OpenCode model catalog');
+    const records=models.map(m=>{
+      const limits=m.go?.monthly_usage;
+      const free=limits===null && m.cost?.text?.input?.price===0 && m.cost?.text?.output?.price===0;
+      const validPrices=['input','output'].every(k=>Number.isFinite(m.cost?.text?.[k]?.price)&&m.cost.text[k].price>=0);
+      if(!m.id||!m.name||!validPrices||(!free&&(!m.canonical_id||!['go','go-plus','go-teams'].every(k=>Number.isFinite(limits?.[k])&&limits[k]>0))))
+        throw Error('Unverified OpenCode price or plan limits: '+m.id);
+      const row={key:'row:v2:opencode:'+m.id,type:'table-row',heading:'OpenCode Go',label:m.name,
+        columns:['Model','Endpoint','Checkpoint','Pricing','Monthly limits','Regions'],
+        cells:[m.name,m.id,m.canonical_id??'',JSON.stringify(m.cost),JSON.stringify(limits),String(m.go.limited_regions)],
+        signals:['version','pricing'],url:source.url};
+      return {...row,hash:digest(tableFacts(row,source))};
+    });
+    return {checkedAt,bodySha256:digest(body),records,hash:digest(records.map(r=>[r.key,r.hash]).sort())};
+  }
   const markdown=source.url.endsWith('.md');
   const doc=markdown?null:parse(body);
   const plain=tidy(markdown?body:text(doc));

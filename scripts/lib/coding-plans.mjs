@@ -99,6 +99,17 @@ export function mergeCodingPlans(data, manifest, {asOf = new Date().toISOString(
         {label:'Reviewed coding plan records',url:'/data/coding-plans.json'},
         ...manifest.evidenceFiles.map(f=>({label:'Archived official observations',url:`/data/evidence/coding-plans-${f}`}))] });
   }
+  // Removed endpoints have no replacement. Archive only the reviewed upstream
+  // snapshot and require a new decision if its identity or observation changes.
+  const retired=new Set();
+  for(const entry of manifest.retiredUpstream??[]){
+    const row=data.points.find(p=>p.id===entry.id);
+    if(!row || row.billing!=='subscription' || row.model!==entry.model || row.data_date!==entry.expectedDate ||
+       !validDate(entry.checkedAt) || !https(entry.source) || row.data_date>entry.checkedAt ||
+       replacements.has(entry.id) || ids.has(entry.id)) throw Error('Retired endpoint needs review: '+entry.id);
+    replacements.add(entry.id);
+    retired.add(entry.id);
+  }
   const supersededPoints = data.points.filter(p => replacements.has(p.id));
   const points = data.points.filter(p => !replacements.has(p.id));
   if (points.some(p => ids.has(p.id))) throw Error('Coding plan point would overwrite an unreviewed record');
@@ -117,8 +128,8 @@ export function mergeCodingPlans(data, manifest, {asOf = new Date().toISOString(
   // Stable point URLs may survive an announced checkpoint upgrade. Old scores
   // cannot follow that ID onto the new served model. The original mappings
   // remain in the unmodified upstream benchmark download.
-  const mappings = data.mappings.filter(m=>!changedModels.has(m.point_id) ||
-    pointModels.get(m.point_id) === configModels.get(m.configuration_id));
+  const mappings = data.mappings.filter(m=>!retired.has(m.point_id) && (!changedModels.has(m.point_id) ||
+    pointModels.get(m.point_id) === configModels.get(m.configuration_id)));
   return {...data,points:currentPoints,mappings,supersededPoints,
     codingPlanUpdatedAt:manifest.entries.map(e=>e.checkedAt).sort().at(-1),codingPlanReviews:manifest.reviews ?? []};
 }

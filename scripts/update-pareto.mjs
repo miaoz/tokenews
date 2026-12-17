@@ -1,6 +1,6 @@
 import {readFile,writeFile,rename,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import {parseAuditSource} from './lib/leaderboard-audit.mjs';
+import {parseAuditSource,fetchAuditSource} from './lib/leaderboard-audit.mjs';
 import {parseArenaParquet} from './lib/arena.mjs';
 import {prepareCurrentSource} from './lib/current-leaderboards.mjs';
 import {publicationSources} from './lib/leaderboard-manifest.mjs';
@@ -42,8 +42,7 @@ const results=await Promise.all(publicationSources(manifest).map(async source=>{
    parsed.retrievalMethod='browser-public-source';
   }else{
    try{
-    body=await get(source.url);
-    parsed=parseAuditSource(source.adapter,body,source.board);
+    parsed=await fetchAuditSource(source,get);
    }catch(primaryError){
     if(source.adapter==='arena'&&source.datasetUrl){
      const prior=previous.sources.find(s=>s.board===source.board);

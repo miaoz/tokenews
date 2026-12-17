@@ -1,12 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-16",
   "evidenceFiles": [
     "evidence-2026-11-13.json",
     "evidence-2026-11-18.json",
     "evidence-2026-11-22.json",
     "evidence-2026-11-26.json",
-    "evidence-2026-12-11.json"
+    "evidence-2026-12-11.json",
+    "evidence-2026-12-16.json"
   ],
   "archivedPointIds": [
     {
@@ -692,13 +693,13 @@
       "model": "gpt-6.3-astra",
       "monthlyUsd": 20,
       "confidence": "low",
-      "sampleDate": "2026-09-11",
-      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "sampleDate": "2026-12-12",
+      "sampleFrom": "Plus / Team · GPT-6.3 Astra · 5h",
       "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "chatgpt_plus::gpt-6-astra",
-        "planRatio": 2
+        "meter": "codex-window",
+        "windowUsd": 18.5,
+        "weeklyShare": 0.15,
+        "weeklyUsd": 120
       },
       "rates": {
         "cache": 0.4,
@@ -708,6 +709,10 @@
       },
       "freshInputBilling": "cache-write",
       "sources": [
+        {
+          "label": "Plus / Team window report, December 12",
+          "url": "https://linux.do/t/topic/3347199"
+        },
         {
           "label": "GPT-6.3 Astra",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
@@ -726,9 +731,9 @@
         }
       ],
       "note": {
-        "zh": "同档 6.2 Astra 估值沿用 GPT-6 Astra。官方称可用量增至 3 倍，本站取不变与 3 倍之间的 2 倍情景。没有可核验的单模型整周 token 记录。",
-        "en": "The 6.2 baseline carries GPT-6 Astra forward. We model 2×, midway between flat usage and the announced 3× uplift. No verified single-model week.",
-        "ja": "6.2の基準は GPT-6 Astra から引き継ぎ。横ばいと公表値3倍の中間の2倍を仮定。単独モデルの週次記録は未確認。"
+        "en": "The author estimates about 25M raw tokens in one window. We round weekly API value down to $120 and normalize at 97% cached input, 2.5% cache writes and 0.5% output. No full-week log or additional 3× multiplier.",
+        "zh": "用户报告单窗口约 2500 万原始 token。周 API 等价向下取整至 120 美元，按 97% 缓存读、2.5% 缓存写和 0.5% 输出换算。缺少完整周日志，不再乘 3。",
+        "ja": "5時間で約2500万トークンとの報告。週のAPI相当額を120ドルに切り下げ、読込97%、書込2.5%、出力0.5%で換算。1週間のログは未確認。3倍の追加適用なし。"
       }
     },
     {
@@ -1436,13 +1441,13 @@
       "model": "gpt-6.3-astra",
       "monthlyUsd": 25,
       "confidence": "low",
-      "sampleDate": "2026-09-11",
-      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "sampleDate": "2026-12-12",
+      "sampleFrom": "Plus / Team · GPT-6.3 Astra · 5h",
       "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "chatgpt_plus::gpt-6-astra",
-        "planRatio": 2
+        "meter": "codex-window",
+        "windowUsd": 18.5,
+        "weeklyShare": 0.15,
+        "weeklyUsd": 120
       },
       "rates": {
         "cache": 0.4,
@@ -1452,6 +1457,10 @@
       },
       "freshInputBilling": "cache-write",
       "sources": [
+        {
+          "label": "Plus / Team window report, December 12",
+          "url": "https://linux.do/t/topic/3347199"
+        },
         {
           "label": "GPT-6.3 Astra",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
@@ -1474,9 +1483,9 @@
         }
       ],
       "note": {
-        "zh": "同档 6.2 Astra 估值沿用 GPT-6 Astra。官方称可用量增至 3 倍，本站取不变与 3 倍之间的 2 倍情景。没有可核验的单模型整周 token 记录。 Business Standard 按月付每席计。因官方五小时消息区间与 Plus 相同，暂借 Plus 周用量，未验证整周相等。",
-        "en": "The 6.2 baseline carries GPT-6 Astra forward. We model 2×, midway between flat usage and the announced 3× uplift. No verified single-model week. Monthly per Standard seat. Matching five-hour message ranges motivate a Plus proxy. Weekly parity is unverified.",
-        "ja": "6.2の基準は GPT-6 Astra から引き継ぎ。横ばいと公表値3倍の中間の2倍を仮定。単独モデルの週次記録は未確認。 Standard の月払い1席分。5時間の目安が同じ Plus を仮採用。週枠の一致は未確認。"
+        "en": "The author estimates about 25M raw tokens in one window. We round weekly API value down to $120 and normalize at 97% cached input, 2.5% cache writes and 0.5% output. No full-week log or additional 3× multiplier. Monthly per seat. Uses Plus as a proxy. No Premium uplift assumed.",
+        "zh": "用户报告单窗口约 2500 万原始 token。周 API 等价向下取整至 120 美元，按 97% 缓存读、2.5% 缓存写和 0.5% 输出换算。缺少完整周日志，不再乘 3。 月付每席暂借 Plus 估值，未叠加 Premium 额外用量。",
+        "ja": "5時間で約2500万トークンとの報告。週のAPI相当額を120ドルに切り下げ、読込97%、書込2.5%、出力0.5%で換算。1週間のログは未確認。3倍の追加適用なし。 月払い1席。Plus の推計を仮採用。Premium の上乗せ分は除外。"
       }
     },
     {
@@ -2549,13 +2558,13 @@
       "model": "gpt-6.3-astra",
       "monthlyUsd": 125,
       "confidence": "low",
-      "sampleDate": "2026-09-11",
-      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
+      "sampleDate": "2026-12-12",
+      "sampleFrom": "Plus / Team · GPT-6.3 Astra · 5h",
       "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "chatgpt_plus::gpt-6-astra",
-        "planRatio": 2
+        "meter": "codex-window",
+        "windowUsd": 18.5,
+        "weeklyShare": 0.15,
+        "weeklyUsd": 120
       },
       "rates": {
         "cache": 0.4,
@@ -2565,6 +2574,10 @@
       },
       "freshInputBilling": "cache-write",
       "sources": [
+        {
+          "label": "Plus / Team window report, December 12",
+          "url": "https://linux.do/t/topic/3347199"
+        },
         {
           "label": "GPT-6.3 Astra",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
@@ -2587,9 +2600,9 @@
         }
       ],
       "note": {
-        "en": "Astra uses 2× the estimated 6.2 volume, midway between flat and the announced 3×. Monthly per Premium seat. Premium offers higher usage with no five-hour limit. Lacking a weekly ratio, we keep the Standard scenario with no uplift.",
-        "zh": "Astra 按 6.2 估值的 2 倍计算，介于不变和官方所述 3 倍之间。Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
-        "ja": "Astra は横ばいと公表の3倍の中間、6.2推計値の2倍で計算。Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
+        "en": "The author estimates about 25M raw tokens in one window. We round weekly API value down to $120 and normalize at 97% cached input, 2.5% cache writes and 0.5% output. No full-week log or additional 3× multiplier. Monthly per seat. Uses Plus as a proxy. No Premium uplift assumed.",
+        "zh": "用户报告单窗口约 2500 万原始 token。周 API 等价向下取整至 120 美元，按 97% 缓存读、2.5% 缓存写和 0.5% 输出换算。缺少完整周日志，不再乘 3。 月付每席暂借 Plus 估值，未叠加 Premium 额外用量。",
+        "ja": "5時間で約2500万トークンとの報告。週のAPI相当額を120ドルに切り下げ、読込97%、書込2.5%、出力0.5%で換算。1週間のログは未確認。3倍の追加適用なし。 月払い1席。Plus の推計を仮採用。Premium の上乗せ分は除外。"
       }
     },
     {

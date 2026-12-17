@@ -1,0 +1,1036 @@
+{
+  "checkedAt": "2026-12-16",
+  "deepSeek": {
+    "announcement": "https://api-docs.deepseek.com/news/news261214/",
+    "directPricing": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "hostedPricing": "https://ollama.com/library/deepseek-v4.1-flash:1017-cloud"
+  },
+  "openCode": {
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "models": [
+      {
+        "id": "deepseek-v4.1-flash",
+        "canonical_id": "deepseek/deepseek-v4.1-flash-1214",
+        "last_updated": "2026-12-14",
+        "cost": {
+          "text": {
+            "input": {
+              "price": 0.15,
+              "cache": {
+                "read": 0.003
+              }
+            },
+            "output": {
+              "price": 0.6
+            }
+          },
+          "multipliers": [
+            {
+              "when": {
+                "utc_days": {
+                  "in": [
+                    "mon",
+                    "tue",
+                    "wed",
+                    "thu",
+                    "fri"
+                  ]
+                },
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "utc_hours": {
+                          "gte": "01:00"
+                        }
+                      },
+                      {
+                        "utc_hours": {
+                          "lt": "04:00"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "utc_hours": {
+                          "gte": "06:00"
+                        }
+                      },
+                      {
+                        "utc_hours": {
+                          "lt": "10:00"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "factor": 2
+            }
+          ]
+        },
+        "go": {
+          "monthly_usage": {
+            "go": 100,
+            "go-plus": 200,
+            "go-teams": 105
+          },
+          "training": false,
+          "zdr": true,
+          "limited_regions": false,
+          "featured": true
+        }
+      },
+      {
+        "id": "muse-ember-1.1",
+        "canonical_id": "meta/muse-ember-1.1",
+        "last_updated": "2026-12-16",
+        "cost": {
+          "text": {
+            "input": {
+              "price": 0.07,
+              "cache": {
+                "read": 0.002
+              }
+            },
+            "output": {
+              "price": 0.35
+            }
+          }
+        },
+        "go": {
+          "monthly_usage": {
+            "go": 60,
+            "go-plus": 240,
+            "go-teams": 65
+          },
+          "training": false,
+          "zdr": false,
+          "limited_regions": true,
+          "featured": false
+        }
+      },
+      {
+        "id": "deepseek-v4.1-flash-fast",
+        "canonical_id": "deepseek/deepseek-v4.1-flash-1214",
+        "last_updated": "2026-12-15",
+        "cost": {
+          "text": {
+            "input": {
+              "price": 0.3,
+              "cache": {
+                "read": 0.006
+              }
+            },
+            "output": {
+              "price": 1.2
+            }
+          },
+          "multipliers": [
+            {
+              "when": {
+                "utc_days": {
+                  "in": [
+                    "mon",
+                    "tue",
+                    "wed",
+                    "thu",
+                    "fri"
+                  ]
+                },
+                "any": [
+                  {
+                    "all": [
+                      {
+                        "utc_hours": {
+                          "gte": "01:00"
+                        }
+                      },
+                      {
+                        "utc_hours": {
+                          "lt": "04:00"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "all": [
+                      {
+                        "utc_hours": {
+                          "gte": "06:00"
+                        }
+                      },
+                      {
+                        "utc_hours": {
+                          "lt": "10:00"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "factor": 2
+            }
+          ]
+        },
+        "go": {
+          "monthly_usage": {
+            "go": 20,
+            "go-plus": 80,
+            "go-teams": 25
+          },
+          "training": false,
+          "zdr": true,
+          "limited_regions": false,
+          "featured": false
+        }
+      }
+    ]
+  },
+  "commandCode": {
+    "source": "https://commandcode.ai/docs/resources/pricing-limits",
+    "plans": {
+      "goat": {
+        "source": "https://commandcode.ai/docs/plans/goat",
+        "rows": {
+          "DeepSeek V4.1 Flash 1214": [
+            "$0.15",
+            "$0.60",
+            "$0.003",
+            "-",
+            "$100"
+          ],
+          "Kimi K3.1 Pro": [
+            "$2.00",
+            "$10.00",
+            "$0.20",
+            "-",
+            "$60"
+          ],
+          "GLM-5.3": [
+            "$1.40",
+            "$4.40",
+            "$0.26",
+            "-",
+            "$60"
+          ],
+          "DeepSeek V4.1 Flash Ultrafast": [
+            "$1.20",
+            "$4.80",
+            "$0.024",
+            "-",
+            "$10"
+          ],
+          "Qwen 3.8 27B": [
+            "$0.40",
+            "$3.00",
+            "$0.04",
+            "-",
+            "$15"
+          ],
+          "Muse Ember 1.1": [
+            "$0.07",
+            "$0.35",
+            "$0.002",
+            "-",
+            "$20"
+          ]
+        }
+      },
+      "go": {
+        "source": "https://commandcode.ai/docs/plans/go",
+        "rows": {
+          "DeepSeek V4.1 Flash 1214": [
+            "$0.15",
+            "$0.60",
+            "$0.003",
+            "-",
+            "$10"
+          ],
+          "Kimi K3.1 Pro": [
+            "$2.00",
+            "$10.00",
+            "$0.20",
+            "-",
+            "$6"
+          ],
+          "GLM-5.3": [
+            "$1.40",
+            "$4.40",
+            "$0.26",
+            "-",
+            "$10"
+          ],
+          "Qwen 3.8 27B": [
+            "$0.40",
+            "$3.00",
+            "$0.04",
+            "-",
+            "$6"
+          ],
+          "Muse Ember 1.1": [
+            "$0.07",
+            "$0.35",
+            "$0.002",
+            "-",
+            "$6"
+          ]
+        }
+      },
+      "pro": {
+        "source": "https://commandcode.ai/docs/plans/pro",
+        "rows": {
+          "DeepSeek V4.1 Flash 1214": [
+            "$0.15",
+            "$0.60",
+            "$0.003",
+            "-",
+            "$110"
+          ],
+          "Kimi K3.1 Pro": [
+            "$2.00",
+            "$10.00",
+            "$0.20",
+            "-",
+            "$70"
+          ],
+          "GLM-5.3": [
+            "$1.40",
+            "$4.40",
+            "$0.26",
+            "-",
+            "$70"
+          ],
+          "DeepSeek V4.1 Flash Ultrafast": [
+            "$1.20",
+            "$4.80",
+            "$0.024",
+            "-",
+            "$20"
+          ],
+          "Qwen 3.8 27B": [
+            "$0.40",
+            "$3.00",
+            "$0.04",
+            "-",
+            "$25"
+          ],
+          "Muse Ember 1.1": [
+            "$0.07",
+            "$0.35",
+            "$0.002",
+            "-",
+            "$30"
+          ]
+        }
+      },
+      "max": {
+        "source": "https://commandcode.ai/docs/plans/max",
+        "rows": {
+          "DeepSeek V4.1 Flash 1214": [
+            "$0.15",
+            "$0.60",
+            "$0.003",
+            "-",
+            "$150",
+            "$300"
+          ],
+          "Kimi K3.1 Pro": [
+            "$2.00",
+            "$10.00",
+            "$0.20",
+            "-",
+            "$150",
+            "$300"
+          ],
+          "GLM-5.3": [
+            "$1.40",
+            "$4.40",
+            "$0.26",
+            "-",
+            "$150",
+            "$300"
+          ],
+          "DeepSeek V4.1 Flash Ultrafast": [
+            "$1.20",
+            "$4.80",
+            "$0.024",
+            "-",
+            "$150",
+            "$300"
+          ],
+          "Qwen 3.8 27B": [
+            "$0.40",
+            "$3.00",
+            "$0.04",
+            "-",
+            "$150",
+            "$300"
+          ],
+          "Muse Ember 1.1": [
+            "$0.07",
+            "$0.35",
+            "$0.002",
+            "-",
+            "$150",
+            "$300"
+          ]
+        }
+      }
+    }
+  },
+  "ollama": {
+    "source": "https://ollama.com/pricing",
+    "tags": [
+      "https://ollama.com/library/deepseek-v4.1-flash:1017-cloud",
+      "https://ollama.com/library/deepseek-v4.1-flash:1214-cloud"
+    ],
+    "monthlyPool": [
+      60,
+      300,
+      1000
+    ],
+    "kimi": {
+      "endpoint": "kimi-k3.1-pro",
+      "input": 2,
+      "cached": 0.2,
+      "output": 10
+    }
+  },
+  "previousListings": [
+    {
+      "plan": "opencode_go",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://x.com/opencode/status/2112220734768779441",
+      "identityNote": {
+        "zh": "OpenCode 官方 2026-10-19 公告确认 Go 已升级为 1017，调用别名保持 deepseek-v4.1-flash。需启用 Global 区域。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "OpenCode confirmed Go upgraded to 1017 on 2026-10-19 without changing the deepseek-v4.1-flash alias. Enable Global region. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 100,
+      "id": "opencode_go::deepseek-v4.1-flash::off-peak",
+      "scope": {
+        "zh": "低峰",
+        "en": "Off-peak"
+      }
+    },
+    {
+      "plan": "opencode_go",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://x.com/opencode/status/2112220734768779441",
+      "identityNote": {
+        "zh": "OpenCode 官方 2026-10-19 公告确认 Go 已升级为 1017，调用别名保持 deepseek-v4.1-flash。需启用 Global 区域。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "OpenCode confirmed Go upgraded to 1017 on 2026-10-19 without changing the deepseek-v4.1-flash alias. Enable Global region. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006
+      },
+      "monthlyCreditsUsd": 100,
+      "id": "opencode_go::deepseek-v4.1-flash",
+      "scope": {
+        "zh": "高峰",
+        "en": "Peak"
+      },
+      "replaces": [
+        "opencode_go::deepseek-v4.1-flash"
+      ]
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://x.com/opencode/status/2112220734768779441",
+      "identityNote": {
+        "zh": "OpenCode 官方 2026-10-19 公告确认 Go 已升级为 1017，调用别名保持 deepseek-v4.1-flash。需启用 Global 区域。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "OpenCode confirmed Go upgraded to 1017 on 2026-10-19 without changing the deepseek-v4.1-flash alias. Enable Global region. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 200,
+      "id": "opencode_go_plus::deepseek-v4.1-flash::off-peak",
+      "scope": {
+        "zh": "低峰",
+        "en": "Off-peak"
+      }
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://x.com/opencode/status/2112220734768779441",
+      "identityNote": {
+        "zh": "OpenCode 官方 2026-10-19 公告确认 Go 已升级为 1017，调用别名保持 deepseek-v4.1-flash。需启用 Global 区域。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "OpenCode confirmed Go upgraded to 1017 on 2026-10-19 without changing the deepseek-v4.1-flash alias. Enable Global region. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006
+      },
+      "monthlyCreditsUsd": 200,
+      "id": "opencode_go_plus::deepseek-v4.1-flash",
+      "scope": {
+        "zh": "高峰",
+        "en": "Peak"
+      }
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://x.com/opencode/status/2112220734768779441",
+      "identityNote": {
+        "zh": "OpenCode 官方 2026-10-19 公告确认 Go 已升级为 1017，调用别名保持 deepseek-v4.1-flash。需启用 Global 区域。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "OpenCode confirmed Go upgraded to 1017 on 2026-10-19 without changing the deepseek-v4.1-flash alias. Enable Global region. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 105,
+      "id": "opencode_go_teams::deepseek-v4.1-flash::off-peak",
+      "scope": {
+        "zh": "低峰",
+        "en": "Off-peak"
+      }
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://x.com/opencode/status/2112220734768779441",
+      "identityNote": {
+        "zh": "OpenCode 官方 2026-10-19 公告确认 Go 已升级为 1017，调用别名保持 deepseek-v4.1-flash。需启用 Global 区域。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "OpenCode confirmed Go upgraded to 1017 on 2026-10-19 without changing the deepseek-v4.1-flash alias. Enable Global region. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006
+      },
+      "monthlyCreditsUsd": 105,
+      "id": "opencode_go_teams::deepseek-v4.1-flash",
+      "scope": {
+        "zh": "高峰",
+        "en": "Peak"
+      }
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 100,
+      "id": "command_code_goat::deepseek-v4.1-flash::off-peak",
+      "scope": {
+        "zh": "低峰",
+        "en": "Off-peak"
+      }
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006
+      },
+      "monthlyCreditsUsd": 100,
+      "id": "command_code_goat::deepseek-v4.1-flash",
+      "scope": {
+        "zh": "高峰",
+        "en": "Peak"
+      },
+      "replaces": [
+        "command_code_goat::deepseek-v4.1-flash"
+      ]
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "kimi-k3.1-pro",
+      "endpoint": "moonshotai/Kimi-K3.1-Pro",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/changelog",
+      "rates": {
+        "input": 2,
+        "output": 10,
+        "cache": 0.2
+      },
+      "monthlyCreditsUsd": 20,
+      "checkedAt": "2026-11-04",
+      "id": "command_code_goat::kimi-k3.1-pro",
+      "identityNote": {
+        "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
+        "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
+      }
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "glm-5.3",
+      "endpoint": "zai-org/GLM-5.3",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/changelog",
+      "rates": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache": 0.26
+      },
+      "monthlyCreditsUsd": 70,
+      "checkedAt": "2026-11-13",
+      "id": "command_code_goat::glm-5.3",
+      "identityNote": {
+        "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
+        "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
+      },
+      "replaces": [
+        "command_code_goat::glm-5.3"
+      ]
+    },
+    {
+      "plan": "command_code_go",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006
+      },
+      "monthlyCreditsUsd": 10,
+      "id": "command_code_go::deepseek-v4.1-flash",
+      "scope": {
+        "zh": "高峰",
+        "en": "Peak"
+      }
+    },
+    {
+      "plan": "command_code_go",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 10,
+      "id": "command_code_go::deepseek-v4.1-flash::off-peak",
+      "scope": {
+        "en": "Off-peak",
+        "zh": "非高峰时段"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006
+      },
+      "monthlyCreditsUsd": 110,
+      "id": "command_code_pro::deepseek-v4.1-flash",
+      "scope": {
+        "zh": "高峰",
+        "en": "Peak"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 110,
+      "id": "command_code_pro::deepseek-v4.1-flash::off-peak",
+      "scope": {
+        "en": "Off-peak",
+        "zh": "非高峰时段"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "kimi-k3.1-pro",
+      "endpoint": "moonshotai/Kimi-K3.1-Pro",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/changelog",
+      "rates": {
+        "input": 2,
+        "output": 10,
+        "cache": 0.2
+      },
+      "monthlyCreditsUsd": 30,
+      "checkedAt": "2026-11-04",
+      "id": "command_code_pro::kimi-k3.1-pro",
+      "identityNote": {
+        "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
+        "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "glm-5.3",
+      "endpoint": "zai-org/GLM-5.3",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/changelog",
+      "rates": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache": 0.26
+      },
+      "monthlyCreditsUsd": 80,
+      "checkedAt": "2026-11-15",
+      "id": "command_code_pro::glm-5.3",
+      "identityNote": {
+        "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
+        "zh": "官方更新日志与现行套餐表交叉核对该型号；榜单分数仍为模型参考成绩。"
+      }
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "deepseek-v4.1-flash-ultrafast",
+      "endpoint": "deepseek/deepseek-v4.1-flash-ultrafast",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 2.4,
+        "output": 9.6,
+        "cache": 0.048
+      },
+      "monthlyCreditsUsd": 30,
+      "checkedAt": "2026-11-22",
+      "id": "command_code_pro::deepseek-v4.1-flash-ultrafast",
+      "identityNote": {
+        "en": "Command Code pricing-limits table lists deepseek-v4.1-flash-ultrafast at $30/month proportional allowance on Pro ($2.40/$9.60/$0.048); excluded from Go.",
+        "zh": "Command Code 定价限额表列出 deepseek-v4.1-flash-ultrafast 在 Pro 套餐月额度上限 $30（$2.40/$9.60/$0.048）；不开放给 Go。"
+      }
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006
+      },
+      "monthlyCreditsUsd": 150,
+      "id": "command_code_max_10::deepseek-v4.1-flash",
+      "scope": {
+        "zh": "高峰",
+        "en": "Peak"
+      }
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 150,
+      "id": "command_code_max_10::deepseek-v4.1-flash::off-peak",
+      "scope": {
+        "en": "Off-peak",
+        "zh": "非高峰时段"
+      }
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "deepseek-v4.1-flash-ultrafast",
+      "endpoint": "deepseek/deepseek-v4.1-flash-ultrafast",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 2.4,
+        "output": 9.6,
+        "cache": 0.048
+      },
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-11-22",
+      "id": "command_code_max_10::deepseek-v4.1-flash-ultrafast",
+      "identityNote": {
+        "en": "Command Code Max page confirms DeepSeek V4.1 Flash Ultrafast uses the full $150/month shared pool on Max 10×.",
+        "zh": "Command Code Max 页确认 DeepSeek V4.1 Flash Ultrafast 在 Max 10× 享有全额 $150 共享月额度。"
+      }
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006
+      },
+      "monthlyCreditsUsd": 300,
+      "id": "command_code_max_20::deepseek-v4.1-flash",
+      "scope": {
+        "zh": "高峰",
+        "en": "Peak"
+      }
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "deepseek-v4.1-flash-1017",
+      "endpoint": "deepseek-v4.1-flash",
+      "checkedAt": "2026-11-04",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://x.com/CommandCodeAI/status/2116329543921475861",
+      "identityNote": {
+        "zh": "Command Code 官方公告确认 GOAT 提供 DeepSeek V4.1 Flash 1017，渠道仍使用不带日期的别名。仅连接 1017 的评测；高峰为周一至周五 UTC 01–04、06–10。",
+        "en": "Command Code officially identifies the GOAT model as DeepSeek V4.1 Flash 1017 under the existing undated alias. Join only 1017 benchmarks. Peak: weekdays 01-04 and 06-10 UTC."
+      },
+      "rates": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 300,
+      "id": "command_code_max_20::deepseek-v4.1-flash::off-peak",
+      "scope": {
+        "en": "Off-peak",
+        "zh": "非高峰时段"
+      }
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "deepseek-v4.1-flash-ultrafast",
+      "endpoint": "deepseek/deepseek-v4.1-flash-ultrafast",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "rates": {
+        "input": 2.4,
+        "output": 9.6,
+        "cache": 0.048
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-11-22",
+      "id": "command_code_max_20::deepseek-v4.1-flash-ultrafast",
+      "identityNote": {
+        "en": "Command Code Max page confirms DeepSeek V4.1 Flash Ultrafast uses the full $300/month shared pool on Max 20×.",
+        "zh": "Command Code Max 页确认 DeepSeek V4.1 Flash Ultrafast 在 Max 20× 享有全额 $300 共享月额度。"
+      }
+    }
+  ],
+  "removedFromOpenCode": [
+    {
+      "plan": "opencode_go",
+      "model": "muse-spark-1.3-contributor",
+      "endpoint": "muse-spark-1.3-contributor",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "rates": {
+        "input": 0.1,
+        "output": 0.2,
+        "cache": 0.002
+      },
+      "monthlyCreditsUsd": 60,
+      "identityNote": {
+        "en": "Current official Go table and endpoint list explicitly name this model.",
+        "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
+      },
+      "checkedAt": "2026-11-04",
+      "id": "opencode_go::muse-spark-1.3-contributor",
+      "replaces": [
+        "opencode_go::muse-spark-1.3-contributor"
+      ]
+    },
+    {
+      "plan": "opencode_go",
+      "model": "hy4-preview",
+      "endpoint": "hy4-preview",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "rates": {
+        "input": 0.834,
+        "output": 2.501,
+        "cache": 0.042
+      },
+      "monthlyCreditsUsd": 30,
+      "identityNote": {
+        "en": "Current official Go table and endpoint list explicitly name this model.",
+        "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
+      },
+      "checkedAt": "2026-11-04",
+      "id": "opencode_go::hy4-preview",
+      "replaces": [
+        "opencode_go::hy4-preview"
+      ]
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "muse-spark-1.3-contributor",
+      "endpoint": "muse-spark-1.3-contributor",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "rates": {
+        "input": 0.1,
+        "output": 0.2,
+        "cache": 0.002
+      },
+      "monthlyCreditsUsd": 120,
+      "identityNote": {
+        "en": "Current official Go table and endpoint list explicitly name this model.",
+        "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
+      },
+      "checkedAt": "2026-11-04",
+      "id": "opencode_go_plus::muse-spark-1.3-contributor"
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "hy4-preview",
+      "endpoint": "hy4-preview",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "rates": {
+        "input": 0.834,
+        "output": 2.501,
+        "cache": 0.042
+      },
+      "monthlyCreditsUsd": 120,
+      "identityNote": {
+        "en": "Current official Go table and endpoint list explicitly name this model.",
+        "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
+      },
+      "checkedAt": "2026-11-04",
+      "id": "opencode_go_plus::hy4-preview"
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "muse-spark-1.3-contributor",
+      "endpoint": "muse-spark-1.3-contributor",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "rates": {
+        "input": 0.1,
+        "output": 0.2,
+        "cache": 0.002
+      },
+      "monthlyCreditsUsd": 65,
+      "identityNote": {
+        "en": "Current official Go table and endpoint list explicitly name this model.",
+        "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
+      },
+      "checkedAt": "2026-11-04",
+      "id": "opencode_go_teams::muse-spark-1.3-contributor"
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "hy4-preview",
+      "endpoint": "hy4-preview",
+      "source": "https://opencode.ai/v2/docs/console/go/",
+      "identitySource": "https://opencode.ai/v2/docs/console/go/",
+      "rates": {
+        "input": 0.834,
+        "output": 2.501,
+        "cache": 0.042
+      },
+      "monthlyCreditsUsd": 35,
+      "identityNote": {
+        "en": "Current official Go table and endpoint list explicitly name this model.",
+        "zh": "现行官方 Go 套餐表和端点列表明确列出该型号。"
+      },
+      "checkedAt": "2026-11-04",
+      "id": "opencode_go_teams::hy4-preview"
+    }
+  ]
+}

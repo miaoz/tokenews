@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-16",
   "aliases": {
     "MiMo 2.6 Flash": "mimo-v2.6-flash",
     "Hunyuan H4 Preview": "hy4-preview",
@@ -479,7 +479,12 @@
     "GPT-5.6 Luna (xHigh)": "gpt-5.6-luna",
     "Muse Ember 1.1 (Max)": "muse-ember-1.1",
     "Ernie 5.5 Flash Preview": "ernie-5.5-flash-preview",
-    "Qwen4-35B-A3B": "qwen4-35b-a3b"
+    "Qwen4-35B-A3B": "qwen4-35b-a3b",
+    "GPT-6.3 Astra (Max)": "gpt-6.3-astra",
+    "GPT-6.3 Astra (Medium)": "gpt-6.3-astra",
+    "DeepSeek-V4.1-Flash-20261214 (Max)": "deepseek-v4.1-flash-1214",
+    "MAI-Code-2.1": "mai-code-2.1",
+    "Hy4 Flash": "hy4-flash"
   },
   "arenaSources": {
     "contenders/claude-opus-5.5-max-vertex-agent": "claude-opus-5.5",
@@ -929,6 +934,9 @@
     "ling-3-1-flash": {
       "Ling 3.1 Flash": "ling-3.1-flash",
       "Ling 3.1 Flash 1019": "ling-3.1-flash-1019"
+    },
+    "deepseek-v4-1-flash": {
+      "DeepSeek V4.1 Flash 1214": "deepseek-v4.1-flash-1214"
     }
   },
   "vals": {
@@ -1307,6 +1315,14 @@
     "zai/glm-5.4": {
       "label": "GLM 5.4",
       "model": "glm-5.4"
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "label": "DeepSeek V4.1 Flash 1214",
+      "model": "deepseek-v4.1-flash-1214"
+    },
+    "amazon/ergo-1.0-2026-12-11": {
+      "label": "Ergo 1.0 (12/11/26)",
+      "model": "ergo-1.0-1211"
     }
   }
 }

@@ -2,15 +2,52 @@
   "version": 1,
   "sources": [
     {
-      "id": "opencode-go",
+      "id": "opencode-go-catalog",
       "channel": "OpenCode",
       "kind": "tables",
-      "url": "https://opencode.ai/v2/docs/console/go/",
+      "format": "opencode-models",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "required": ["monthly_usage", "canonical_id"],
+      "minRecords": 28
+    },
+    {
+      "id": "opencode-go-docs",
+      "channel": "OpenCode",
+      "kind": "tables",
+      "url": "https://opencode.ai/docs/console/go",
       "required": [
         "Go Plus",
         "Monthly limit"
       ],
-      "minRecords": 60
+      "minRecords": 50,
+      "requiredTables": [
+        {
+          "heading": "Go",
+          "columns": [
+            "Plan",
+            "Price",
+            "Included usage"
+          ],
+          "minRecords": 3
+        },
+        {
+          "heading": "Privacy",
+          "columns": [
+            "Model",
+            "Data retention"
+          ],
+          "minRecords": 25
+        },
+        {
+          "heading": "Billing cycles",
+          "columns": [
+            "Plan",
+            "1 month",
+            "12 months"
+          ],
+          "minRecords": 2
+        }
+      ]
     },
     {
       "id": "opencode-releases",

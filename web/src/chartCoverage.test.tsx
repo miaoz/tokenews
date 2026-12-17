@@ -42,15 +42,17 @@ test("Search distinguishes a filtered model from missing price or score evidence
   const missing = unplottedRows(data, state.board);
   assert.ok(missing.some(r => r.reason === "no-score-evidence"));
   assert.ok(missing.some(r => r.reason === "no-price-evidence"));
-  assert.ok(unplottedRows(data, "terminal_bench_v4_1").some(r => r.reason === "identity-review-required" && r.model === null));
+  assert.ok(unplottedRows(data, "terminal_bench_v4_1").some(r => r.reason === "router" && r.label.includes("Copilot Fusion") && r.model === null));
   assert.ok(!missing.some(r => r.model === "gemini-4-carbon"));
   assert.ok(!missing.some(r => r.model === "claude-fable-5.2" && r.reason === "no-score-evidence"));
 });
 
 test("Unreviewed source identities remain discoverable without inventing model-page links", () => {
   const tbState = { ...state, board: "terminal_bench_v4_1" };
-  const unknown = data.leaderboardCoverage![tbState.board].excluded.find(r => r.reason === "identity-review-required")!;
-  const results = unplottedSearch(data, { ...tbState, find: unknown.label }, rowsFor(data, tbState));
+  const edited = structuredClone(data);
+  const unknown = {label:"Unreviewed benchmark release",model:null,reason:"identity-review-required",score:15,preliminary:false};
+  edited.leaderboardCoverage![tbState.board].excluded.push(unknown);
+  const results = unplottedSearch(edited, { ...tbState, find: unknown.label }, rowsFor(edited, tbState));
   assert.ok(results.some(r => r.model === null && r.reason === "identity-review-required"));
   assert.deepEqual(unplottedSearch(data, { ...state, find: "  " }, []), []);
 });
@@ -63,6 +65,7 @@ test("An expired reference with no active successor is explained as missing pric
 test("Coverage shows actual remaining gaps and precise refresh failures in all languages", () => {
   const edited = structuredClone(data);
   const reviewBoard = "terminal_bench_v4_1";
+  edited.leaderboardCoverage![reviewBoard].excluded.unshift({label:"Unreviewed release",model:null,reason:"identity-review-required",score:45,preliminary:false});
   edited.leaderboardRefresh = { [reviewBoard]: { status: "retained-previous", attemptedAt: "2026-11-13", checkedAt: "2026-11-04", error: "Methodology review required: terminal_bench_4 4.1" } };
   for (const lang of ["en", "zh", "ja"] as const) {
     const html = renderToStaticMarkup(<LeaderboardCoverage data={edited} board={reviewBoard} lang={lang} />);
@@ -173,7 +176,9 @@ test("December quota records separate direct samples, plan proxies, raw usage an
   const astra=data.points.filter(p=>p.model==="gpt-6.3-astra" && p.billing==="subscription" && ["OpenAI","Factory"].includes(p.channel));
   assert.equal(astra.length,9);
   assert.ok(astra.every(p=>p.data_date_kind==="derived" && p.confidence==="low" && p.quota_is_estimated));
-  assert.equal(point("estimate:chatgpt-plus:gpt-6.3-astra").monthly_tokens,318e6);
+  const plus=point("estimate:chatgpt-plus:gpt-6.3-astra");
+  assert.ok(Math.abs(plus.monthly_tokens!-120*4/.838*1e6)<1e-5);
+  assert.equal(plus.workload,"cacheWrite");
   assert.equal(point("estimate:droid_plus:gpt-6.3-astra").monthly_tokens,537.5e6);
   const m4=point("estimate:minimax-m-plan-explore-cn-annual:minimax-m4");
   assert.equal(m4.monthly_tokens,276e6);

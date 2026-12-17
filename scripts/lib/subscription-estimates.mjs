@@ -169,6 +169,22 @@ export function mergeSubscriptionEstimates(data, manifest) {
         ja = `トークン数の引き継ぎに基づく保守的な上限推計（本モデルの直接実測値でも公式保証でもありません）。基準点 ${c.anchorPointId}（月 ${(anchor.monthly_tokens/1e8).toFixed(2)} 億トークン × プラン倍率 ${c.planRatio}）をそのまま引き継ぎ、API 値下げによる増加分は仮定しません。参考負荷：${carryMixJa}（$${blend.toFixed(5)}/MTok）。${e.note.ja ?? e.note.en}`;
       }
       workload = workloadMix === 'standard' ? (usesWrite ? 'cacheWrite' : 'standard') : workloadMix;
+    } else if (c?.meter === 'codex-window') {
+      const std = data.conventions.standardTokenMix;
+      if (model.maker!=='OpenAI' || e.confidence!=='low' || e.freshInputBilling!=='cache-write' ||
+          ![rates?.cache,rates?.input,rates?.cacheWrite,rates?.output,c.windowUsd,c.weeklyShare,c.weeklyUsd].every(positive) ||
+          c.weeklyShare>1 || c.weeklyUsd>c.windowUsd/c.weeklyShare ||
+          Object.keys(c).some(k=>!['meter','windowUsd','weeklyShare','weeklyUsd'].includes(k)) ||
+          std?.cache!==.97 || std.input!==.025 || std.output!==.005) fail(`invalid Codex window: ${e.id}`);
+      blend=std.cache*rates.cache+std.input*rates.cacheWrite+std.output*rates.output;
+      worth=c.weeklyUsd*data.conventions.monthWeeks;
+      tokens=worth/blend*1e6;
+      price=e.monthlyUsd*1e6/tokens;
+      workload='cacheWrite';
+      const formula=`$${c.windowUsd} ÷ ${c.weeklyShare*100}% ≈ $${(c.windowUsd/c.weeklyShare).toFixed(2)} → $${c.weeklyUsd} × 4 ÷ $${blend.toFixed(3)}/MTok ≈ ${(tokens/1e6).toFixed(1)} MTok`;
+      en=`Four-week estimate from one reported 5-hour window, ${formula}. ${e.note.en}`;
+      zh=`按一位用户报告的 5 小时窗口估算四周用量，${formula}。${e.note.zh}`;
+      ja=`利用者1名の5時間枠の報告に基づく4週間の推計は ${formula}。${e.note.ja}`;
     } else if (c?.meter === 'direct-weekly') {
       if (!positive(c.weeklyWorthUsd) || c.monthWeeks !== 4 || !['standard','lowCache','gemini'].includes(c.workloadMix)) fail(`invalid calibration: ${e.id}`);
       if (Object.keys(c).some(k=>!['meter','weeklyWorthUsd','monthWeeks','workloadMix'].includes(k))) fail(`unreviewed calibration field: ${e.id}`);

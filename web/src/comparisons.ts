@@ -3,6 +3,14 @@ import type { Configuration, Point } from "./types";
 // Curated comparisons only. A data sync must still leave each pair with a
 // comparable subscription and three shared leaderboard snapshots.
 export const COMPARISON_PAIRS: readonly (readonly [string, string])[] = [
+  ["gpt-6.3-astra", "gpt-6.2-astra"],
+  ["gpt-6.3-astra", "claude-fable-5.2"],
+  ["gpt-6.3-astra", "claude-opus-5.5"],
+  ["gpt-6.3-astra", "deepseek-v4.1-flash-1214"],
+  ["deepseek-v4.1-flash-1214", "deepseek-v4.1-flash-1017"],
+  ["deepseek-v4.1-flash-1214", "glm-5.4"],
+  ["deepseek-v4.1-flash-1214", "minimax-m4"],
+  ["deepseek-v4.1-flash-1214", "kimi-k3.1-pro"],
   ["gpt-6.3-astra", "gpt-6.2-sol"],
   ["gpt-6.3-astra", "gemini-4-neon"],
   ["gpt-6.2-astra", "gemini-4-neon"],
@@ -29,7 +37,7 @@ export const COMPARISON_PAIRS: readonly (readonly [string, string])[] = [
   ["kimi-k3.1-pro", "deepseek-v4.1-flash-1017"],
   ["kimi-k3.1-pro", "muse-wonder"],
   ["qwen4-max", "glm-5.3"],
-  ["qwen4-max", "deepseek-v4.1-flash-1017"],
+  ["qwen4-max", "deepseek-v4.1-flash-1214"],
   ["qwen4-max", "hy4"],
   ["deepseek-v4.1-flash-1017", "glm-5.3"],
   ["deepseek-v4.1-flash-1017", "minimax-m3.1-flash"],
@@ -37,7 +45,7 @@ export const COMPARISON_PAIRS: readonly (readonly [string, string])[] = [
   ["minimax-m3.1-flash", "mimo-v2.6-flash"],
   ["hy4", "glm-5.3"],
   ["mimo-v2.6-pro", "glm-5.3"],
-  ["inkling-2-mini", "deepseek-v4.1-flash-1017"],
+  ["inkling-2-mini", "deepseek-v4.1-flash-1214"],
   ["claude-opus-5.5", "gpt-6-astra"],
   ["claude-opus-5.5", "claude-sonnet-5.5"],
   ["claude-opus-5.5", "claude-opus-5"],

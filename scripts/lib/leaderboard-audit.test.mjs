@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { flightText, parseAuditSource, compareAudit, resolveModel } from './leaderboard-audit.mjs';
+import { flightText, parseAuditSource, fetchAuditSource, compareAudit, resolveModel } from './leaderboard-audit.mjs';
 const flight = value => `<script>self.__next_f.push(${JSON.stringify([1,value])})</script>`;
 const aa = {initialModels:[{slug:'example-high',name:'Example (High)',deprecated:false,intelligenceIndex:42,scores:{'terminalbench-4-0':0.5}}],
   modelsAndReleases:{models:[{slug:'example-high',releaseSlug:'example'}],releases:[{slug:'example',name:'Example',releaseDate:'2026-10-20',creator:{name:'Maker'}}]},
@@ -107,6 +107,32 @@ const modernAA = () => ({
  staleNavigationTitle:'Artificial Analysis Intelligence Index v4.3'
 });
 const parseModernAA = (value,adapter='aa-models') => parseAuditSource(adapter,flight('1:'+JSON.stringify(value)));
+test('split AA release directory verifies the creator and release name before joining',async()=>{
+ const {releases,...page}=modernAA();
+ const model=page.initialModels[0];
+ model.release.name=releases[0].name;
+ model.modelCreatorName='Google';
+ const get=async url=>flight('1:'+JSON.stringify(url==='https://artificialanalysis.ai/models/releases'?{releases}:page));
+ const fetchBoard=()=>fetchAuditSource({adapter:'aa-models',url:'https://example.org/models'},get);
+ assert.equal((await fetchBoard()).rows[0].identity,releases[0].name);
+ model.modelCreatorName='Different';
+ await assert.rejects(fetchBoard,/identity mismatch/);
+ model.modelCreatorName='Google';
+ model.release.name+=' Preview';
+ await assert.rejects(fetchBoard,/identity mismatch/);
+});
+test('Terminal-Bench resolves only the promised leaderboard for the requested package and version',()=>{
+ const pkg='terminal-bench/terminal-bench';
+ const query={queryKey:['leaderboard',pkg,'4-1-0'],promise:'$@28'};
+ const data={leaderboard:{package:pkg,name:'4-1-0',title:'Terminal-Bench 4.1'},rows:[{id:'example',metrics:{accuracy:56.97},
+   metadata:{model_display:{label:'Copilot Fusion'},agent_display:{label:'GitHub Copilot'},reasoning_effort:'max'}}]};
+ const parse=()=>parseAuditSource('terminal',flight('1:'+JSON.stringify({state:{queries:[query]}})+'\n28:'+JSON.stringify(data)));
+ assert.equal(parse().rows[0].router,true);
+ data.leaderboard.name='4-0-0';
+ assert.throws(parse,/query mismatch/);
+ query.promise='$@29';
+ assert.throws(parse,/Missing Flight record/);
+});
 test('modern AA payload uses exact release-name keys and real release URLs without inventing variant slugs',()=>{
  const parsed=parseModernAA(modernAA()),row=parsed.rows[0];
  assert.equal(parsed.version,'5.0.1');assert.equal(row.score,53.9192287317542);
@@ -174,6 +200,15 @@ const agent21 = () => ({id:'agent-21',displayLabel:'Claude Code - Claude Haiku 5
  evals:['frontiercode-v2.0','swe-atlas-qna','terminal-bench-v4'].map(datasetIndexName=>({datasetIndexName,weight:1/3})),
  safety:{fallbackAttemptCount:3,attemptCount:966},mean:{costUsd:null},versions:{'terminal-bench-v4':{min:{version:'2.1.291'}}}});
 const parse21 = rows => parseAuditSource('aa-agents','<h1>Coding Agent Index v2.1</h1>'+flight('1:'+JSON.stringify(rows)));
+test('AA effort references resolve before comparing duplicate agent rows',()=>{
+ const row=agent21(),copy=structuredClone(row);
+ copy.model.effort='$91:props:comparisons:0:rows:0:model:effort';
+ const parse=()=>parseAuditSource('aa-agents','<h1>Coding Agent Index v2.1</h1>'+flight('91:'+
+   JSON.stringify(['$','tag',null,{comparisons:[{rows:[row]}]}])+'\n92:'+JSON.stringify(copy)));
+ assert.deepEqual(parse().rows.map(r=>r.effort),['max']);
+ copy.model.effort='$91:props:comparisons:0:rows:1:model:effort';
+ assert.throws(parse,/Missing AA agent effort/);
+});
 test('AA agent 2.1 validates components and preserves measured fallback, harness and cost caveats',()=>{
  const r=agent21(),p=parse21([r]),row=p.rows[0];assert.equal(p.version,'2.1');assert.equal(row.fallback,true);assert.equal(row.fallbackEnabled,false);
  assert.equal(row.fallbackAttemptCount,3);assert.equal(row.attemptCount,966);assert.equal(row.meanCost,null);assert.deepEqual(row.harnessVersions,r.versions);

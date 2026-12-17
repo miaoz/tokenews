@@ -100,7 +100,9 @@ test("Curated comparisons include latest GPT-6.2, Gemini 4, Kimi, Qwen4, Hy4 and
     ["gemini-4-neon", "gemini-4-hydrogen"],
     ["kimi-k3.1-pro", "qwen4-max"],
     ["qwen4-max", "hy4"],
-    ["inkling-2-mini", "deepseek-v4.1-flash-1017"],
+    ["inkling-2-mini", "deepseek-v4.1-flash-1214"],
+    ["gpt-6.3-astra", "gpt-6.2-astra"],
+    ["deepseek-v4.1-flash-1214", "deepseek-v4.1-flash-1017"],
   ]) {
     assert.ok(keys.has([a, b].sort().join(" ")), `missing comparison ${a} vs ${b}`);
   }

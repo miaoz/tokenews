@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "provider": "Ollama",
+  "unit": "per_million_tokens",
+  "models": [
+    {
+      "id": "deepseek-v4.1-flash-1017",
+      "source": "https://ollama.com/library/deepseek-v4.1-flash:1017-cloud",
+      "checkedAt": "2026-12-16",
+      "defaultVariant": "peak",
+      "variants": [
+        {
+          "id": "peak",
+          "label": {
+            "en": "Ollama Cloud · peak",
+            "zh": "Ollama Cloud · 高峰",
+            "ja": "Ollama Cloud · ピーク"
+          },
+          "currency": "USD",
+          "region": "Ollama Cloud",
+          "serviceTier": "peak",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.3,
+            "cachedInput": 0.006,
+            "output": 1.2
+          }
+        },
+        {
+          "id": "off-peak",
+          "label": {
+            "en": "Ollama Cloud · off-peak",
+            "zh": "Ollama Cloud · 闲时",
+            "ja": "Ollama Cloud · オフピーク"
+          },
+          "currency": "USD",
+          "region": "Ollama Cloud",
+          "serviceTier": "off-peak",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.15,
+            "cachedInput": 0.003,
+            "output": 0.6
+          }
+        }
+      ],
+      "notes": {
+        "en": "Ollama Cloud still lists deepseek-v4.1-flash:1017-cloud. Its peak period is weekdays 12–18 UTC. DeepSeek direct now serves 1214.",
+        "zh": "旧版 1017 仅引用 Ollama Cloud 明确列出的 1017-cloud 端点。高峰为工作日 UTC 12–18。DeepSeek 直连已升级到 1214。",
+        "ja": "1017 は Ollama Cloud の 1017-cloud 料金を参照。ピークは平日 UTC 12–18。DeepSeek 直販は 1214 に更新。"
+      },
+      "additionalSources": [
+        "https://ollama.com/pricing",
+        "https://api-docs.deepseek.com/news/news261214/"
+      ]
+    }
+  ]
+}

@@ -83,13 +83,13 @@ const data: SiteData = unpackData(JSON.parse(
 
 test('GOAT GLM-5.3 current point and bilingual notes use the reviewed proportional allowance', () => {
   const p = data.points.find(p => p.id === 'command_code_goat::glm-5.3')!;
-  assert.ok(Math.abs(p.monthly_tokens! - 226390685.64036226) < 1e-6);
-  assert.ok(Math.abs(p.real_usd_per_mtok - .04417142857142857) < 1e-12);
-  assert.equal(p.data_date, '2026-11-13');
+  assert.ok(Math.abs(p.monthly_tokens! - 60/.3092*1e6) < 1e-6);
+  assert.ok(Math.abs(p.real_usd_per_mtok - (10*.3092/60)) < 1e-12);
+  assert.equal(p.data_date, '2026-12-16');
   assert.equal(p.quota_pool, 'proportional');
-  assert.deepEqual(p.single_model_window_usd, {fiveHour:14, weekly:35});
-  assert.match(p.note_en!, /\$14 per 5 hours and \$35 per 7 days/);
-  assert.match(p.note!, /5 小时使用价值上限 \$14、7 天上限 \$35/);
+  assert.deepEqual(p.single_model_window_usd, {fiveHour:12, weekly:30});
+  assert.match(p.note_en!, /\$12 per 5 hours and \$30 per 7 days/);
+  assert.match(p.note!, /5 小时使用价值上限 \$12、7 天上限 \$30/);
   assert.doesNotMatch(p.note_en!, /\$100 shared monthly pool/);
   assert.doesNotMatch(p.note!, /共享月池上限 \$100/);
   const archived = data.supersededPoints?.find(p => p.id === 'command_code_goat::glm-5.3');
@@ -98,8 +98,8 @@ test('GOAT GLM-5.3 current point and bilingual notes use the reviewed proportion
   const row = {key:p.id, point:p, mapping:null, score:null};
   const exported = parse(csv([row], 'en'), {bom:true, columns:true}) as Record<string,string>[];
   assert.equal(exported[0]['Quota sharing'], 'proportional');
-  assert.equal(exported[0]['Single-model 5-hour usage value USD'], '14');
-  assert.equal(exported[0]['Single-model 7-day usage value USD'], '35');
+  assert.equal(exported[0]['Single-model 5-hour usage value USD'], '12');
+  assert.equal(exported[0]['Single-model 7-day usage value USD'], '30');
   assert.match(exported[0]['Price and benchmark qualifications'], /not additive/);
   assert.deepEqual(referenceTags([row], 'zh'), ['比例共享额度 · 不可相加']);
 });
@@ -107,7 +107,7 @@ test('GOAT GLM-5.3 current point and bilingual notes use the reviewed proportion
 test('Reviewed Ling and Pro costs and conditional Flash tags survive site generation and CSV export', () => {
   for (const [id, cost, windows] of [
     ['command_code_goat::ling-3.1-flash', .00702, {fiveHour:20, weekly:50}],
-    ['command_code_pro::glm-5.3', .0773, {fiveHour:16, weekly:40}],
+    ['command_code_pro::glm-5.3', (20*.3092/70), {fiveHour:14, weekly:35}],
   ] as const) {
     const p = data.points.find(p => p.id === id)!;
     assert.ok(Math.abs(p.real_usd_per_mtok - cost) < 1e-12);
@@ -595,7 +595,7 @@ test("Table search, numeric ordering and CSV reflect the entire selected table r
 });
 test("Third-party access lines put the reseller before the model manufacturer", () => {
   const muse = data.points.find(
-    (p) => p.vendor === "Muse" && p.channel === "OpenCode",
+    (p) => p.model === "muse-ember-1.1" && p.channel === "OpenCode",
   )!;
   const glm = data.points.find(
     (p) => p.vendor === "Zhipu" && p.channel === "Zhipu",

@@ -42,12 +42,29 @@ const requireRows = rows => {
   if (!Array.isArray(rows) || rows.length === 0) throw new Error('No leaderboard rows; not evidence of no updates');
   return rows;
 };
-export function parseAuditSource(adapter, body, board) {
+// Read a named React Flight record without evaluating page code. References
+// are only followed for the specific query and effort shapes reviewed here.
+function flightRecord(flight, id) {
+  if (!/^[a-f0-9]+$/i.test(id)) throw Error('Invalid Flight record ID');
+  const record = flight.match(new RegExp('^'+id+':(?=[{\\[])','m'));
+  if (!record) throw Error('Missing Flight record '+id);
+  return jsonAt(flight,record.index+record[0].length);
+}
+export async function fetchAuditSource(source, get) {
+  const body = await get(source.url);
+  if (['aa-models','aa-terminal'].includes(source.adapter) &&
+      !/"(?:modelsAndReleases|releases)":/.test(flightText(body))) {
+    const releases = property(flightText(await get('https://artificialanalysis.ai/models/releases')), 'releases');
+    return parseAuditSource(source.adapter, body, source.board, releases);
+  }
+  return parseAuditSource(source.adapter,body,source.board);
+}
+export function parseAuditSource(adapter, body, board, releaseDirectory) {
   const text = pageText(body);
   if (adapter === 'aa-models' || adapter === 'aa-terminal') {
     const flight = flightText(body);
     const legacy = flight.includes('"modelsAndReleases":');
-    const meta = legacy ? property(flight, 'modelsAndReleases') : {releases:property(flight, 'releases')};
+    const meta = legacy ? property(flight, 'modelsAndReleases') : {releases:releaseDirectory?.map(r=>({...r,deprecated:r.isDeprecated})) ?? property(flight, 'releases')};
     const initial = requireRows(property(flight, 'initialModels'));
     const releaseByVariant = new Map(legacy ? meta.models.map(m => [m.slug, m.releaseSlug]) : []);
     const releaseBySlug = new Map();
@@ -61,6 +78,8 @@ export function parseAuditSource(adapter, body, board) {
     const localKeys = new Set();
     if (!legacy) for (const model of initial) {
       const release = releaseBySlug.get(model.release?.slug);
+      if (releaseDirectory && (!release || release.name!==model.release?.name || release.creator.name!==model.modelCreatorName ||
+          !/^\d{4}-\d{2}-\d{2}$/.test(release.releaseDate))) throw Error('AA directory identity mismatch: '+model.name);
       if (!release || typeof model.name !== 'string' || !model.name.trim()
         || (Array.isArray(release.modelNames) && release.modelNames.length > 0 && !release.modelNames.includes(model.name))) throw new Error('Missing AA release/configuration identity');
       const key = JSON.stringify([release.slug,model.name]);
@@ -108,6 +127,13 @@ export function parseAuditSource(adapter, body, board) {
       const r = jsonAt(flight, m.index);
       if (!r.displayLabel || !Object.hasOwn(r,'indexScore')) continue;
       if (!Number.isFinite(r.indexScore) || r.indexScore < 0 || r.indexScore > 1 || !r.id || !r.agentName) throw new Error('Invalid AA agent configuration');
+      if (typeof r.model?.effort==='string') {
+        const ref=r.model.effort.match(/^\$([a-f\d]+):props:comparisons:(\d+):rows:(\d+):model:effort$/i);
+        if (!ref) throw Error('Unrecognized AA agent effort reference');
+        const target=flightRecord(flight,ref[1])[3]?.comparisons?.[ref[2]]?.rows?.[ref[3]]?.model?.effort;
+        if (!target?.slug || typeof target.slug!=='string') throw Error('Missing AA agent effort');
+        r.model.effort=target;
+      }
       if (rawRows.has(r.id)) {
         // AA also embeds a compact row without the detail panel's optional fields.
         // Compare every shared field and remember details for later duplicates.
@@ -144,14 +170,25 @@ export function parseAuditSource(adapter, body, board) {
     return { version, rows: requireRows([...rows.values()]), ...(recordNote ? {recordNote} : {}), coverage: 'Public agent-variant payload, including routers. Routers are not treated as standalone base models.' };
   }
   if (adapter === 'terminal') {
-    const payload = property(flightText(body), 'state');
-    const data = payload.queries?.find(q => q.state?.data?.leaderboard)?.state.data;
+    const flight=flightText(body), payload = property(flight, 'state');
+    let data = payload.queries?.find(q => q.state?.data?.leaderboard)?.state.data;
+    if (!data) {
+      const query=payload.queries?.find(q=>q.queryKey?.[0]==='leaderboard' && q.queryKey[1]==='terminal-bench/terminal-bench');
+      const id=query?.promise?.match(/^\$@([a-f\d]+)$/i)?.[1];
+      if (id) {
+        data=flightRecord(flight,id);
+        if (data.leaderboard?.package!==query.queryKey[1] || data.leaderboard.name!==query.queryKey[2])
+          throw Error('Terminal-Bench query mismatch');
+      }
+    }
     const version = data?.leaderboard.title.match(/Terminal-Bench (\d+(?:\.\d+)+)/)?.[1];
     if (!version) throw new Error('Terminal-Bench version missing');
     const rows = requireRows(data.rows).map(r => {
       if (!Number.isFinite(r.metrics?.accuracy)) throw new Error('Invalid Terminal-Bench score');
       const name = r.metadata.model_display.label;
       return { identity: /^(Opus|Sonnet|Fable|Haiku) /.test(name) ? `Claude ${name}` : name,
+        // GitHub documents Fusion as a model router and orchestrator.
+        ...(name==='Copilot Fusion' && r.metadata.agent_display.label==='GitHub Copilot' ? {router:true} : {}),
         sourceId: r.id, label: `${r.metadata.agent_display.label} - ${name} (${r.metadata.reasoning_effort})`,
         score: r.metrics.accuracy, harness: r.metadata.agent_display.label, effort: r.metadata.reasoning_effort,
         scoreLow: Number.isFinite(r.metrics.accuracy_ci95_half_width) ? r.metrics.accuracy - r.metrics.accuracy_ci95_half_width : null,

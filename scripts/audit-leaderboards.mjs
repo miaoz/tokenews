@@ -1,7 +1,7 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { pageText } from './lib/leaderboards.mjs';
 import { parseArenaParquet } from './lib/arena.mjs';
-import { parseAuditSource, compareAudit, resolveModel, resolveAAReleaseIdentity } from './lib/leaderboard-audit.mjs';
+import { fetchAuditSource, compareAudit, resolveModel, resolveAAReleaseIdentity } from './lib/leaderboard-audit.mjs';
 const root = new URL('../', import.meta.url);
 if (process.argv.slice(2).some(a=>a!=='--allow-partial')) throw new Error('Usage: node scripts/audit-leaderboards.mjs [--allow-partial]');
 const read = async p => JSON.parse(await readFile(new URL(p, root), 'utf8'));
@@ -27,7 +27,7 @@ const results = await Promise.all(config.sources.map(async source => {
   try {
     let parsed;
     try {
-      parsed = parseAuditSource(source.adapter, await fetchOnce(source.url), source.board);
+      parsed = await fetchAuditSource(source,fetchOnce);
     } catch (primaryError) {
       if (source.adapter === 'arena' && source.datasetUrl) {
         const res = await fetch(source.datasetUrl, {signal:AbortSignal.timeout(45000)});

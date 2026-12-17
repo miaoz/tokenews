@@ -4,73 +4,56 @@
   "results": [
     {
       "board": "aa_intelligence_index",
-      "status": "retained-previous",
-      "error": "Source property missing: releases",
-      "retainedCheckedAt": "2026-12-13"
+      "status": "updated",
+      "reviewRequired": 0,
+      "identityReview": [],
+      "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "terminal_bench_4",
-      "status": "retained-previous",
-      "error": "Terminal-Bench version missing",
-      "retainedCheckedAt": "2026-12-11"
+      "status": "updated",
+      "reviewRequired": 0,
+      "identityReview": [],
+      "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "aa_terminal_bench_4",
-      "status": "retained-previous",
-      "error": "Source property missing: releases",
-      "retainedCheckedAt": "2026-12-13"
+      "status": "updated",
+      "reviewRequired": 0,
+      "identityReview": [],
+      "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "arena_code",
       "status": "updated",
-      "reviewRequired": 4,
-      "identityReview": [
-        {
-          "label": "GPT-6.3 Astra (Max)",
-          "sourceId": "hf:webdev:GPT-6.3 Astra (Max)",
-          "releaseSlug": null
-        },
-        {
-          "label": "MAI-Code-2.1",
-          "sourceId": "hf:webdev:MAI-Code-2.1",
-          "releaseSlug": null
-        },
-        {
-          "label": "DeepSeek-V4.1-Flash-20261214 (Max)",
-          "sourceId": "hf:webdev:DeepSeek-V4.1-Flash-20261214 (Max)",
-          "releaseSlug": null
-        },
-        {
-          "label": "Hy4 Flash",
-          "sourceId": "hf:webdev:Hy4 Flash",
-          "releaseSlug": null
-        }
-      ],
+      "reviewRequired": 0,
+      "identityReview": [],
       "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "arena_agent_mode",
       "status": "updated",
-      "reviewRequired": 2,
-      "identityReview": [
-        {
-          "label": "GPT-6.3 Astra (Max)",
-          "sourceId": "hf:agent:GPT-6.3 Astra (Max)",
-          "releaseSlug": null
-        },
-        {
-          "label": "Hy4 Flash",
-          "sourceId": "hf:agent:Hy4 Flash",
-          "releaseSlug": null
-        }
-      ],
+      "reviewRequired": 0,
+      "identityReview": [],
       "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "aa_coding_agent_index",
-      "status": "retained-previous",
-      "error": "Conflicting AA agent configuration",
-      "retainedCheckedAt": "2026-12-13"
+      "status": "updated",
+      "reviewRequired": 2,
+      "identityReview": [
+        {
+          "label": "Devin CLI - GPT-6 Luna (Max)",
+          "sourceId": "8722627839efa6fb2bcdad00c61243aa",
+          "releaseSlug": null
+        },
+        {
+          "label": "Devin CLI - GLM-5.3-Flash",
+          "sourceId": "ccbc84fee48d3dad8838002184be5448",
+          "releaseSlug": null
+        }
+      ],
+      "retainedCheckedAt": "2026-12-16"
     },
     {
       "board": "open_design_arena",
@@ -82,19 +65,8 @@
     {
       "board": "vals_vibe_code",
       "status": "updated",
-      "reviewRequired": 2,
-      "identityReview": [
-        {
-          "label": "DeepSeek V4.1 Flash 1214",
-          "sourceId": "deepseek/deepseek-v4.1-flash-1214",
-          "releaseSlug": null
-        },
-        {
-          "label": "Ergo 1.0 (12/11/26)",
-          "sourceId": "amazon/ergo-1.0-2026-12-11",
-          "releaseSlug": null
-        }
-      ],
+      "reviewRequired": 0,
+      "identityReview": [],
       "retainedCheckedAt": "2026-12-16"
     },
     {

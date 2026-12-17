@@ -50,6 +50,7 @@ async function social(source){
 async function run(source){
   try{
     if(source.kind==='social')return {id:source.id,observation:await social(source),retrieval:'official-oembed; discovery may use mirror'};
+    if(source.format==='opencode-models')return {id:source.id,observation:observePage(source,await get(source.url),now),retrieval:'http-json'};
     let observation;let retrieval='http';
     try{observation=observePage(source,await get(source.url),now);}
     catch(first){try{observation=observePage(source,await browserBody(source.url,source),now);retrieval='browser';}catch(second){throw Error(`${first.message}; fallback: ${second.message}`);}}

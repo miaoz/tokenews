@@ -4,9 +4,9 @@
   "unit": "per_million_tokens",
   "models": [
     {
-      "id": "deepseek-v4.1-flash-1017",
+      "id": "deepseek-v4.1-flash-1214",
       "source": "https://api-docs.deepseek.com/quick_start/pricing/",
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2026-12-16",
       "defaultVariant": "peak",
       "variants": [
         {
@@ -49,15 +49,18 @@
         }
       ],
       "notes": {
-        "en": "deepseek-flash currently serves DeepSeek-V4.1-Flash-1017. Peak: weekdays 01:00–04:00 and 06:00–10:00 UTC, excluding Chinese public holidays; all other hours are off-peak. Search/fetch billed separately. Earlier V4.1 price points are not relabelled.",
-        "zh": "deepseek-flash 当前服务版本为 DeepSeek-V4.1-Flash-1017。忙时为周一至周五 UTC 01:00–04:00、06:00–10:00（中国法定节假日除外），其余时间为闲时。搜索／抓取另计。不改写旧 V4.1 价格点的型号。"
+        "en": "deepseek-flash and the retired V4 Flash aliases serve 1214. Peak hours are weekdays 01:00–04:00 and 06:00–10:00 UTC except Chinese public holidays. Search and fetch are billed separately.",
+        "zh": "deepseek-flash 及旧 V4 Flash 兼容别名已指向 1214。高峰为工作日 UTC 01–04 和 06–10，中国法定节假日除外。搜索、抓取另计。",
+        "ja": "deepseek-flash と旧 V4 Flash の互換名は 1214 に更新。中国の祝日を除く平日 UTC 01–04、06–10 がピーク。検索と取得は別料金。"
       },
-      "additionalSources": []
+      "additionalSources": [
+        "https://api-docs.deepseek.com/news/news261214/"
+      ]
     },
     {
       "id": "deepseek-v4-pro-0813",
       "source": "https://api-docs.deepseek.com/quick_start/pricing",
-      "checkedAt": "2026-11-26",
+      "checkedAt": "2026-12-16",
       "defaultVariant": "peak",
       "variants": [
         {
