@@ -31,6 +31,16 @@ const data = attachRefreshStatus(mergeCurrentLeaderboards(mergeSubscriptionEstim
 // Keep adopted points byte-for-byte meaningful: current prices never replace
 // the historical list_price / blended reference used to explain a quota.
 data.apiPrices = catalog;
+// The homepage represents Tokenews' published data. Keep the upstream snapshot,
+// build time and monitoring attempts separate from the dates of adopted records.
+data.siteUpdatedAt = [
+  data.catalogUpdatedAt,
+  data.leaderboardUpdatedAt,
+  data.apiPrices.updatedAt,
+  data.codingPlanUpdatedAt,
+  data.subscriptionEstimatesUpdatedAt,
+  ...data.codingPlanReviews.map(review => review.checkedAt),
+].filter(Boolean).sort().at(-1);
 data.apiPointSchedules = buildApiPointSchedules(data, catalog, apiPointManifest);
 data.codingPlanWatch = JSON.parse(await readFile(path.resolve(root, '../data/coding-plans/watch-report.json'), 'utf8'));
 const coverage = priceCoverage(catalog, data.points, data.models);

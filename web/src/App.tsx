@@ -758,8 +758,8 @@ function Explorer({
                   <dd>{Object.keys(data.boards).length}</dd>
                 </div>
                 <div>
-                  <dt>{t("Upstream price snapshot", "上游价格快照", "上流データ基準日")}</dt>
-                  <dd>{String(data.generatedAt).slice(0, 10)}</dd>
+                  <dt>{t("Last updated", "最近更新", "最終更新日")}</dt>
+                  <dd>{data.siteUpdatedAt ? <time dateTime={data.siteUpdatedAt}>{data.siteUpdatedAt}</time> : "—"}</dd>
                 </div>
               </dl>
             </section>

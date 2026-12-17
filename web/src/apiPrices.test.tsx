@@ -10,6 +10,22 @@ import type { SiteData } from "./types";
 const data: SiteData = JSON.parse(readFileSync(new URL("../public/data/site.json", import.meta.url), "utf8"));
 const original = JSON.parse(readFileSync(new URL("../../upstream/derived/points.json", import.meta.url), "utf8"));
 
+test("Homepage publishes the latest Tokenews record date and preserves upstream provenance separately", () => {
+  const explorer = JSON.parse(readFileSync(new URL("../public/data/explorer.json", import.meta.url), "utf8"));
+  const estimates = JSON.parse(readFileSync(new URL("../../data/subscription-estimates/current.json", import.meta.url), "utf8"));
+  const dates = [
+    ...data.models!.map(m => m.checkedAt),
+    ...Object.values(data.leaderboardCoverage!).map(board => board.checkedAt),
+    ...Object.values(data.apiPrices!.models).map(m => m.checkedAt),
+    ...data.codingPlanReviews!.map(r => r.checkedAt),
+    data.codingPlanUpdatedAt,
+    estimates.checkedAt,
+  ].filter(Boolean).sort();
+  assert.equal(explorer.siteUpdatedAt, dates.at(-1));
+  assert.equal(explorer.siteUpdatedAt, data.siteUpdatedAt);
+  assert.equal(explorer.generatedAt, original.generatedAt);
+});
+
 test("Current references leave all adopted points, historical list prices and snapshot dates intact", () => {
   const before = structuredClone(data.points);
   const archived = data.supersededPoints ?? [];

@@ -133,6 +133,8 @@ export interface SiteNotes {
 export interface SiteData {
   version: number;
   generatedAt: string;
+  /** Latest date of the data published by Tokenews, separate from the upstream snapshot. */
+  siteUpdatedAt?: string;
   /** Current official API references maintained by Tokenews, separate from quota adoption. */
   apiPrices?: ApiPriceCatalog;
   /** Reviewed date transitions applied at load time, even if a scheduled rebuild fails. */

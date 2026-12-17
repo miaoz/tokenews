@@ -518,12 +518,8 @@ for (const m of models.values()) {
   );
 }
 const siteUpdated = latest(
-  updated,
-  data.apiPrices?.updatedAt,
-  data.catalogUpdatedAt,
-  data.codingPlanUpdatedAt,
-  data.subscriptionEstimatesUpdatedAt,
-  news[0]?.updated,
+  data.siteUpdatedAt,
+  ...news.map(a => a.updated),
   ...modelList.map((m) => m.modified),
 );
 const kindLabel = (pr, lang) =>
