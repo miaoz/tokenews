@@ -20,7 +20,9 @@ test("Carbon and Fable are plotted; Fable keeps explicit estimate and default-fa
   assert.deepEqual(unplottedSearch(data, { ...state, find: "Fable 5.2" }, rows), []);
   const fable = rows.filter(r=>r.point.model==='claude-fable-5.2');
   const fableSubs = fable.filter(r=>r.point.billing==='subscription');
-  assert.equal(fableSubs.length,6);
+  assert.equal(fableSubs.length,8);
+  assert.deepEqual(fableSubs.filter(r=>r.point.channel==='Command Code').map(r=>r.point.plan_id).sort(),
+    ['command_code_max_10','command_code_max_20']);
   const factory = fableSubs.filter(r=>r.point.channel==="Factory");
   assert.equal(factory.length,3);
   assert.ok(factory.every(r=>r.point.quota_is_estimated && r.point.confidence==="low"));

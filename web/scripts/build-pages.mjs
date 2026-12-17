@@ -30,6 +30,7 @@ import Method from "../src/Method.tsx";
 import CodingPlanWatch from "../src/CodingPlanWatch.tsx";
 import { ApiPriceDetails } from "../src/ApiPriceDetails.tsx";
 import { apiPriceReference, apiPriceScope, formatApiAmount } from "../src/apiPrices.ts";
+import { hasReferencePrice } from "../src/priceValidity.mjs";
 import { loadNews } from "./news.mjs";
 import { buildComparisons } from "../src/comparisons.ts";
 import TurndownService from "turndown";
@@ -366,7 +367,7 @@ for (const m of models.values()) {
   m.cheapest = m.priced[0] ?? null;
   m.api = m.points.filter((p) => p.billing === "metered").sort(byPrice);
   m.subs = m.points.filter((p) => p.billing !== "metered");
-  m.listPoint = m.api.find((p) => p.list_price) ?? m.points.find((p) => p.list_price) ?? null;
+  m.listPoint = m.api.find(hasReferencePrice) ?? m.points.find(hasReferencePrice) ?? null;
   m.apiReference = apiPriceReference(data, m.id);
   m.listBlended = m.apiReference?.blended ?? null;
   m.mostTokens = [...m.subs].filter((p) => p.monthly_yi != null).sort((a, b) => b.monthly_yi - a.monthly_yi)[0] ?? null;

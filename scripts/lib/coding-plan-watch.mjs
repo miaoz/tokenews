@@ -144,8 +144,11 @@ export function reconcileWatch(config, previous, results, resolutions, manifest,
   const events=new Map(state.events.map(e=>[e.id,e]));
   const review=new Map(resolutions.map(r=>{
     if(!r.id||!['accepted','dismissed'].includes(r.status)||!r.reason?.trim()||!r.reviewedAt||!Number.isFinite(Date.parse(r.reviewedAt)))throw Error('Invalid watch resolution');
+    const event=events.get(r.id);
+    if(!event||Date.parse(r.reviewedAt)<Date.parse(event.detectedAt))throw Error('Unknown or premature watch resolution: '+r.id);
     return [r.id,r];
   }));
+  if(review.size!==resolutions.length)throw Error('Duplicate watch resolution');
   if(results.length!==config.sources.length||new Set(results.map(r=>r.id)).size!==results.length)throw Error('Incomplete watch run');
   let newCount=0;
   const add=(source,kind,key,before,after,occurrence=null)=>{

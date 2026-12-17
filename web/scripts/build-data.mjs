@@ -55,6 +55,19 @@ await writeFile(path.join(out, "leaderboard-refresh.json"), JSON.stringify(refre
 await copyFile(path.resolve(root, "../data/leaderboards/review-2026-11-13.json"), path.join(out, "leaderboard-review.json"));
 await writeFile(path.join(out, "coding-plans.json"), JSON.stringify(codingPlans));
 await writeFile(path.join(out, "coding-plan-watch.json"), JSON.stringify(data.codingPlanWatch));
+// Keep evidence and reasons downloadable without loading the archive in the explorer.
+const watchState = JSON.parse(await readFile(path.resolve(root, "../data/coding-plans/watch-state.json"), "utf8"));
+const reviewed = watchState.events.filter(e => e.status !== "pending");
+if (watchState.checkedAt !== data.codingPlanWatch.checkedAt ||
+    reviewed.length !== data.codingPlanWatch.resolvedCount ||
+    reviewed.length + data.codingPlanWatch.pending.length !== watchState.events.length ||
+    reviewed.some(e => e.resolution?.id !== e.id || e.resolution.status !== e.status || !e.resolution.reason?.trim()))
+  throw Error("Watch report and reviewed event archive disagree");
+await writeFile(path.join(out, "coding-plan-reviews.json"), JSON.stringify({
+  version: 1, checkedAt: watchState.checkedAt, resolvedCount: reviewed.length,
+  events: reviewed.map(({id, channel, sourceId, url, kind, detectedAt, before, after, resolution}) =>
+    ({id, channel, sourceId, url, kind, detectedAt, before, after, resolution})),
+}));
 await writeFile(path.join(out, "superseded-points.json"), JSON.stringify(data.supersededPoints));
 for (const file of codingPlans.evidenceFiles) {
   await copyFile(path.resolve(root, '../data/coding-plans', file), path.join(out, 'evidence', `coding-plans-${file}`));
@@ -124,6 +137,7 @@ const slimWatch = data.codingPlanWatch
       checkedAt: data.codingPlanWatch.checkedAt,
       intervalHours: data.codingPlanWatch.intervalHours,
       failedSources: data.codingPlanWatch.failedSources,
+      resolvedCount: data.codingPlanWatch.resolvedCount,
       sources: data.codingPlanWatch.sources.map(({ id, channel, url, status, lastSuccessAt }) => ({
         id,
         channel,

@@ -124,6 +124,22 @@ other 503 pending events are retained, along with every original event and sourc
 verification timestamp. Live refreshes may add further events.
 The dated rechecks are in `evidence-2026-11-12.json` and `evidence-2026-11-14.json`.
 
+The December 16 review covered 2,072 pending IDs. It accepted 358 observations
+and dismissed 1,714. The latter include 460 historical announcement digests
+whose original text could no longer be matched to the current sources. No
+pricing decisions rely on those fragments. The review matched all 113 social
+events to official embeds. See `evidence-2026-12-16.json` under `historyReview`
+for the breakdown, added and replaced point IDs, and archived endpoints.
+The December 17 follow-up covered 21 more events, including the Kimi GOAT
+increase and OpenCode 2.6 context defaults. Client defaults and temporary
+free access are displayed separately from included plan credits.
+
+Ollama Pro annual purchases cost $200 upfront. Each annual row uses the
+published $16.67 monthly equivalent and the same $60 monthly credit pool
+as the corresponding monthly option. Review both options when rates change.
+Provider credit rates and cache-write scenarios cannot fill gaps in the
+independent API price catalog.
+
 Discovery never silently upgrades a model alias or copies quotas to another
 model. To process a pending event:
 
@@ -134,7 +150,8 @@ model. To process a pending event:
 3. Add an object to `watch-resolutions.json` with the event's full `id`,
    `status: "accepted"` or `"dismissed"`, `reviewedAt` (ISO date/time), and a
    nonempty `reason` describing the evidence and resulting action.
-4. Run the watch, build, tests and page checks. Pending events persist until an
+4. Run the watch, build, tests and page checks. Duplicate, unknown or
+   pre-detection resolutions fail validation. Pending events persist until an
    explicit resolution; they are not cleared by an unchanged or failed fetch.
 
 The three data workflows share one concurrency group and check out current

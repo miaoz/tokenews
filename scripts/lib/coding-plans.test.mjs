@@ -262,3 +262,29 @@ test('December 2026 coding plan updates cover glm-5.4, minimax-m4, ergo-1.0, sub
  assert.equal(ergo.list_price.input,1.25);
  assert.match(ergo.note_en,/Cache-write scenario: all 2\.5% fresh input is billed at \$1\.25\/MTok/);
 });
+
+test('Reviewed plan rates preserve annual billing, shared windows and cache-write bands',()=>{
+  const active=mergeCodingPlans(base,manifest,{asOf:'2026-12-17'});
+  const find=id=>active.points.find(p=>p.id===id);
+  const annual=active.points.filter(p=>p.plan_id==='ollama_pro_credits_annual');
+  assert.ok(annual.length>0);
+  for(const p of annual){
+    const monthly=find(p.id.replace('ollama_pro_credits_annual::','ollama_pro_credits::'));
+    assert.equal(p.price_usd,16.67);
+    assert.equal(p.monthly_tokens,monthly.monthly_tokens);
+    assert.match(p.note_en,/\$200 upfront/);
+    assert.equal(p.list_blended_usd_per_mtok,monthly.list_blended_usd_per_mtok);
+  }
+  const fable=find('command_code_max_10::claude-fable-5.2');
+  assert.ok(Math.abs(fable.monthly_tokens-100/(.97*.2+.025*10+.005*40)*1e6)<1e-5);
+  assert.equal(find('command_code_max_20::claude-fable-5.2').monthly_tokens,2*fable.monthly_tokens);
+  const luna=find('opencode_go::gpt-6-luna');
+  assert.equal(luna.list_price.input,.125);
+  assert.equal(find(luna.id+'::long-context').list_price.input,.25);
+  assert.ok(luna.monthly_tokens>find(luna.id+'::long-context').monthly_tokens);
+  for(const id of ['command_code_goat::muse-spark-1.3-contributor','command_code_goat::mimo-v2.5-pro']){
+    assert.ok(!find(id));
+    assert.deepEqual(active.supersededPoints.find(p=>p.id===id),base.points.find(p=>p.id===id));
+  }
+  assert.ok(!active.points.some(p=>['crux-alpha','flint-1.1','iceman-contributor-free','swe-2.1'].includes(p.model)));
+});

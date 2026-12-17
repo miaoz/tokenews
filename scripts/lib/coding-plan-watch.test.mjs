@@ -47,6 +47,9 @@ test('New and removed endpoints remain pending across unchanged checks, failures
   assert.equal(failed.state.sources.plans.lastSuccessAt,now);assert.equal(failed.report.failedSources,1);
   const ack={id:b.report.pending[0].id,status:'accepted',reason:'Updated reviewed mapping',reviewedAt:now};
   const reviewed=reconcile(failed.state,result(html(20,'Model Two')),[ack]);assert.equal(reviewed.report.pending.length,1);
+  assert.throws(()=>reconcile(failed.state,result(html()),[ack,ack]),/Duplicate watch resolution/);
+  assert.throws(()=>reconcile(failed.state,result(html()),[{...ack,id:'unseen'}]),/Unknown or premature/);
+  assert.throws(()=>reconcile(failed.state,result(html()),[{...ack,reviewedAt:'2026-11-01'}]),/Unknown or premature/);
   assert.throws(()=>reconcile(empty,result(html()),[{...ack,reason:''}]),/resolution/);
 });
 test('Same endpoint with a new version announcement is detected independently of table IDs',()=>{

@@ -87,6 +87,8 @@ test("Coverage separates locally checked, upstream-only, missing and ahead-of-up
   assert.deepEqual([report.maintainedModels, report.upstreamOnlyModels, report.missingModels, report.missingRecords], [1, 1, 1, 2]);
   assert.deepEqual(report.differences, ["model-a"]);
   assert.deepEqual(report.unusedModels, ["pending"]);
+  const quotaOnly = ["maintained-plan", "maintained-estimate"].map(price_origin=>({...points[1],price_origin}));
+  assert.equal(priceCoverage(catalog, quotaOnly).missingModels, 1);
   assert.deepEqual(points, before);
 });
 

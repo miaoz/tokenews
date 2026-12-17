@@ -2,7 +2,7 @@
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 
-import { isPriceDate } from '../../web/src/priceValidity.mjs';
+import { hasReferencePrice, isPriceDate } from '../../web/src/priceValidity.mjs';
 
 export const PRICE_UNIT = "per_million_tokens";
 
@@ -120,7 +120,7 @@ export function priceCoverage(catalog, points, models = []) {
   const rows = [...groups].sort(([a], [b]) => a.localeCompare(b)).map(([model, records]) => {
     const local = Object.hasOwn(catalog.models, model) ? catalog.models[model] : undefined;
     const variant = local?.variants.find((v) => v.id === local.defaultVariant);
-    const upstream = [...new Map(records.filter((p) => p.list_price && p.price_origin !== "maintained-estimate")
+    const upstream = [...new Map(records.filter(hasReferencePrice)
       .map((p) => [JSON.stringify(p.list_price), p.list_price])).values()];
     return {
       model, provider: local?.provider ?? records[0]?.vendor ?? makers.get(model) ?? null, records: records.length,
