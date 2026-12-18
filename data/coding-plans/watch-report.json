@@ -1,9 +1,3067 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T10:52:50.063Z",
+  "checkedAt": "2026-12-18T05:39:02.226Z",
   "intervalHours": 24,
-  "newEvents": 0,
-  "pending": [],
+  "newEvents": 118,
+  "pending": [
+    {
+      "id": "bfe999243ab0afc7e958a4be25a3332e1622cc2e2dbcf5db28f025deece04712",
+      "sourceId": "opencode-releases",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://opencode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:c40b8a4d889636202f663acf424ee14221a3197a723cfea09e146f9a0a6fc92b",
+        "hash": "c40b8a4d889636202f663acf424ee14221a3197a723cfea09e146f9a0a6fc92b",
+        "type": "announcement",
+        "signals": [
+          "version"
+        ],
+        "models": [],
+        "url": "https://opencode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6ca7422ea54784301e42d45797c477d445d19992850b3b113224304acdb89f68",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:c0b41403f040cae546f5c37446f5bda54a2f2684b99f4d29f8bc7c3ae8d5498f",
+        "hash": "c0b41403f040cae546f5c37446f5bda54a2f2684b99f4d29f8bc7c3ae8d5498f",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5273d8b10014bfaea2851b97275d706baa5edbdb4c12c092e38faf638bb74793",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "1M",
+          "—",
+          "$0.21",
+          "$0.60",
+          "$0.025",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "687051c2f28cc37b7503e7386df02ceb7d8b1cfa5ad6d0a784a3aeac1b5d355c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6cf2fb20836a53e6556480cb5236dcb844d7545548e6618206f99be795049ccd",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "1M",
+          "—",
+          "$0.105",
+          "$0.30",
+          "$0.0125",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "7697c07e97a0a0bb9c22695de85a844509b3057dbf6c3812c7abac9bcea4eb8b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7cd095545c5e4d8f59aabcf40ae7870e6f853cd4a1e17dadff5e5c358802ea46",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:2ae30abbb890f68c89320971607abb26a3da0d79051d4370861c6d4b4229cb86",
+        "hash": "2ae30abbb890f68c89320971607abb26a3da0d79051d4370861c6d4b4229cb86",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b527e0b81ff2e22e9e343d3bfbf7855d728f5b88e1b55a37eaaee23441eeaf2b",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "1,170",
+          "2,340",
+          "3,900"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "3bd424b384e87b3574d18f8f76cce447dbe8321eebe80f0ba336de4168f056c0"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b7ffa62e69682290100428ae2a33a497b20dce5f33cab04a341fb3fc06f6104d",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "2,340",
+          "4,680",
+          "7,800"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "84678eeb18a876d0230b70117059c6cce7978505b446f85cb3b8b8e44a9dd35c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "534fe142e4cfb80c96d3b4ea7585f725fd1e99026d3d6ba1f8cfbf757c08d53a",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "$0.21",
+          "$0.60",
+          "$0.025",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "f6834576fe01f31093d81e0544998355c54990f334a39e3b4864a54cf8412fc1"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a2d02f41bdd740d04b68f12e3615f249754d18a0c51004afaf3c4b0f4db47214",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "$0.105",
+          "$0.30",
+          "$0.0125",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "5c1c9056f713a10fab965b12674cbdd897d9d0856f192e7cac8516d594675be3"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "24408e88a82beb45990dfd9a0a25101e0e95976f4835586b7b6f51f6aec6e3b2",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/contact",
+      "before": null,
+      "after": {
+        "key": "text:dbadcdae5a190e2fa5bd16366f28c9973b2144af845dc629b5faa55028477c55",
+        "hash": "dbadcdae5a190e2fa5bd16366f28c9973b2144af845dc629b5faa55028477c55",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/contact"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "41173065273b81e28a64756ba9a513e5077b15bae364a283dafffc05af2a0db1",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:e9602f4baf5bb37d:0:SubQ Savant 1.4 Free Until 00:00 PST on December 17:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4 Free Until 00:00 PST on December 17",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4 Free Until 00:00 PST on December 17",
+          "4.2M",
+          "—",
+          "$0.10 Free",
+          "$0.50 Free",
+          "$0.01 Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "e172b669216ed80a04ca176fcbb8bf090abb1bf4c1ffd3b860f402350cceed21"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "1c4bd793f6a5579c7710f0972afcb9d82244daf4255cebc9048b56d61f906a3d",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:788d64571bccb8bf53af4eff90385867fd9a7b9885d1f56ff6aee0340df54b53",
+        "hash": "788d64571bccb8bf53af4eff90385867fd9a7b9885d1f56ff6aee0340df54b53",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ec5817ca019ec804b7d9029d9ee7ead7e836df5799cc690004e421cb4961616d",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "1M",
+          "—",
+          "$0.21",
+          "$0.60",
+          "$0.025",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "687051c2f28cc37b7503e7386df02ceb7d8b1cfa5ad6d0a784a3aeac1b5d355c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e2c4ab19e68d7b998373cb4dd9544d8d3ebef5a8317b671cefea8c6effa401b9",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "1M",
+          "—",
+          "$0.105",
+          "$0.30",
+          "$0.0125",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "7697c07e97a0a0bb9c22695de85a844509b3057dbf6c3812c7abac9bcea4eb8b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "48815447187d51919c3acd88a1186d3eb972eef6b03b62f396a5820ddf833def",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:5d4013c82728305ba4d823e238191c3efe50139479897f29e61c290a3350c2d9",
+        "hash": "5d4013c82728305ba4d823e238191c3efe50139479897f29e61c290a3350c2d9",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "100ecb31c29ef4d01d554cdf6b2b83b8926550c84d22e030095a15d57714f41d",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "1,950",
+          "4,880",
+          "9,750"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "eebf7edd6663a0fff0ea86bc25843d4b957f724f117f7d338fdb3815b4098f0e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "913e712fdfe2317ec69ee10db864d96e7fae45493320cba7926f4ddd131ad94c",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "3,900",
+          "9,750",
+          "19,500"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "43c9f7c0a883dfccc697576819ffd5fbb34d50d7c5acc57f444dfd5b1ad1967f"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "bafa2350a0796091f75e2d72b9fe72198987dd1c80cde38167a58ab955c77c55",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:0224992a915f04eec65ad7ce75e810dbc73f2c8817e47d7d502218ddff524a3c",
+        "hash": "0224992a915f04eec65ad7ce75e810dbc73f2c8817e47d7d502218ddff524a3c",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [
+          "Qwen 4 Max ",
+          "GLM-5.4 ",
+          "Mistral 5 Flash and Mistral 5 Nano start at "
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "cc99c59427190117202c14c2c9a30bf3679f3379c8f0c2e12064f013e0e1c094",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "$0.21",
+          "$0.60",
+          "$0.025",
+          "-",
+          "$15"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "ed3040e0c3ba1d504ede7b1a022f50e549081aeb2e666be7d7ca03bca8c2675f"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3edea48c10c4848044662013f409fa64b1be0157c584450e82a0e9a7e77abadc",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "$0.105",
+          "$0.30",
+          "$0.0125",
+          "-",
+          "$15"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "66f71b5393ff6e37857cc4a4a08200a69fa2ffca1cdd95040a63121b4368ed3d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "967b75f18d60f2f3de8116c4dfe8e3431896e320e4c057325c90b56ae78bdc7c",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/contact",
+      "before": null,
+      "after": {
+        "key": "text:dbadcdae5a190e2fa5bd16366f28c9973b2144af845dc629b5faa55028477c55",
+        "hash": "dbadcdae5a190e2fa5bd16366f28c9973b2144af845dc629b5faa55028477c55",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/contact"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8a7a0d97d693f00f99a545996842ff4fffac1038104f9fba9fb55e58d2398397",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:6c65bf2ccc84326da1da8f7eb2f7f5f5094e7d46c7f35ab616319e1abe28b9fc",
+        "hash": "6c65bf2ccc84326da1da8f7eb2f7f5f5094e7d46c7f35ab616319e1abe28b9fc",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "deepseek/deepseek-v4-flash"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7fcd7e6462ddf177ef0e1ec05e33e47b67a766817c73bdffbc689a62c27fe05b",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:5fc247816328732d:0:SubQ Savant 1.4 Free Until 00:00 PST on December 17:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4 Free Until 00:00 PST on December 17",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4 Free Until 00:00 PST on December 17",
+          "4.2M",
+          "—",
+          "$0.10 Free",
+          "$0.50 Free",
+          "$0.01 Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "e172b669216ed80a04ca176fcbb8bf090abb1bf4c1ffd3b860f402350cceed21"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "74b1e81353b9ae870bbea41852602f58b254abf6cca2155887257e6ec0eeda4c",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:4aa80d0ff9b499e03608201dc8de3c787347200a8243d0290d1935b33e4bd374",
+        "hash": "4aa80d0ff9b499e03608201dc8de3c787347200a8243d0290d1935b33e4bd374",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8d8fc0e2542c67e67e5c865c7e0ca90364f9a06d93c1aa1ea5c281325fa82dac",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "1M",
+          "—",
+          "$0.21",
+          "$0.60",
+          "$0.025",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "687051c2f28cc37b7503e7386df02ceb7d8b1cfa5ad6d0a784a3aeac1b5d355c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "71058ad05b9e7eeee744a47780c6c6d85851ed638c8234f459e9e279f37055e8",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "1M",
+          "—",
+          "$0.105",
+          "$0.30",
+          "$0.0125",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "7697c07e97a0a0bb9c22695de85a844509b3057dbf6c3812c7abac9bcea4eb8b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6e9f9a7703f1e03ac860d506e0a3cd2737172c25693f856a76d7c873bcc4bf1f",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:ab9e2b4272292953efd5820706bad5bd921a7adcd6c62d96bc2178ea76b29e42",
+        "hash": "ab9e2b4272292953efd5820706bad5bd921a7adcd6c62d96bc2178ea76b29e42",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "28057c26c302524ad59a8f2d0490e0c63e976302c963df33e709969db14aaa31",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "3,250",
+          "8,130",
+          "16,300"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "a8c74285de95844ca9edea64149af0e0580906e7d7873f3cc026b759dfdecee8"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "06d7902cb7ddc235070c832c15eb4d822166875d2364f04ea32f03fce66e97fe",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "6,500",
+          "16,300",
+          "32,500"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "098f98e8a6c8e2a9018cebad8c7524cc43f54b95341254b5fdbc01a5976e2360"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3aeb17e18bee729854546eea16885095ec01f91b982ffe82103807a6add1ff0a",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:ab451d2b1b177e854cf6dd6fbce157deb1e31fd09df1bd97789de187b02c9fab",
+        "hash": "ab451d2b1b177e854cf6dd6fbce157deb1e31fd09df1bd97789de187b02c9fab",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "Qwen 4 Max ",
+          "GLM-5.4 ",
+          "Mistral 5 Flash and Mistral 5 Nano start at "
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4f968aacd7bc3124b43179be66b968b13a08573f04b301a7a47662a1fcc37f03",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:37ebc8270b944870:0:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "$0.21",
+          "$0.60",
+          "$0.025",
+          "-",
+          "$25"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "21dee37f30454120775b5438297fd230079d1e72e95c2b59f4cb3ccf1beea8c0"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c0b49382cbab19c9dba45255490ea5fbb9f75eea9006cbfc97f07ad36dfd3a5e",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:37ebc8270b944870:0:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "$0.105",
+          "$0.30",
+          "$0.0125",
+          "-",
+          "$25"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "ef1fd5bedb71e26d92d563da189978be61de01aee7aebfaff25764f84d12ba22"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f86e4209b4ffc68ffa87eacdb83706959c7a201ea5361e46d069c8fd7cd727ae",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:6c65bf2ccc84326da1da8f7eb2f7f5f5094e7d46c7f35ab616319e1abe28b9fc",
+        "hash": "6c65bf2ccc84326da1da8f7eb2f7f5f5094e7d46c7f35ab616319e1abe28b9fc",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "deepseek/deepseek-v4-flash"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d413d57dd569aa2012e12e6110bc73c7bbe53d1cfff5e35d4e629b262ca2a47a",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:20d53e007c5a4d72:0:SubQ Savant 1.4 Free Until 00:00 PST on December 17:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4 Free Until 00:00 PST on December 17",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.4 Free Until 00:00 PST on December 17",
+          "4.2M",
+          "—",
+          "$0.10 Free",
+          "$0.50 Free",
+          "$0.01 Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "e172b669216ed80a04ca176fcbb8bf090abb1bf4c1ffd3b860f402350cceed21"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "a3d3237189c5fe733c95db265bba8cd67b5327a36fd368c5d7bd1f047ff0984f",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/models",
+      "before": null,
+      "after": {
+        "key": "text:249dac17a20e145121e66882b58a87f5e6cd9ca6a6d08748b056b7cd17704c20",
+        "hash": "249dac17a20e145121e66882b58a87f5e6cd9ca6a6d08748b056b7cd17704c20",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Claude Opus",
+          "Claude Fable"
+        ],
+        "url": "https://commandcode.ai/models"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b4cfc1eec834891cb2834d0287e1195f9256226d9c37ffbfb28426f75f5a8645",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "29,300",
+          "58,500",
+          "97,500"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "25a2be9d4f49b985f39983ec84e39652db2fd5a42c059d68e8b343768531866a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "15cc1c5618a89997e0d159f809e28471c52c526322cdc8395b64b43c860f4308",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "58,500",
+          "117,000",
+          "195,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "8b70b3424242bd31ed0dda9575c5203e861fa9f1c7b69fca470b4008924768b6"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "25e9397a661a30d62f8ab32fa49df38c33c8813297bcc6e2c83a2831b92e693f",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "803bfd5ad950b447db258e9d385e28968cd563753b174b2941a957a812e5d1a9"
+      },
+      "after": {
+        "key": "row:v2:49da236506327215:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "66,200",
+          "132,000",
+          "221,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "e4cbd3572b8e8a5902eb058c91bff35f54fafb0361f2f635b33afcb9a149055e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "022f6a690d7aa794a86b92308553a142009d4e9556ab273131f9469eb9ad1750",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "$0.21",
+          "$0.60",
+          "$0.025",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "94572b5b1294d5ec1ba9c1f57e5cc294fcd64e65c924fb3bd60afa8502ca0432"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "265df693fc819497ec88d8fd471b7ce9d1418d8d72cf43578ac410fdb656a5aa",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "$0.105",
+          "$0.30",
+          "$0.0125",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "ee04ab4f6dfa915d122b056655d81c71430f04bb8bcddf271c0afc797a8cf58e"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2e4de354c2442e7e37d703848aacc97194d13152a8a4f68ab7fb0c9a61fdffc0",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:1:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "09b749f181ba4b2fa395665b7c7d22d11d473d4bcff5a829cb46d58e3b3f45a2"
+      },
+      "after": {
+        "key": "row:v2:49da236506327215:1:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "aef517aa2b22c47d3c5e6a91a88368abb8f135aeb09f9816ea5b809f9bb40528"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "917d839f945e46f564226a0e54fe9ffdb775ddf65a248d5cbf28cc4b29d848eb",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "text:6c65bf2ccc84326da1da8f7eb2f7f5f5094e7d46c7f35ab616319e1abe28b9fc",
+        "hash": "6c65bf2ccc84326da1da8f7eb2f7f5f5094e7d46c7f35ab616319e1abe28b9fc",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "deepseek/deepseek-v4-flash"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d013a0886dfec07cc0f5bd32c1086f818df46514982395c92a32f1e175b42b84",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:0:SubQ Savant 1.4:1",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "66,200",
+          "132,000",
+          "221,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "e4cbd3572b8e8a5902eb058c91bff35f54fafb0361f2f635b33afcb9a149055e"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "7220c68d1c987f8d1394a9aedc2df39eb34c6ab4219d4fa1ba05256933b18af8",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:1:SubQ Savant 1.4:1",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "aef517aa2b22c47d3c5e6a91a88368abb8f135aeb09f9816ea5b809f9bb40528"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "fdd009cd55fc7f3bd7fea57c3df16989fdb43348b4d594dcbc376d0e4b5edaf4",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:7039a2bccad42d1b:0:mistral/mistral-5-flash Copy model id:0",
+        "type": "table-row",
+        "label": "mistral/mistral-5-flash Copy model id",
+        "heading": "Mistral AI",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "mistral/mistral-5-flash Copy model id",
+          "Mistral 5 Flash",
+          "+ 1",
+          "open-weight reasoning model for coding & agents"
+        ],
+        "signals": [
+          "version",
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "ac8357719cf2501e82b70660363d8f1ccff3116e8742f173ce454d9e42137e68"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6f7f6b095ce8541736737684337b8183eb59d7ef59de04e77029bdb46449c299",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:7039a2bccad42d1b:0:mistral/mistral-5-nano Copy model id:0",
+        "type": "table-row",
+        "label": "mistral/mistral-5-nano Copy model id",
+        "heading": "Mistral AI",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "mistral/mistral-5-nano Copy model id",
+          "Mistral 5 Nano",
+          "+ 1",
+          "fastest, lowest-cost Mistral 5 reasoning model"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "5bebaea75db6c74845ec5cde04d5c7dab7d26c61bef1b8500c56fe74c3cca8be"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ee11945cc86a31b8cac8d9dc2be59fa5befa82c3b832b0ddb60a29dcd6fa8f85",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": {
+        "key": "row:v2:4746f57ea24c139a:0:subquadratic/subq-savant-1.4:free Copy model id:0",
+        "type": "table-row",
+        "label": "subquadratic/subq-savant-1.4:free Copy model id",
+        "heading": "Subquadratic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "subquadratic/subq-savant-1.4:free Copy model id",
+          "SubQ Savant 1.4",
+          "+ 1",
+          "long-context reasoning model with 4M context"
+        ],
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "ecfc3c1baafd30893fa8ca5c91a18de8cbdd104ccf51a058644d8067a206ef85"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "ab6a873896bde5a5fe7d419d37cee382192a0972277e576516bf3e21ecb9d8d5",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:fd9778e6e2b1c763bcac0b81e5d244a26e6f8b9d916765447614960bdc89b4f5",
+        "hash": "fd9778e6e2b1c763bcac0b81e5d244a26e6f8b9d916765447614960bdc89b4f5",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c77e92b22b57f080b1e24d8fa1044e331243f2d0abca1ed082724f0524a2e2d9",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:7d853f3f6b2f708cc6cd6ec65d17599062a9cea2f213aeefe82c7246ec70aefc",
+        "hash": "7d853f3f6b2f708cc6cd6ec65d17599062a9cea2f213aeefe82c7246ec70aefc",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f1487195ffc1852b4285baeed1d0774091130e86905169603bcf4a985969ff17",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:725eac9ae427de4e577d632d7ea78687d08da33225942be06f6656edfeaa32f1",
+        "hash": "725eac9ae427de4e577d632d7ea78687d08da33225942be06f6656edfeaa32f1",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Mistral 5 Flash"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ae6ee93a0688d4f24f6508c106038af23adc32b5096012036f17d45fab8386f8",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:abf79dd7b76fdc1f2f10cf64dd561ff2e9c2efda159913d7836ab52fe829d207",
+        "hash": "abf79dd7b76fdc1f2f10cf64dd561ff2e9c2efda159913d7836ab52fe829d207",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6fb38ef64343467134765a1c3ca919e5a9c7bc05c44afa06924df50aafdb512a",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:77415a8401be0d2c2917bf8e70c14369a719c1e49f5c9c8b0f7fc9c37c890e7a",
+        "hash": "77415a8401be0d2c2917bf8e70c14369a719c1e49f5c9c8b0f7fc9c37c890e7a",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a6aa5553e0eb17bff7630e7a81137c5eff634e61960e631524ed90c444f0e732",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:cedbf73af9e34d5891822cfc8060583cd049e262dd28fa84db1537230ca09d0f",
+        "hash": "cedbf73af9e34d5891822cfc8060583cd049e262dd28fa84db1537230ca09d0f",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Mistral 5 Nano"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fd6748b7bfa5beb822ec08326b47af59c123b3f19603039c8c4ffb8d01785844",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:05482b5b1ba0bb4933a989360d40705c4c49ffcf425f0f08c869cce82535be2e",
+        "hash": "05482b5b1ba0bb4933a989360d40705c4c49ffcf425f0f08c869cce82535be2e",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "01d1c081a2a1e32df64bdb1218d60ba353f24c83b4866d9222b9c1cba6ee6a92",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:d076b1bb27e2bb382aa38140dfc0f6073e16492a45c45cd550b30f48720d95d4",
+        "hash": "d076b1bb27e2bb382aa38140dfc0f6073e16492a45c45cd550b30f48720d95d4",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0a370b98a1e072cdbf170f87c9c38e773471b094588810cf12da8c0c9d858073",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:52e05b3067c772bc72f4db424ab9f3062418dcceb61c0a62141eb71935e47823",
+        "hash": "52e05b3067c772bc72f4db424ab9f3062418dcceb61c0a62141eb71935e47823",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a3eb08716dc431b197c16fa289ec70c0891a879f2ee3a84c8abf838a11cfcf44",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:cdbdf2adaa34b4810cfeba29d1c531a4d2fb30dee9ba543a3b6c97f18e96bf63",
+        "hash": "cdbdf2adaa34b4810cfeba29d1c531a4d2fb30dee9ba543a3b6c97f18e96bf63",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fbd38de16544528aeeb599d58929b423c924940edf8898bce8063c0b5c6a1766",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": {
+        "key": "row:v2:8940280a6ceefec4:0:Input:0",
+        "type": "table-row",
+        "label": "Input",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Was",
+          "Now",
+          "Off"
+        ],
+        "cells": [
+          "Input",
+          "$0.10",
+          "$0.00",
+          "100%"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+        "hash": "0abe0bfb56ee4694661ee58f8d27fa8836082ef6762afe5fde91432a40e9ace2"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "ae17da7cef61eee9b340e44a3a3a91b2f6c9684db366e37b59a34b11ea8b0e85",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": {
+        "key": "row:v2:8940280a6ceefec4:0:Output:0",
+        "type": "table-row",
+        "label": "Output",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Was",
+          "Now",
+          "Off"
+        ],
+        "cells": [
+          "Output",
+          "$0.50",
+          "$0.00",
+          "100%"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+        "hash": "5bf73ffe8010dd0f33e0269b944b4b90bb1a091548a05854be523f04084cedae"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "91997b6345c773dd3ddb1dd6fda435e6804612fca92bbf0a67e942ff4e656bb3",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": {
+        "key": "row:v2:8940280a6ceefec4:0:Cache read:0",
+        "type": "table-row",
+        "label": "Cache read",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Was",
+          "Now",
+          "Off"
+        ],
+        "cells": [
+          "Cache read",
+          "$0.01",
+          "$0.00",
+          "100%"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+        "hash": "b39a53e43f30da1fcd41ffcdfa1b80bbdfbd16a0291d140363814cdfd42a0387"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "136219c227505c6eaf63baca8d1bbb92e72c2637af8189c294fedbb437f9b96f",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:289f96eec00614070611151cf36077e40126daf8040c5f55270fc9f6084560d9",
+        "hash": "289f96eec00614070611151cf36077e40126daf8040c5f55270fc9f6084560d9",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "98b43a08dfebd83d5d2427eee317381a054820fde0935e56e484fce84f1ec409",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:e12e9e5e1a931f951bb14ff85014de33c86641fdc09d4d189df2e417ebe6fa06",
+        "hash": "e12e9e5e1a931f951bb14ff85014de33c86641fdc09d4d189df2e417ebe6fa06",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "15e58e05aa0df264f9e478e9906a67548e72e6c177707682074dedc4546a9ddf",
+      "sourceId": "command-code-releases",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://commandcode.ai/changelog",
+      "before": null,
+      "after": {
+        "key": "text:36c9ee60b27d9c986d175148279f59cf1a21f705993bc788f5840673307aa337",
+        "hash": "36c9ee60b27d9c986d175148279f59cf1a21f705993bc788f5840673307aa337",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/changelog"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2b508e8064b3b877b331a0d7cf9e5f34a897fc2c6036e35e2d8af6cca7cb089f",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://ollama.com/pricing#model-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:c3aa2030d9013733:0:clef-2:0",
+        "type": "table-row",
+        "label": "clef-2",
+        "heading": "Model pricing",
+        "columns": [
+          "Model",
+          "Input",
+          "Cached input",
+          "Output"
+        ],
+        "cells": [
+          "clef-2",
+          "$0.24",
+          "-",
+          "-"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://ollama.com/pricing#model-pricing",
+        "hash": "26459304c871b18802bb72c1b4809e491f199725750f1a11ce3d8b5aa62f3509"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9fa03cf3e28176d2ac8558b1268f6abf47fc97e0579257aafd1263e6a5749171",
+      "sourceId": "factory-models",
+      "channel": "Factory",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://docs.factory.com/models.md",
+      "before": null,
+      "after": {
+        "key": "row:v2:756de38a724d3e9b:0:Mistral 5 Flash:0",
+        "type": "table-row",
+        "label": "Mistral 5 Flash",
+        "heading": "<span className=\"provider-heading\"><img src=\"/brand-guidelines/logos/rotor-black.svg\" alt=\"Factory logo\" className=\"provider-icon\" />Droid Core (Open ",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Multiplier",
+          "Reasoning"
+        ],
+        "cells": [
+          "Mistral 5 Flash",
+          "`mistral-5-flash`",
+          "0.084×",
+          "`low`, `high` (default), `max`"
+        ],
+        "signals": [],
+        "url": "https://docs.factory.com/models.md",
+        "hash": "15ad60dd451ebccaf95dacc8f9dac2b298cad1359c2b47d6cc540ca309ac9246"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5f3ff1ea3b206e72d8a253d53654207a4229520f76afa66f00c8e7e09c086c03",
+      "sourceId": "factory-models",
+      "channel": "Factory",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://docs.factory.com/models.md",
+      "before": null,
+      "after": {
+        "key": "row:v2:756de38a724d3e9b:0:Mistral 5 Nano:0",
+        "type": "table-row",
+        "label": "Mistral 5 Nano",
+        "heading": "<span className=\"provider-heading\"><img src=\"/brand-guidelines/logos/rotor-black.svg\" alt=\"Factory logo\" className=\"provider-icon\" />Droid Core (Open ",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Multiplier",
+          "Reasoning"
+        ],
+        "cells": [
+          "Mistral 5 Nano",
+          "`mistral-5-nano`",
+          "0.042×",
+          "`low`, `high` (default), `max`"
+        ],
+        "signals": [],
+        "url": "https://docs.factory.com/models.md",
+        "hash": "e24e4833fc603bb32ba7f4535aa22f079bd90e4818eaa0b079ea7a83a6dd68ce"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "06cc527599802930789a25e3ba9f69cdf5eb42ac0b76b3c4634ac1956577acfb",
+      "sourceId": "factory-models",
+      "channel": "Factory",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://docs.factory.com/models.md",
+      "before": null,
+      "after": {
+        "key": "row:v2:756de38a724d3e9b:0:GLM-5.4:0",
+        "type": "table-row",
+        "label": "GLM-5.4",
+        "heading": "<span className=\"provider-heading\"><img src=\"/brand-guidelines/logos/rotor-black.svg\" alt=\"Factory logo\" className=\"provider-icon\" />Droid Core (Open ",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Multiplier",
+          "Reasoning"
+        ],
+        "cells": [
+          "GLM-5.4",
+          "`glm-5.4`",
+          "0.56×",
+          "`low`, `high`, `max` (default)"
+        ],
+        "signals": [],
+        "url": "https://docs.factory.com/models.md",
+        "hash": "0e5d5d30fb02316cb0557b6f6f80ee94f207951f5513421a489787ca187d811b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "14fa8997299bcfc2c8d7e0c703e78ce95c55557e06b99ab55289bf9664b8e536",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:f38be88252c61423ab58c4808a7b796a835db80cf932244f441ead7d7d191c5a",
+        "hash": "f38be88252c61423ab58c4808a7b796a835db80cf932244f441ead7d7d191c5a",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 4.5 SpaceXSI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "53d27c5e1de07f4d3366c9fb5d4c6467ab54687dba68dabf674d2185f46d22b3",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:d57a61d7ff55f033537fae8c3d36b9421771d5e1c75c267e66c75d8805c1a876",
+        "hash": "d57a61d7ff55f033537fae8c3d36b9421771d5e1c75c267e66c75d8805c1a876",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b3fba8d92e13f6d93fbc827e12e80f24a42a34648bd5e4bd9ba8f2f58de2ede5",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:52b294555167ccb8222d6f7014a80f1378d1dcf36b9998832693d304462c60b5",
+        "hash": "52b294555167ccb8222d6f7014a80f1378d1dcf36b9998832693d304462c60b5",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 4.5 "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a54a254884fb3d1910e42202182b573e66ca0233ba91af08eefb5d8dd778e54f",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:9845f02be0b4bc6b40442c282760b07c3bbef0998e54d834dee399367c0df326",
+        "hash": "9845f02be0b4bc6b40442c282760b07c3bbef0998e54d834dee399367c0df326",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6bcc5410a2641864037af5f4d1ad21e2440bfb1bbdbd7ba3ea0ea0c97c33084f",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:5ea09f3004dda55f7217303b614fb3f3bc66a8cf730e725a026f8392f692dd08",
+        "hash": "5ea09f3004dda55f7217303b614fb3f3bc66a8cf730e725a026f8392f692dd08",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "269cefbb1ae1d2c5b99f4b20d4c912750d0a9f11378209bef0dbd7429f164652",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:d9ec85cbe3bfd1034199224fc490f1048fd036ace148729e6e041e849b6ddf1f",
+        "hash": "d9ec85cbe3bfd1034199224fc490f1048fd036ace148729e6e041e849b6ddf1f",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 4.6 SpaceXSI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "17feefd3d42bef1bbbf891f589a468ff570b605b8247aed1ba0d639fa9160007",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:55f278d9b767732a982a63c470756cfcba4cb8c15b08bcdae4936b083cfc3972",
+        "hash": "55f278d9b767732a982a63c470756cfcba4cb8c15b08bcdae4936b083cfc3972",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 4.6 "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0d14daf390147c70d8d27d7ac8ee1d6197dd7826cbf353f996c748dd86bc6447",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:2656d93230e4b3889572231d2ec8f7fede61792dc7f13dfff44fe36f585e6ad8",
+        "hash": "2656d93230e4b3889572231d2ec8f7fede61792dc7f13dfff44fe36f585e6ad8",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 4.7 SpaceXSI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c86228939496cb4e36f4e8895440d4015bb8d5ec85fdce96639d572de752c8b1",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:c0b90b2b76ddaccb512015c72d283e2e3c6024938fbbef14f4fe6b9ff4e15cc2",
+        "hash": "c0b90b2b76ddaccb512015c72d283e2e3c6024938fbbef14f4fe6b9ff4e15cc2",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 4.7 "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "06d8a864fe7001a61f5865e910d2770b26e43ff89d89626d73f98a7eab780050",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:3bf2b8787515a1310a854fb2cd6c73b2d3adca64bfcf0eb437af99b53647bfbe",
+        "hash": "3bf2b8787515a1310a854fb2cd6c73b2d3adca64bfcf0eb437af99b53647bfbe",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 4.7 500k SpaceXSI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "03f46439d3682a9ee9f91684ccb2c34fd74b06eacd80c86ed14844c017ebc13e",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:3819810502ca1b86a9e46561e10e309a4e11762b0e96be15018a7d9368b11e0d",
+        "hash": "3819810502ca1b86a9e46561e10e309a4e11762b0e96be15018a7d9368b11e0d",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 4.7 500k "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "92d79ad7f0f9d2de53f56e86910611bdf04a289c26eb9f30b0bc124f124ab795",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:001d5308f95e89639cf001f5f910a868e3eb6b5cbe4a9dd0d10c2ecec30cb4d7",
+        "hash": "001d5308f95e89639cf001f5f910a868e3eb6b5cbe4a9dd0d10c2ecec30cb4d7",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b408486fc89dcf20d07dcf58e8ab67bc96d8e84e2e30e6a1bd0324056ceece63",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:21518d7b1193a0a8dcbbd14a181c3ec8323a4512227ced4ee310a151f0f39516",
+        "hash": "21518d7b1193a0a8dcbbd14a181c3ec8323a4512227ced4ee310a151f0f39516",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Fable 5.2 Anthropic"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "843b8e41e09779ec50f13852b2b562af852092afe48b944b8e40ab00fbeac6a4",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:de25d202ead4d509142c4295b8ea3c009693dc66fc6b8ccca147b8851ce2999b",
+        "hash": "de25d202ead4d509142c4295b8ea3c009693dc66fc6b8ccca147b8851ce2999b",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d8b4fb172efd56fc868a0ed6e6c31ba7317496e68d8cca583c8803a648be44cf",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:6e906a0181f9609ab2fe4ddbabf23dce15cb5fe3def154453091d0f211a57dd5",
+        "hash": "6e906a0181f9609ab2fe4ddbabf23dce15cb5fe3def154453091d0f211a57dd5",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "97e96157f9b1a344d68ca37070c8d65ee71ce52162e58b354b802f7ccb18c92e",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:b1360b662dd290c5cac62b7ba555d704393a9cf8b83be00f8ba67083451f2453",
+        "hash": "b1360b662dd290c5cac62b7ba555d704393a9cf8b83be00f8ba67083451f2453",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "80d07bf10e41aaee756ae376c4da5acbe9ef7ad84bfacbfecd9410057d2d2ccc",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:92787e889a7f15cc810d8b4fc1b13cf6e788c2f4a33d2dbbb56cf09cf2c21752",
+        "hash": "92787e889a7f15cc810d8b4fc1b13cf6e788c2f4a33d2dbbb56cf09cf2c21752",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Haiku 5.5 Anthropic"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4bea318196a3bbd7f4eadc171219c133f10450c7fc3618c2be211c1176c0c503",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:39680c2a74ee5d8eef987af208c1528382a35c83b1930fb28d3a24966a499a69",
+        "hash": "39680c2a74ee5d8eef987af208c1528382a35c83b1930fb28d3a24966a499a69",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a4b65ad175c89d54202d1ca2132b5abe6586a3a475a4003693cc9c02a28c478c",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:12f2ca2203095bf2e65fb7cea615971d24e8e787f999c4d4f687db99adb64c8f",
+        "hash": "12f2ca2203095bf2e65fb7cea615971d24e8e787f999c4d4f687db99adb64c8f",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8aefb998cc72a7699eb91d1c50d17dc9ba2a836d841756f8193269eea87485c8",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:e07f8a230ec870c3738c907312ff584890720a5a8c53b157846bfde2156b9162",
+        "hash": "e07f8a230ec870c3738c907312ff584890720a5a8c53b157846bfde2156b9162",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8275a3c58e18dc5f8bc36a7bf778c4c3700002358f02a4e8c64522485fcf5ddb",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:4f99edb9cf2c3d2120684dd84f3cb49449aabb42884d6f0b351462deca7b2079",
+        "hash": "4f99edb9cf2c3d2120684dd84f3cb49449aabb42884d6f0b351462deca7b2079",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Opus 5.5 Anthropic"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "924c704e4243f950be5c9df687e977c5c29e3787161b1d60663c9d53a0e90ce3",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:1500eb39a60c3b92bf842997ef160177141210fc61ced93b195bb2172c41ba38",
+        "hash": "1500eb39a60c3b92bf842997ef160177141210fc61ced93b195bb2172c41ba38",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d0ad871d6fcf9d3b5385cf38541b4f93d60b99a5d33dc14acfcb0fde7fdc2b69",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:63b66170f10cd24b3ce0f7ca153f63d15f2c6d761c7a0a904e147d67fb19aaa7",
+        "hash": "63b66170f10cd24b3ce0f7ca153f63d15f2c6d761c7a0a904e147d67fb19aaa7",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "88282bd6ae5b8f9b2a706710d6bafb92c92ca078fab90fa60934b24f6b7084e8",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:b241840f3ffeff94e49d4104cddd2a3aab229702c91a72803c7ba1a438da0804",
+        "hash": "b241840f3ffeff94e49d4104cddd2a3aab229702c91a72803c7ba1a438da0804",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Sonnet 5.5 Anthropic"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e3c1e134d87ac97ef29e9b0cbe9a6cea265c641b29bdd2fe228ef8ef5509157e",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:cf40147e7529833b538ea1131c151277c98b1146b27229ebadb0980049d85a02",
+        "hash": "cf40147e7529833b538ea1131c151277c98b1146b27229ebadb0980049d85a02",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Gemini 3.1 Pro Google"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c3f4cb4e3babe6b8d9226424024ee7f99fc19e31117be5db07350bf93c5a8161",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:59894c6653d4a9b6a239c7fea1f183e8141939c0f14c25a09675c6aa62978b8b",
+        "hash": "59894c6653d4a9b6a239c7fea1f183e8141939c0f14c25a09675c6aa62978b8b",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Gemini 3.8 Flash Google"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b1bc8ee4994b0e9ed9f87ceec8e370292033a7d0a677cfbc9de310b290ff25d4",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:fc009fb00a25fa800dc0c4c635a8cb494312539e7e20eb03910abaa9a3ce9a8a",
+        "hash": "fc009fb00a25fa800dc0c4c635a8cb494312539e7e20eb03910abaa9a3ce9a8a",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Gemini 4 Argon Google"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "146e6a90185c61e3aeaafc5f7492189e3e8c5736fc0e04b9ddc15635f8a6db0c",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:23f2fad2a53e370500e14fe7979e3bbe55d1d5d82ae58b1817e1eddf792926e1",
+        "hash": "23f2fad2a53e370500e14fe7979e3bbe55d1d5d82ae58b1817e1eddf792926e1",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Gemini 4 Carbon Google"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ae7f34e16d99105551c062ba6874fbb957b2d0be511569cac2ee4d6dd6e299e0",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:dc96b7d21a24d46556c5a18aa48a7230964a022db8fce1cc2143c16c572a9bf4",
+        "hash": "dc96b7d21a24d46556c5a18aa48a7230964a022db8fce1cc2143c16c572a9bf4",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Gemini 4 Hydrogen Google"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f87a0668bea15aa940c56eaa73cb07ea585182030d2f13084bb8da84c99111b8",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:ffa47e7892d444733e8408e58a0a0d38c179e4b536f96736b9ab75bc73643e37",
+        "hash": "ffa47e7892d444733e8408e58a0a0d38c179e4b536f96736b9ab75bc73643e37",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Gemini 4 Neon Google"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "36a86bcf77e28d63ac713df8b33f5ee9aa57541e3f2204449329ce6e97a7c387",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:1e671cf049169da7315b89c42069af871ebe9924089e510238f6a646dd763360",
+        "hash": "1e671cf049169da7315b89c42069af871ebe9924089e510238f6a646dd763360",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Astra OpenAI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c343be1403d44e1fc83c1592c1766e3536c3fc1b56a55dceb56a9088f4d929b8",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:604a235c88c67eb3983ef630a9b0ed928da6219c8efb3bafa91192f31eea471d",
+        "hash": "604a235c88c67eb3983ef630a9b0ed928da6219c8efb3bafa91192f31eea471d",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Luna OpenAI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ee67685fb999ee0fa014413c695cb453651caecaaf54a23ba64013ab45ad6a76",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:ba6184f2a3fa063b60e1e0aa0e662683b3d0eaf27ab1c7e29c650ba951860391",
+        "hash": "ba6184f2a3fa063b60e1e0aa0e662683b3d0eaf27ab1c7e29c650ba951860391",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6 Sol OpenAI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f4216ba6bba6708e405e083d88639b616d81c918b3ef5a3ca4327962f417bc8f",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:d1013c7579873ce3710f710c0a2cd55c5c680dbac4d54aebdeea84f2f8935b1e",
+        "hash": "d1013c7579873ce3710f710c0a2cd55c5c680dbac4d54aebdeea84f2f8935b1e",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.1 Sol OpenAI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "91f52251438979d60c9971596847c7ccc37f264fe7237f54867e0c3a0869f697",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:39c93e7ddaf11a00d1dc42328c49e76dd207f7bdc85395cdbb279402a8c11175",
+        "hash": "39c93e7ddaf11a00d1dc42328c49e76dd207f7bdc85395cdbb279402a8c11175",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.1 Terra OpenAI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c8da30465a4db9d3444fc671351d97b6e7d20621333c8a23ae127f5dcb0b7dda",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:e4009f2c5ee8ff5b1ef071eecba07c0e82442ce20c365408f78b0309b6fd8b5b",
+        "hash": "e4009f2c5ee8ff5b1ef071eecba07c0e82442ce20c365408f78b0309b6fd8b5b",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Astra OpenAI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "532b86dec87185bae55ac154bb796fdfd8bab7cd158382d67cca8a043bee49c5",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:24cc0bdadde9f6380d5431384297cf7cc43ca6b1367311a5d52d518301cd1ba9",
+        "hash": "24cc0bdadde9f6380d5431384297cf7cc43ca6b1367311a5d52d518301cd1ba9",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f00bc1be558d3b4de9be50f7bb572fff5077ba01ddddc188f48e79d83386c472",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:a6495b9bd0bd9c1456587f8deff9e092e3b0cac77333596203defbbe80de76bf",
+        "hash": "a6495b9bd0bd9c1456587f8deff9e092e3b0cac77333596203defbbe80de76bf",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.2 Sol OpenAI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fef6d0fa7665fc788fe6a9e1a1c3c1cb735c46622844a4e50262d353c524a813",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:44109f271033a5d9999589c9283fa9708b9caa140d6766fd1a8c30b933054590",
+        "hash": "44109f271033a5d9999589c9283fa9708b9caa140d6766fd1a8c30b933054590",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "GPT-6.3 Astra OpenAI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a6be982d694daba0dbafacc9a33ec89714feb8c63c77a5dc43429e5c1d5a0087",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:e9899fadbfe5d172bb9d777bbe57fa7c5192e55828345ce3aaac351f9acea027",
+        "hash": "e9899fadbfe5d172bb9d777bbe57fa7c5192e55828345ce3aaac351f9acea027",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Muse Ember 1.1 Meta"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "7b7dafee215c82d31dcfd6681ec8c3d45a084eae2bfaaf12e29fea77fce60199",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:6030a2b696f9e445653a5df4fe73e72cfa5e490f31ba36b562faf8c508dfc85d",
+        "hash": "6030a2b696f9e445653a5df4fe73e72cfa5e490f31ba36b562faf8c508dfc85d",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "60b3fcf8bd6d7daaebec44ca0b182c469edb039592b1c61ba8eb757c6b24fd3b",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:b9255a0723e338973ac614d054819c2ed763d5a5c3f35a233e161ae55d20c78f",
+        "hash": "b9255a0723e338973ac614d054819c2ed763d5a5c3f35a233e161ae55d20c78f",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a24aa8e32126b8348e825e16e29bae12b9a77b9079500f60a37511337b961ac2",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:9ab607f827683fd2fa878545671fb12e79b4c6087b04e6aca078446ec56f9b97",
+        "hash": "9ab607f827683fd2fa878545671fb12e79b4c6087b04e6aca078446ec56f9b97",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1ed8e660d96085c82029befe97ab36ee31e23e4cdef5b278edebc398925cec12",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:360829e9eee656de8b4a84451227bbfc457da24bd380072e6580b0597fbc24e2",
+        "hash": "360829e9eee656de8b4a84451227bbfc457da24bd380072e6580b0597fbc24e2",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Muse Wonder Meta"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "bb1e20c817fef4e12476644560f2f02d9e33a1ae0350ad9034756166737a30fa",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace",
+      "before": null,
+      "after": {
+        "key": "text:5c3d4c75477dd5c88f5678e08ec4ef03dee0d1f7c7a116fe02e4831fe80fbebc",
+        "hash": "5c3d4c75477dd5c88f5678e08ec4ef03dee0d1f7c7a116fe02e4831fe80fbebc",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "swe mode shortcuts and Slack help In Slack and Microsoft Teams",
+          "GPT-6.3 Astra and ",
+          "swe / ",
+          "swe2 now select SWE-2.1 Medium. Slack",
+          "swe "
+        ],
+        "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f83abb3855a784fae62d9a35e1411f3c39a2ec5990638d3be637727536a1582a",
+      "sourceId": "alibaba-token-personal",
+      "channel": "Alibaba",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "before": null,
+      "after": {
+        "key": "text:fd5fd15b17c9fec7e7415f6271138559f078666d2a196031cd075ae7596b219e",
+        "hash": "fd5fd15b17c9fec7e7415f6271138559f078666d2a196031cd075ae7596b219e",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "qwen3.8-max",
+          "qwen3.8-flash "
+        ],
+        "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "49a72e2a4dbf7a15af45c7313b1b21950f1ae79a3b317b87ccea18874b1d1c35",
+      "sourceId": "alibaba-token-personal",
+      "channel": "Alibaba",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "before": null,
+      "after": {
+        "key": "text:4dfd529c31fc9e10692e4bc38d139f81252d6e752da76f1b632563c20ff1f069",
+        "hash": "4dfd529c31fc9e10692e4bc38d139f81252d6e752da76f1b632563c20ff1f069",
+        "type": "announcement",
+        "signals": [
+          "version"
+        ],
+        "models": [
+          "deepseek-v4-pro-0813",
+          "deepseek-v4-flash-0731",
+          "deepseek-v4.1-flash-1214",
+          "deepseek-v4.1-flash-1017",
+          "deepseek-v4.1-flash "
+        ],
+        "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "247bb90a618d258b07983258facfcfef8d01fe22e82a1b253909e93ce0ccd772",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://x.com/CommandCodeAI/status/2133790620875657394",
+      "before": null,
+      "after": {
+        "key": "post:2133790620875657394",
+        "type": "announcement",
+        "hash": "72acdf7b64e569d15df8b002f9b852dae8d1547940f5c1c309710f28d22f767c",
+        "signals": [],
+        "models": [
+          "DeepSeek V4.1 Flash Fast is already live. Try it"
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2133790620875657394",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "cb55298e52ed8ffd19f872c87e76126bc882c47e6c49c8fd873a026e3aa21b9f",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://x.com/CommandCodeAI/status/2133661372521275483",
+      "before": null,
+      "after": {
+        "key": "post:2133661372521275483",
+        "type": "announcement",
+        "hash": "8e61c48899f0c707ec4948d7ff4fc09044b3af0457acd35b687d99b6aec92d6d",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2133661372521275483",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ff52cefcaaf4b7caf17d567166cc512342ccaaa8dd0575f048eebb6221c6559c",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://x.com/CommandCodeAI/status/2133624164338786744",
+      "before": null,
+      "after": {
+        "key": "post:2133624164338786744",
+        "type": "announcement",
+        "hash": "3cc5769a56e5fdcd139a2e12efda9fab3c32eb9ab8ff209d92d753343b3d5f43",
+        "signals": [],
+        "models": [
+          "Mistral 5 Flash "
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2133624164338786744",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ceaf0f8a9afed6e50c848863fe0512a8afefdff3e23b802880b7a379a489c6c1",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-18T05:39:02.226Z",
+      "url": "https://x.com/CommandCodeAI/status/2133596916038660473",
+      "before": null,
+      "after": {
+        "key": "post:2133596916038660473",
+        "type": "announcement",
+        "hash": "011019ec777941ea1096fc64f41b8d6578cac579a9adadcfd19444e0a748c926",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2133596916038660473",
+        "relevant": true
+      },
+      "status": "pending"
+    }
+  ],
   "resolvedCount": 2526,
   "sources": [
     {
@@ -11,8 +3069,8 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/inference/go/v1/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http-json",
@@ -23,8 +3081,8 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/docs/console/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -35,116 +3093,116 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 33
+      "recordCount": 28
     },
     {
       "id": "command-code-go",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 249
+      "recordCount": 254
     },
     {
       "id": "command-code-goat",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 292
+      "recordCount": 297
     },
     {
       "id": "command-code-pro",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 351
+      "recordCount": 356
     },
     {
       "id": "command-code-max",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 307
+      "recordCount": 308
     },
     {
       "id": "command-code-models",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 141
+      "recordCount": 142
     },
     {
       "id": "command-code-terms",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 503
+      "recordCount": 494
     },
     {
       "id": "command-code-releases",
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 436
+      "recordCount": 438
     },
     {
       "id": "ollama-pricing",
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 78
+      "recordCount": 79
     },
     {
       "id": "ollama-announcements",
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -155,20 +3213,20 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 103
+      "recordCount": 106
     },
     {
       "id": "factory-plans",
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -179,8 +3237,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -191,20 +3249,20 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 300
+      "recordCount": 322
     },
     {
       "id": "cursor-releases",
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -215,20 +3273,20 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 89
+      "recordCount": 90
     },
     {
       "id": "alibaba-coding-global",
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -239,8 +3297,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -251,20 +3309,20 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 60
+      "recordCount": 61
     },
     {
       "id": "opencode-social",
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
@@ -275,8 +3333,8 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-17T10:52:50.063Z",
-      "lastSuccessAt": "2026-12-17T10:52:50.063Z",
+      "attemptedAt": "2026-12-18T05:39:02.226Z",
+      "lastSuccessAt": "2026-12-18T05:39:02.226Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
