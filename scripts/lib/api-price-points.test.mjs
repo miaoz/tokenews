@@ -19,10 +19,16 @@ test('reviewed API points preserve historical prices, calculate costs and join e
  assert.equal(pro.data_date,'2026-11-04');
  const joined=mergeCurrentLeaderboards(result,read('data/leaderboards/current.json'));
  const matches=joined.mappings.filter(m=>m.point_id===pro.id);
- assert.deepEqual(matches.map(m=>m.configuration_id.split(':')[1]).sort(),[
-  'aa_coding_agent_index_v2_1','aa_intelligence_index_v5_0_2','aa_terminal_bench_v4_1','arena_agent_mode_current',
+ const configIds=new Set(matches.map(m=>m.configuration_id));
+ assert.equal(configIds.size,matches.length);
+ const kimiConfigs=joined.configurations.filter(c=>configIds.has(c.configuration_id));
+ assert.deepEqual([...new Set(kimiConfigs.map(c=>c.board))].sort(),[
+  'aa_coding_agent_index_v2_1','aa_intelligence_index_v5_1','aa_terminal_bench_v4_1','arena_agent_mode_current',
   'arena_code_current','open_design_arena_current','terminal_bench_v4_1','vals_vibe_code_v1_1_1',
  ].sort(),'current AA Agent 2.1 without fallback, TB 4.1 and Arena rows join without borrowing other versions');
+ const agents=kimiConfigs.filter(c=>c.board==='aa_coding_agent_index_v2_1');
+ assert.equal(agents.length,2);
+ assert.ok(agents.some(c=>c.reasoning_effort==='high'));
  assert.ok(matches.every(m=>m.quota_effort_matched===null));
  const fast=result.points.find(p=>p.model==='kimi-k3.1-pro-highspeed');
  assert.ok(!joined.mappings.some(m=>m.point_id===fast.id),'highspeed cannot borrow standard-model scores');
@@ -36,6 +42,21 @@ test('reviewed API points preserve historical prices, calculate costs and join e
  assert.equal(terra[0].workload,'cacheWrite');
  assert.equal(result.points.find(p=>p.model==='beam-1.0').channel,'Baseten');
  assert.ok(!result.points.some(p=>p.model==='mistral-large-4'),'unresolved preview version does not get a current endpoint price');
+});
+test('Helium and Mistral 5 use standard rates and join only reviewed 5.1 model configurations',()=>{
+ const joined=mergeCurrentLeaderboards(addApiPricePoints(base,catalog,manifest),read('data/leaderboards/current.json'));
+ for(const [model,cost,efforts] of [
+  ['gemini-helium',.14775,['high','low','medium','minimal','xhigh']],
+  ['mistral-5-flash',.0325,['max']],['mistral-5-nano',.01625,['max']]
+ ]){
+  const points=joined.points.filter(p=>p.model===model&&p.price_origin==='maintained-api');
+  assert.equal(points.length,1);
+  assert.ok(Math.abs(points[0].real_usd_per_mtok-cost)<1e-12);
+  const ids=new Set(joined.mappings.filter(m=>m.point_id===points[0].id).map(m=>m.configuration_id));
+  const aa=joined.configurations.filter(c=>ids.has(c.configuration_id)&&c.board==='aa_intelligence_index_v5_1');
+  assert.ok(aa.every(c=>c.model===model));
+  assert.deepEqual(aa.map(c=>c.reasoning_effort).sort(),efforts);
+ }
 });
 test('context bands and cache-write rates must remain explicitly reviewed',()=>{
  const entry=manifest.entries.find(e=>e.model==='gpt-6.1-terra');
@@ -105,7 +126,7 @@ test('Hydrogen uses upstream standard API point without duplication; Qwen4 Max a
  const configs=joined.configurations.filter(c=>ids.has(c.configuration_id));
  assert.ok(configs.length>=10);
  assert.ok(configs.every(c=>c.model==='gemini-4-hydrogen'));
- assert.ok(configs.some(c=>c.board==='aa_intelligence_index_v5_0_2'&&c.reasoning_effort==='xhigh'));
+ assert.ok(configs.some(c=>c.board==='aa_intelligence_index_v5_1'&&c.reasoning_effort==='xhigh'));
  assert.ok(configs.some(c=>c.board==='arena_code_current')&&configs.some(c=>c.board==='arena_agent_mode_current'));
  const qwen=all.points.find(pt=>pt.id==='official-api:qwen4-max:singapore-implicit::qwen4-max');
  assert.ok(qwen && qwen.price_origin==='maintained-api');

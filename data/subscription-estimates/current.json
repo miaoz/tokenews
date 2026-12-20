@@ -1,13 +1,14 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-19",
   "evidenceFiles": [
     "evidence-2026-11-13.json",
     "evidence-2026-11-18.json",
     "evidence-2026-11-22.json",
     "evidence-2026-11-26.json",
     "evidence-2026-12-11.json",
-    "evidence-2026-12-16.json"
+    "evidence-2026-12-16.json",
+    "evidence-2026-12-19.json"
   ],
   "archivedPointIds": [
     {
@@ -728,12 +729,16 @@
         {
           "label": "gpt-6.3-astra",
           "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+        },
+        {
+          "label": "Plus five-hour report, December 18",
+          "url": "https://linux.do/t/topic/3385764"
         }
       ],
       "note": {
-        "en": "The author estimates about 25M raw tokens in one window. We round weekly API value down to $120 and normalize at 97% cached input, 2.5% cache writes and 0.5% output. No full-week log or additional 3× multiplier.",
-        "zh": "用户报告单窗口约 2500 万原始 token。周 API 等价向下取整至 120 美元，按 97% 缓存读、2.5% 缓存写和 0.5% 输出换算。缺少完整周日志，不再乘 3。",
-        "ja": "5時間で約2500万トークンとの報告。週のAPI相当額を120ドルに切り下げ、読込97%、書込2.5%、出力0.5%で換算。1週間のログは未確認。3倍の追加適用なし。"
+        "en": "Dec 12 reported about 25M tokens and $18.50 of API value for 15% of a week. A Dec 18 Plus report estimated $11–12 per five hours without a weekly share. The $120 weekly estimate uses the earlier matched figures. No complete week or extra 3× factor.",
+        "zh": "12 月 12 日样本约 2500 万 token，API 等价 18.5 美元，占周额度约 15%。12 月 18 日另一位 Plus 用户估算每 5 小时仅 11–12 美元，未提供对应周占比。每周 120 美元仍按前一条配对数据估算，未叠加 3 倍，暂无完整周实测。",
+        "ja": "12月12日は約2,500万トークン、18.5ドル相当で週枠の約15%。12月18日の別の Plus 利用者は5時間で11〜12ドル相当と報告し、週の消費率は不明です。週120ドルは前者から推計。追加の3倍補正はなく、1週間の実測はありません。"
       }
     },
     {
@@ -3305,7 +3310,11 @@
       "gemini-4-neon": 1.2,
       "gemini-4-hydrogen": 0.6,
       "gemini-4-carbon": 1.6,
-      "kimi-k3.1-pro": 0.8
+      "kimi-k3.1-pro": 0.8,
+      "gemini-helium": 0.6,
+      "mistral-5-flash": 0.084,
+      "mistral-5-nano": 0.042,
+      "glm-5.4": 0.56
     },
     "plans": [
       {
@@ -3323,7 +3332,11 @@
           "gemini-4-neon",
           "gemini-4-hydrogen",
           "gemini-4-carbon",
-          "kimi-k3.1-pro"
+          "kimi-k3.1-pro",
+          "gemini-helium",
+          "mistral-5-flash",
+          "mistral-5-nano",
+          "glm-5.4"
         ]
       },
       {
@@ -3342,7 +3355,11 @@
           "gemini-4-neon",
           "gemini-4-hydrogen",
           "gemini-4-carbon",
-          "kimi-k3.1-pro"
+          "kimi-k3.1-pro",
+          "gemini-helium",
+          "mistral-5-flash",
+          "mistral-5-nano",
+          "glm-5.4"
         ]
       },
       {
@@ -3359,7 +3376,11 @@
           "gemini-4-neon",
           "gemini-4-hydrogen",
           "gemini-4-carbon",
-          "kimi-k3.1-pro"
+          "kimi-k3.1-pro",
+          "gemini-helium",
+          "mistral-5-flash",
+          "mistral-5-nano",
+          "glm-5.4"
         ]
       }
     ],

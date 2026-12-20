@@ -81,7 +81,7 @@ test("Coverage shows actual remaining gaps and precise refresh failures in all l
 
 test("all nine current boards distinguish published Fable, Carbon and Hydrogen scores from source absences", () => {
   const expected: Record<string, [boolean,boolean,boolean]> = {
-    aa_intelligence_index_v5_0_2:[true,true,true], terminal_bench_v4_1:[true,true,true],
+    aa_intelligence_index_v5_1:[true,true,true], terminal_bench_v4_1:[true,true,true],
     aa_terminal_bench_v4_1:[true,true,true], arena_code_current:[true,true,true],
     arena_agent_mode_current:[true,true,true], aa_coding_agent_index_v2_1:[false,true,true],
     open_design_arena_current:[false,false,false], vals_vibe_code_v1_1_1:[true,true,true],
@@ -137,7 +137,8 @@ test("GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Neon publish review
       assert.equal(rows.some(r => r.point.model === model && r.mapping), present, `${board}: ${model}`);
     }
   }
-  const persistent = rowsFor(data, { ...state, effort: ["persistent"] }).filter(r => r.point.model === "gpt-6.3-astra");
+  // AA still reports Astra Persistent on Terminal-Bench, but not on Intelligence 5.1.
+  const persistent = rowsFor(data, { ...state, board: "aa_terminal_bench_v4_1", effort: ["persistent"] }).filter(r => r.point.model === "gpt-6.3-astra");
   assert.ok(persistent.some(r => r.point.id === "command_code_max_10::gpt-6.3-astra"));
   assert.ok(persistent.some(r => r.point.price_origin === "maintained-api"));
   assert.ok(persistent.every(r => r.mapping?.reasoning_effort === "persistent"));
@@ -165,6 +166,17 @@ test("GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Neon publish review
     assert.ok(data.points.some(p => p.model === model), `coverage includes ${model}`);
   }
   assert.ok(data.points.some(p => p.channel === "OpenDesign"), "includes OpenDesign channel points");
+});
+
+test("Helium and Mistral plans distinguish published credits from Factory projections", () => {
+  for (const [model, plans] of [["gemini-helium", 4], ["mistral-5-flash", 5], ["mistral-5-nano", 5]] as const) {
+    const points = data.points.filter(p => p.model === model && p.billing === "subscription");
+    assert.equal(points.filter(p => p.price_origin === "maintained-plan").length, plans);
+    assert.equal(points.some(p => p.plan_id === "command_code_go"), model !== "gemini-helium");
+    const factory = points.filter(p => p.channel === "Factory");
+    assert.equal(factory.length, 3);
+    assert.ok(factory.every(p => p.quota_is_estimated && p.confidence === "low"));
+  }
 });
 
 test("December quota records separate direct samples, plan proxies, raw usage and official caps",()=>{

@@ -108,11 +108,16 @@ export function parseAuditSource(adapter, body, board, releaseDirectory) {
         ...(!legacy ? {sourceIdKind:'local-release-name-key'} : {}), label: m.name, score: score * (adapter === 'aa-terminal' ? 100 : 1),
         fallbackEnabled: /\bDefault Fallback\b/i.test(m.name),
         maker: release.creator.name, releaseDate: release.releaseDate, releaseSlug: release.slug,
-        effort: m.name.match(/\((Persistent|Max|Xhigh|High|Medium|Low|Non-reasoning|Reasoning)\b/i)?.[1]?.toLowerCase() ?? null,
+        effort: m.name.match(/\((Persistent|Max|Xhigh|High|Medium|Low|Minimal|Non-reasoning|Reasoning)\b/i)?.[1]?.toLowerCase() ?? null,
         source: legacy ? `https://artificialanalysis.ai/models/${m.slug}` : `https://artificialanalysis.ai/models/releases/${release.slug}` }];
     });
     if (!version) throw new Error('AA version missing');
-    return { version, rows: requireRows(rows), releases: meta.releases, coverage: 'Current non-deprecated configurations in the public page payload with a non-null score; not all historical releases.' };
+    const recordNote = adapter === 'aa-models' && version === '5.1' ? {
+      en: 'AA Intelligence Index 5.1 combines nine evaluations. FrontierPhysics replaces the CritPt v2 hard subset at 10% weight. AutomationBench-AA moves to 1.5 and GDP.pdf to 1.1. Scores cannot be compared directly with 5.0.2.',
+      zh: 'AA 智力指数 5.1 综合九项评测。FrontierPhysics 取代 CritPt v2 高难度子集，权重为 10%。AutomationBench-AA 升至 1.5，GDP.pdf 升至 1.1。分数不能与 5.0.2 直接比较。',
+      ja: 'AA 知能指数 5.1 は9項目の総合評価です。CritPt v2 の高難度問題に代わり FrontierPhysics が10%を占めます。AutomationBench-AA は 1.5、GDP.pdf は 1.1 に更新され、5.0.2 と直接比較できません。'
+    } : null;
+    return { version, rows: requireRows(rows), releases: meta.releases, ...(recordNote && {recordNote}), coverage: 'Current non-deprecated configurations in the public page payload with a non-null score; not all historical releases.' };
   }
   if (adapter === 'aa-agents') {
     const flight = flightText(body), rows = new Map(), rawRows = new Map();

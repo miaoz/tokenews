@@ -8,8 +8,8 @@
       "monthlyUsd": 10,
       "pool": "model",
       "note": {
-        "zh": "5 小时上限为月额度的 20%，每周为 50%；月额度为独立月池，不能再乘四周。Teams 为每成员计费及额度。",
-        "en": "The 5-hour cap is 20% and the weekly cap 50% of monthly credits. The monthly pool is not multiplied by four weeks. Teams fees and limits are per member."
+        "zh": "5 小时上限为月额度的 20%，每周为 50%；月额度为独立月池，不能再乘四周。Teams 为每成员计费及额度。 覆盖本人及工作区 API 密钥，超额可选余额扣费。",
+        "en": "The 5-hour cap is 20% and the weekly cap 50% of monthly credits. The monthly pool is not multiplied by four weeks. Teams fees and limits are per member. Covers the subscriber and workspace API keys. Balance overage is optional."
       }
     },
     {
@@ -19,8 +19,8 @@
       "monthlyUsd": 40,
       "pool": "model",
       "note": {
-        "zh": "5 小时上限为月额度的 20%，每周为 50%；月额度为独立月池，不能再乘四周。Teams 为每成员计费及额度。",
-        "en": "The 5-hour cap is 20% and the weekly cap 50% of monthly credits. The monthly pool is not multiplied by four weeks. Teams fees and limits are per member."
+        "zh": "5 小时上限为月额度的 20%，每周为 50%；月额度为独立月池，不能再乘四周。Teams 为每成员计费及额度。 覆盖本人及工作区 API 密钥，超额可选余额扣费。",
+        "en": "The 5-hour cap is 20% and the weekly cap 50% of monthly credits. The monthly pool is not multiplied by four weeks. Teams fees and limits are per member. Covers the subscriber and workspace API keys. Balance overage is optional."
       }
     },
     {
@@ -30,8 +30,8 @@
       "monthlyUsd": 20,
       "pool": "model",
       "note": {
-        "zh": "5 小时上限为月额度的 20%，每周为 50%；月额度为独立月池，不能再乘四周。Teams 为每成员计费及额度。",
-        "en": "The 5-hour cap is 20% and the weekly cap 50% of monthly credits. The monthly pool is not multiplied by four weeks. Teams fees and limits are per member."
+        "zh": "5 小时上限为月额度的 20%，每周为 50%；月额度为独立月池，不能再乘四周。Teams 为每成员计费及额度。 默认开启余额超额扣费，不含服务账号。",
+        "en": "The 5-hour cap is 20% and the weekly cap 50% of monthly credits. The monthly pool is not multiplied by four weeks. Teams fees and limits are per member. Paid overage is enabled by default. Service accounts are excluded."
       }
     },
     {
@@ -13254,6 +13254,286 @@
       },
       "id": "ollama_pro_credits_annual::deepseek-v4-pro-0813::off-peak",
       "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "command_code_go::mistral-5-flash",
+      "plan": "command_code_go",
+      "model": "mistral-5-flash",
+      "endpoint": "mistral/mistral-5-flash",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.21,
+        "output": 0.6,
+        "cache": 0.025
+      },
+      "monthlyCreditsUsd": 6,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_go::mistral-5-nano",
+      "plan": "command_code_go",
+      "model": "mistral-5-nano",
+      "endpoint": "mistral/mistral-5-nano",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.105,
+        "output": 0.3,
+        "cache": 0.0125
+      },
+      "monthlyCreditsUsd": 6,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_goat::mistral-5-flash",
+      "plan": "command_code_goat",
+      "model": "mistral-5-flash",
+      "endpoint": "mistral/mistral-5-flash",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.21,
+        "output": 0.6,
+        "cache": 0.025
+      },
+      "monthlyCreditsUsd": 15,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_goat::mistral-5-nano",
+      "plan": "command_code_goat",
+      "model": "mistral-5-nano",
+      "endpoint": "mistral/mistral-5-nano",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.105,
+        "output": 0.3,
+        "cache": 0.0125
+      },
+      "monthlyCreditsUsd": 15,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_goat::gemini-helium",
+      "plan": "command_code_goat",
+      "model": "gemini-helium",
+      "endpoint": "google/gemini-helium",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache": 0.075
+      },
+      "monthlyCreditsUsd": 15,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_pro::mistral-5-flash",
+      "plan": "command_code_pro",
+      "model": "mistral-5-flash",
+      "endpoint": "mistral/mistral-5-flash",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.21,
+        "output": 0.6,
+        "cache": 0.025
+      },
+      "monthlyCreditsUsd": 25,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_pro::mistral-5-nano",
+      "plan": "command_code_pro",
+      "model": "mistral-5-nano",
+      "endpoint": "mistral/mistral-5-nano",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.105,
+        "output": 0.3,
+        "cache": 0.0125
+      },
+      "monthlyCreditsUsd": 25,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_pro::gemini-helium",
+      "plan": "command_code_pro",
+      "model": "gemini-helium",
+      "endpoint": "google/gemini-helium",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache": 0.075
+      },
+      "monthlyCreditsUsd": 25,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_max_10::gemini-helium",
+      "plan": "command_code_max_10",
+      "model": "gemini-helium",
+      "endpoint": "google/gemini-helium",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache": 0.075
+      },
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_max_20::gemini-helium",
+      "plan": "command_code_max_20",
+      "model": "gemini-helium",
+      "endpoint": "google/gemini-helium",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache": 0.075
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_max_10::mistral-5-flash",
+      "plan": "command_code_max_10",
+      "model": "mistral-5-flash",
+      "endpoint": "mistral/mistral-5-flash",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.21,
+        "output": 0.6,
+        "cache": 0.025
+      },
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_max_20::mistral-5-flash",
+      "plan": "command_code_max_20",
+      "model": "mistral-5-flash",
+      "endpoint": "mistral/mistral-5-flash",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.21,
+        "output": 0.6,
+        "cache": 0.025
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_max_10::mistral-5-nano",
+      "plan": "command_code_max_10",
+      "model": "mistral-5-nano",
+      "endpoint": "mistral/mistral-5-nano",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.105,
+        "output": 0.3,
+        "cache": 0.0125
+      },
+      "monthlyCreditsUsd": 150,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
+    },
+    {
+      "id": "command_code_max_20::mistral-5-nano",
+      "plan": "command_code_max_20",
+      "model": "mistral-5-nano",
+      "endpoint": "mistral/mistral-5-nano",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "rates": {
+        "input": 0.105,
+        "output": 0.3,
+        "cache": 0.0125
+      },
+      "monthlyCreditsUsd": 300,
+      "checkedAt": "2026-12-19",
+      "identityNote": {
+        "en": "The CLI model ID matches the plan table. Monthly credits are the limit for this model alone. MOAT discounts are separate.",
+        "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
+        "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
+      }
     }
   ],
   "legacyPlanIds": [
@@ -13746,26 +14026,6 @@
     {
       "channel": "Alibaba",
       "models": [
-        "qwen3.8-max",
-        "qwen3.8-flash",
-        "deepseek-v4.1-flash-1214",
-        "deepseek-v4.1-flash-1017",
-        "deepseek-v4.1-flash",
-        "deepseek-v4-pro-0813",
-        "deepseek-v4-flash-0731"
-      ],
-      "status": "quota-unverified",
-      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
-      "note": {
-        "en": "During the temporary 22:00–08:00 offer these Qwen models cost 40% of standard credits and the listed DeepSeek models cost 50%. Sample estimates exclude a full-month night discount.",
-        "zh": "限时夜间优惠为 22:00 至次日 08:00，所列千问模型按 4 折、DeepSeek 按 5 折扣减。样本估算未将夜间折扣套用于整月。",
-        "ja": "期間限定で22時から翌8時まで対象の Qwen は通常の40%、DeepSeek は50%の消費。月全体への割引適用はありません。"
-      },
-      "checkedAt": "2026-12-16"
-    },
-    {
-      "channel": "Alibaba",
-      "models": [
         "glm-5.4",
         "glm-5.3",
         "qwen4-max",
@@ -13902,6 +14162,156 @@
         "zh": "GOAT 将 Kimi K3.1 Pro 的月使用价值上限从 20 美元上调到 60 美元。仅用此模型时，5 小时上限 12 美元、每周 30 美元。MOAT 折扣另计。",
         "ja": "GOAT は Kimi K3.1 Pro の月枠を20ドルから60ドルに増額。単独利用時は5時間12ドル、週30ドル。MOAT 割引は別枠です。"
       }
+    },
+    {
+      "channel": "Alibaba",
+      "models": [
+        "qwen3.8-max",
+        "qwen3.8-flash"
+      ],
+      "status": "quota-unverified",
+      "checkedAt": "2026-12-19",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "note": {
+        "en": "During the temporary 22:00–08:00 offer, Qwen costs 40% of standard credits. Monthly estimates exclude this discount.",
+        "zh": "限时夜间优惠为 22:00 至次日 08:00，千问按 4 折扣减。月估算未计入该折扣。",
+        "ja": "期間限定で22時から翌8時まで Qwen の消費量は通常の40%。月間推計は割引を除きます。"
+      }
+    },
+    {
+      "channel": "Alibaba",
+      "models": [
+        "deepseek-v4.1-flash-1214",
+        "deepseek-v4.1-flash-1017",
+        "deepseek-v4.1-flash",
+        "deepseek-v4-pro-0813",
+        "deepseek-v4-flash-0731"
+      ],
+      "status": "quota-unverified",
+      "checkedAt": "2026-12-19",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "note": {
+        "en": "Temporary 50% off outside weekday peaks of 09:00–12:00 and 14:00–18:00 UTC+8. Weekends including make-up workdays and Chinese public holidays qualify all day. Monthly estimates exclude the discount.",
+        "zh": "DeepSeek 限时闲时 5 折。北京时间周一至周五 09:00–12:00、14:00–18:00 为高峰，其余时段及周末（含调休补班）、中国法定节假日全天享受折扣。月估算未套用优惠。",
+        "ja": "平日9〜12時と14〜18時（UTC+8）以外は期間限定で半額。振替出勤日を含む土日と中国の法定休日は終日対象。月間推計は通常料金です。"
+      }
+    },
+    {
+      "channel": "Factory",
+      "models": [
+        "gemini-helium",
+        "mistral-5-flash",
+        "mistral-5-nano",
+        "glm-5.4"
+      ],
+      "status": "available",
+      "checkedAt": "2026-12-19",
+      "source": "https://docs.factory.com/models.md",
+      "note": {
+        "en": "Usage multipliers are 0.6× for Gemini Helium, 0.084× for Mistral 5 Flash, 0.042× for Nano and 0.56× for GLM-5.4. The first three default to high, GLM to max.",
+        "zh": "Gemini Helium、Mistral 5 Flash、Nano 和 GLM-5.4 分别消耗 0.6、0.084、0.042 和 0.56 倍额度。前三款默认 High，GLM 默认 Max。",
+        "ja": "消費倍率は Gemini Helium が0.6倍、Mistral 5 Flash が0.084倍、Nano が0.042倍、GLM-5.4 が0.56倍。最初の3モデルは High、GLM は Max が標準です。"
+      }
+    },
+    {
+      "channel": "Cursor",
+      "models": [
+        "gemini-helium"
+      ],
+      "status": "extra-usage",
+      "checkedAt": "2026-12-19",
+      "source": "https://cursor.com/docs/models-and-pricing",
+      "note": {
+        "en": "Grok Build charges prepaid credit on Premium and above. The full 1M window has one rate. Automatic cache reads cost $0.075 per million and output includes thinking.",
+        "zh": "Grok Build 的 Premium 及以上用户可用预付余额调用。1M 窗口统一定价，自动缓存读取每百万 0.075 美元，输出含思考 token。",
+        "ja": "Grok Build の Premium 以上で前払い残高から課金。1M 全体で一律、自動キャッシュ読込は100万あたり0.075ドル。出力は思考分を含みます。"
+      }
+    },
+    {
+      "channel": "Cursor",
+      "models": [
+        "muse-ember-1.1"
+      ],
+      "status": "extra-usage",
+      "checkedAt": "2026-12-19",
+      "source": "https://cursor.com/docs/models-and-pricing",
+      "note": {
+        "en": "The table still says free. The dated note ends the offer on Dec 15 and lists $0.07 input, $0.002 cached and $0.35 output per million thereafter. No free quota assumed.",
+        "zh": "表格仍标免费，但脚注注明 12 月 15 日优惠结束，此后每百万输入、缓存读、输出分别为 0.07、0.002、0.35 美元。未计入免费额度。",
+        "ja": "表の無料表示に対し、注記では12月15日終了後の100万あたり入力・キャッシュ読込・出力は0.07、0.002、0.35ドル。無料枠には算入しません。"
+      }
+    },
+    {
+      "channel": "Devin",
+      "models": [
+        "gpt-6.3-astra",
+        "swe-2.1"
+      ],
+      "status": "available",
+      "checkedAt": "2026-12-19",
+      "source": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace",
+      "note": {
+        "en": "Slack and Teams shortcuts select GPT-6.3 Astra with !astra and SWE-2.1 Medium with !swe or !swe2.",
+        "zh": "Slack 和 Teams 中，!astra 选择 GPT-6.3 Astra，!swe 或 !swe2 选择 SWE-2.1 Medium。",
+        "ja": "Slack と Teams では !astra で GPT-6.3 Astra、!swe と !swe2 で SWE-2.1 Medium を選択。"
+      }
+    },
+    {
+      "channel": "OpenCode",
+      "models": [
+        "gemini-helium"
+      ],
+      "status": "available",
+      "checkedAt": "2026-12-19",
+      "source": "https://github.com/anomalyco/opencode/pull/73058",
+      "note": {
+        "en": "New Google AI plan sessions and native TUI sign-ins default to Helium High unless a default is configured. This uses the Google account.",
+        "zh": "新建 Google AI 套餐会话和原生终端登录默认选择 Helium High，保留自设默认值，由 Google 账号结算。",
+        "ja": "Google AI プランの新規セッションと標準 TUI ログインは Helium High が既定。個人設定を優先し、Google アカウントを使用します。"
+      }
+    },
+    {
+      "channel": "OpenCode",
+      "models": [
+        "jev-1.16.0"
+      ],
+      "status": "not-comparable",
+      "checkedAt": "2026-12-19",
+      "source": "https://opencode.ai/docs/console/go",
+      "note": {
+        "en": "Go lists Jev 1.16 at $0.021 per million input tokens through Dec 31, then $0.042. A decision model has no comparable generation workload.",
+        "zh": "Go 的 Jev 1.16 每百万输入 0.021 美元，优惠至 12 月 31 日，原价 0.042 美元。决策模型不参与生成用量比较。",
+        "ja": "Go の Jev 1.16 は12月31日まで100万入力あたり0.021ドル、通常0.042ドル。決定モデルのため生成量比較から除外。"
+      }
+    },
+    {
+      "channel": "Ollama",
+      "models": [
+        "clef-2"
+      ],
+      "status": "not-comparable",
+      "checkedAt": "2026-12-19",
+      "source": "https://ollama.com/pricing#model-pricing",
+      "note": {
+        "en": "Clef 2 costs $0.24 per million input tokens. Its typed decisions have no comparable generation price.",
+        "zh": "Clef 2 每百万输入 0.24 美元，按结构化决策计量，不参与生成用量比较。",
+        "ja": "Clef 2 は100万入力あたり0.24ドル。構造化された決定のため生成量比較から除外。"
+      }
+    },
+    {
+      "channel": "Command Code",
+      "models": [
+        "mistral-5-flash",
+        "mistral-5-nano"
+      ],
+      "status": "extra-usage",
+      "checkedAt": "2026-12-19",
+      "source": "https://x.com/CommandCodeAI/status/2133870134871695450",
+      "note": {
+        "en": "MOAT members get 50% off through Dec 31. The regular plans retain their published monthly caps.",
+        "zh": "MOAT 会员半价优惠至 12 月 31 日。常规套餐仍按各自公布的月额度计算。",
+        "ja": "MOAT 会員は12月31日まで半額。通常プランの月枠は各プランの公表値を使用。"
+      }
     }
   ],
   "evidenceFiles": [
@@ -13919,7 +14329,8 @@
     "evidence-2026-12-04.json",
     "evidence-2026-12-11.json",
     "evidence-2026-12-16.json",
-    "evidence-2026-12-17.json"
+    "evidence-2026-12-17.json",
+    "evidence-2026-12-19.json"
   ],
   "retiredUpstream": [
     {

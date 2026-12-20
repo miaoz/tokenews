@@ -6,6 +6,7 @@ export const channelColors: Record<string, string> = {
   Upstage: '#6B45E2',
   Meta: '#0866FF',
   Baseten: '#198A65',
+  Mistral: '#FA520F',
   'Thinking Machines': '#6366F1',
   Subquadratic: '#D97706',
 };

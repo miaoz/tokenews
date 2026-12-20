@@ -246,7 +246,7 @@ const listPrice = (lp) => {
 const CONF = { high: ["High", "高", "高"], medium: ["Medium", "中", "中"], low: ["Low", "低", "低"] };
 const conf = (c, lang) => CONF[c]?.[lang === "zh" ? 1 : lang === "ja" ? 2 : 0] ?? c;
 const BOARD_ZH = {
-  aa_intelligence_index_v5_0_2: "AA 智力指数榜 v5.0.2",
+  aa_intelligence_index_v5_1: "AA 智力指数榜 v5.1",
   aa_intelligence_index_v5_0_1: "AA 智力指数榜 v5.0.1",
   aa_intelligence_index: "AA 智力指数榜",
   terminal_bench_v4_1: "Terminal-Bench 4.1 终端榜",
@@ -267,7 +267,7 @@ const BOARD_ZH = {
   deepswe_1_1: "DeepSWE v1.1",
 };
 const BOARD_JA = {
-  aa_intelligence_index_v5_0_2: "AA 知能指数 v5.0.2",
+  aa_intelligence_index_v5_1: "AA 知能指数 v5.1",
   aa_intelligence_index_v5_0_1: "AA 知能指数 v5.0.1",
   aa_intelligence_index: "AA 知能指数",
   terminal_bench_v4_1: "Terminal-Bench 4.1",

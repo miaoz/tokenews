@@ -6,7 +6,7 @@
       "model": "gemini-4-carbon",
       "url": "https://artificialanalysis.ai/models/gemini-4-carbon",
       "label": "Gemini 4 Carbon (High)",
-      "version": "5.0.2",
+      "version": "5.1",
       "variant": "high",
       "effort": "high",
       "headingLabel": "Gemini 4 Carbon"
@@ -16,7 +16,7 @@
       "model": "kimi-k3.1-pro",
       "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
       "label": "Kimi K3.1 Pro",
-      "version": "5.0.2",
+      "version": "5.1",
       "variant": "default"
     },
     {
@@ -33,7 +33,7 @@
       "model": "gpt-6.1-terra",
       "url": "https://artificialanalysis.ai/models/gpt-6-1-terra",
       "label": "GPT-6.1 Terra (Max)",
-      "version": "5.0.2",
+      "version": "5.1",
       "variant": "max",
       "effort": "max",
       "headingLabel": "GPT-6.1 Terra"
@@ -43,7 +43,7 @@
       "model": "muse-wonder",
       "url": "https://artificialanalysis.ai/models/muse-wonder",
       "label": "Muse Wonder (Max)",
-      "version": "5.0.2",
+      "version": "5.1",
       "variant": "max",
       "effort": "max",
       "headingLabel": "Muse Wonder"
@@ -53,71 +53,37 @@
       "model": "muse-wonder-full",
       "url": "https://artificialanalysis.ai/models/muse-wonder-full",
       "label": "Muse Wonder Full (Max)",
-      "version": "5.0.2",
+      "version": "5.1",
       "variant": "max",
       "effort": "max",
       "headingLabel": "Muse Wonder Full"
     },
     {
       "adapter": "artificial-analysis",
-      "model": "muse-spark-open",
-      "url": "https://artificialanalysis.ai/models/muse-spark-open",
-      "label": "Muse Spark Open (Xhigh)",
-      "version": "5.0.2",
-      "variant": "xhigh",
-      "effort": "xhigh",
-      "headingLabel": "Muse Spark Open"
-    },
-    {
-      "adapter": "artificial-analysis",
       "model": "deepseek-v4.1-flash-1017",
       "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
       "label": "DeepSeek V4.1 Flash 1017 (Max)",
-      "version": "5.0.2",
+      "version": "5.1",
       "variant": "max",
       "effort": "max",
       "headingLabel": "DeepSeek V4.1 Flash 1017"
     },
     {
       "adapter": "artificial-analysis",
-      "model": "ling-3.1-flash-1019",
-      "url": "https://artificialanalysis.ai/models/ling-3-1-flash",
-      "label": "Ling 3.1 Flash 1019",
-      "version": "5.0.2",
-      "variant": "default"
-    },
-    {
-      "adapter": "artificial-analysis",
-      "model": "minimax-m3.1-flash",
-      "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
-      "label": "MiniMax-M3.1-Flash",
-      "version": "5.0.2",
-      "variant": "default"
-    },
-    {
-      "adapter": "artificial-analysis",
       "model": "mistral-large-4",
       "url": "https://artificialanalysis.ai/models/mistral-large-4",
       "label": "Mistral Large 4 (High)",
-      "version": "5.0.2",
+      "version": "5.1",
       "variant": "high",
       "effort": "high",
       "headingLabel": "Mistral Large 4"
     },
     {
       "adapter": "artificial-analysis",
-      "model": "nanbeige4.3-33b",
-      "url": "https://artificialanalysis.ai/models/nanbeige4-3-33b",
-      "label": "Nanbeige4.3-33B",
-      "version": "5.0.2",
-      "variant": "default"
-    },
-    {
-      "adapter": "artificial-analysis",
       "model": "beam-1.0",
       "url": "https://artificialanalysis.ai/models/reflection-beam",
       "label": "Beam 1.0",
-      "version": "5.0.2",
+      "version": "5.1",
       "variant": "default"
     },
     {
@@ -125,8 +91,48 @@
       "model": "nemotron-3.5-super-vl",
       "url": "https://artificialanalysis.ai/models/nemotron-3-5-super-vl",
       "label": "Nemotron 3.5 Super VL",
-      "version": "5.0.2",
+      "version": "5.1",
       "variant": "default"
+    },
+    {
+      "adapter": "artificial-analysis",
+      "model": "gemini-helium",
+      "url": "https://artificialanalysis.ai/models/gemini-helium",
+      "label": "Gemini Helium (Xhigh)",
+      "version": "5.1",
+      "variant": "xhigh",
+      "effort": "xhigh",
+      "headingLabel": "Gemini Helium"
+    },
+    {
+      "adapter": "artificial-analysis",
+      "model": "muse-glimmer-1.5",
+      "url": "https://artificialanalysis.ai/models/muse-glimmer-1-5",
+      "label": "Muse Glimmer 1.5 (Xhigh)",
+      "version": "5.1",
+      "variant": "xhigh",
+      "effort": "xhigh",
+      "headingLabel": "Muse Glimmer 1.5"
+    },
+    {
+      "adapter": "artificial-analysis",
+      "model": "mistral-5-flash",
+      "url": "https://artificialanalysis.ai/models/mistral-5-0-flash",
+      "label": "Mistral 5 Flash (Max)",
+      "version": "5.1",
+      "variant": "max",
+      "effort": "max",
+      "headingLabel": "Mistral 5 Flash"
+    },
+    {
+      "adapter": "artificial-analysis",
+      "model": "mistral-5-nano",
+      "url": "https://artificialanalysis.ai/models/mistral-5-0-nano",
+      "label": "Mistral 5 Nano (Max)",
+      "version": "5.1",
+      "variant": "max",
+      "effort": "max",
+      "headingLabel": "Mistral 5 Nano"
     }
   ]
 }

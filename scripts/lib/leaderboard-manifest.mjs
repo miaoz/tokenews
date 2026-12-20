@@ -1,6 +1,6 @@
 // Used in the independent health job before any dependencies are installed.
 export const CURRENT_BOARDS = {
-  aa_intelligence_index: { id:'aa_intelligence_index_v5_0_2', version:'5.0.2', name:'Artificial Analysis Intelligence Index v5.0.2', metric:'Intelligence Index' },
+  aa_intelligence_index: { id:'aa_intelligence_index_v5_1', version:'5.1', name:'Artificial Analysis Intelligence Index v5.1', metric:'Intelligence Index' },
   terminal_bench_4: { id:'terminal_bench_v4_1', version:'4.1', name:'Terminal-Bench 4.1', metric:'Resolution Rate %' },
   aa_terminal_bench_4: { id:'aa_terminal_bench_v4_1', version:'4.1', name:'Terminal-Bench 4.1 (AA)', metric:'Resolution Rate %' },
   arena_code: { id:'arena_code_current', version:null, name:'Code Arena | WebDev Overall', metric:'Arena Score' },

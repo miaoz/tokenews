@@ -929,6 +929,99 @@
         "en": "Released February 19, 2026 (API ID: gemini-3.1-pro-preview). Paid tier only; output includes thinking tokens. Cache storage is $4.50/MTok/hour (Standard/Batch/Flex) or $8.10/MTok/hour (Priority). Note Batch context caching matches Standard ($0.20/$0.40).",
         "zh": "2026 年 2 月 19 日发布（API ID：gemini-3.1-pro-preview），仅付费档，输出含思考 tokens。缓存存储另计每小时 $4.50/MTok（Priority 档 $8.10/MTok）；Batch 档缓存读取费率与标准档一致（$0.20/$0.40）。"
       }
+    },
+    {
+      "id": "gemini-helium",
+      "source": "https://aistudio.google.com/docs/pricing#gemini-helium",
+      "additionalSources": [
+        "https://aistudio.google.com/docs/models/gemini-helium",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      ],
+      "checkedAt": "2026-12-19",
+      "defaultVariant": "standard",
+      "variants": [
+        {
+          "id": "standard",
+          "label": {
+            "en": "Paid · standard",
+            "zh": "付费标准档"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 1.5,
+            "cachedInput": 0.075,
+            "output": 7.5
+          }
+        },
+        {
+          "id": "batch",
+          "label": {
+            "en": "Paid · Batch",
+            "zh": "付费 Batch"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "batch",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.75,
+            "cachedInput": 0.0375,
+            "output": 3.75
+          }
+        },
+        {
+          "id": "flex",
+          "label": {
+            "en": "Paid · Flex",
+            "zh": "付费 Flex"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "flex",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.75,
+            "cachedInput": 0.0375,
+            "output": 3.75
+          }
+        },
+        {
+          "id": "priority",
+          "label": {
+            "en": "Paid · Priority",
+            "zh": "付费 Priority"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "priority",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 2.7,
+            "cachedInput": 0.135,
+            "output": 13.5
+          }
+        }
+      ],
+      "notes": {
+        "en": "Paid rates for the shared 1,048,576-token window. Output includes thinking. Only implicit caching is supported. Free usage and grounding charges are excluded.",
+        "zh": "输入输出共用 1,048,576 token 窗口，输出含思考 token。仅支持隐式缓存。这里按付费档计算，未计免费额度和搜索工具费。",
+        "ja": "入出力で 1,048,576 トークンを共有。出力は思考分を含み、キャッシュは暗黙的なもののみ。無料枠と検索料金を除く有料料金。"
+      }
     }
   ]
 }

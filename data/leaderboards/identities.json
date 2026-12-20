@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-19",
   "aliases": {
     "MiMo 2.6 Flash": "mimo-v2.6-flash",
     "Hunyuan H4 Preview": "hy4-preview",
@@ -288,7 +288,12 @@
     "mai-code-2-1": "mai-code-2.1",
     "mai-code-2": "mai-code-2",
     "nex-n3-flash-preview": "nex-n3-flash-preview",
-    "minimax-m4": "minimax-m4"
+    "minimax-m4": "minimax-m4",
+    "gemini-helium": "gemini-helium",
+    "mistral-5-0-flash": "mistral-5-flash",
+    "mistral-5-0-nano": "mistral-5-nano",
+    "muse-glimmer-1-5": "muse-glimmer-1.5",
+    "inkling-interaction": "inkling-interaction"
   },
   "arenaConfigurations": {
     "Claude Opus 5.5 (Max)": "claude-opus-5.5",
@@ -484,7 +489,10 @@
     "GPT-6.3 Astra (Medium)": "gpt-6.3-astra",
     "DeepSeek-V4.1-Flash-20261214 (Max)": "deepseek-v4.1-flash-1214",
     "MAI-Code-2.1": "mai-code-2.1",
-    "Hy4 Flash": "hy4-flash"
+    "Hy4 Flash": "hy4-flash",
+    "Gemini Helium (xHigh)": "gemini-helium",
+    "Mistral 5 Flash (max)": "mistral-5-flash",
+    "Mistral 5 Nano (max)": "mistral-5-nano"
   },
   "arenaSources": {
     "contenders/claude-opus-5.5-max-vertex-agent": "claude-opus-5.5",
@@ -1323,6 +1331,10 @@
     "amazon/ergo-1.0-2026-12-11": {
       "label": "Ergo 1.0 (12/11/26)",
       "model": "ergo-1.0-1211"
+    },
+    "google/gemini-helium": {
+      "label": "Gemini Helium",
+      "model": "gemini-helium"
     }
   }
 }

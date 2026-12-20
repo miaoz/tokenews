@@ -404,6 +404,76 @@
         "en": "Endpoint ministral-3-3b-25-12. Official inference pricing lists '-' for cached input, so cachedInput remains null.",
         "zh": "端点 ministral-3-3b-25-12。官方价表未公布缓存读单价（显示 -），故 cachedInput 保留未知。"
       }
+    },
+    {
+      "id": "mistral-5-flash",
+      "source": "https://docs.mistral.ai/inference/pricing",
+      "additionalSources": [
+        "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+      ],
+      "checkedAt": "2026-12-19",
+      "defaultVariant": "standard",
+      "variants": [
+        {
+          "id": "standard",
+          "label": {
+            "en": "Mistral API · USD · standard · non-regional inference",
+            "zh": "Mistral API · USD · standard · 非地区指定推理"
+          },
+          "currency": "USD",
+          "region": "Mistral API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.21,
+            "cachedInput": 0.025,
+            "output": 0.6
+          }
+        }
+      ],
+      "notes": {
+        "en": "Public preview. mistral-5-flash and mistral-5-0-flash refer to the same model. Standard USD inference rates.",
+        "zh": "公开预览。mistral-5-flash 与 mistral-5-0-flash 指向同一模型。采用美元标准推理费率。",
+        "ja": "公開プレビュー。mistral-5-flash と mistral-5-0-flash は同一モデルです。米ドルの標準推論料金を使用。"
+      }
+    },
+    {
+      "id": "mistral-5-nano",
+      "source": "https://docs.mistral.ai/inference/pricing",
+      "additionalSources": [
+        "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+      ],
+      "checkedAt": "2026-12-19",
+      "defaultVariant": "standard",
+      "variants": [
+        {
+          "id": "standard",
+          "label": {
+            "en": "Mistral API · USD · standard · non-regional inference",
+            "zh": "Mistral API · USD · standard · 非地区指定推理"
+          },
+          "currency": "USD",
+          "region": "Mistral API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.105,
+            "cachedInput": 0.0125,
+            "output": 0.3
+          }
+        }
+      ],
+      "notes": {
+        "en": "Public preview. mistral-5-nano and mistral-5-0-nano refer to the same model. Standard USD inference rates.",
+        "zh": "公开预览。mistral-5-nano 与 mistral-5-0-nano 指向同一模型。采用美元标准推理费率。",
+        "ja": "公開プレビュー。mistral-5-nano と mistral-5-0-nano は同一モデルです。米ドルの標準推論料金を使用。"
+      }
     }
   ]
 }

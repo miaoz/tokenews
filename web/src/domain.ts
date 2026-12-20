@@ -36,7 +36,7 @@ export const defaultState = (): State => ({
   cards: [],
   lang: "en",
   view: "pareto",
-  board: "aa_intelligence_index_v5_0_2",
+  board: "aa_intelligence_index_v5_1",
   selected: null,
   vendors: [],
   channels: [],

@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-19",
+  "model": "gpt-6.3-astra",
+  "planId": "chatgpt_plus_estimate",
+  "source": {
+    "label": "Plus five-hour report, December 18",
+    "url": "https://linux.do/t/topic/3385764"
+  },
+  "sampleDate": "2026-12-18",
+  "windowHours": 5,
+  "windowApiUsdApprox": [
+    11,
+    12
+  ],
+  "weeklyShare": null,
+  "limitations": "Approximation from a separate Plus account. Keep the Dec 12 paired window and week calibration. The $101 reply lacks a confirmed plan and model mix. Do not transfer either report to Business or Pro.",
+  "factory": {
+    "multipliers": {
+      "gemini-helium": 0.6,
+      "mistral-5-flash": 0.084,
+      "mistral-5-nano": 0.042,
+      "glm-5.4": 0.56
+    },
+    "reference": {
+      "model": "claude-opus-5.5",
+      "multiplier": 1.6
+    },
+    "sources": [
+      {
+        "label": "Factory model multipliers",
+        "url": "https://docs.factory.com/docs/models"
+      },
+      {
+        "label": "Factory plan ratios",
+        "url": "https://factory.ai/pricing"
+      }
+    ],
+    "limits": "Use existing Pro and Max Opus samples. Plus uses the published approximate 5x Pro ratio. All four models draw from the same plan pool. No new measured token logs."
+  }
+}
