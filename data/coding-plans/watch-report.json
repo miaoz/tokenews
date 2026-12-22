@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T05:55:28.455Z",
+  "checkedAt": "2026-12-22T06:52:03.018Z",
   "intervalHours": 24,
-  "newEvents": 4,
+  "newEvents": 124,
   "pending": [
     {
       "id": "ebcf2b3dc72a7bb7c43ca35ba6a31d57e5d52249507ce767c84e758a31ae67bf",
@@ -123,6 +123,4202 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "6b4e923e3c9f3e72efcd50395537c092f3ccc79c77d0d74b157a528b8aeb8d64",
+      "sourceId": "opencode-go-catalog",
+      "channel": "OpenCode",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "before": {
+        "key": "row:v2:opencode:step-5",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "Step 5",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "Step 5",
+          "step-5",
+          "stepfun/step-5",
+          "{\"text\":{\"input\":{\"price\":1,\"cache\":{\"read\":0.1}},\"output\":{\"price\":2.7}}}",
+          "{\"go\":60,\"go-plus\":180,\"go-teams\":65}",
+          "false"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "cb3b55541c13004af4a3f92ac4581277968786132bde2f72a434500d72ae670b"
+      },
+      "after": {
+        "key": "row:v2:opencode:step-5",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "Step 5",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "Step 5",
+          "step-5",
+          "stepfun/step-5",
+          "{\"text\":{\"input\":{\"price\":1,\"cache\":{\"read\":0.1}},\"output\":{\"price\":2.7}}}",
+          "{\"go\":15,\"go-plus\":60,\"go-teams\":20}",
+          "false"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "964b1280d7ec73a5627623eddf99852a2e8d3d80b96d9127f1a1a2d1fa440c33"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1fb283bb36ef52b18557917d85d57e88479b38aaeab89aca7b517e658d152520",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:846542ede405b743bf9d1a96b53a8c25ebd1a3694630ddd7648bbb5ec1f57923",
+        "hash": "846542ede405b743bf9d1a96b53a8c25ebd1a3694630ddd7648bbb5ec1f57923",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e6ac275159210ca705099f9ef7cba46433990ae579dd678526a7d6235482deda",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "4.2M",
+          "—",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "5c9a5552dea967592a03406de7eba834681399bab540964a7fad799c87b9454d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8c18ba3b822d1939462b5bc3d0f41cae12f9c1439ff2cf0ddebe6814be2e33ff",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash 1214 (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "13513e75b7c973989448048fa496cac20b0ac6cd64f9e69cdce7603df6bb761a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "351e6514daf63d53563a18c2b4dc3bc4d35374c2106ee75476ed5a7221416093",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "1M",
+          "38.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "—",
+          ""
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "3c540eaff665817c980360aceeb71d1ab272d74237fbdc8b9311654f52535031"
+      },
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "1M",
+          "38.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "$1.25",
+          ""
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "c6acd8566c2bd08d356db14f5582da5461a52c4db7aba772b8cf92e3cec03209"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "aec761a5a96fa2788050d0f0f7ac7841052bfbdf204bc8fbcb974b6ac910aa4f",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:42027eb47c9918a24e9696d1ef61e1c61daf75245db54df0694e95f074a9d4d1",
+        "hash": "42027eb47c9918a24e9696d1ef61e1c61daf75245db54df0694e95f074a9d4d1",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "039fe348c6b05752a18d314aa4ad7556066f326a2ce096b339521ff2b4b21f42",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest)",
+          "7,690",
+          "15,400",
+          "25,600"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "4acc03c11eb338c7052ab7ad53cf8c90ecdde3056a48e218a9c185c34de7504f"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "28e3d03ebe21729a8ebeec4567b96294ae56469404c50000b698775b8ae2cc39",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "2,650",
+          "5,290",
+          "8,820"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "0fa6b267d7165b3feff51ca481c1aad7a56e296698c2266e4886cf44d87f2407"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "bf0c394c3c0d8123edc608dbc3f7697d492d7119bdfa46a39658595024b3b66b",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:1:DeepSeek V4.1 Flash 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest)",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$10"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "f628acff81719ffa2c1098e59cf7a979397010edf8162743721196028ffa3e1b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2d48bc3407a44089cef93d2927ab493765926fea35da3c632d0022f855379f2c",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "1e53f5e4dbb2956e55f1e801120254baeaed369ca8bccdf05cf7db2d46fcad15"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3aa27e1b06e0ad35fd768c56536e3143b839e6a8ade7ec7f7b37ccef7ebee06f",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:0630e53ae39d0083:2:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "a418ad2300bac0b2de01f4c00f0b8551c1ae44d1b32c783c5d6542131007ea59"
+      },
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "$1.25",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "c1767d8db8474ec66813f6414018e9503a24c63e28e7520a74632f1ced3ac75d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "00150339e509b8c9234f67287c93f3b207b04233e6bfb7c6c47e7e2d4ad5847e",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "ffa9f30456c8e0a4fe51caa7c141c183f66e3711eaf6b01a3e35141267bd68b0",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "1ee38f571b734bcc2fd9e685feb119bd35deadef6490ac63d0e38d620a012c13",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Crux Alpha Free Until 00:00 UTC on December 22:0",
+        "type": "table-row",
+        "label": "Crux Alpha Free Until 00:00 UTC on December 22",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Crux Alpha Free Until 00:00 UTC on December 22",
+          "1M",
+          "—",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "d1a9041994bbc3142275cacf14bc859a573a67fca772e08a6724f96b90304b7d"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "d26e492c59bc8844cced0e5a560913dfcea6cf9db1016252b1cb039838166f1e",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "7,690",
+          "15,400",
+          "25,600"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "b2d1871827e0c270ad51e9dc7499bedfbc4d5a0e7d9e5976358d4cc7cfa39a3e"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "0114dfcef4de9f178afbddf864dc9967c6a86accb476c29bba602ca93bece082",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest)",
+          "7,690",
+          "15,400",
+          "25,600"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "0d057b6874eea474a83166dc635e940ddd1d9c5d73d772225611c213e7098987"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "83d4def12d7d81846e4850ef1e3c941a02390b75f107465f3e49a5f02c0868ed",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:0630e53ae39d0083:1:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$10"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "091a410d6008dab62e8fbd9aec4cb3a660234e8adaceabaf0b3494f0d2f68329"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "9398a9a485ac8f113f22d5964d0405993c1c3f109de718e1094444f1d84162ac",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:0630e53ae39d0083:1:DeepSeek V4.1 Flash (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest)",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$10"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "ddff21fc87ad283b8848c0673b77f50c58f4726ad9d28b297324aae2607e3864"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "c7ed539d0adb0a2de512f7d36872b20c3de367c825ab6937bafd00ea98fd7a50",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:83b82dbc9373c46c53a16c5c1763b79fb3830b40f159393350f7fa225a7fe81f",
+        "hash": "83b82dbc9373c46c53a16c5c1763b79fb3830b40f159393350f7fa225a7fe81f",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "dac07d7b1a13ee3b5461371f57ad10b2b4195788329b8accf477b663e69dd766",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "1M",
+          "—",
+          "$2.00",
+          "$10.00",
+          "$0.10",
+          "$2.50",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "1559a5dc49eb045519b47819e81ef14a04b0e8b79fe4848006b5ac2b5b2da2f4"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "095838a702ca361b8524a68c2144bbb9161e4320e4df226186467bb3785770c1",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "4.2M",
+          "—",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "5c9a5552dea967592a03406de7eba834681399bab540964a7fad799c87b9454d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "eacc2b670afa0b96eb0e619d6d2182313419b837df893935a1c8cbaf930ef7b5",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash 1214 (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "13513e75b7c973989448048fa496cac20b0ac6cd64f9e69cdce7603df6bb761a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2054758fab8d1161672ceb1b3adb3a396490a3227810582a5d854fbb92caa77e",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:5fc247816328732d:0:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "1M",
+          "38.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "—",
+          ""
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "3c540eaff665817c980360aceeb71d1ab272d74237fbdc8b9311654f52535031"
+      },
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "1M",
+          "38.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "$1.25",
+          ""
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "c6acd8566c2bd08d356db14f5582da5461a52c4db7aba772b8cf92e3cec03209"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0331382f4e1748f08f75567cd256f579a1ae1ccf33ee52122c7c8f99f72635ec",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:fdd9f7a974218bcc1a87b5fb34aea589b8e057a060b73b93a88b8e60a17d8c22",
+        "hash": "fdd9f7a974218bcc1a87b5fb34aea589b8e057a060b73b93a88b8e60a17d8c22",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "61c4233b55a05be7f851af8b3a711c23e7d7a1566dfd0be45b20d60ff6eec1b7",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest)",
+          "51,300",
+          "128,000",
+          "256,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "231e8a79c946238e94d99985eea5f0abd0a78409609b1e4e46fa00f4ddc6936d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a5a59a774e786580efa4e9dddd364396cd5f029f59fb0ceba5544b37255909f7",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "8,820",
+          "22,100",
+          "44,100"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "a8cfbb72f4db79be0cb65bacc9dcc6f1f09aaf32deb950153878836ca8358da7"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ddae2723d0e71193d14144f56ae5810cf4374abda7d150892dc864d51b59e5b6",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "238",
+          "595",
+          "1,190"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "0b092dd1825718ff816b0ee8c018b3185e24ced6f2800ea3faaf28fa83501a94"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "25371567031e90ce4c524f3522972b77f2816bb732f0dbc523a87a32362083df",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest)",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$100"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "950982d11f489f045b5037825839b20339277e2f7e1deb45a3f031f3a185ad97"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1f1ce8bbe4527e9d762e66053f920fb3a209eb28deddfe058c72fdd486cb21b1",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:1:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$30"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "b061dcf0b37f5a0f536f5d3f30e1456d94b814c2e772b7c2a2fd7607d9aa41a2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c06aeaf0ac405078c11ceea6c770f0583753cbc7d1e2ecb525340aab28e5b533",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:2:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "$2.00",
+          "$10.00",
+          "$0.10",
+          "$2.50",
+          "$10"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "65a59dac140188118def789f8479e6c4fac135f4c2e4f2107ef2c405b5ccfa89"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3fa6e3565dea792b0996e651cfb50050711fe303c7f0505f0ad2ac47f13a0e44",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "-",
+          "$20"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "e92fcab3a94a822a0572ed12e161e0ccf2db12841445fcfaeabeeadd8d55273c"
+      },
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "$1.25",
+          "$20"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "39b71c171c0d9c54291fd61a7e5803c6606156d211736a39a24347e28c80bd08"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6fb14f6201d0ba2407ed56e166c8daa9fd94055814c4e60234cce8828bc3cfae",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "d70bde0a0bafd0822837ef00f8d8dc511770f1c910016a53050fea4c12b6d6c4",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "b52210c93f75bceb75ff3ee33aea70eb9bec4a537301b098bb5986f40a867123",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:5fc247816328732d:0:Crux Alpha Free Until 00:00 UTC on December 22:0",
+        "type": "table-row",
+        "label": "Crux Alpha Free Until 00:00 UTC on December 22",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Crux Alpha Free Until 00:00 UTC on December 22",
+          "1M",
+          "—",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "d1a9041994bbc3142275cacf14bc859a573a67fca772e08a6724f96b90304b7d"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "05c568fe4b9d096650fada61640ef6139f260d2887e00ec891959107a929f12a",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "51,300",
+          "128,000",
+          "256,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "bb22cdb25e2a3fffc8694881e8de3681dd338465c4746c77ec68ebfafa3a7e75"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "853e71d162aab22b29be883323322c17ff92e6e47fd09f9d00350162de02a5bb",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest)",
+          "51,300",
+          "128,000",
+          "256,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "96afbd49cc88069cff4d0f8fe5f620427f9705d23df2d4d6b2c14f61eb68ff54"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "1064cb967ed41eba6df386501f89cf947f1393e7ec4d798be1acc62dad48722c",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$100"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "d2f2fc97c4eaacf4f60df69b1bc6a4d48a20b43ad706ff93e4fbf66d8741abe8"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "ab901d12906bf06fa352918303a3c5e3254de720f848df449a208f334f30ac41",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest)",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$100"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "100dfa6ffd422aaf6ef4f90402182f63523352785456b9087ffa224e47ec4fe1"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "6bf04c1fd9694caeeab9ab0cdefc967539c8b28a8426b2e69ed7e52a14018804",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:deedc732ea0b21b79211faed86d86cc782dd71241938d367dc41a8f56e815a23",
+        "hash": "deedc732ea0b21b79211faed86d86cc782dd71241938d367dc41a8f56e815a23",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9f6bc6b8b8319f7f51e3694e905923b05c9797cdd993b09a06ef12db0aaeadce",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "1M",
+          "—",
+          "$2.00",
+          "$10.00",
+          "$0.10",
+          "$2.50",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "1559a5dc49eb045519b47819e81ef14a04b0e8b79fe4848006b5ac2b5b2da2f4"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c255bdaff6e4a04d2d6747381803bbc3acc1aa04d627c43a4b7d0485545ba108",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "4.2M",
+          "—",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "5c9a5552dea967592a03406de7eba834681399bab540964a7fad799c87b9454d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "747ecaa88cf04cd9949931e2150061cb3a1b65a16bf8c7e778d2c1eda7db15b2",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash 1214 (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "13513e75b7c973989448048fa496cac20b0ac6cd64f9e69cdce7603df6bb761a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "35c56585dbcc224bc17ec4ab0e72c941f264eb1e0565a12a1150df0fbe42ac7b",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:20d53e007c5a4d72:0:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "1M",
+          "38.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "—",
+          ""
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "3c540eaff665817c980360aceeb71d1ab272d74237fbdc8b9311654f52535031"
+      },
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "1M",
+          "38.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "$1.25",
+          ""
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "c6acd8566c2bd08d356db14f5582da5461a52c4db7aba772b8cf92e3cec03209"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4b6c12a0bc8055e18832585ad3703ca44597c861344d0363729b37d526f24c40",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:d58745556f602449e95cfdb515242d681a3a8ea7aee818ed23de31009df79d08",
+        "hash": "d58745556f602449e95cfdb515242d681a3a8ea7aee818ed23de31009df79d08",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9a831f9f8f2a16ae4e22f0b98d34cd5ac52f745eca38941e9fca14ef272eddd9",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest)",
+          "56,400",
+          "141,000",
+          "282,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "0509543a41108df2d2a45ad083f6257036866cf41c9ff6ff728b249f07bab4a0"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "504a8177e3c36c7b7e5bcc8b7ca42b02d279a78c2145dd7cf18b978611256a58",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "11,800",
+          "29,400",
+          "58,800"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "1e40fdf718425eaf28f6b80f1e8c91253de16ec3835eeadc09965c184d14c73b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b0fe75f2df28566517d01a7ac91ecc313b38c0cf954d26dcddfaffa88c6ae8ae",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "476",
+          "1,190",
+          "2,380"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "ee533e5cf2e624d48498d137386446ba5a66fb0dd8389b565539a4019bb8099b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "dcb0b3fe3b1e7cbf275dbeca5c0103685c8cd5b97d67c0f82283f62c4057b034",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest)",
+        "heading": "Model credits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest)",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$110"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "7004761a24992572f17d54b0014bd8e189a136d019d2005bc92640a2580c7c0c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8b317b4a486316a68b5a4915e30600b2876d2531b6a7a65a3df8863be37b1fb1",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:0fd26aa116dfd72c:0:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Model credits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$40"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "3d68ccaaf59afbe293deb6bf90820aee243296753014cbcd77a243d84c6ec529"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6b7d9c3b671051124bc07224e0032dd252b087119814a1799c14517a011ce6a7",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:674840bade3f1b33:0:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "Premium models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "$2.00",
+          "$10.00",
+          "$0.10",
+          "$2.50",
+          "$20"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "1faafe79541fe99c77bbf1968079ba634df457cd321c778bcde5be706e3c718a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "94589fbcdf6993764d5729f49c8bfabd3c4813c809417124675d8e05a2097b45",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:37ebc8270b944870:0:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "-",
+          "$30"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "2d4f41db63f1a93ac0e591f5a88502320deca1d8d72358477266f1b1116dc916"
+      },
+      "after": {
+        "key": "row:v2:37ebc8270b944870:0:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "$1.25",
+          "$30"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "08b729d87cf0b8a09807095b5dff2ddde08a968916e46f56df555d0760243fb2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6537a01c671562f71fbef64865188eee02c6e5a1db83e0fde833fbc56f311532",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest) Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "5f0e0ff75f1153a9cbd953036096954b6d59b41ebfbb9f41693192e09417ec42"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "52dbb4407091c5c767ba3e6970792ee2fba9e6b197613a183f86ab90a96c2b3a",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 Off-peak shown (17h/day) · peak $0.30 / $1.20 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "40.6",
+          "$0.15 +1",
+          "$0.60 +1",
+          "$0.003 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "9fcba6c785dcc7baeb2d9138aa73c935a5240b15047452c47168ac5701f06a5c"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "7e05ce07452bdc41cfa021496e8b162e6f3b1615c004b8ebe976a6032df11c63",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:20d53e007c5a4d72:0:Crux Alpha Free Until 00:00 UTC on December 22:0",
+        "type": "table-row",
+        "label": "Crux Alpha Free Until 00:00 UTC on December 22",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Crux Alpha Free Until 00:00 UTC on December 22",
+          "1M",
+          "—",
+          "Free",
+          "Free",
+          "Free",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "d1a9041994bbc3142275cacf14bc859a573a67fca772e08a6724f96b90304b7d"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "feccb8ff4b2ae4adcaacdab7439d1d3e826a05b4aee06ed8f718caa3abf8ff93",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "56,400",
+          "141,000",
+          "282,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "bf458850fae41c5bde7a7ad7087a6c9123dac537204f28f6c3b159d2c68633e8"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "1a5d204b1bf7acc40177c796518d3261e6687c2f1153b9fad7eec4c8fc391b95",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest)",
+          "56,400",
+          "141,000",
+          "282,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "84dc179c1c69b79d0b3fa98373972f79a62a019b3bf8211640c280f95d62c121"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "c152a4375df214160cd3dab76818793782df43e42ec6f0bfff708271094c856f",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Model credits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$110"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "ee4e3b015a8d980b2d3f000a7f3dc28be3b3fd654e5557af1a66e3718f0f020b"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "2bb85862a84475b9e4ceffd63b33c39982efec0e7c5c8b88347a80a3906f9f69",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest)",
+        "heading": "Model credits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest)",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$110"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "7606655b3f5d0a66608aa21ca66016a6ddf3ec3d7ef862b214a7010c913c42bb"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "2bab7c7c04a32f8566218e2b59358ca4f9d29baa65d4d30e3ab5056eb49a1598",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/models",
+      "before": null,
+      "after": {
+        "key": "text:8a8b7b30404db8ee4036a49e32eb63b6d12597cc349a407d34dc6a0bd632c386",
+        "hash": "8a8b7b30404db8ee4036a49e32eb63b6d12597cc349a407d34dc6a0bd632c386",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Claude Opus",
+          "Claude Fable"
+        ],
+        "url": "https://commandcode.ai/models"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ec41c81311fdfec7837a2acea47b2a5a00eb7b6746b6cfe86ee445bf5195f8fc",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest)",
+          "115,000",
+          "231,000",
+          "385,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "8f0beb10cbf46cfb2bcf2273b0b5de3b07cde7039b116d190eff1536877f5692"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "898ec9e129cb20c1b709407d1720115712e328a0b8410e81e469a06381812e02",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:Claude Opus 5.6:0",
+        "type": "table-row",
+        "label": "Claude Opus 5.6",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Claude Opus 5.6",
+          "1,790",
+          "3,570",
+          "5,950"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "b2b0b443e84ee85a53ac0267d9b05eef56f1a00ec35a66b1d7c8dad900c8f61f"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "94e084d2b985e1213239f57272c293c659da241e6f7ab9a0834363100df84690",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "5,360",
+          "10,700",
+          "17,900"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "b7e6870c732fbe54fb29a594d616e91e29e2ed1f763737eaf82ae155cab1d69c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "81be41cfd54e27d68ddd534b68c9798a04f07c7f202e25f1f76edc29b96f5148",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "66,200",
+          "132,000",
+          "221,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "0ccd837b124ec58d4dfb63689a011ac4d912c04db4715133acbb3035fba46a33"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3e16f26ce97bfede019e072263162e0c3c66c790dc8241ec218828e92cf33fc9",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214 (latest)",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "4c85b0b51d266780ad294ab1f73dedbb7d39bb146a531b7bf46ff97fec848725"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ba24688c032ea814a1483252eaaa71fb805cb80cc632900d4c4fb3536ffabe43",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:Claude Opus 5.6:0",
+        "type": "table-row",
+        "label": "Claude Opus 5.6",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Claude Opus 5.6",
+          "$4.00",
+          "$20.00",
+          "$0.20",
+          "$5.00",
+          "$100",
+          "$200"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "96ba311f0620e181b4a6bbb66371918bb10ce2d030755140800b6c78cf873f29"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8f1f40bb479cbd4e653de4bc5b373d670436cd37db2550659929b438dd2f6e03",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "$2.00",
+          "$10.00",
+          "$0.10",
+          "$2.50",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "7f3faca8d405cd16fa1dcbf9664e41ec2c3bad8532653ed9d8296cb959ec82a1"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3f022dc507966ac66872f872029feec09a9aa1058ab66d60d71f959c5ec4b122",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:1:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "2b39886cea82718ee480256c6ff0c522ce8f103b79be940bf3f1fd8a9eb42546"
+      },
+      "after": {
+        "key": "row:v2:49da236506327215:1:Ergo 1.0:0",
+        "type": "table-row",
+        "label": "Ergo 1.0",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Ergo 1.0",
+          "$1.00",
+          "$3.00",
+          "$0.03",
+          "$1.25",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "542ba8472cbbf02d4024578c2a101a84342587841c294bbe28ebdb6851ed21bb"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "03bad71a82a7acd268bba8333ebeb47b443a5fa73353e3a9b58818030e729f40",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "$0.10",
+          "$0.50",
+          "$0.01",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "0871f6e3538fc318eb07c6887e27c9218a4bfeb67b551c9881efbe29c6fe300c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "58f1bb7874384640edb73c4eb40c953bf09d7cc3d6bb80ffc0ce91a79d35541f",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "115,000",
+          "231,000",
+          "385,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "fc8486d35197cd748f0d7d6c61f867e10ec1126e7f662c00b91e88ed1e7e4934"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "1ab8e5992ca7af0e7870dcf40d4870dfb9cc638f7cc8f179e16da058d0823f88",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:0:Crux Alpha:0",
+        "type": "table-row",
+        "label": "Crux Alpha",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Crux Alpha",
+          "Free",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "69651aa9da391c484d5a0ddaee4d88f1b483675283998d617f67600ee1562d61"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "9d60bb4ba95d2e293591f5dc17027e7be8dc84e9a82286ee5b3da69d1d237f1a",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest)",
+          "115,000",
+          "231,000",
+          "385,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "bc0431332fbb64a042a101c5406c61c72804e02aa96e72be8725e93bd5258ce0"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "f7d27ea0625f85c3bf04f4271baaff6a51555ea36dec5f20f83314468109167b",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "2a539b02e585783233bb621ed3a6c62b9338cd0cbcc68786c63da76df2d4bfa0"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "23d64a4b6e13fe0cb5062192458816288b6d6fedc8445136fae2df195dca5694",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:1:Crux Alpha:0",
+        "type": "table-row",
+        "label": "Crux Alpha",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Crux Alpha",
+          "$0.00",
+          "$0.00",
+          "$0.00",
+          "-",
+          "Free",
+          "Free"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "2058a4da8ee1373e210c668b667d47643799afe6d6430b13c2474c14ff7766d5"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "d554e473d08efd3e17a69e4b7432bed784e1a4ef619a57d517cb08e01998bbc9",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash (latest)",
+          "$0.15",
+          "$0.60",
+          "$0.003",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "9695bce05a490dad2d1cc7e145d8d40d7c7154c75421dfbb15371a9c6958d66d"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "7f17ac758fdd7b7f1117568c21899570c5ad953a18d46c1a6863ce51d6427b61",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": {
+        "key": "row:v2:e48856cae8ef129b:0:amazon/ergo-1.0 Copy model id:0",
+        "type": "table-row",
+        "label": "amazon/ergo-1.0 Copy model id",
+        "heading": "Amazon",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "amazon/ergo-1.0 Copy model id",
+          "Ergo 1.0",
+          "",
+          "1M context, adjustable reasoning, tool calling"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "ca9487660a1d6018efd478e80e52011a16a9b5a8ba19094036eb72b7980ed3e9"
+      },
+      "after": {
+        "key": "row:v2:e48856cae8ef129b:0:amazon/ergo-1.0 Copy model id:0",
+        "type": "table-row",
+        "label": "amazon/ergo-1.0 Copy model id",
+        "heading": "Amazon",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "amazon/ergo-1.0 Copy model id",
+          "Ergo 1.0",
+          "",
+          "1M context, reasoning, tool calling"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "4a1db58f4dddf1bda49d28c0be43b48da0474218e88c440333df00957e9c9d90"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f3b58f5d02eef15b7c6b34d6aefb59a2d6ecfc6bb2b269b35022943cb23f1230",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-opus-5 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-opus-5 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-opus-5 Copy model id",
+          "Claude Opus 5",
+          "+ 1",
+          "prev flagship, still strong for agents and coding"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "6ac821e67321b9440435aa0f6972fa89b45a7a814f40a441fa6d1bbf739cdc1e"
+      },
+      "after": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-opus-5 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-opus-5 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-opus-5 Copy model id",
+          "Claude Opus 5",
+          "+ 1",
+          "older Opus, still strong for agents and coding"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "488e2f17e7c0e56dc6f99c65b548ff6b3b1a87f24df22b126f584d2fe833c24a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c78f585e92e1430769f52c369f668bf46fda651687e5875c2b4e2727ad5edb6e",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-opus-5-5 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-opus-5-5 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-opus-5-5 Copy model id",
+          "Claude Opus 5.5",
+          "+ 1",
+          "most intelligent Opus for agents and coding"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "a66a68016ad292cd1e98c433aa0edf167548a8d8e8483584edb939c08fc2e79d"
+      },
+      "after": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-opus-5-5 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-opus-5-5 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-opus-5-5 Copy model id",
+          "Claude Opus 5.5",
+          "+ 1",
+          "prev flagship, still strong for agents and coding"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "3dd35b9673fc58e2f1caf1aae593bbcfb47c7e59beb14ee3002690a73fbc88ce"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "043a93f1b2b6d12744bd87164543c1406d5aa43e71b363e1956ec49174bd70cd",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-opus-5-6 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-opus-5-6 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-opus-5-6 Copy model id",
+          "Claude Opus 5.6",
+          "+ 1",
+          "most intelligent Opus for agents and coding"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "f486896e717ffdae48dbd449849c5d8c6f8c3579e6e5f8ba65f216fd81f205bd"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "bdb2cf8f990b6d2942b1fc6b8797dec3b5fef5f98734203c417ef5ec48b3e068",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-sonnet-5 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-sonnet-5 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-sonnet-5 Copy model id",
+          "Claude Sonnet 5",
+          "+ 1",
+          "prev Sonnet, still fast & capable"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "645a43fd090b8fcef0202343fd4d81e3ea72929156928c6d4b0a281266541053"
+      },
+      "after": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-sonnet-5 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-sonnet-5 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-sonnet-5 Copy model id",
+          "Claude Sonnet 5",
+          "+ 1",
+          "older Sonnet, still fast & capable"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "23842b0784f195c5bb958a16ffd0879440daac5fd67ba53efaf223eed27aeee9"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c18895a7024c79685dd1575dcebee27ed6dc3ef4ab9e73ceec0c389a086e92d2",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-sonnet-5-5 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-sonnet-5-5 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-sonnet-5-5 Copy model id",
+          "Claude Sonnet 5.5",
+          "+ 1",
+          "best combo of speed & intelligence (recommended)"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "aad6b355e26cf86932f57154b654ad8177feba9bcba61b9b78b2203dd8c9f4ab"
+      },
+      "after": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-sonnet-5-5 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-sonnet-5-5 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-sonnet-5-5 Copy model id",
+          "Claude Sonnet 5.5",
+          "+ 1",
+          "prev Sonnet, still fast & capable"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "eed6c8d2f703b46635a745a6515852945f21decd88f3a7a0d4a89a264f0c1212"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d0ce21c2a368b4d8e880e422fb359d1145092649ce0bbff0972ef9d244d82b97",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:e7cc43a7cad498b1:0:claude-sonnet-5-6 Copy model id:0",
+        "type": "table-row",
+        "label": "claude-sonnet-5-6 Copy model id",
+        "heading": "Anthropic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "claude-sonnet-5-6 Copy model id",
+          "Claude Sonnet 5.6",
+          "+ 1",
+          "best combo of speed & intelligence (recommended)"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "4c5c3047918fe7f6cc05176b82abd2dd1c29264a02a91a6ddd38d32514d44bcc"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3339e375d5bb57e5148399318de1d09f679b5fa188697ba4bdad1a8ccedfb3f5",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:4746f57ea24c139a:0:subquadratic/subq-savant-1.5 Copy model id:0",
+        "type": "table-row",
+        "label": "subquadratic/subq-savant-1.5 Copy model id",
+        "heading": "Subquadratic",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "subquadratic/subq-savant-1.5 Copy model id",
+          "SubQ Savant 1.5",
+          "+ 1",
+          "long-context reasoning model with 4M context"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "c884ddcb0ff2e09c46bfa60511ac98c5f9fb6ae2a3486ee242030ec41d2ff682"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "11085751243918e39b6efb576f8ac3a886413dce2ab01ef7fb1a1addbd795980",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": {
+        "key": "row:v2:41c28627e1bc76c8:0:stealth/crux-alpha:free Copy model id:0",
+        "type": "table-row",
+        "label": "stealth/crux-alpha:free Copy model id",
+        "heading": "Stealth",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "stealth/crux-alpha:free Copy model id",
+          "Crux Alpha",
+          "+ 1",
+          "stealth reasoning model with 1M context and image input"
+        ],
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "e95145cdfb84d84a7a8384daa03c15e7d9923d5cd2ce1f8690b4645a3862c4c3"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "a7e12749cee9e3a10b2c9d79d841d9cfe720d83f96fa23439e28737f1565dee3",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:0d07426410ad97edeeb6d2e5b51de73ff46dc2586583dee3dbd82717eb4e94b6",
+        "hash": "0d07426410ad97edeeb6d2e5b51de73ff46dc2586583dee3dbd82717eb4e94b6",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c15a1ef59411bb4e8466eb9df1eff1d9febcfe49caca0faeee02bc068502907b",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:26cbef20baaee7322c25e7ed1ebed3972941cb7dc30c3e6e170148a5df831e48",
+        "hash": "26cbef20baaee7322c25e7ed1ebed3972941cb7dc30c3e6e170148a5df831e48",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "feba6b2d11d24124bee842bd6be4a677a786e8207d57c00e903afa44d08eba64",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:6fdbc69f6494df4ed70d2a997735cf025fd29421f503af62ae90de93a9d66196",
+        "hash": "6fdbc69f6494df4ed70d2a997735cf025fd29421f503af62ae90de93a9d66196",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "DeepSeek V4.1 Flash 1214 "
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f3d106b74e5f1522def327bb1ed14b36a8faf192b2a244189aaa0db9ed43cc63",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:2cf6945b1ff8ddafcb3f00930f7ab5adfc67ef13bb056c25ccf0da76c5bdd1c8",
+        "hash": "2cf6945b1ff8ddafcb3f00930f7ab5adfc67ef13bb056c25ccf0da76c5bdd1c8",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Opus 5.6"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b648ac84fec30b0a0dce824244051fe8703785484553f7d2cfd5f29195bd7658",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:96bcfb4eb3aec91f17b17fcca6a828a9fbad60c587ed5f2953704c9d8880d878",
+        "hash": "96bcfb4eb3aec91f17b17fcca6a828a9fbad60c587ed5f2953704c9d8880d878",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Sonnet 5.6"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "667703e242b9ae1700cb94635ddf58a4b75a13f2c157e8a796ebe26162ac0074",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:ee8a8aabab58f8b9f36e414898bc6c5dd903e436c07e485123c35e83c3be9929",
+        "hash": "ee8a8aabab58f8b9f36e414898bc6c5dd903e436c07e485123c35e83c3be9929",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c7e88053511f5a89ae38fefcb514b0fce6b24af1076c96e31a70bc4a3b0c2e50",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": {
+        "key": "row:v2:feadfb9ae689f24c:0:Input:0",
+        "type": "table-row",
+        "label": "Input",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Price"
+        ],
+        "cells": [
+          "Input",
+          "$0.00"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#crux-alpha-free",
+        "hash": "b522b3e4da8a1763fd6780ba99d23787c9fd482812c64f7c3eee2ed39e904e55"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "0b07cd60b16e94fcd588b872b4bdee9cb5c400a441ac3e57a753891051bfb106",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": {
+        "key": "row:v2:feadfb9ae689f24c:0:Output:0",
+        "type": "table-row",
+        "label": "Output",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Price"
+        ],
+        "cells": [
+          "Output",
+          "$0.00"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#crux-alpha-free",
+        "hash": "626add57041be3ca6b3ef651ffa0ea0f384371efe6552729c5d30e67fbf9dd70"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "6ccc3427828f7ee583ec30d9c8fe12a96c8e11d32de9d7327f1fccb86a36be6a",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": {
+        "key": "row:v2:feadfb9ae689f24c:0:Cache read:0",
+        "type": "table-row",
+        "label": "Cache read",
+        "heading": "Details",
+        "columns": [
+          "Per 1M tokens",
+          "Price"
+        ],
+        "cells": [
+          "Cache read",
+          "$0.00"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits#crux-alpha-free",
+        "hash": "961289dcdd976d98133e6457b4997983775180c9cc84b1fba33d2ce8f12e9210"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "4531e2e779be6e5b92ed75fed25390e8da16b583b040177c9ea03b9964afff21",
+      "sourceId": "factory-models",
+      "channel": "Factory",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://docs.factory.com/models.md",
+      "before": null,
+      "after": {
+        "key": "row:v2:ddb49e487a70e9ed:0:Claude Opus 5.6:0",
+        "type": "table-row",
+        "label": "Claude Opus 5.6",
+        "heading": "<span className=\"provider-heading\"><img src=\"/docs-assets/images/model-icons/anthropic.png\" alt=\"Anthropic logo\" className=\"provider-icon anthropic-ic",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Multiplier",
+          "Reasoning"
+        ],
+        "cells": [
+          "Claude Opus 5.6",
+          "`claude-opus-5-6`",
+          "1.6×",
+          "`low`, `medium` (default), `high`, `xhigh`, `max`"
+        ],
+        "signals": [],
+        "url": "https://docs.factory.com/models.md",
+        "hash": "f6f595862c7500529917deb1be2c18a1743a2ac299f410cdbb819039f96598f0"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c356d84c33ae26c56d2e1342ab2fac8543760a7c9580c3eeeea2cbcad48477c3",
+      "sourceId": "factory-models",
+      "channel": "Factory",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://docs.factory.com/models.md",
+      "before": null,
+      "after": {
+        "key": "row:v2:ddb49e487a70e9ed:0:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "<span className=\"provider-heading\"><img src=\"/docs-assets/images/model-icons/anthropic.png\" alt=\"Anthropic logo\" className=\"provider-icon anthropic-ic",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Multiplier",
+          "Reasoning"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "`claude-sonnet-5-6`",
+          "0.8×",
+          "`low`, `medium` (default), `high`, `xhigh`, `max`"
+        ],
+        "signals": [],
+        "url": "https://docs.factory.com/models.md",
+        "hash": "387864dce6a19421d178a0c4ff0fb51ccbd7e348495d6ebb68ef1e5e2de913b6"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9b2786c75fff67e9bb739e764d5decdb0b344e5df9c1afc9ddd282157f1c6334",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/build/agents-window/models/claude-sonnet-5-6",
+      "before": null,
+      "after": {
+        "key": "text:96bcfb4eb3aec91f17b17fcca6a828a9fbad60c587ed5f2953704c9d8880d878",
+        "hash": "96bcfb4eb3aec91f17b17fcca6a828a9fbad60c587ed5f2953704c9d8880d878",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Sonnet 5.6"
+        ],
+        "url": "https://cursor.com/build/agents-window/models/claude-sonnet-5-6"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "af75c313f1dd6539f2f4554ae54f69c4252a6ee942f026185966ac370c6cecf1",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/build/agents-window/models/claude-opus-5-6",
+      "before": null,
+      "after": {
+        "key": "text:2cf6945b1ff8ddafcb3f00930f7ab5adfc67ef13bb056c25ccf0da76c5bdd1c8",
+        "hash": "2cf6945b1ff8ddafcb3f00930f7ab5adfc67ef13bb056c25ccf0da76c5bdd1c8",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Opus 5.6"
+        ],
+        "url": "https://cursor.com/build/agents-window/models/claude-opus-5-6"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9925b34793597c9d91cae024ad9526b10e89ffffaeb3ea685d5be51543e3e54b",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:82094ecd4412321866163371c940b79955b88c5404ff8a3915391f82e9f27d4f",
+        "hash": "82094ecd4412321866163371c940b79955b88c5404ff8a3915391f82e9f27d4f",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Opus 5.6 Anthropic"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8f92c9ca993b587a117976b8435a16ce4751d568b5f4c2b07ffe72ba6bfb43ec",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:b757cd733f5bd29a035bf9b63dd9d913c6ba104a28bce2caa7dc0f98602eb668",
+        "hash": "b757cd733f5bd29a035bf9b63dd9d913c6ba104a28bce2caa7dc0f98602eb668",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Sonnet 5.6 Anthropic"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "604401a6e5e7fd9cd7391a8568ed674a59e5dbd9af5703bcc3e3eaa40437a0e6",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:Claude Opus 5.6:0",
+        "type": "table-row",
+        "label": "Claude Opus 5.6",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Claude Opus 5.6",
+          "Anthropic",
+          "$ 4",
+          "$ 5",
+          "$ 0.2",
+          "$ 20",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "f896101d10b0d2c72d6f86ea18ebbd0ae3fcaaf8048b14224ed0fb574dc94a4d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "599b948b308f9a2ca7c4ae350249a4450f591323b4eae6fb44430362bf2dbe61",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:Claude Sonnet 5.6:0",
+        "type": "table-row",
+        "label": "Claude Sonnet 5.6",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Claude Sonnet 5.6",
+          "Anthropic",
+          "$ 2",
+          "$ 2.5",
+          "$ 0.1",
+          "$ 10",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "f65e01277d35da7bcce0066e46d50ee971796819784f16655f028ebbd1f6e39a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c24f8965df16977573e5cefce557b68b5e02b46beba1d383de5ebec1a06f435c",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:cbbaa422cf54af91062c4a6d330d4be8702750592a376d6a9ecfa26aec5a25c9",
+        "hash": "cbbaa422cf54af91062c4a6d330d4be8702750592a376d6a9ecfa26aec5a25c9",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Fable 5.2",
+          "Claude Haiku 5.5",
+          "Claude Opus 5.5",
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.5",
+          "Claude Sonnet 5.6",
+          "GPT-6 Astra",
+          "GPT-6 Luna"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "abdd014bb147a329900684808850b46151478205881260b84138938631c9bd1a",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:d37da5e1c2f844e4f23822cae154ab6adc2f285c9d782618691396903208e3c9",
+        "hash": "d37da5e1c2f844e4f23822cae154ab6adc2f285c9d782618691396903208e3c9",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "Claude Opus 5.5",
+          "Claude Opus 5.6 : Regional and US-only endpoints are priced 10"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "18ab3f5c666f828d5182d5f5dc2b2c7bfe63a00a03928641f52efde47ad2cd9b",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:720f48aa274f8949c179bdeb273f6985ed434930e1bbbf38e25a8ca1500a53b3",
+        "hash": "720f48aa274f8949c179bdeb273f6985ed434930e1bbbf38e25a8ca1500a53b3",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Opus 5.5",
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.5",
+          "Claude Sonnet 5.6 : Up to 1M tokens with extended context at the same p"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b8b51a3eaf29421a53ede667ceb7a3b7ae97f69ec78309fe21eb9dc93047e594",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:abb80418e1ca7e23a4179437ef6b173666f93b999e4380616de5f418fb69432d",
+        "hash": "abb80418e1ca7e23a4179437ef6b173666f93b999e4380616de5f418fb69432d",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Opus 5.6 : Fast mode ",
+          "claude-opus-5-6-fast"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "19b2ac8e1ad91546c6565580a834ef353fd329cc0e3c9b8ee5a274dc2fa4473f",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:ff5bf7b7a3ea0f328202e66f041f8cf8b0f18a1be5e373e85a28499f1a3bd651",
+        "hash": "ff5bf7b7a3ea0f328202e66f041f8cf8b0f18a1be5e373e85a28499f1a3bd651",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6 : Adaptive thinking is always on "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4e164b7b0a01008e980e410393200bcd8a78d3f21182e3b5bd70559cf7992906",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:3b1c4670110561827718f1ff3b8b8d95b74cf1713b7623511590bf88085abc40",
+        "hash": "3b1c4670110561827718f1ff3b8b8d95b74cf1713b7623511590bf88085abc40",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Opus 5.6 : Same per-token rates as Claude Opus 5.5"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5871bcadc1c9f98ab0a1a31bd920b5934d6a171485457e45e096fe07b0f09213",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:ba5d5f9d9a065cb1219420a2e0fa711cd09a6a8fc3f0c3666d95d2a901e4e4f1",
+        "hash": "ba5d5f9d9a065cb1219420a2e0fa711cd09a6a8fc3f0c3666d95d2a901e4e4f1",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Sonnet 5.6 : Same per-token rates as Claude Sonnet 5.5"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f3eab7a6292d3db9c02ce68ec219b6e5e39c25112ebf73963bc3c8bea00a522b",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:bbdf6d0bccab44daa88cb2685808042617e4a8eb911b50962904d1a3a50b6b97",
+        "hash": "bbdf6d0bccab44daa88cb2685808042617e4a8eb911b50962904d1a3a50b6b97",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "Claude Sonnet 5.6 : Regional and US-only endpoints are priced 10"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9420e86077b4d8b6ced7f607486102a3955d97896cd70e346151d2fe45644a2f",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:61730744a96c72bab0725dd132e40a7cc6ee8b01a4b0d48ce1ac3105c65a3000",
+        "hash": "61730744a96c72bab0725dd132e40a7cc6ee8b01a4b0d48ce1ac3105c65a3000",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9580c9b3a3fae2d9e13d9d9efe2060744952998a6d534b4d81d3bea600ba6e6d",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:bacd9f84ccd86bc424ec18e16d24fa4cdc2bbd0a82006251fc281aa32621df0f",
+        "hash": "bacd9f84ccd86bc424ec18e16d24fa4cdc2bbd0a82006251fc281aa32621df0f",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0a153c1fb483e8b87477290e91e224ebc6b4257565973bb94ffebc843f6334c0",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:dd710e162d016db85ba1dade71bf60fecc24f0481ed8eed197657ecff01ec7a6",
+        "hash": "dd710e162d016db85ba1dade71bf60fecc24f0481ed8eed197657ecff01ec7a6",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c2e530fafc3a483e62f151cc296a00375e0546bcc4b3940c764324d2b8310404",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:edb5fe72a2ff27cd:0:Amazon Ergo:0",
+        "type": "table-row",
+        "label": "Amazon Ergo",
+        "heading": "Older models",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output"
+        ],
+        "cells": [
+          "Amazon Ergo",
+          "Amazon",
+          "$ 1.1",
+          "-",
+          "$ 0.033",
+          "$ 3.3"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "2faec0fb90822655b15b33138481006c9beebde92bac2a2e66c47688cd26f9d4"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "280973d61e23478acbbfd8350b7c85656b502309c9c6f412978b024dc22bf123",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:94b658767e2499b5f18b0630a0f7e6da45bf22606df49e0c5c45074d3461514d",
+        "hash": "94b658767e2499b5f18b0630a0f7e6da45bf22606df49e0c5c45074d3461514d",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude 4.5 Opus",
+          "Claude 4.5 Sonnet",
+          "Claude 4.6 Opus",
+          "Claude 4.6 Sonnet",
+          "Claude 4.7 Opus",
+          "Claude Fable 5",
+          "Claude Fable 5.1",
+          "Claude Opus 4.7 "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f790ca5e27a0022abad81cf46339218a10b427626a138f57800152260ab8d952",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:bb02d7b5949a7554ab00741c8d5b404556aec748a222ca493651218a29872da0",
+        "hash": "bb02d7b5949a7554ab00741c8d5b404556aec748a222ca493651218a29872da0",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Muse Spark 1.3 : Up to 1M tokens in Max Mode at the same per-token ra"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "9c92906b31a55738ec4ac74bb45b7af60177fdea4e6bc631fc648d558a91d925",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:a2c676f2586966c3d43fe046e6ae02477e762946bbfa7ad0abbbdabc26cbce34",
+        "hash": "a2c676f2586966c3d43fe046e6ae02477e762946bbfa7ad0abbbdabc26cbce34",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "060f344deced46534d30e2922187fecc2615898c2f1b52619aee65ed35950d5e",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://docs.devin.ai/release-notes/overview#devin-review",
+      "before": null,
+      "after": {
+        "key": "text:dd83d695190705e8b720b8ba799e1f97fc1f71fde5de2d0375527f03d2a13f35",
+        "hash": "dd83d695190705e8b720b8ba799e1f97fc1f71fde5de2d0375527f03d2a13f35",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://docs.devin.ai/release-notes/overview#devin-review"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4528696abdba4df7ebfed79635fa8c3ed42b373daf80203e45da0095fa6ac7d3",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace",
+      "before": null,
+      "after": {
+        "key": "text:729dcea12e7003fdb4aa5f2688a42a07da0db8744588aeb1ba2011c0a9ffc347",
+        "hash": "729dcea12e7003fdb4aa5f2688a42a07da0db8744588aeb1ba2011c0a9ffc347",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "step in the chain. Untested hosts and incomplete checks in Red Teamin"
+        ],
+        "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "155463bb54c3d81ebd1cffb860316acfa06fc8e42cd9ea88cbe6ee712d16c9b3",
+      "sourceId": "alibaba-token-personal",
+      "channel": "Alibaba",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview#千问",
+      "before": null,
+      "after": {
+        "key": "row:v2:ddd934d1187ba7ff:0:qwen4-35b-a3b:0",
+        "type": "table-row",
+        "label": "qwen4-35b-a3b",
+        "heading": "千问",
+        "columns": [
+          "模型 ID（Model ID）",
+          "模型能力"
+        ],
+        "cells": [
+          "qwen4-35b-a3b",
+          "推理模型、视觉理解、文本生成"
+        ],
+        "signals": [
+          "availability"
+        ],
+        "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview#千问",
+        "hash": "57115400761c37c21f00861df9eb0c7916b7292c06bbbae7fcae9ab8ce31bf97"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3d2548083d9158574d38be943c2cc12462f74da0f595ff92ce25a272cc564239",
+      "sourceId": "opencode-social",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://x.com/opencode/status/2135112670953255207",
+      "before": null,
+      "after": {
+        "key": "post:2135112670953255207",
+        "type": "announcement",
+        "hash": "5877d0332acbf67680c8291c2adf8f2e312841c0ba5db3f67e3fe380414b0823",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/opencode/status/2135112670953255207",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "547251cc39e45ee02771473df2ce6ba04faed3e2a1b112811b766c7dd0385ee1",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://x.com/CommandCodeAI/status/2135217161652302053",
+      "before": null,
+      "after": {
+        "key": "post:2135217161652302053",
+        "type": "announcement",
+        "hash": "6fccc457a7fbfe6bca48620871eee2ba6bad5f5fa51cd2c801db8944d02b3a89",
+        "signals": [],
+        "models": [
+          "Kimi K3.2 Flash "
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2135217161652302053",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "e8043ecb7528b596a6eec1c48580c5255010dcb7f49e734298048f4d5c0cc1fd",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://x.com/CommandCodeAI/status/2135139715829616697",
+      "before": null,
+      "after": {
+        "key": "post:2135139715829616697",
+        "type": "announcement",
+        "hash": "3ea6ef28f3297c8d688d163cb7b5bdfd7348bc1c219dee32bcece9823f5cf279",
+        "signals": [],
+        "models": [
+          "Claude Opus 5.6 "
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2135139715829616697",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b658358587c17e380a240cd1931bb967c5eac5aca7d10bb7e4be33aef19ee334",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://x.com/CommandCodeAI/status/2135079814776389731",
+      "before": null,
+      "after": {
+        "key": "post:2135079814776389731",
+        "type": "announcement",
+        "hash": "752dc583a135c5c6706cb465621e4fa3a7b611e1cdd8a10c615bcbd27c690494",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2135079814776389731",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "78f864366cc2ad36da6803da50f1a68cde7f97cd53b59de496e42507c3596050",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://x.com/CommandCodeAI/status/2135079813677523017",
+      "before": null,
+      "after": {
+        "key": "post:2135079813677523017",
+        "type": "announcement",
+        "hash": "2f404936994d592e568649667603cc7212d5cdf57d6eb1ae19c805dc78ad9f65",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2135079813677523017",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "afd7f98c33d3d27721ec82fdcca9a8af783bf61f4c287c68d8b1982935725c7c",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-22T06:52:03.018Z",
+      "url": "https://x.com/CommandCodeAI/status/2134947581814054938",
+      "before": null,
+      "after": {
+        "key": "post:2134947581814054938",
+        "type": "announcement",
+        "hash": "bc3f3ae84c4db75134139212c8fc8c31c0dd41e80b17d37377891ba1fd8153de",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2134947581814054938",
+        "relevant": true
+      },
+      "status": "pending"
     }
   ],
   "resolvedCount": 2692,
@@ -132,8 +4328,8 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/inference/go/v1/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http-json",
@@ -144,8 +4340,8 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/docs/console/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -156,8 +4352,8 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -168,80 +4364,80 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 254
+      "recordCount": 253
     },
     {
       "id": "command-code-goat",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 300
+      "recordCount": 302
     },
     {
       "id": "command-code-pro",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 359
+      "recordCount": 361
     },
     {
       "id": "command-code-max",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 310
+      "recordCount": 311
     },
     {
       "id": "command-code-models",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 143
+      "recordCount": 145
     },
     {
       "id": "command-code-terms",
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 495
+      "recordCount": 484
     },
     {
       "id": "command-code-releases",
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -252,8 +4448,8 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -264,8 +4460,8 @@
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -276,20 +4472,20 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 107
+      "recordCount": 109
     },
     {
       "id": "factory-plans",
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -300,8 +4496,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -312,20 +4508,20 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 327
+      "recordCount": 341
     },
     {
       "id": "cursor-releases",
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -336,20 +4532,20 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 90
+      "recordCount": 92
     },
     {
       "id": "alibaba-coding-global",
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -360,8 +4556,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -372,20 +4568,20 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 61
+      "recordCount": 62
     },
     {
       "id": "opencode-social",
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
@@ -396,8 +4592,8 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-21T05:55:28.455Z",
-      "lastSuccessAt": "2026-12-21T05:55:28.455Z",
+      "attemptedAt": "2026-12-22T06:52:03.018Z",
+      "lastSuccessAt": "2026-12-22T06:52:03.018Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
