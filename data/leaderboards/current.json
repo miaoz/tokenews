@@ -11495,351 +11495,6 @@
       },
       "rows": [
         {
-          "identity": "DeepSeek V4.1 Flash 1214",
-          "sourceId": "d20d174e8840a19217422250b19d1368",
-          "label": "DSH - DeepSeek V4.1 Flash 1214 (Max)",
-          "score": 48.9892345497991,
-          "harness": "DeepSeek Harness",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.4341931151733205,
-          "medianCost": 0.23654183985772598,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.3.0rc2",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.3.0rc2",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.3.0rc2",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.3.0rc2",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.3.0rc2",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.3.0rc2",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "deepseek-v4.1-flash-1214",
-          "exclusion": null
-        },
-        {
-          "identity": "Gemini 4 Neon",
-          "sourceId": "f547ba043e9627fd184c2e7e5fb35998",
-          "label": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
-          "score": 58.639559302704505,
-          "harness": "Antigravity CLI",
-          "router": false,
-          "effort": "xhigh",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 6.860329686294014,
-          "medianCost": 5.493677270994034,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "1.5.8",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.5.8",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "1.5.8",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.5.8",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "1.5.8",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.5.8",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gemini-4-neon",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.3 Astra",
-          "sourceId": "5ed77e67e5fff5913148e72e3ae8da3f",
-          "label": "Codex - GPT-6.3 Astra (Max)",
-          "score": 55.2875931356577,
-          "harness": "Codex",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 6.19719049464992,
-          "medianCost": 5.2221880890013415,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.174.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.174.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.174.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.174.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.174.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.174.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6.3-astra",
-          "exclusion": null
-        },
-        {
-          "identity": "Grok 4.7",
-          "sourceId": "7989f86ae8d744efb7608655672ab296",
-          "label": "Grok Build - Grok 4.7 (Xhigh)",
-          "score": 41.6396947974367,
-          "harness": "Grok Build",
-          "router": false,
-          "effort": "xhigh",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 15.3499017442707,
-          "medianCost": 7.73844566666667,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "1.0.40",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.40",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "1.0.40",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.40",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "1.0.40",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.40",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "grok-4.7",
-          "exclusion": null
-        },
-        {
-          "identity": "MAI Code 2.1",
-          "sourceId": "00d00ed401f759e666d469a0f7e99133",
-          "label": "GitHub Copilot - MAI Code 2.1 (Max)",
-          "score": 53.4983471814923,
-          "harness": "GitHub Copilot CLI",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.521124278045916,
-          "medianCost": 0.360943308333333,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "1.0.120",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.120",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "1.0.120",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.120",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "1.0.120",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.120",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": true,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "mai-code-2.1",
-          "exclusion": null
-        },
-        {
           "identity": "Muse Wonder Full",
           "sourceId": "e9150db5061429910b5341e4f8bdc7a1",
           "label": "Muse Code - Muse Wonder Full (Max)",
@@ -11978,6 +11633,351 @@
           "exclusion": null
         },
         {
+          "identity": "MAI Code 2.1",
+          "sourceId": "00d00ed401f759e666d469a0f7e99133",
+          "label": "GitHub Copilot - MAI Code 2.1 (Max)",
+          "score": 53.4983471814923,
+          "harness": "GitHub Copilot CLI",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.521124278045916,
+          "medianCost": 0.360943308333333,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "1.0.120",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.120",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "1.0.120",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.120",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "1.0.120",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.120",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": true,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "mai-code-2.1",
+          "exclusion": null
+        },
+        {
+          "identity": "Grok 4.7",
+          "sourceId": "7989f86ae8d744efb7608655672ab296",
+          "label": "Grok Build - Grok 4.7 (Xhigh)",
+          "score": 41.6396947974367,
+          "harness": "Grok Build",
+          "router": false,
+          "effort": "xhigh",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 15.3499017442707,
+          "medianCost": 7.73844566666667,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "1.0.40",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.40",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "1.0.40",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.40",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "1.0.40",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.40",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "grok-4.7",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.3 Astra",
+          "sourceId": "5ed77e67e5fff5913148e72e3ae8da3f",
+          "label": "Codex - GPT-6.3 Astra (Max)",
+          "score": 55.2875931356577,
+          "harness": "Codex",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 6.19719049464992,
+          "medianCost": 5.2221880890013415,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.174.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.174.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.174.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.174.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.174.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.174.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6.3-astra",
+          "exclusion": null
+        },
+        {
+          "identity": "Gemini 4 Neon",
+          "sourceId": "f547ba043e9627fd184c2e7e5fb35998",
+          "label": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
+          "score": 58.8079094710547,
+          "harness": "Antigravity CLI",
+          "router": false,
+          "effort": "xhigh",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 6.864887618650215,
+          "medianCost": 5.493677270994034,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "1.5.8",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.5.8",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "1.5.8",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.5.8",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "1.5.8",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.5.8",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gemini-4-neon",
+          "exclusion": null
+        },
+        {
+          "identity": "DeepSeek V4.1 Flash 1214",
+          "sourceId": "d20d174e8840a19217422250b19d1368",
+          "label": "DSH - DeepSeek V4.1 Flash 1214 (Max)",
+          "score": 48.9892345497991,
+          "harness": "DeepSeek Harness",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.4341931151733205,
+          "medianCost": 0.23654183985772598,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.3.0rc2",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.3.0rc2",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.3.0rc2",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.3.0rc2",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.3.0rc2",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.3.0rc2",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "deepseek-v4.1-flash-1214",
+          "exclusion": null
+        },
+        {
           "identity": "Claude Opus 5.6",
           "sourceId": "9115a87edbd87b7b2f995af821cfd076",
           "label": "Claude Code - Claude Opus 5.6 (Max, Default Fallback)",
@@ -12113,972 +12113,6 @@
           "fallbackAttemptCount": 0,
           "attemptCount": 966,
           "model": "mistral-5-flash",
-          "exclusion": null
-        },
-        {
-          "identity": "Beam 1.0",
-          "sourceId": "e00a520b90336304cd56ead289bb59f2",
-          "label": "Mirror - Beam 1.0",
-          "score": 15.4770250896058,
-          "harness": "Mirror",
-          "router": false,
-          "effort": null,
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.37187672512526615,
-          "medianCost": 0.2243536951290951,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.1.8-aa.1",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.1.8-aa.1",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.1.8-aa.1",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.1.8-aa.1",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.1.8-aa.1",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.1.8-aa.1",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "beam-1.0",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6 Luna",
-          "sourceId": "44059b1749b7773326c3ee04acbfaba2",
-          "label": "Codex - GPT-6 Luna (Max)",
-          "score": 25.893788421853,
-          "harness": "Codex",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.19217143913196935,
-          "medianCost": 0.11250934257540701,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.154.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.154.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.154.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.154.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.154.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.154.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6-luna",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.2 Sol",
-          "sourceId": "2827f8a25558cdb94dfada79c70b0d8c",
-          "label": "Codex - GPT-6.2 Sol (Medium)",
-          "score": 45.3516511893125,
-          "harness": "Codex",
-          "router": false,
-          "effort": "medium",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.5717863807280066,
-          "medianCost": 0.43605561680195126,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6.2-sol",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.2 Sol",
-          "sourceId": "eb55a750b7784b3f03c16efc3c39e1ff",
-          "label": "Codex - GPT-6.2 Sol (Max)",
-          "score": 48.6171442923862,
-          "harness": "Codex",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 1.2157296114476108,
-          "medianCost": 1.071986837444082,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6.2-sol",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.2 Sol",
-          "sourceId": "2b66aa9f8afa482977259846d9b207ba",
-          "label": "Codex - GPT-6.2 Sol (Xhigh)",
-          "score": 49.7854108287173,
-          "harness": "Codex",
-          "router": false,
-          "effort": "xhigh",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.8980194131553201,
-          "medianCost": 0.7907858501127145,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6.2-sol",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.2 Astra",
-          "sourceId": "e7d93c34f5c806bec7608750fc56e91a",
-          "label": "Codex - GPT-6.2 Astra (Low)",
-          "score": 35.578306180080396,
-          "harness": "Codex",
-          "router": false,
-          "effort": "low",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.7041831624949644,
-          "medianCost": 0.508424222369861,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6.2-astra",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.2 Astra",
-          "sourceId": "f60010d6306ed860deef16152e949af3",
-          "label": "Codex - GPT-6.2 Astra (High)",
-          "score": 52.2778597806017,
-          "harness": "Codex",
-          "router": false,
-          "effort": "high",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 2.371803913771108,
-          "medianCost": 2.137694559751662,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6.2-astra",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.2 Astra",
-          "sourceId": "eae5a29e0ed56a9c2aa5b6e82dd082e2",
-          "label": "Codex - GPT-6.2 Astra (Medium)",
-          "score": 49.0562984685565,
-          "harness": "Codex",
-          "router": false,
-          "effort": "medium",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 1.202238571568918,
-          "medianCost": 0.9270888583564867,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6.2-astra",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.2 Astra",
-          "sourceId": "7853ef55ffc046be0c351cb5ba7d0290",
-          "label": "Codex - GPT-6.2 Astra (Max)",
-          "score": 53.470227815792306,
-          "harness": "Codex",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 5.116919949371592,
-          "medianCost": 4.67047546068703,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.166.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.166.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6.2-astra",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.3 Astra",
-          "sourceId": "8c895278ebc286c44186261ca2b8ec96",
-          "label": "Codex - GPT-6.3 Astra (Medium)",
-          "score": 49.9572059302704,
-          "harness": "Codex",
-          "router": false,
-          "effort": "medium",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 1.0543284135146012,
-          "medianCost": 0.8668764437472367,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.174.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.174.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.174.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.174.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.174.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.174.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 965,
-          "model": "gpt-6.3-astra",
-          "exclusion": null
-        },
-        {
-          "identity": "Kimi K3.1 Pro",
-          "sourceId": "d2f54148e4c482373e6da4230a464711",
-          "label": "Kimi Code CLI - Kimi K3.1 Pro (High)",
-          "score": 39.070087161942,
-          "harness": "Kimi Code CLI",
-          "router": false,
-          "effort": "high",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 2.4990118262476013,
-          "medianCost": 1.3745992830353266,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "2.5.1",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "2.5.1",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "2.5.1",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "2.5.1",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "2.5.1",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "2.5.1",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "kimi-k3.1-pro",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6.3 Astra",
-          "sourceId": "daf1acd838198b2c92621a77d40774ba",
-          "label": "Codex - GPT-6.3 Astra (Xhigh)",
-          "score": 53.616106495058105,
-          "harness": "Codex",
-          "router": false,
-          "effort": "xhigh",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 3.3477724256660575,
-          "medianCost": 3.0619568208996677,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.174.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.174.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.174.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.174.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.174.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.174.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 965,
-          "model": "gpt-6.3-astra",
-          "exclusion": null
-        },
-        {
-          "identity": "MAI Code 2",
-          "sourceId": "018a76df24f4269c568214cea47695e6",
-          "label": "GitHub Copilot - MAI Code 2",
-          "score": 38.964939991311,
-          "harness": "GitHub Copilot",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.500877470644618,
-          "medianCost": 0.31281645,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "1.0.102",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.102",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "1.0.102",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.102",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "1.0.102",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.102",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": true,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "mai-code-2",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6 Astra",
-          "sourceId": "97f24b3f300fe06034101d053f3a894b",
-          "label": "Codex - GPT-6 Astra (Max)",
-          "score": 53.0999198979038,
-          "harness": "Codex",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 7.625489243747186,
-          "medianCost": 5.793012837088836,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.153.4",
-                "dateReleased": "2026-09-04"
-              },
-              "max": {
-                "version": "0.153.4",
-                "dateReleased": "2026-09-04"
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.151.0",
-                "dateReleased": "2026-08-29"
-              },
-              "max": {
-                "version": "0.151.0",
-                "dateReleased": "2026-08-29"
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.153.4",
-                "dateReleased": "2026-09-04"
-              },
-              "max": {
-                "version": "0.153.4",
-                "dateReleased": "2026-09-04"
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "gpt-6-astra",
           "exclusion": null
         },
         {
@@ -13565,6 +12599,75 @@
           "exclusion": null
         },
         {
+          "identity": "Beam 1.0",
+          "sourceId": "e00a520b90336304cd56ead289bb59f2",
+          "label": "Mirror - Beam 1.0",
+          "score": 15.4770250896058,
+          "harness": "Mirror",
+          "router": false,
+          "effort": null,
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.37187672512526615,
+          "medianCost": 0.2243536951290951,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.1.8-aa.1",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.1.8-aa.1",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.1.8-aa.1",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.1.8-aa.1",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.1.8-aa.1",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.1.8-aa.1",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "beam-1.0",
+          "exclusion": null
+        },
+        {
           "identity": "GLM-5.3-Flash",
           "sourceId": "d04b23380964b9c6f01543ad9c6ae5cf",
           "label": "ZCode - GLM-5.3-Flash (Max)",
@@ -13781,7 +12884,7 @@
           "effort": "xhigh",
           "fallback": false,
           "fallbackEnabled": false,
-          "meanCost": 4.452750169905282,
+          "meanCost": 4.417812157884281,
           "medianCost": 3.2236788264374976,
           "recordNote": {
             "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
@@ -14264,7 +13367,7 @@
           "effort": "high",
           "fallback": false,
           "fallbackEnabled": false,
-          "meanCost": 9.459023214443901,
+          "meanCost": 9.467052129776631,
           "medianCost": 6.44330339070351,
           "recordNote": {
             "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
@@ -14321,6 +13424,75 @@
           "fallbackAttemptCount": 0,
           "attemptCount": 965,
           "model": "gemini-4-argon",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6 Astra",
+          "sourceId": "97f24b3f300fe06034101d053f3a894b",
+          "label": "Codex - GPT-6 Astra (Max)",
+          "score": 53.0999198979038,
+          "harness": "Codex",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 7.625489243747186,
+          "medianCost": 5.793012837088836,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.153.4",
+                "dateReleased": "2026-09-04"
+              },
+              "max": {
+                "version": "0.153.4",
+                "dateReleased": "2026-09-04"
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.151.0",
+                "dateReleased": "2026-08-29"
+              },
+              "max": {
+                "version": "0.151.0",
+                "dateReleased": "2026-08-29"
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.153.4",
+                "dateReleased": "2026-09-04"
+              },
+              "max": {
+                "version": "0.153.4",
+                "dateReleased": "2026-09-04"
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6-astra",
           "exclusion": null
         },
         {
@@ -14390,6 +13562,834 @@
           "fallbackAttemptCount": 0,
           "attemptCount": 966,
           "model": "gemini-4-carbon",
+          "exclusion": null
+        },
+        {
+          "identity": "MAI Code 2",
+          "sourceId": "018a76df24f4269c568214cea47695e6",
+          "label": "GitHub Copilot - MAI Code 2",
+          "score": 38.964939991311,
+          "harness": "GitHub Copilot",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.500877470644618,
+          "medianCost": 0.31281645,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "1.0.102",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.102",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "1.0.102",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.102",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "1.0.102",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.102",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": true,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "mai-code-2",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.3 Astra",
+          "sourceId": "daf1acd838198b2c92621a77d40774ba",
+          "label": "Codex - GPT-6.3 Astra (Xhigh)",
+          "score": 53.616106495058105,
+          "harness": "Codex",
+          "router": false,
+          "effort": "xhigh",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 3.3477724256660575,
+          "medianCost": 3.0619568208996677,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.174.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.174.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.174.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.174.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.174.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.174.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 965,
+          "model": "gpt-6.3-astra",
+          "exclusion": null
+        },
+        {
+          "identity": "Kimi K3.1 Pro",
+          "sourceId": "d2f54148e4c482373e6da4230a464711",
+          "label": "Kimi Code CLI - Kimi K3.1 Pro (High)",
+          "score": 39.070087161942,
+          "harness": "Kimi Code CLI",
+          "router": false,
+          "effort": "high",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 2.4990118262476013,
+          "medianCost": 1.3745992830353266,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "2.5.1",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "2.5.1",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "2.5.1",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "2.5.1",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "2.5.1",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "2.5.1",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "kimi-k3.1-pro",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.3 Astra",
+          "sourceId": "8c895278ebc286c44186261ca2b8ec96",
+          "label": "Codex - GPT-6.3 Astra (Medium)",
+          "score": 49.9572059302704,
+          "harness": "Codex",
+          "router": false,
+          "effort": "medium",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 1.0543284135146012,
+          "medianCost": 0.8668764437472367,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.174.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.174.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.174.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.174.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.174.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.174.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 965,
+          "model": "gpt-6.3-astra",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.2 Astra",
+          "sourceId": "7853ef55ffc046be0c351cb5ba7d0290",
+          "label": "Codex - GPT-6.2 Astra (Max)",
+          "score": 53.470227815792306,
+          "harness": "Codex",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 5.116919949371592,
+          "medianCost": 4.67047546068703,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6.2-astra",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.2 Astra",
+          "sourceId": "eae5a29e0ed56a9c2aa5b6e82dd082e2",
+          "label": "Codex - GPT-6.2 Astra (Medium)",
+          "score": 49.0562984685565,
+          "harness": "Codex",
+          "router": false,
+          "effort": "medium",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 1.202238571568918,
+          "medianCost": 0.9270888583564867,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6.2-astra",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.2 Astra",
+          "sourceId": "f60010d6306ed860deef16152e949af3",
+          "label": "Codex - GPT-6.2 Astra (High)",
+          "score": 52.2778597806017,
+          "harness": "Codex",
+          "router": false,
+          "effort": "high",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 2.371803913771108,
+          "medianCost": 2.137694559751662,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6.2-astra",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.2 Astra",
+          "sourceId": "e7d93c34f5c806bec7608750fc56e91a",
+          "label": "Codex - GPT-6.2 Astra (Low)",
+          "score": 35.578306180080396,
+          "harness": "Codex",
+          "router": false,
+          "effort": "low",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.7041831624949644,
+          "medianCost": 0.508424222369861,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6.2-astra",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.2 Sol",
+          "sourceId": "2b66aa9f8afa482977259846d9b207ba",
+          "label": "Codex - GPT-6.2 Sol (Xhigh)",
+          "score": 49.7854108287173,
+          "harness": "Codex",
+          "router": false,
+          "effort": "xhigh",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.8980194131553201,
+          "medianCost": 0.7907858501127145,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6.2-sol",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.2 Sol",
+          "sourceId": "eb55a750b7784b3f03c16efc3c39e1ff",
+          "label": "Codex - GPT-6.2 Sol (Max)",
+          "score": 48.6171442923862,
+          "harness": "Codex",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 1.2157296114476108,
+          "medianCost": 1.071986837444082,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6.2-sol",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6.2 Sol",
+          "sourceId": "2827f8a25558cdb94dfada79c70b0d8c",
+          "label": "Codex - GPT-6.2 Sol (Medium)",
+          "score": 45.3516511893125,
+          "harness": "Codex",
+          "router": false,
+          "effort": "medium",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.5717863807280066,
+          "medianCost": 0.43605561680195126,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.166.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.166.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6.2-sol",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6 Luna",
+          "sourceId": "44059b1749b7773326c3ee04acbfaba2",
+          "label": "Codex - GPT-6 Luna (Max)",
+          "score": 25.893788421853,
+          "harness": "Codex",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.19217143913196935,
+          "medianCost": 0.11250934257540701,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.154.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.154.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.154.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.154.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.154.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.154.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "gpt-6-luna",
           "exclusion": null
         },
         {
@@ -14948,13 +14948,13 @@
           "identity": "Gemini 4 Neon",
           "sourceId": "f948d81fa1db740316fb944419e33fd8",
           "label": "Antigravity CLI - Gemini 4 Neon (High)",
-          "score": 55.1578505484957,
+          "score": 55.2474562832627,
           "harness": "Antigravity CLI",
           "router": false,
           "effort": "high",
           "fallback": false,
           "fallbackEnabled": false,
-          "meanCost": 4.0974895299519005,
+          "meanCost": 4.096955485713061,
           "medianCost": 3.3158067503324724,
           "recordNote": {
             "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
@@ -15437,7 +15437,7 @@
           "effort": "high",
           "fallback": false,
           "fallbackEnabled": false,
-          "meanCost": 2.2436292716943114,
+          "meanCost": 2.247800444490646,
           "medianCost": 1.7247542970749985,
           "recordNote": {
             "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
@@ -16947,213 +16947,6 @@
         },
         {
           "identity": "GPT-6 Luna",
-          "sourceId": "1c8122baf8cdaeecb765871a36701037",
-          "label": "Mistral Vibe - GPT-6 Luna (Max)",
-          "score": 21.3530167264038,
-          "harness": "Mistral Vibe",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.22556261788037113,
-          "medianCost": 0.1258083956817142,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "3.1.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "3.1.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "3.1.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "3.1.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "3.1.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "3.1.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 964,
-          "model": "gpt-6-luna",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6 Luna",
-          "sourceId": "9cb2ff4cbf2f3b86ad32c066a7ef0e86",
-          "label": "Qwen Code - GPT-6 Luna (Max)",
-          "score": 17.150238948626,
-          "harness": "Qwen Code",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.16936169040922974,
-          "medianCost": 0.09367833937271969,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "0.26.9",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.26.9",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "0.26.9",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.26.9",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "0.26.9",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "0.26.9",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 963,
-          "model": "gpt-6-luna",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6 Luna",
-          "sourceId": "dfd188afcae3249e8cbe71d4aa258568",
-          "label": "GitHub Copilot - GPT-6 Luna (Max)",
-          "score": 21.1120022808732,
-          "harness": "GitHub Copilot CLI",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.1572089555512118,
-          "medianCost": 0.0936009303068169,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "1.0.85",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.85",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "1.0.85",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.85",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "1.0.85",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "1.0.85",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 963,
-          "model": "gpt-6-luna",
-          "exclusion": null
-        },
-        {
-          "identity": "GPT-6 Luna",
           "sourceId": "9dcfa6581ac43bf4b2143d9fcaed8caa",
           "label": "OpenCode - GPT-6 Luna (Max)",
           "score": 22.8707168458781,
@@ -17426,6 +17219,213 @@
           ],
           "fallbackAttemptCount": 0,
           "attemptCount": 965,
+          "model": "gpt-6-luna",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6 Luna",
+          "sourceId": "dfd188afcae3249e8cbe71d4aa258568",
+          "label": "GitHub Copilot - GPT-6 Luna (Max)",
+          "score": 21.1120022808732,
+          "harness": "GitHub Copilot CLI",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.1572089555512118,
+          "medianCost": 0.0936009303068169,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "1.0.85",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.85",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "1.0.85",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.85",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "1.0.85",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "1.0.85",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 963,
+          "model": "gpt-6-luna",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6 Luna",
+          "sourceId": "9cb2ff4cbf2f3b86ad32c066a7ef0e86",
+          "label": "Qwen Code - GPT-6 Luna (Max)",
+          "score": 17.150238948626,
+          "harness": "Qwen Code",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.16936169040922974,
+          "medianCost": 0.09367833937271969,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "0.26.9",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.26.9",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "0.26.9",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.26.9",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "0.26.9",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "0.26.9",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 963,
+          "model": "gpt-6-luna",
+          "exclusion": null
+        },
+        {
+          "identity": "GPT-6 Luna",
+          "sourceId": "1c8122baf8cdaeecb765871a36701037",
+          "label": "Mistral Vibe - GPT-6 Luna (Max)",
+          "score": 21.3530167264038,
+          "harness": "Mistral Vibe",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.22556261788037113,
+          "medianCost": 0.1258083956817142,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "3.1.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "3.1.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "3.1.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "3.1.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "3.1.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "3.1.0",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 964,
           "model": "gpt-6-luna",
           "exclusion": null
         },
@@ -17913,76 +17913,6 @@
           "exclusion": null
         },
         {
-          "identity": "Devin CLI - GLM-5.3-Flash",
-          "sourceId": "ccbc84fee48d3dad8838002184be5448",
-          "label": "Devin CLI - GLM-5.3-Flash",
-          "score": 36.3621358748778,
-          "harness": "Devin CLI",
-          "router": false,
-          "unlinkedModel": true,
-          "effort": null,
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.9057324334127104,
-          "medianCost": 0.45569046424963067,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "3000.11.234",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "3000.11.234",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "3000.11.234",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "3000.11.234",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "3000.11.234",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "3000.11.234",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": null,
-          "exclusion": "identity-review-required"
-        },
-        {
           "identity": "GLM-5.3-Flash",
           "sourceId": "028d3cd51f559101d7c9850e48d97c20",
           "label": "Kimi Code CLI - GLM-5.3-Flash (Max)",
@@ -18397,6 +18327,76 @@
           "exclusion": null
         },
         {
+          "identity": "Devin CLI - GLM-5.3-Flash",
+          "sourceId": "ccbc84fee48d3dad8838002184be5448",
+          "label": "Devin CLI - GLM-5.3-Flash",
+          "score": 36.3621358748778,
+          "harness": "Devin CLI",
+          "router": false,
+          "unlinkedModel": true,
+          "effort": null,
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.9057324334127104,
+          "medianCost": 0.45569046424963067,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "3000.11.234",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "3000.11.234",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "3000.11.234",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "3000.11.234",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "3000.11.234",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "3000.11.234",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": null,
+          "exclusion": "identity-review-required"
+        },
+        {
           "identity": "GLM-5.3-Flash",
           "sourceId": "824e2e0e0a0c18bd6dd031ab569a8088",
           "label": "mini-swe-agent - GLM-5.3-Flash (Max)",
@@ -18743,75 +18743,6 @@
         },
         {
           "identity": "GLM-5.3-Flash",
-          "sourceId": "26110ea53437c999101c6064a2ac656b",
-          "label": "Bob Shell - GLM-5.3-Flash (Max)",
-          "score": 37.122740034756205,
-          "harness": "Bob Shell",
-          "router": false,
-          "effort": "max",
-          "fallback": false,
-          "fallbackEnabled": false,
-          "meanCost": 0.6655960604829797,
-          "medianCost": 0.2900126063930185,
-          "recordNote": {
-            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
-            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
-            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
-          },
-          "harnessVersions": {
-            "frontiercode-v2.0": {
-              "min": {
-                "version": "2.1.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "2.1.0",
-                "dateReleased": null
-              }
-            },
-            "swe-atlas-qna": {
-              "min": {
-                "version": "2.1.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "2.1.0",
-                "dateReleased": null
-              }
-            },
-            "terminal-bench-v4": {
-              "min": {
-                "version": "2.1.0",
-                "dateReleased": null
-              },
-              "max": {
-                "version": "2.1.0",
-                "dateReleased": null
-              }
-            }
-          },
-          "unavailable": false,
-          "components": [
-            {
-              "sourceKey": "frontiercode-v2.0",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "swe-atlas-qna",
-              "weight": 0.333333333333333
-            },
-            {
-              "sourceKey": "terminal-bench-v4",
-              "weight": 0.333333333333333
-            }
-          ],
-          "fallbackAttemptCount": 0,
-          "attemptCount": 966,
-          "model": "glm-5.3-flash",
-          "exclusion": null
-        },
-        {
-          "identity": "GLM-5.3-Flash",
           "sourceId": "c22f4fc2ed19f3839b073eee07189cb1",
           "label": "DSH - GLM-5.3-Flash (Max)",
           "score": 37.381265613120505,
@@ -18855,6 +18786,75 @@
               },
               "max": {
                 "version": "0.2.1rc2",
+                "dateReleased": null
+              }
+            }
+          },
+          "unavailable": false,
+          "components": [
+            {
+              "sourceKey": "frontiercode-v2.0",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "swe-atlas-qna",
+              "weight": 0.333333333333333
+            },
+            {
+              "sourceKey": "terminal-bench-v4",
+              "weight": 0.333333333333333
+            }
+          ],
+          "fallbackAttemptCount": 0,
+          "attemptCount": 966,
+          "model": "glm-5.3-flash",
+          "exclusion": null
+        },
+        {
+          "identity": "GLM-5.3-Flash",
+          "sourceId": "26110ea53437c999101c6064a2ac656b",
+          "label": "Bob Shell - GLM-5.3-Flash (Max)",
+          "score": 37.122740034756205,
+          "harness": "Bob Shell",
+          "router": false,
+          "effort": "max",
+          "fallback": false,
+          "fallbackEnabled": false,
+          "meanCost": 0.6655960604829797,
+          "medianCost": 0.2900126063930185,
+          "recordNote": {
+            "en": "AA Coding Agent Index 2.1: equal-weight FrontierCode-AA 2.0, Terminal-Bench 4.1 and SWE-Atlas-QnA-AA. Not comparable with 2.0. TB 4.1 includes regraded saved outputs and retained 4.0 results. API task costs use provider token counts and typical measured cache hit rates, not subscription prices.",
+            "zh": "AA 编程 Agent 指数 2.1：FrontierCode-AA 2.0、Terminal-Bench 4.1、SWE-Atlas-QnA-AA 三项等权，不与 2.0 混比。TB 4.1 包含保存产物重评分及沿用的 4.0 成绩。任务 API 成本按提供商 token 数及典型实测缓存命中率计算，不代表订阅价格。",
+            "ja": "AA コーディング Agent 指数 2.1：FrontierCode-AA 2.0・Terminal-Bench 4.1・SWE-Atlas-QnA-AA の3指標等加重平均であり、2.0 とは比較できません。TB 4.1 には保存済み出力の再採点と引き継がれた 4.0 結果が含まれます。タスク API コストはプロバイダーのトークン数と一般的な実測キャッシュヒット率に基づくもので、サブスクリプション価格ではありません。"
+          },
+          "harnessVersions": {
+            "frontiercode-v2.0": {
+              "min": {
+                "version": "2.1.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "2.1.0",
+                "dateReleased": null
+              }
+            },
+            "swe-atlas-qna": {
+              "min": {
+                "version": "2.1.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "2.1.0",
+                "dateReleased": null
+              }
+            },
+            "terminal-bench-v4": {
+              "min": {
+                "version": "2.1.0",
+                "dateReleased": null
+              },
+              "max": {
+                "version": "2.1.0",
                 "dateReleased": null
               }
             }
