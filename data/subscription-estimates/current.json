@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-22",
   "evidenceFiles": [
     "evidence-2026-11-13.json",
     "evidence-2026-11-18.json",
@@ -8,7 +8,8 @@
     "evidence-2026-11-26.json",
     "evidence-2026-12-11.json",
     "evidence-2026-12-16.json",
-    "evidence-2026-12-19.json"
+    "evidence-2026-12-19.json",
+    "evidence-2026-12-22.json"
   ],
   "archivedPointIds": [
     {
@@ -1446,13 +1447,12 @@
       "model": "gpt-6.3-astra",
       "monthlyUsd": 25,
       "confidence": "low",
-      "sampleDate": "2026-12-12",
-      "sampleFrom": "Plus / Team · GPT-6.3 Astra · 5h",
+      "sampleDate": "2026-12-21",
+      "sampleFrom": "Team · mostly GPT-6.3 Astra · 2 accounts",
       "calibration": {
-        "meter": "codex-window",
-        "windowUsd": 18.5,
-        "weeklyShare": 0.15,
-        "weeklyUsd": 120
+        "meter": "codex-week",
+        "weeklyUsd": 105,
+        "windowUsd": 17
       },
       "rates": {
         "cache": 0.4,
@@ -1463,8 +1463,8 @@
       "freshInputBilling": "cache-write",
       "sources": [
         {
-          "label": "Plus / Team window report, December 12",
-          "url": "https://linux.do/t/topic/3347199"
+          "label": "Team usage report, Dec 21",
+          "url": "https://linux.do/t/topic/3400868"
         },
         {
           "label": "GPT-6.3 Astra",
@@ -1488,9 +1488,9 @@
         }
       ],
       "note": {
-        "en": "The author estimates about 25M raw tokens in one window. We round weekly API value down to $120 and normalize at 97% cached input, 2.5% cache writes and 0.5% output. No full-week log or additional 3× multiplier. Monthly per seat. Uses Plus as a proxy. No Premium uplift assumed.",
-        "zh": "用户报告单窗口约 2500 万原始 token。周 API 等价向下取整至 120 美元，按 97% 缓存读、2.5% 缓存写和 0.5% 输出换算。缺少完整周日志，不再乘 3。 月付每席暂借 Plus 估值，未叠加 Premium 额外用量。",
-        "ja": "5時間で約2500万トークンとの報告。週のAPI相当額を120ドルに切り下げ、読込97%、書込2.5%、出力0.5%で換算。1週間のログは未確認。3倍の追加適用なし。 月払い1席。Plus の推計を仮採用。Premium の上乗せ分は除外。"
+        "en": "One Team user reported two accounts, about $17 in five hours and $105 in a week. Mostly Astra, with light use of other models. Seat type unknown. Both Business tiers use this conservative proxy without a Premium multiplier.",
+        "zh": "一位 Team 用户报告两个账号，5 小时约 17 美元，整周约 105 美元。主要使用 Astra，混有少量其他模型。席位类型未明，Business 两档均按此保守估算，未叠加 Premium 倍率。",
+        "ja": "Team 2アカウントの利用報告。5時間約17ドル、週約105ドル。主に Astra で他モデルが少量混在。座席区分が不明のため両プランとも追加倍率なしで推計。"
       }
     },
     {
@@ -2563,13 +2563,12 @@
       "model": "gpt-6.3-astra",
       "monthlyUsd": 125,
       "confidence": "low",
-      "sampleDate": "2026-12-12",
-      "sampleFrom": "Plus / Team · GPT-6.3 Astra · 5h",
+      "sampleDate": "2026-12-21",
+      "sampleFrom": "Team · mostly GPT-6.3 Astra · 2 accounts",
       "calibration": {
-        "meter": "codex-window",
-        "windowUsd": 18.5,
-        "weeklyShare": 0.15,
-        "weeklyUsd": 120
+        "meter": "codex-week",
+        "weeklyUsd": 105,
+        "windowUsd": 17
       },
       "rates": {
         "cache": 0.4,
@@ -2580,8 +2579,8 @@
       "freshInputBilling": "cache-write",
       "sources": [
         {
-          "label": "Plus / Team window report, December 12",
-          "url": "https://linux.do/t/topic/3347199"
+          "label": "Team usage report, Dec 21",
+          "url": "https://linux.do/t/topic/3400868"
         },
         {
           "label": "GPT-6.3 Astra",
@@ -2605,9 +2604,9 @@
         }
       ],
       "note": {
-        "en": "The author estimates about 25M raw tokens in one window. We round weekly API value down to $120 and normalize at 97% cached input, 2.5% cache writes and 0.5% output. No full-week log or additional 3× multiplier. Monthly per seat. Uses Plus as a proxy. No Premium uplift assumed.",
-        "zh": "用户报告单窗口约 2500 万原始 token。周 API 等价向下取整至 120 美元，按 97% 缓存读、2.5% 缓存写和 0.5% 输出换算。缺少完整周日志，不再乘 3。 月付每席暂借 Plus 估值，未叠加 Premium 额外用量。",
-        "ja": "5時間で約2500万トークンとの報告。週のAPI相当額を120ドルに切り下げ、読込97%、書込2.5%、出力0.5%で換算。1週間のログは未確認。3倍の追加適用なし。 月払い1席。Plus の推計を仮採用。Premium の上乗せ分は除外。"
+        "en": "One Team user reported two accounts, about $17 in five hours and $105 in a week. Mostly Astra, with light use of other models. Seat type unknown. Both Business tiers use this conservative proxy without a Premium multiplier.",
+        "zh": "一位 Team 用户报告两个账号，5 小时约 17 美元，整周约 105 美元。主要使用 Astra，混有少量其他模型。席位类型未明，Business 两档均按此保守估算，未叠加 Premium 倍率。",
+        "ja": "Team 2アカウントの利用報告。5時間約17ドル、週約105ドル。主に Astra で他モデルが少量混在。座席区分が不明のため両プランとも追加倍率なしで推計。"
       }
     },
     {
@@ -3194,6 +3193,622 @@
         "zh": "Premium 月付每席用量更高且无五小时上限。缺少周额度倍率，暂沿用 Standard 保守情景，不计额外增量。",
         "ja": "Premium は月払い1席分。利用枠が大きく5時間制限もないが、週次倍率が不明のため Standard の試算を据え置き。"
       }
+    },
+    {
+      "id": "estimate:claude_pro:claude-opus-5.6",
+      "planId": "claude_pro",
+      "upstreamPlanIds": [
+        "claude_pro"
+      ],
+      "name": "Claude Pro",
+      "model": "claude-opus-5.6",
+      "monthlyUsd": 20,
+      "confidence": "low",
+      "sampleDate": "2026-11-07",
+      "sampleFrom": "Claude Opus 5.5 · Claude Pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "claude_pro::claude-opus-5.5",
+        "planRatio": 1
+      },
+      "rates": {
+        "input": 4,
+        "cache": 0.2,
+        "cacheWrite": 5,
+        "output": 20
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Claude paid plans",
+          "url": "https://claude.com/pricing"
+        },
+        {
+          "label": "Claude 5.6 announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "label": "API rates",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+        },
+        {
+          "label": "Holiday eligibility",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        },
+        {
+          "label": "Claude Opus 5.5 · Claude Pro sample",
+          "url": "https://github.com/Fei2411/real-api-pricing/issues/52"
+        }
+      ],
+      "note": {
+        "en": "Uses the corresponding 5.5 Pro sample and current weekly ratios of 1, 5 and 10 for Pro, Max and Ultra. No verified 5.6 week. Holiday boosts and separate API credit are excluded.",
+        "zh": "沿用同系列 5.5 的 Pro 样本，Pro、Max、Ultra 按当前周额度 1、5、10 倍估算。暂无 5.6 完整周实测，未计节日加量或独立 API 赠金。",
+        "ja": "同系列の 5.5 Pro を基準に Pro、Max、Ultra は週枠の1・5・10倍で推計。5.6 の週間実測は未確認。年末増量や別枠 API クレジットを除外。"
+      }
+    },
+    {
+      "id": "estimate:claude_max_estimate:claude-opus-5.6",
+      "planId": "claude_max_estimate",
+      "upstreamPlanIds": [
+        "claude_max_5x",
+        "claude_max"
+      ],
+      "name": "Claude Max",
+      "model": "claude-opus-5.6",
+      "monthlyUsd": 100,
+      "confidence": "low",
+      "sampleDate": "2026-11-07",
+      "sampleFrom": "Claude Opus 5.5 · Claude Pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "claude_pro::claude-opus-5.5",
+        "planRatio": 5
+      },
+      "rates": {
+        "input": 4,
+        "cache": 0.2,
+        "cacheWrite": 5,
+        "output": 20
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Claude paid plans",
+          "url": "https://claude.com/pricing"
+        },
+        {
+          "label": "Claude 5.6 announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "label": "API rates",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+        },
+        {
+          "label": "Holiday eligibility",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        },
+        {
+          "label": "Claude Opus 5.5 · Claude Pro sample",
+          "url": "https://github.com/Fei2411/real-api-pricing/issues/52"
+        }
+      ],
+      "note": {
+        "en": "Uses the corresponding 5.5 Pro sample and current weekly ratios of 1, 5 and 10 for Pro, Max and Ultra. No verified 5.6 week. Holiday boosts and separate API credit are excluded.",
+        "zh": "沿用同系列 5.5 的 Pro 样本，Pro、Max、Ultra 按当前周额度 1、5、10 倍估算。暂无 5.6 完整周实测，未计节日加量或独立 API 赠金。",
+        "ja": "同系列の 5.5 Pro を基準に Pro、Max、Ultra は週枠の1・5・10倍で推計。5.6 の週間実測は未確認。年末増量や別枠 API クレジットを除外。"
+      }
+    },
+    {
+      "id": "estimate:claude_ultra_estimate:claude-opus-5.6",
+      "planId": "claude_ultra_estimate",
+      "upstreamPlanIds": [
+        "claude_max_20x",
+        "claude_ultra"
+      ],
+      "name": "Claude Ultra",
+      "model": "claude-opus-5.6",
+      "monthlyUsd": 200,
+      "confidence": "low",
+      "sampleDate": "2026-11-07",
+      "sampleFrom": "Claude Opus 5.5 · Claude Pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "claude_pro::claude-opus-5.5",
+        "planRatio": 10
+      },
+      "rates": {
+        "input": 4,
+        "cache": 0.2,
+        "cacheWrite": 5,
+        "output": 20
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Claude paid plans",
+          "url": "https://claude.com/pricing"
+        },
+        {
+          "label": "Claude 5.6 announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "label": "API rates",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+        },
+        {
+          "label": "Holiday eligibility",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        },
+        {
+          "label": "Claude Opus 5.5 · Claude Pro sample",
+          "url": "https://github.com/Fei2411/real-api-pricing/issues/52"
+        }
+      ],
+      "note": {
+        "en": "Uses the corresponding 5.5 Pro sample and current weekly ratios of 1, 5 and 10 for Pro, Max and Ultra. No verified 5.6 week. Holiday boosts and separate API credit are excluded.",
+        "zh": "沿用同系列 5.5 的 Pro 样本，Pro、Max、Ultra 按当前周额度 1、5、10 倍估算。暂无 5.6 完整周实测，未计节日加量或独立 API 赠金。",
+        "ja": "同系列の 5.5 Pro を基準に Pro、Max、Ultra は週枠の1・5・10倍で推計。5.6 の週間実測は未確認。年末増量や別枠 API クレジットを除外。"
+      }
+    },
+    {
+      "id": "estimate:claude_pro:claude-sonnet-5.6",
+      "planId": "claude_pro",
+      "upstreamPlanIds": [
+        "claude_pro"
+      ],
+      "name": "Claude Pro",
+      "model": "claude-sonnet-5.6",
+      "monthlyUsd": 20,
+      "confidence": "low",
+      "sampleDate": "2026-12-08",
+      "sampleFrom": "Claude Sonnet 5.5 · Claude Pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "claude_pro::claude-sonnet-5.5",
+        "planRatio": 1
+      },
+      "rates": {
+        "input": 2,
+        "cache": 0.1,
+        "cacheWrite": 2.5,
+        "output": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Claude paid plans",
+          "url": "https://claude.com/pricing"
+        },
+        {
+          "label": "Claude 5.6 announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "label": "API rates",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+        },
+        {
+          "label": "Holiday eligibility",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        },
+        {
+          "label": "Claude Sonnet 5.5 · Claude Pro sample",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/claude-pro-sonnet55-maintainer-2026-12-08.json"
+        }
+      ],
+      "note": {
+        "en": "Uses the corresponding 5.5 Pro sample and current weekly ratios of 1, 5 and 10 for Pro, Max and Ultra. No verified 5.6 week. Holiday boosts and separate API credit are excluded.",
+        "zh": "沿用同系列 5.5 的 Pro 样本，Pro、Max、Ultra 按当前周额度 1、5、10 倍估算。暂无 5.6 完整周实测，未计节日加量或独立 API 赠金。",
+        "ja": "同系列の 5.5 Pro を基準に Pro、Max、Ultra は週枠の1・5・10倍で推計。5.6 の週間実測は未確認。年末増量や別枠 API クレジットを除外。"
+      }
+    },
+    {
+      "id": "estimate:claude_max_estimate:claude-sonnet-5.6",
+      "planId": "claude_max_estimate",
+      "upstreamPlanIds": [
+        "claude_max_5x",
+        "claude_max"
+      ],
+      "name": "Claude Max",
+      "model": "claude-sonnet-5.6",
+      "monthlyUsd": 100,
+      "confidence": "low",
+      "sampleDate": "2026-12-08",
+      "sampleFrom": "Claude Sonnet 5.5 · Claude Pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "claude_pro::claude-sonnet-5.5",
+        "planRatio": 5
+      },
+      "rates": {
+        "input": 2,
+        "cache": 0.1,
+        "cacheWrite": 2.5,
+        "output": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Claude paid plans",
+          "url": "https://claude.com/pricing"
+        },
+        {
+          "label": "Claude 5.6 announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "label": "API rates",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+        },
+        {
+          "label": "Holiday eligibility",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        },
+        {
+          "label": "Claude Sonnet 5.5 · Claude Pro sample",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/claude-pro-sonnet55-maintainer-2026-12-08.json"
+        }
+      ],
+      "note": {
+        "en": "Uses the corresponding 5.5 Pro sample and current weekly ratios of 1, 5 and 10 for Pro, Max and Ultra. No verified 5.6 week. Holiday boosts and separate API credit are excluded.",
+        "zh": "沿用同系列 5.5 的 Pro 样本，Pro、Max、Ultra 按当前周额度 1、5、10 倍估算。暂无 5.6 完整周实测，未计节日加量或独立 API 赠金。",
+        "ja": "同系列の 5.5 Pro を基準に Pro、Max、Ultra は週枠の1・5・10倍で推計。5.6 の週間実測は未確認。年末増量や別枠 API クレジットを除外。"
+      }
+    },
+    {
+      "id": "estimate:claude_ultra_estimate:claude-sonnet-5.6",
+      "planId": "claude_ultra_estimate",
+      "upstreamPlanIds": [
+        "claude_max_20x",
+        "claude_ultra"
+      ],
+      "name": "Claude Ultra",
+      "model": "claude-sonnet-5.6",
+      "monthlyUsd": 200,
+      "confidence": "low",
+      "sampleDate": "2026-12-08",
+      "sampleFrom": "Claude Sonnet 5.5 · Claude Pro",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "same-token-carry",
+        "anchorPointId": "claude_pro::claude-sonnet-5.5",
+        "planRatio": 10
+      },
+      "rates": {
+        "input": 2,
+        "cache": 0.1,
+        "cacheWrite": 2.5,
+        "output": 10
+      },
+      "freshInputBilling": "cache-write",
+      "sources": [
+        {
+          "label": "Claude paid plans",
+          "url": "https://claude.com/pricing"
+        },
+        {
+          "label": "Claude 5.6 announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "label": "API rates",
+          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+        },
+        {
+          "label": "Holiday eligibility",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        },
+        {
+          "label": "Claude Sonnet 5.5 · Claude Pro sample",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/claude-pro-sonnet55-maintainer-2026-12-08.json"
+        }
+      ],
+      "note": {
+        "en": "Uses the corresponding 5.5 Pro sample and current weekly ratios of 1, 5 and 10 for Pro, Max and Ultra. No verified 5.6 week. Holiday boosts and separate API credit are excluded.",
+        "zh": "沿用同系列 5.5 的 Pro 样本，Pro、Max、Ultra 按当前周额度 1、5、10 倍估算。暂无 5.6 完整周实测，未计节日加量或独立 API 赠金。",
+        "ja": "同系列の 5.5 Pro を基準に Pro、Max、Ultra は週枠の1・5・10倍で推計。5.6 の週間実測は未確認。年末増量や別枠 API クレジットを除外。"
+      }
+    },
+    {
+      "id": "estimate:kimi_allegretto_cn:kimi-k3.2-flash",
+      "planId": "kimi_allegretto_cn",
+      "upstreamPlanIds": [
+        "kimi_allegretto_cn"
+      ],
+      "name": "Kimi Allegretto",
+      "model": "kimi-k3.2-flash",
+      "monthlyUsd": 39,
+      "confidence": "medium",
+      "sampleDate": "2026-12-22",
+      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
+      "calibration": {
+        "meter": "kimi-monthly",
+        "input": 0.0032,
+        "cache": 0.000064,
+        "output": 0.0128,
+        "planRatio": 1
+      },
+      "sources": [
+        {
+          "label": "Allegretto monthly coefficients, Dec 22 correction",
+          "url": "https://linux.do/t/topic/3405450"
+        },
+        {
+          "label": "Kimi Code",
+          "url": "https://www.kimi.com/code/docs/en/"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        }
+      ],
+      "note": {
+        "en": "Corrected December 22 sample. Five hours and seven days now represent 8% and 40% of the monthly pool. The monthly pool did not double. Uses the $39 comparison fee for the ¥199 plan.",
+        "zh": "12 月 22 日勘误后，旧 Allegretto 的 5 小时、7 天窗口分别占月池 8%、40%，月总量没有翻倍。国内月费 199 元，沿用站内对比月价 39 美元。",
+        "ja": "12月22日訂正後の旧 Allegretto の5時間・7日枠は月間の8%・40%。月枠の倍増はありません。中国月額199元、比較価格39ドル。"
+      }
+    },
+    {
+      "id": "estimate:kimi_plus_cn:kimi-k3.2-flash",
+      "planId": "kimi_plus_cn",
+      "upstreamPlanIds": [
+        "kimi_plus_cn"
+      ],
+      "name": "Kimi Plus",
+      "model": "kimi-k3.2-flash",
+      "monthlyUsd": 19,
+      "confidence": "low",
+      "sampleDate": "2026-12-22",
+      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
+      "calibration": {
+        "meter": "kimi-monthly",
+        "input": 0.0032,
+        "cache": 0.000064,
+        "output": 0.0128,
+        "planRatio": 0.1
+      },
+      "sources": [
+        {
+          "label": "Allegretto monthly coefficients, Dec 22 correction",
+          "url": "https://linux.do/t/topic/3405450"
+        },
+        {
+          "label": "Kimi Code",
+          "url": "https://www.kimi.com/code/docs/en/"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
+        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
+        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
+      }
+    },
+    {
+      "id": "estimate:kimi_pro_cn:kimi-k3.2-flash",
+      "planId": "kimi_pro_cn",
+      "upstreamPlanIds": [
+        "kimi_pro_cn"
+      ],
+      "name": "Kimi Pro",
+      "model": "kimi-k3.2-flash",
+      "monthlyUsd": 39,
+      "confidence": "low",
+      "sampleDate": "2026-12-22",
+      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
+      "calibration": {
+        "meter": "kimi-monthly",
+        "input": 0.0032,
+        "cache": 0.000064,
+        "output": 0.0128,
+        "planRatio": 0.5
+      },
+      "sources": [
+        {
+          "label": "Allegretto monthly coefficients, Dec 22 correction",
+          "url": "https://linux.do/t/topic/3405450"
+        },
+        {
+          "label": "Kimi Code",
+          "url": "https://www.kimi.com/code/docs/en/"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
+        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
+        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
+      }
+    },
+    {
+      "id": "estimate:kimi_max_cn:kimi-k3.2-flash",
+      "planId": "kimi_max_cn",
+      "upstreamPlanIds": [
+        "kimi_max_cn"
+      ],
+      "name": "Kimi Max",
+      "model": "kimi-k3.2-flash",
+      "monthlyUsd": 99,
+      "confidence": "low",
+      "sampleDate": "2026-12-22",
+      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
+      "calibration": {
+        "meter": "kimi-monthly",
+        "input": 0.0032,
+        "cache": 0.000064,
+        "output": 0.0128,
+        "planRatio": 0.95
+      },
+      "sources": [
+        {
+          "label": "Allegretto monthly coefficients, Dec 22 correction",
+          "url": "https://linux.do/t/topic/3405450"
+        },
+        {
+          "label": "Kimi Code",
+          "url": "https://www.kimi.com/code/docs/en/"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
+        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
+        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
+      }
+    },
+    {
+      "id": "estimate:kimi_ultra_cn:kimi-k3.2-flash",
+      "planId": "kimi_ultra_cn",
+      "upstreamPlanIds": [
+        "kimi_ultra_cn"
+      ],
+      "name": "Kimi Ultra",
+      "model": "kimi-k3.2-flash",
+      "monthlyUsd": 199,
+      "confidence": "low",
+      "sampleDate": "2026-12-22",
+      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
+      "calibration": {
+        "meter": "kimi-monthly",
+        "input": 0.0032,
+        "cache": 0.000064,
+        "output": 0.0128,
+        "planRatio": 1.9
+      },
+      "sources": [
+        {
+          "label": "Allegretto monthly coefficients, Dec 22 correction",
+          "url": "https://linux.do/t/topic/3405450"
+        },
+        {
+          "label": "Kimi Code",
+          "url": "https://www.kimi.com/code/docs/en/"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
+        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
+        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
+      }
+    },
+    {
+      "id": "estimate:kimi_allegro_cn:kimi-k3.2-flash",
+      "planId": "kimi_allegro_cn",
+      "upstreamPlanIds": [
+        "kimi_allegro_cn"
+      ],
+      "name": "Kimi Allegro",
+      "model": "kimi-k3.2-flash",
+      "monthlyUsd": 99,
+      "confidence": "low",
+      "sampleDate": "2026-12-22",
+      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
+      "calibration": {
+        "meter": "kimi-monthly",
+        "input": 0.0032,
+        "cache": 0.000064,
+        "output": 0.0128,
+        "planRatio": 1.9
+      },
+      "sources": [
+        {
+          "label": "Allegretto monthly coefficients, Dec 22 correction",
+          "url": "https://linux.do/t/topic/3405450"
+        },
+        {
+          "label": "Kimi Code",
+          "url": "https://www.kimi.com/code/docs/en/"
+        },
+        {
+          "label": "Kimi membership",
+          "url": "https://www.kimi.com/help/membership/membership-pricing"
+        },
+        {
+          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
+        },
+        {
+          "label": "kimi-v2-plans-round1-2026-10-26",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
+        },
+        {
+          "label": "Allegro tests",
+          "url": "https://linux.do/t/topic/3070992"
+        }
+      ],
+      "note": {
+        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
+        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
+        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
+      }
     }
   ],
   "weeklySamples": [
@@ -3314,7 +3929,9 @@
       "gemini-helium": 0.6,
       "mistral-5-flash": 0.084,
       "mistral-5-nano": 0.042,
-      "glm-5.4": 0.56
+      "glm-5.4": 0.56,
+      "claude-opus-5.6": 1.6,
+      "claude-sonnet-5.6": 0.8
     },
     "plans": [
       {
@@ -3336,7 +3953,9 @@
           "gemini-helium",
           "mistral-5-flash",
           "mistral-5-nano",
-          "glm-5.4"
+          "glm-5.4",
+          "claude-opus-5.6",
+          "claude-sonnet-5.6"
         ]
       },
       {
@@ -3359,7 +3978,9 @@
           "gemini-helium",
           "mistral-5-flash",
           "mistral-5-nano",
-          "glm-5.4"
+          "glm-5.4",
+          "claude-opus-5.6",
+          "claude-sonnet-5.6"
         ]
       },
       {
@@ -3380,7 +4001,9 @@
           "gemini-helium",
           "mistral-5-flash",
           "mistral-5-nano",
-          "glm-5.4"
+          "glm-5.4",
+          "claude-opus-5.6",
+          "claude-sonnet-5.6"
         ]
       }
     ],

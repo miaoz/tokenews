@@ -32,7 +32,17 @@ test("Carbon and Fable are plotted; Fable keeps explicit estimate and default-fa
   assert.equal(claudeSubs.length,2);
   assert.ok(claudeSubs.every(r=>r.point.plan_id!=='claude_pro'&&r.point.quota_is_estimated));
   assert.ok(fable.every(r=>r.mapping?.fallback_enabled));
-  assert.ok(pareto(groups(rows)).some(g=>g.rows.some(r=>r.point.model==='claude-fable-5.2')));
+  // Fable remains plotted when a cheaper, higher-scoring model displaces it.
+  const plotted=groups(rows), frontier=pareto(plotted);
+  for (const model of ["claude-fable-5.2", "claude-opus-5.6"]) {
+    const candidates=plotted.filter(g=>g.rows.some(r=>r.point.model===model));
+    assert.ok(candidates.length);
+    for (const g of candidates) {
+      const dominated=plotted.some(other=>other.price<=g.price && other.score>=g.score &&
+        (other.price<g.price || other.score>g.score));
+      assert.equal(frontier.includes(g), !dominated);
+    }
+  }
   assert.ok(referenceTags(fable,'en').some(t=>/use unknown/.test(t)));
   assert.match(missingReason("multi-model-fallback", "en"), /Run used/);
 });
@@ -200,10 +210,30 @@ test("December quota records separate direct samples, plan proxies, raw usage an
   assert.equal(m4.list_blended_usd_per_mtok,null);
   assert.ok(m4.quota_is_estimated);
   assert.ok(!data.points.some(p=>p.plan_id==="kimi_plus_cn" && p.model==="kimi-k3.1-pro-highspeed"));
-  for (const [id,credit] of Object.entries({opencode_go:60,opencode_go_plus:180,opencode_go_teams:65})) {
+  for (const [id,credit] of Object.entries({opencode_go:15,opencode_go_plus:60,opencode_go_teams:20})) {
     const step=point(id+"::step-5");
     assert.equal(step.data_date_kind,"official");
     assert.ok(Math.abs(step.monthly_tokens!-credit/.1355*1e6)<1);
+  }
+});
+
+test("December 22 separates quota fractions, weekly reports and Fast endpoint caps",()=>{
+  const point=(id:string)=>data.points.find(p=>p.id===id)!;
+  const kimi=point("estimate:kimi_allegretto_cn:kimi-k3.2-flash");
+  assert.ok(Math.abs(kimi.monthly_tokens!/1e6-4852.5)<0.1);
+  assert.equal(kimi.list_price,null);
+  assert.equal(kimi.confidence,"medium");
+  assert.equal(point("estimate:kimi_plus_cn:kimi-k3.2-flash").confidence,"low");
+  for (const seat of ["standard","premium"]) {
+    const team=point("estimate:chatgpt-business-"+seat+":gpt-6.3-astra");
+    assert.ok(Math.abs(team.monthly_tokens!-105*4/.838*1e6)<1);
+  }
+  for(const [plan,cap] of Object.entries({opencode_go:20,opencode_go_plus:80,opencode_go_teams:25})) {
+    for(const model of ["kimi-k3.1-pro","glm-5.3"]) {
+      const fast=point(plan+"::"+model+"-fast");
+      assert.equal(fast.model,model);
+      assert.ok(Math.abs(fast.monthly_tokens!*fast.list_blended_usd_per_mtok!/1e6-cap)<1e-6);
+    }
   }
 });
 

@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-22",
+  "kimi": {
+    "source": {
+      "label": "Allegretto monthly coefficients, Dec 22 correction",
+      "url": "https://linux.do/t/topic/3405450"
+    },
+    "monthlyQuotaFractionsPerMillion": {
+      "meter": "kimi-monthly",
+      "input": 0.0032,
+      "cache": 0.000064,
+      "output": 0.0128
+    },
+    "fiveHourShare": 0.08,
+    "sevenDayShare": 0.4,
+    "scope": "Allegretto only, Dec 22 corrected window shares. Other plan ratios are proxies."
+  },
+  "codex": {
+    "source": {
+      "label": "Team usage report, Dec 21",
+      "url": "https://linux.do/t/topic/3400868"
+    },
+    "reportedWeeklyUsd": 105,
+    "reportedFiveHourUsd": 17,
+    "scope": "Two Team accounts, mostly GPT-6.3 Astra. Only Business estimates adjusted. No Plus or Pro transfer."
+  },
+  "claude": {
+    "sources": [
+      "https://claude.com/pricing",
+      "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "https://docs.factory.com/models"
+    ],
+    "weeklyRatios": {
+      "Pro": 1,
+      "Max": 5,
+      "Ultra": 10
+    },
+    "factory": {
+      "opus": 1.6,
+      "sonnet": 0.8
+    },
+    "scope": "Coarse estimates using legacy samples. Excludes holiday boost and monthly developer API credits."
+  }
+}

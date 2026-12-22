@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-22",
   "aliases": {
     "MiMo 2.6 Flash": "mimo-v2.6-flash",
     "Hunyuan H4 Preview": "hy4-preview",
@@ -293,7 +293,11 @@
     "mistral-5-0-flash": "mistral-5-flash",
     "mistral-5-0-nano": "mistral-5-nano",
     "muse-glimmer-1-5": "muse-glimmer-1.5",
-    "inkling-interaction": "inkling-interaction"
+    "inkling-interaction": "inkling-interaction",
+    "claude-sonnet-5-6": "claude-sonnet-5.6",
+    "claude-opus-5-6": "claude-opus-5.6",
+    "subq-savant-1-5": "subq-savant-1.5",
+    "kimi-k3-2-flash": "kimi-k3.2-flash"
   },
   "arenaConfigurations": {
     "Claude Opus 5.5 (Max)": "claude-opus-5.5",
@@ -492,7 +496,8 @@
     "Hy4 Flash": "hy4-flash",
     "Gemini Helium (xHigh)": "gemini-helium",
     "Mistral 5 Flash (max)": "mistral-5-flash",
-    "Mistral 5 Nano (max)": "mistral-5-nano"
+    "Mistral 5 Nano (max)": "mistral-5-nano",
+    "Kimi K3.2 Flash (Max)": "kimi-k3.2-flash"
   },
   "arenaSources": {
     "contenders/claude-opus-5.5-max-vertex-agent": "claude-opus-5.5",
@@ -1335,6 +1340,18 @@
     "google/gemini-helium": {
       "label": "Gemini Helium",
       "model": "gemini-helium"
+    },
+    "anthropic/claude-sonnet-5-6": {
+      "label": "Claude Sonnet 5.6",
+      "model": "claude-sonnet-5.6"
+    },
+    "anthropic/claude-opus-5-6": {
+      "label": "Claude Opus 5.6",
+      "model": "claude-opus-5.6"
+    },
+    "meta/muse-glimmer-1.5-30b": {
+      "label": "Muse Glimmer 1.5 30B",
+      "model": "muse-glimmer-1.5"
     }
   }
 }

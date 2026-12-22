@@ -183,20 +183,20 @@
       "plan": "opencode_go",
       "model": "step-5",
       "endpoint": "step-5",
-      "checkedAt": "2026-12-11",
-      "source": "https://opencode.ai/docs/console/go",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/console/go",
       "identityNote": {
-        "zh": "12 月 11 日官方模型目录上调后的月额度。限时额度可能调整，三段单价不变。",
-        "en": "Raised monthly limit observed in the December 11 catalog. Temporary limits can change. Token rates are unchanged.",
-        "ja": "12月11日の公式一覧で月枠の増加を確認。期間限定枠は変更の可能性あり。単価は据え置き。"
+        "en": "The earlier Step 5 bonus ended. Current monthly credits are $15 for Go, $60 for Go Plus and $20 per Go Teams seat. Token rates are unchanged.",
+        "zh": "Step 5 上调活动结束，Go、Go Plus、Go Teams 每席月额度分别为 15、60、20 美元。单价维持不变。",
+        "ja": "Step 5 増量終了後の月枠は Go 15ドル、Go Plus 60ドル、Go Teams 1席20ドル。単価は据え置き。"
       },
       "rates": {
         "input": 1,
         "output": 2.7,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 60,
+      "monthlyCreditsUsd": 15,
       "replaces": [
         "opencode_go::step-5"
       ],
@@ -297,20 +297,20 @@
       "plan": "opencode_go_plus",
       "model": "step-5",
       "endpoint": "step-5",
-      "checkedAt": "2026-12-11",
-      "source": "https://opencode.ai/docs/console/go",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/console/go",
       "identityNote": {
-        "zh": "12 月 11 日官方模型目录上调后的月额度。限时额度可能调整，三段单价不变。",
-        "en": "Raised monthly limit observed in the December 11 catalog. Temporary limits can change. Token rates are unchanged.",
-        "ja": "12月11日の公式一覧で月枠の増加を確認。期間限定枠は変更の可能性あり。単価は据え置き。"
+        "en": "The earlier Step 5 bonus ended. Current monthly credits are $15 for Go, $60 for Go Plus and $20 per Go Teams seat. Token rates are unchanged.",
+        "zh": "Step 5 上调活动结束，Go、Go Plus、Go Teams 每席月额度分别为 15、60、20 美元。单价维持不变。",
+        "ja": "Step 5 増量終了後の月枠は Go 15ドル、Go Plus 60ドル、Go Teams 1席20ドル。単価は据え置き。"
       },
       "rates": {
         "input": 1,
         "output": 2.7,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 180,
+      "monthlyCreditsUsd": 60,
       "id": "opencode_go_plus::step-5"
     },
     {
@@ -402,20 +402,20 @@
       "plan": "opencode_go_teams",
       "model": "step-5",
       "endpoint": "step-5",
-      "checkedAt": "2026-12-11",
-      "source": "https://opencode.ai/docs/console/go",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/console/go",
       "identityNote": {
-        "zh": "12 月 11 日官方模型目录上调后的月额度。限时额度可能调整，三段单价不变。",
-        "en": "Raised monthly limit observed in the December 11 catalog. Temporary limits can change. Token rates are unchanged.",
-        "ja": "12月11日の公式一覧で月枠の増加を確認。期間限定枠は変更の可能性あり。単価は据え置き。"
+        "en": "The earlier Step 5 bonus ended. Current monthly credits are $15 for Go, $60 for Go Plus and $20 per Go Teams seat. Token rates are unchanged.",
+        "zh": "Step 5 上调活动结束，Go、Go Plus、Go Teams 每席月额度分别为 15、60、20 美元。单价维持不变。",
+        "ja": "Step 5 増量終了後の月枠は Go 15ドル、Go Plus 60ドル、Go Teams 1席20ドル。単価は据え置き。"
       },
       "rates": {
         "input": 1,
         "output": 2.7,
         "cache": 0.1
       },
-      "monthlyCreditsUsd": 65,
+      "monthlyCreditsUsd": 20,
       "id": "opencode_go_teams::step-5"
     },
     {
@@ -487,14 +487,14 @@
     {
       "plan": "command_code_goat",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/goat",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.15,
@@ -511,14 +511,14 @@
     {
       "plan": "command_code_goat",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/goat",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.3,
@@ -1210,14 +1210,14 @@
     {
       "plan": "command_code_go",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/go",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.3,
@@ -1234,14 +1234,14 @@
     {
       "plan": "command_code_go",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/go",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.15,
@@ -2005,14 +2005,14 @@
     {
       "plan": "command_code_pro",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.3,
@@ -2029,14 +2029,14 @@
     {
       "plan": "command_code_pro",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.15,
@@ -2556,14 +2556,14 @@
     {
       "plan": "command_code_max_10",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.3,
@@ -2580,14 +2580,14 @@
     {
       "plan": "command_code_max_10",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.15,
@@ -3107,14 +3107,14 @@
     {
       "plan": "command_code_max_20",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.3,
@@ -3131,14 +3131,14 @@
     {
       "plan": "command_code_max_20",
       "model": "deepseek-v4.1-flash-1214",
-      "endpoint": "deepseek-v4.1-flash-1214",
-      "checkedAt": "2026-12-16",
+      "endpoint": "deepseek/deepseek-v4.1-flash",
+      "checkedAt": "2026-12-22",
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://x.com/CommandCodeAI/status/2132648085864296472",
       "identityNote": {
-        "en": "1214 checkpoint. Peak hours are weekdays 01–04 and 06–10 UTC. Peak and off-peak draw from one budget.",
-        "zh": "1214 版。高峰为工作日 UTC 01–04、06–10。高峰与闲时共用额度。",
-        "ja": "1214 版。平日 UTC 01–04、06–10 がピーク。両時間帯で枠を共有。"
+        "en": "The latest alias is now listed as 1214. Weekday peak hours are 01–04 and 06–10 UTC. Both rates share one allowance.",
+        "zh": "套餐表已将 latest 与 1214 合并。周一至周五 UTC 01–04、06–10 为高峰，峰谷共用同一额度。",
+        "ja": "latest は 1214 に統合。平日 UTC 01–04、06–10 がピーク。両時間帯で同じ枠を共有。"
       },
       "rates": {
         "input": 0.15,
@@ -4994,11 +4994,12 @@
       },
       "freshInputBilling": "cache-write",
       "monthlyCreditsUsd": 6,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-22",
       "id": "command_code_go::ergo-1.0",
       "identityNote": {
-        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
-        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+        "en": "The plan table now explicitly lists a $1.25 cache write. The existing estimate already uses this rate.",
+        "zh": "最新价表已明确缓存写入为每百万 1.25 美元，原有用量已按此价格折算。",
+        "ja": "表に100万あたりキャッシュ書込1.25ドルと明記。従来の推計と同額。"
       }
     },
     {
@@ -5015,11 +5016,12 @@
       },
       "freshInputBilling": "cache-write",
       "monthlyCreditsUsd": 20,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-22",
       "id": "command_code_goat::ergo-1.0",
       "identityNote": {
-        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
-        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+        "en": "The plan table now explicitly lists a $1.25 cache write. The existing estimate already uses this rate.",
+        "zh": "最新价表已明确缓存写入为每百万 1.25 美元，原有用量已按此价格折算。",
+        "ja": "表に100万あたりキャッシュ書込1.25ドルと明記。従来の推計と同額。"
       }
     },
     {
@@ -5036,11 +5038,12 @@
       },
       "freshInputBilling": "cache-write",
       "monthlyCreditsUsd": 30,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-22",
       "id": "command_code_pro::ergo-1.0",
       "identityNote": {
-        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
-        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+        "en": "The plan table now explicitly lists a $1.25 cache write. The existing estimate already uses this rate.",
+        "zh": "最新价表已明确缓存写入为每百万 1.25 美元，原有用量已按此价格折算。",
+        "ja": "表に100万あたりキャッシュ書込1.25ドルと明記。従来の推計と同額。"
       }
     },
     {
@@ -5057,11 +5060,12 @@
       },
       "freshInputBilling": "cache-write",
       "monthlyCreditsUsd": 150,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-22",
       "id": "command_code_max_10::ergo-1.0",
       "identityNote": {
-        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
-        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+        "en": "The plan table now explicitly lists a $1.25 cache write. The existing estimate already uses this rate.",
+        "zh": "最新价表已明确缓存写入为每百万 1.25 美元，原有用量已按此价格折算。",
+        "ja": "表に100万あたりキャッシュ書込1.25ドルと明記。従来の推計と同額。"
       }
     },
     {
@@ -5078,11 +5082,12 @@
       },
       "freshInputBilling": "cache-write",
       "monthlyCreditsUsd": 300,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-22",
       "id": "command_code_max_20::ergo-1.0",
       "identityNote": {
-        "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
-        "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
+        "en": "The plan table now explicitly lists a $1.25 cache write. The existing estimate already uses this rate.",
+        "zh": "最新价表已明确缓存写入为每百万 1.25 美元，原有用量已按此价格折算。",
+        "ja": "表に100万あたりキャッシュ書込1.25ドルと明記。従来の推計と同額。"
       }
     },
     {
@@ -13534,6 +13539,391 @@
         "zh": "按 CLI 型号与套餐价表核对。月额度为单独使用该模型的上限，MOAT 折扣另计。",
         "ja": "CLI のモデル ID とプラン表を照合。月枠はこのモデルだけを使う場合の上限です。MOAT 割引は別枠です。"
       }
+    },
+    {
+      "plan": "command_code_go",
+      "model": "subq-savant-1.5",
+      "endpoint": "subquadratic/subq-savant-1.5",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "The plan table already includes the published allowance. Use its listed token rates without applying the SubQ API promotion again.",
+        "zh": "套餐按表列月额度和单价结算，不额外叠加 SubQ 直连 API 半价。",
+        "ja": "プラン表の月枠と単価で算出し、SubQ API の半額を重ねて適用しません。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 6,
+      "id": "command_code_go::subq-savant-1.5",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "subq-savant-1.5",
+      "endpoint": "subquadratic/subq-savant-1.5",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "The plan table already includes the published allowance. Use its listed token rates without applying the SubQ API promotion again.",
+        "zh": "套餐按表列月额度和单价结算，不额外叠加 SubQ 直连 API 半价。",
+        "ja": "プラン表の月枠と単価で算出し、SubQ API の半額を重ねて適用しません。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 30,
+      "id": "command_code_goat::subq-savant-1.5",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_goat",
+      "model": "claude-sonnet-5.6",
+      "endpoint": "claude-sonnet-5-6",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "Confirmed the 5.6 CLI identifier and single-model allowance. Claude account holiday offers are separate.",
+        "zh": "已核对 5.6 的 CLI 标识和单模型月额度，未计入 Claude 账号节日活动。",
+        "ja": "5.6 の CLI ID と単一モデルの月枠を確認。Claude の年末特典は除外。"
+      },
+      "rates": {
+        "input": 2,
+        "output": 10,
+        "cache": 0.1,
+        "cacheWrite": 2.5
+      },
+      "monthlyCreditsUsd": 10,
+      "freshInputBilling": "cache-write",
+      "id": "command_code_goat::claude-sonnet-5.6",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "subq-savant-1.5",
+      "endpoint": "subquadratic/subq-savant-1.5",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "The plan table already includes the published allowance. Use its listed token rates without applying the SubQ API promotion again.",
+        "zh": "套餐按表列月额度和单价结算，不额外叠加 SubQ 直连 API 半价。",
+        "ja": "プラン表の月枠と単価で算出し、SubQ API の半額を重ねて適用しません。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 40,
+      "id": "command_code_pro::subq-savant-1.5",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_pro",
+      "model": "claude-sonnet-5.6",
+      "endpoint": "claude-sonnet-5-6",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "Confirmed the 5.6 CLI identifier and single-model allowance. Claude account holiday offers are separate.",
+        "zh": "已核对 5.6 的 CLI 标识和单模型月额度，未计入 Claude 账号节日活动。",
+        "ja": "5.6 の CLI ID と単一モデルの月枠を確認。Claude の年末特典は除外。"
+      },
+      "rates": {
+        "input": 2,
+        "output": 10,
+        "cache": 0.1,
+        "cacheWrite": 2.5
+      },
+      "monthlyCreditsUsd": 20,
+      "freshInputBilling": "cache-write",
+      "id": "command_code_pro::claude-sonnet-5.6",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "claude-opus-5.6",
+      "endpoint": "claude-opus-5-6",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "Confirmed the 5.6 CLI identifier and single-model allowance. Claude account holiday offers are separate.",
+        "zh": "已核对 5.6 的 CLI 标识和单模型月额度，未计入 Claude 账号节日活动。",
+        "ja": "5.6 の CLI ID と単一モデルの月枠を確認。Claude の年末特典は除外。"
+      },
+      "rates": {
+        "input": 4,
+        "output": 20,
+        "cache": 0.2,
+        "cacheWrite": 5
+      },
+      "monthlyCreditsUsd": 100,
+      "freshInputBilling": "cache-write",
+      "id": "command_code_max_10::claude-opus-5.6",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "claude-opus-5.6",
+      "endpoint": "claude-opus-5-6",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "Confirmed the 5.6 CLI identifier and single-model allowance. Claude account holiday offers are separate.",
+        "zh": "已核对 5.6 的 CLI 标识和单模型月额度，未计入 Claude 账号节日活动。",
+        "ja": "5.6 の CLI ID と単一モデルの月枠を確認。Claude の年末特典は除外。"
+      },
+      "rates": {
+        "input": 4,
+        "output": 20,
+        "cache": 0.2,
+        "cacheWrite": 5
+      },
+      "monthlyCreditsUsd": 200,
+      "freshInputBilling": "cache-write",
+      "id": "command_code_max_20::claude-opus-5.6",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "claude-sonnet-5.6",
+      "endpoint": "claude-sonnet-5-6",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "Confirmed the 5.6 CLI identifier and single-model allowance. Claude account holiday offers are separate.",
+        "zh": "已核对 5.6 的 CLI 标识和单模型月额度，未计入 Claude 账号节日活动。",
+        "ja": "5.6 の CLI ID と単一モデルの月枠を確認。Claude の年末特典は除外。"
+      },
+      "rates": {
+        "input": 2,
+        "output": 10,
+        "cache": 0.1,
+        "cacheWrite": 2.5
+      },
+      "monthlyCreditsUsd": 150,
+      "freshInputBilling": "cache-write",
+      "id": "command_code_max_10::claude-sonnet-5.6",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "claude-sonnet-5.6",
+      "endpoint": "claude-sonnet-5-6",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "Confirmed the 5.6 CLI identifier and single-model allowance. Claude account holiday offers are separate.",
+        "zh": "已核对 5.6 的 CLI 标识和单模型月额度，未计入 Claude 账号节日活动。",
+        "ja": "5.6 の CLI ID と単一モデルの月枠を確認。Claude の年末特典は除外。"
+      },
+      "rates": {
+        "input": 2,
+        "output": 10,
+        "cache": 0.1,
+        "cacheWrite": 2.5
+      },
+      "monthlyCreditsUsd": 300,
+      "freshInputBilling": "cache-write",
+      "id": "command_code_max_20::claude-sonnet-5.6",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_max_10",
+      "model": "subq-savant-1.5",
+      "endpoint": "subquadratic/subq-savant-1.5",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "The plan table already includes the published allowance. Use its listed token rates without applying the SubQ API promotion again.",
+        "zh": "套餐按表列月额度和单价结算，不额外叠加 SubQ 直连 API 半价。",
+        "ja": "プラン表の月枠と単価で算出し、SubQ API の半額を重ねて適用しません。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 150,
+      "id": "command_code_max_10::subq-savant-1.5",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "command_code_max_20",
+      "model": "subq-savant-1.5",
+      "endpoint": "subquadratic/subq-savant-1.5",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "The plan table already includes the published allowance. Use its listed token rates without applying the SubQ API promotion again.",
+        "zh": "套餐按表列月额度和单价结算，不额外叠加 SubQ 直连 API 半价。",
+        "ja": "プラン表の月枠と単価で算出し、SubQ API の半額を重ねて適用しません。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 300,
+      "id": "command_code_max_20::subq-savant-1.5",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "plan": "opencode_go",
+      "model": "glm-5.3",
+      "endpoint": "glm-5.3-fast",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "identityNote": {
+        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
+        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
+        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
+      },
+      "rates": {
+        "input": 2.8,
+        "output": 8.8,
+        "cache": 0.52
+      },
+      "monthlyCreditsUsd": 20,
+      "id": "opencode_go::glm-5.3-fast",
+      "scope": {
+        "en": "Fast",
+        "zh": "Fast 加速",
+        "ja": "Fast"
+      }
+    },
+    {
+      "plan": "opencode_go",
+      "model": "kimi-k3.1-pro",
+      "endpoint": "kimi-k3.1-pro-fast",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "identityNote": {
+        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
+        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
+        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
+      },
+      "rates": {
+        "input": 4,
+        "output": 20,
+        "cache": 0.4,
+        "cacheWrite": 4
+      },
+      "monthlyCreditsUsd": 20,
+      "id": "opencode_go::kimi-k3.1-pro-fast",
+      "scope": {
+        "en": "Fast",
+        "zh": "Fast 加速",
+        "ja": "Fast"
+      }
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "glm-5.3",
+      "endpoint": "glm-5.3-fast",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "identityNote": {
+        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
+        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
+        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
+      },
+      "rates": {
+        "input": 2.8,
+        "output": 8.8,
+        "cache": 0.52
+      },
+      "monthlyCreditsUsd": 80,
+      "id": "opencode_go_plus::glm-5.3-fast",
+      "scope": {
+        "en": "Fast",
+        "zh": "Fast 加速",
+        "ja": "Fast"
+      }
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "kimi-k3.1-pro",
+      "endpoint": "kimi-k3.1-pro-fast",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "identityNote": {
+        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
+        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
+        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
+      },
+      "rates": {
+        "input": 4,
+        "output": 20,
+        "cache": 0.4,
+        "cacheWrite": 4
+      },
+      "monthlyCreditsUsd": 80,
+      "id": "opencode_go_plus::kimi-k3.1-pro-fast",
+      "scope": {
+        "en": "Fast",
+        "zh": "Fast 加速",
+        "ja": "Fast"
+      }
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "glm-5.3",
+      "endpoint": "glm-5.3-fast",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "identityNote": {
+        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
+        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
+        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
+      },
+      "rates": {
+        "input": 2.8,
+        "output": 8.8,
+        "cache": 0.52
+      },
+      "monthlyCreditsUsd": 25,
+      "id": "opencode_go_teams::glm-5.3-fast",
+      "scope": {
+        "en": "Fast",
+        "zh": "Fast 加速",
+        "ja": "Fast"
+      }
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "kimi-k3.1-pro",
+      "endpoint": "kimi-k3.1-pro-fast",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "identityNote": {
+        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
+        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
+        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
+      },
+      "rates": {
+        "input": 4,
+        "output": 20,
+        "cache": 0.4,
+        "cacheWrite": 4
+      },
+      "monthlyCreditsUsd": 25,
+      "id": "opencode_go_teams::kimi-k3.1-pro-fast",
+      "scope": {
+        "en": "Fast",
+        "zh": "Fast 加速",
+        "ja": "Fast"
+      }
     }
   ],
   "legacyPlanIds": [
@@ -13785,14 +14175,14 @@
       "models": [
         "crux-alpha"
       ],
-      "status": "temporary-free",
+      "status": "promotion-expired",
       "source": "https://commandcode.ai/docs/resources/pricing-limits",
       "note": {
-        "en": "The free preview allows 500 requests per account per day until 00:00 UTC on December 22, 2026. The counter resets at midnight UTC.",
-        "zh": "免费预览截至 2026 年 12 月 22 日 00:00 UTC，每账户每天最多 500 次请求，UTC 零点重置。",
-        "ja": "無料体験は 2026年12月22日 00:00 UTC まで。1アカウント1日500回、UTC 0時にリセット。"
+        "en": "The free preview ended at 00:00 UTC on Dec 22. The free endpoint has left the CLI catalog.",
+        "zh": "免费预览于 12 月 22 日 UTC 零点结束，免费端点已从 CLI 目录移除。",
+        "ja": "無料プレビューは12月22日 UTC 0時に終了。無料版は CLI 一覧から削除されました。"
       },
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2026-12-22"
     },
     {
       "channel": "Command Code",
@@ -14031,7 +14421,8 @@
         "qwen4-max",
         "qwen3.8-max",
         "qwen3.8-flash",
-        "deepseek-v4.1-flash-1214"
+        "deepseek-v4.1-flash-1214",
+        "qwen4-35b-a3b"
       ],
       "status": "quota-unverified",
       "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
@@ -14040,7 +14431,7 @@
         "zh": "Token Plan 个人版四档月费依次为 39、79、139、312 元，对应 2 万、4.5 万、8 万、20 万 Credits。消耗随模型及负载变化。",
         "ja": "個人版は月額39、79、139、312元でそれぞれ2万、4.5万、8万、20万クレジット。消費量はモデルや負荷で変動。"
       },
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2026-12-22"
     },
     {
       "channel": "Alibaba",
@@ -14312,6 +14703,124 @@
         "zh": "MOAT 会员半价优惠至 12 月 31 日。常规套餐仍按各自公布的月额度计算。",
         "ja": "MOAT 会員は12月31日まで半額。通常プランの月枠は各プランの公表値を使用。"
       }
+    },
+    {
+      "channel": "Anthropic",
+      "models": [
+        "claude-opus-5.6",
+        "claude-sonnet-5.6"
+      ],
+      "status": "available",
+      "source": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "checkedAt": "2026-12-22",
+      "note": {
+        "en": "Eligible Pro, Max, Ultra, Team and seat-based Enterprise accounts created before Dec 21 at 10:00 PT use half the applicable five-hour and weekly allowance from Dec 21 at 11:00 to Jan 3 at 16:00 PT. Excluded from monthly estimates.",
+        "zh": "符合条件的 Pro、Max、Ultra、Team 和按席企业账号或组织须在太平洋时间 12 月 21 日 10 点前创建。12 月 21 日 11 点至 1 月 3 日 16 点，适用的 5 小时和周额度按半量扣减。未计入常规月估算。",
+        "ja": "米太平洋時間12月21日10時前に作成した対象の Pro、Max、Ultra、Team、座席制 Enterprise は、同日11時から1月3日16時まで対象の5時間・週間枠の消費が半分。通常の月間推計から除外。"
+      }
+    },
+    {
+      "channel": "Factory",
+      "models": [
+        "claude-opus-5.6",
+        "claude-sonnet-5.6"
+      ],
+      "status": "available",
+      "source": "https://docs.factory.com/models",
+      "checkedAt": "2026-12-22",
+      "note": {
+        "en": "Opus 5.6 consumes 1.6× and Sonnet 5.6 consumes 0.8×. Both default to medium effort. Estimates use the same shared budget as Opus 5.5.",
+        "zh": "Opus 5.6 消耗 1.6 倍，Sonnet 5.6 消耗 0.8 倍，均默认 Medium。估算以同一套餐内 Opus 5.5 的共享额度为基准。",
+        "ja": "Opus 5.6 は1.6倍、Sonnet 5.6 は0.8倍。標準は Medium。Opus 5.5 と同じ共有枠で推計。"
+      }
+    },
+    {
+      "channel": "Cursor",
+      "models": [
+        "claude-opus-5.6",
+        "claude-sonnet-5.6"
+      ],
+      "status": "extra-usage",
+      "source": "https://cursor.com/docs/models-and-pricing",
+      "checkedAt": "2026-12-22",
+      "note": {
+        "en": "Third-party usage draws on prepaid balance. Up to 1M tokens at flat rates. Regional routing costs 10% more. Adaptive thinking defaults to medium. Legacy request-based plans require Max Mode for Opus Fast.",
+        "zh": "第三方调用从预付余额扣费，1M 内统一单价，指定区域贵 10%。自适应思考默认 Medium。旧请求制套餐用 Opus Fast 需启用 Max Mode。",
+        "ja": "第三者モデルは前払い残高から課金。1M まで一律、地域指定は10%増。思考は標準 Medium。旧リクエスト制で Opus Fast には Max Mode が必要。"
+      }
+    },
+    {
+      "channel": "Cursor",
+      "models": [
+        "ergo-1.0"
+      ],
+      "status": "extra-usage",
+      "source": "https://cursor.com/docs/models-and-pricing",
+      "checkedAt": "2026-12-22",
+      "note": {
+        "en": "Amazon Ergo in Max Mode supports 1M context at $1.10 input, $0.033 cached and $3.30 output per million, without a cache-write fee.",
+        "zh": "Amazon Ergo 在 Max Mode 下支持 1M，每百万输入 1.10、缓存读 0.033、输出 3.30 美元，缓存写不另收费。",
+        "ja": "Max Mode の Amazon Ergo は 1M 対応。100万あたり入力1.10、キャッシュ読込0.033、出力3.30ドル。書込料金なし。"
+      }
+    },
+    {
+      "channel": "Kimi",
+      "models": [
+        "kimi-k3.2-flash"
+      ],
+      "status": "available",
+      "source": "https://www.kimi.com/code/docs/en/",
+      "checkedAt": "2026-12-22",
+      "note": {
+        "en": "Kimi Code offers k3.2-flash with 1M context on Plus or legacy Andante and above. The public developer platform still directs API customers to sales.",
+        "zh": "Kimi Code 的 k3.2-flash 支持 1M，适用于 Plus、旧 Andante 及以上会员。官方开发平台仍需联系销售，未推算 API 价格。",
+        "ja": "Kimi Code では Plus または旧 Andante 以上で 1M の k3.2-flash を使用可能。開発者 API の料金は営業窓口で確認が必要です。"
+      }
+    },
+    {
+      "channel": "OpenCode",
+      "models": [
+        "claude-opus-5.6",
+        "claude-sonnet-5.6"
+      ],
+      "status": "quota-unverified",
+      "source": "https://x.com/opencode/status/2135112670953255207",
+      "checkedAt": "2026-12-22",
+      "note": {
+        "en": "OpenCode announced both versions. The current Go catalog has no included credit entry for them.",
+        "zh": "OpenCode 已宣布支持这两个版本，Go 模型目录暂未列出对应内含额度。",
+        "ja": "OpenCode は両モデルに対応。Go の月枠は未掲載。"
+      }
+    },
+    {
+      "channel": "Subquadratic",
+      "models": [
+        "subq-savant-1.4",
+        "subq-savant-1.5",
+        "subq-snap-1.3"
+      ],
+      "status": "quota-unverified",
+      "source": "https://docs.subq.ai/using-the-api/plans/",
+      "checkedAt": "2026-12-22",
+      "note": {
+        "en": "Explorer costs $50 per month. Adventurer costs $100 for 2.5× the usage. API keys share organization credit and unused credit rolls over. The absolute monthly credit amount is unspecified.",
+        "zh": "Explorer 月费 50 美元，Adventurer 月费 100 美元，用量为前者的 2.5 倍。组织密钥共用余额，剩余额度可结转。未公布每月到账金额。",
+        "ja": "Explorer は月50ドル、Adventurer は月100ドルで使用量2.5倍。組織の全キーで共有し残額は繰越。月間付与額は未公表。"
+      }
+    },
+    {
+      "channel": "Subquadratic",
+      "models": [
+        "subq-snap-1.3"
+      ],
+      "status": "not-comparable",
+      "source": "https://docs.subq.ai/using-the-api/models/",
+      "checkedAt": "2026-12-22",
+      "note": {
+        "en": "Snap returns structured decisions with free output. Excluded from generation costs.",
+        "zh": "Snap 为结构化决策模型，输出免费，不参与通用生成成本比较。",
+        "ja": "構造化された決定用モデルで出力無料。生成コスト比較の対象外。"
+      }
     }
   ],
   "evidenceFiles": [
@@ -14330,7 +14839,8 @@
     "evidence-2026-12-11.json",
     "evidence-2026-12-16.json",
     "evidence-2026-12-17.json",
-    "evidence-2026-12-19.json"
+    "evidence-2026-12-19.json",
+    "evidence-2026-12-22.json"
   ],
   "retiredUpstream": [
     {

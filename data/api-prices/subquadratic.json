@@ -7,16 +7,18 @@
       "id": "subq-savant-1.4",
       "source": "https://docs.subq.ai/using-the-api/models/",
       "additionalSources": [
-        "https://docs.subq.ai/using-the-api/release-notes/"
+        "https://subq.ai/pricing",
+        "https://subq.ai/subq-savant-1-5"
       ],
-      "checkedAt": "2026-12-04",
-      "defaultVariant": "standard",
+      "checkedAt": "2026-12-22",
+      "defaultVariant": "december-half",
       "variants": [
         {
-          "id": "standard",
+          "id": "original",
           "label": {
-            "en": "SubQ API · public preview",
-            "zh": "SubQ API · 公开预览版"
+            "en": "Regular · text",
+            "zh": "常规价 · 文本",
+            "ja": "通常料金 · テキスト"
           },
           "currency": "USD",
           "region": "SubQ API",
@@ -29,12 +31,177 @@
             "input": 0.1,
             "cachedInput": 0.01,
             "output": 0.5
-          }
+          },
+          "validUntil": "2026-12-20"
+        },
+        {
+          "id": "december-half",
+          "label": {
+            "en": "50% off · text · through Dec 27 PT",
+            "zh": "半价 · 文本 · 至太平洋时间 12 月 27 日",
+            "ja": "半額 · テキスト · 米太平洋時間12月27日まで"
+          },
+          "currency": "USD",
+          "region": "SubQ API",
+          "serviceTier": "preview",
+          "context": {
+            "min": 0,
+            "max": 4000000
+          },
+          "rates": {
+            "input": 0.05,
+            "cachedInput": 0.005,
+            "output": 0.25
+          },
+          "validFrom": "2026-12-21",
+          "validUntil": "2026-12-27"
+        },
+        {
+          "id": "standard",
+          "label": {
+            "en": "Regular · text",
+            "zh": "常规价 · 文本",
+            "ja": "通常料金 · テキスト"
+          },
+          "currency": "USD",
+          "region": "SubQ API",
+          "serviceTier": "preview",
+          "context": {
+            "min": 0,
+            "max": 4000000
+          },
+          "rates": {
+            "input": 0.1,
+            "cachedInput": 0.01,
+            "output": 0.5
+          },
+          "validFrom": "2026-12-28"
         }
       ],
       "notes": {
-        "en": "Public preview GA on December 2, 2026 (API ID: subq-savant-1.4, 4M context window). Same flat rates apply at any prompt length. Reasoning is always enabled (low, high, or max effort) and billed as output tokens; no separate cache-write fee is published.",
-        "zh": "2026 年 12 月 2 日开放公开预览（API ID：subq-savant-1.4，4M 上下文窗口）。全上下文长度统一单价。推理始终开启（支持 low / high / max）并按输出 tokens 计费；官方文档未公布单独的缓存写入费用。"
+        "en": "Preview. 4M context. Reasoning bills as output. Image input is $0.10 per million through Dec 27 PT, then $0.20. The Savant latest alias still points to 1.4 as of Dec 22.",
+        "zh": "公开预览。4M 上下文，推理按输出计费。图片输入至太平洋时间 12 月 27 日每百万 0.10 美元，之后为 0.20 美元。12 月 22 日核对时 latest 仍指向 1.4。",
+        "ja": "プレビュー版。4M コンテキストで推論は出力課金。画像入力は米太平洋時間12月27日まで100万あたり0.10ドル、以降0.20ドル。12月22日時点で latest は 1.4。"
+      }
+    },
+    {
+      "id": "subq-savant-1.5",
+      "source": "https://docs.subq.ai/using-the-api/models/",
+      "additionalSources": [
+        "https://subq.ai/pricing",
+        "https://subq.ai/subq-savant-1-5"
+      ],
+      "checkedAt": "2026-12-22",
+      "defaultVariant": "december-half",
+      "variants": [
+        {
+          "id": "december-half",
+          "label": {
+            "en": "50% off · text · through Dec 27 PT",
+            "zh": "半价 · 文本 · 至太平洋时间 12 月 27 日",
+            "ja": "半額 · テキスト · 米太平洋時間12月27日まで"
+          },
+          "currency": "USD",
+          "region": "SubQ API",
+          "serviceTier": "early-access",
+          "context": {
+            "min": 0,
+            "max": 4000000
+          },
+          "rates": {
+            "input": 0.05,
+            "cachedInput": 0.005,
+            "output": 0.25
+          },
+          "validFrom": "2026-12-21",
+          "validUntil": "2026-12-27"
+        },
+        {
+          "id": "standard",
+          "label": {
+            "en": "Regular · text",
+            "zh": "常规价 · 文本",
+            "ja": "通常料金 · テキスト"
+          },
+          "currency": "USD",
+          "region": "SubQ API",
+          "serviceTier": "early-access",
+          "context": {
+            "min": 0,
+            "max": 4000000
+          },
+          "rates": {
+            "input": 0.1,
+            "cachedInput": 0.01,
+            "output": 0.5
+          },
+          "validFrom": "2026-12-28"
+        }
+      ],
+      "notes": {
+        "en": "Early access by key. 4M context. Reasoning bills as output. Image input is $0.10 per million through Dec 27 PT, then $0.20. The Savant latest alias still points to 1.4 as of Dec 22.",
+        "zh": "需密钥具备抢先体验权限。4M 上下文，推理按输出计费。图片输入至太平洋时间 12 月 27 日每百万 0.10 美元，之后为 0.20 美元。12 月 22 日核对时 latest 仍指向 1.4。",
+        "ja": "早期アクセス権が必要です。4M コンテキストで推論は出力課金。画像入力は米太平洋時間12月27日まで100万あたり0.10ドル、以降0.20ドル。12月22日時点で latest は 1.4。"
+      }
+    },
+    {
+      "id": "subq-snap-1.3",
+      "source": "https://docs.subq.ai/using-the-api/models/",
+      "additionalSources": [
+        "https://subq.ai/pricing",
+        "https://subq.ai/subq-savant-1-5"
+      ],
+      "checkedAt": "2026-12-22",
+      "defaultVariant": "december-half",
+      "variants": [
+        {
+          "id": "december-half",
+          "label": {
+            "en": "50% off · text · through Dec 27 PT",
+            "zh": "半价 · 文本 · 至太平洋时间 12 月 27 日",
+            "ja": "半額 · テキスト · 米太平洋時間12月27日まで"
+          },
+          "currency": "USD",
+          "region": "SubQ API",
+          "serviceTier": "decision",
+          "context": {
+            "min": 0,
+            "max": 384000
+          },
+          "rates": {
+            "input": 0.02,
+            "cachedInput": null,
+            "output": 0
+          },
+          "validFrom": "2026-12-21",
+          "validUntil": "2026-12-27"
+        },
+        {
+          "id": "standard",
+          "label": {
+            "en": "Regular · text",
+            "zh": "常规价 · 文本",
+            "ja": "通常料金 · テキスト"
+          },
+          "currency": "USD",
+          "region": "SubQ API",
+          "serviceTier": "decision",
+          "context": {
+            "min": 0,
+            "max": 384000
+          },
+          "rates": {
+            "input": 0.04,
+            "cachedInput": null,
+            "output": 0
+          },
+          "validFrom": "2026-12-28"
+        }
+      ],
+      "notes": {
+        "en": "Decision endpoint. Free output. Image input is $0.04 per million during the promotion, then $0.08.",
+        "zh": "决策端点，输出免费。图片输入促销期每百万 0.04 美元，之后为 0.08 美元。",
+        "ja": "決定用。出力無料。画像入力は期間中100万あたり0.04ドル、終了後0.08ドル。"
       }
     }
   ]

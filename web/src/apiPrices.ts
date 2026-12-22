@@ -1,4 +1,4 @@
-import { hasReferencePrice, isPriceDate, isPriceVariantActive } from './priceValidity.mjs';
+import { apiPriceDay, hasReferencePrice, isPriceDate, isPriceVariantActive } from './priceValidity.mjs';
 import { intlLocale, tr } from "./domain";
 import type { SiteData } from "./types";
 
@@ -48,7 +48,7 @@ export interface ApiPriceReference {
 }
 
 /** Current API references are separate from the prices used to adopt quotas. */
-export function apiPriceReference(data: SiteData, model: string, asOf = new Date().toISOString().slice(0, 10)): ApiPriceReference | null {
+export function apiPriceReference(data: SiteData, model: string, asOf = apiPriceDay(model)): ApiPriceReference | null {
   if (!isPriceDate(asOf)) throw new Error("Invalid API reference date");
   const own = data.apiPrices && Object.hasOwn(data.apiPrices.models, model) ? data.apiPrices.models[model] : undefined;
   if (own) {

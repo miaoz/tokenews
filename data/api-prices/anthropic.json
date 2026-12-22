@@ -974,6 +974,268 @@
         "en": "Claude API ID: claude-fable-5. Released June 9, 2026. Listed under Additional/Legacy models on the official pricing table.",
         "zh": "Claude API 调用 ID：claude-fable-5。2026 年 6 月 9 日发布。"
       }
+    },
+    {
+      "id": "claude-opus-5.6",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "additionalSources": [
+        "https://platform.claude.com/docs/en/about-claude/models/overview",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ],
+      "checkedAt": "2026-12-22",
+      "defaultVariant": "standard-5m",
+      "variants": [
+        {
+          "id": "standard-5m",
+          "label": {
+            "en": "Standard · 5m cache",
+            "zh": "标准档 · 5 分钟缓存"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 4,
+            "cachedInput": 0.2,
+            "cacheWrite": 5,
+            "output": 20
+          }
+        },
+        {
+          "id": "standard-1h",
+          "label": {
+            "en": "Standard · 1h cache",
+            "zh": "标准档 · 1 小时缓存"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 4,
+            "cachedInput": 0.2,
+            "cacheWrite": 8,
+            "output": 20
+          }
+        },
+        {
+          "id": "us-only-5m",
+          "label": {
+            "en": "US-only · 5m cache",
+            "zh": "仅限美国推理 · 5 分钟缓存"
+          },
+          "currency": "USD",
+          "region": "US",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 4.4,
+            "cachedInput": 0.22,
+            "cacheWrite": 5.5,
+            "output": 22
+          }
+        },
+        {
+          "id": "us-only-1h",
+          "label": {
+            "en": "US-only · 1h cache",
+            "zh": "仅限美国推理 · 1 小时缓存"
+          },
+          "currency": "USD",
+          "region": "US",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 4.4,
+            "cachedInput": 0.22,
+            "cacheWrite": 8.8,
+            "output": 22
+          }
+        },
+        {
+          "id": "fast-5m",
+          "label": {
+            "en": "Fast mode · 5m cache",
+            "zh": "快速模式 · 5 分钟缓存"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "fast",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 8,
+            "cachedInput": 0.4,
+            "cacheWrite": 10,
+            "output": 40
+          },
+          "notes": {
+            "en": "Up to 2.5× output speed; prompt caching multipliers stack on top of Fast mode base rates ($8/$40).",
+            "zh": "输出速度提升最高 2.5 倍；缓存倍率叠加在 Fast 模式基价（$8/$40）之上。"
+          }
+        },
+        {
+          "id": "batch",
+          "label": {
+            "en": "Batch · 5m cache",
+            "zh": "批处理 · 5 分钟缓存",
+            "ja": "バッチ · 5分キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "batch",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 2,
+            "cachedInput": 0.1,
+            "output": 10,
+            "cacheWrite": 2.5
+          }
+        }
+      ],
+      "notes": {
+        "en": "claude-opus-5-6 supports 1M context at flat rates. The comparison uses five-minute cache writes. Regional inference costs 10% more. Tool charges are separate.",
+        "zh": "claude-opus-5-6 的 1M 窗口内单价统一。按 5 分钟缓存写入折算，指定区域推理加收 10%，工具另计。",
+        "ja": "claude-opus-5-6 は 1M まで一律料金。5分間のキャッシュ書込で試算。地域指定は10%増で、ツール料金は別途。"
+      },
+      "referenceInput": "cacheWrite"
+    },
+    {
+      "id": "claude-sonnet-5.6",
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "additionalSources": [
+        "https://platform.claude.com/docs/en/about-claude/models/overview",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ],
+      "checkedAt": "2026-12-22",
+      "defaultVariant": "standard-5m",
+      "variants": [
+        {
+          "id": "standard-5m",
+          "label": {
+            "en": "Standard · 5m cache",
+            "zh": "标准档 · 5 分钟缓存"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 2,
+            "cachedInput": 0.1,
+            "cacheWrite": 2.5,
+            "output": 10
+          }
+        },
+        {
+          "id": "standard-1h",
+          "label": {
+            "en": "Standard · 1h cache",
+            "zh": "标准档 · 1 小时缓存"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 2,
+            "cachedInput": 0.1,
+            "cacheWrite": 4,
+            "output": 10
+          }
+        },
+        {
+          "id": "us-only-5m",
+          "label": {
+            "en": "US-only · 5m cache",
+            "zh": "仅限美国推理 · 5 分钟缓存"
+          },
+          "currency": "USD",
+          "region": "US",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 2.2,
+            "cachedInput": 0.11,
+            "cacheWrite": 2.75,
+            "output": 11
+          }
+        },
+        {
+          "id": "us-only-1h",
+          "label": {
+            "en": "US-only · 1h cache",
+            "zh": "仅限美国推理 · 1 小时缓存"
+          },
+          "currency": "USD",
+          "region": "US",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 2.2,
+            "cachedInput": 0.11,
+            "cacheWrite": 4.4,
+            "output": 11
+          }
+        },
+        {
+          "id": "batch",
+          "label": {
+            "en": "Batch · 5m cache",
+            "zh": "批处理 · 5 分钟缓存",
+            "ja": "バッチ · 5分キャッシュ"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "batch",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 1,
+            "cachedInput": 0.05,
+            "output": 5,
+            "cacheWrite": 1.25
+          }
+        }
+      ],
+      "notes": {
+        "en": "claude-sonnet-5-6 supports 1M context at flat rates. The comparison uses five-minute cache writes. Regional inference costs 10% more. Tool charges are separate.",
+        "zh": "claude-sonnet-5-6 的 1M 窗口内单价统一。按 5 分钟缓存写入折算，指定区域推理加收 10%，工具另计。",
+        "ja": "claude-sonnet-5-6 は 1M まで一律料金。5分間のキャッシュ書込で試算。地域指定は10%増で、ツール料金は別途。"
+      },
+      "referenceInput": "cacheWrite"
     }
   ]
 }

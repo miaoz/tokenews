@@ -141,3 +141,34 @@ test('Hydrogen uses upstream standard API point without duplication; Qwen4 Max a
  const inkCfgs=joined.configurations.filter(c=>joined.mappings.some(m=>m.point_id===inkling.id&&m.configuration_id===c.configuration_id));
  assert.ok(inkCfgs.length>=2 && inkCfgs.every(c=>c.model==='inkling-2-mini'));
 });
+
+test('SubQ switches at Pacific midnight and never prices Snap as a generation endpoint',async()=>{
+ const {apiPriceDay}=await import('../../web/src/priceValidity.mjs');
+ const before=new Date('2026-12-28T07:59:59Z'),after=new Date('2026-12-28T08:00:00Z');
+ assert.equal(apiPriceDay('gemini-4-carbon',before),'2026-12-28');
+ for(const [instant,day,price] of [[before,'2026-12-27',.05],[after,'2026-12-28',.10]]){
+  assert.equal(apiPriceDay('subq-savant-1.5',instant),day);
+  const {points}=addApiPricePoints(base,catalog,manifest,day);
+  for(const model of ['subq-savant-1.4','subq-savant-1.5']){
+   const rows=points.filter(p=>p.model===model&&p.price_origin==='maintained-api');
+   assert.equal(rows.length,1);
+   assert.deepEqual(rows[0].list_price,{cached:price/10,input:price,output:price*5,currency:'USD'});
+  }
+  assert.ok(!points.some(p=>p.model==='subq-snap-1.3'));
+ }
+});
+
+test('Claude 5.6 prices use five-minute writes and exclude observed multi-model fallback',()=>{
+ const all=addApiPricePoints(base,catalog,manifest);
+ const joined=mergeCurrentLeaderboards(all,read('data/leaderboards/current.json'));
+ for(const [model,expected] of [['claude-opus-5.6',.419],['claude-sonnet-5.6',.2095]]){
+  const price=all.points.find(p=>p.model===model&&p.price_origin==='maintained-api');
+  assert.ok(Math.abs(price.real_usd_per_mtok-expected)<1e-12);
+  assert.equal(price.workload,'anthropic');
+  const ids=new Set(joined.mappings.filter(m=>m.point_id===price.id).map(m=>m.configuration_id));
+  const rows=joined.configurations.filter(c=>c.model===model);
+  assert.ok(rows.some(c=>c.fallback_enabled&&ids.has(c.configuration_id)));
+  assert.ok(rows.some(c=>c.fallback_observed));
+  assert.ok(rows.filter(c=>c.fallback_observed).every(c=>!ids.has(c.configuration_id)));
+ }
+});

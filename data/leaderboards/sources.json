@@ -15,9 +15,11 @@
       "adapter": "artificial-analysis",
       "model": "kimi-k3.1-pro",
       "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
-      "label": "Kimi K3.1 Pro",
+      "label": "Kimi K3.1 Pro (Max)",
       "version": "5.1",
-      "variant": "default"
+      "variant": "max",
+      "headingLabel": "Kimi K3.1 Pro",
+      "effort": "max"
     },
     {
       "adapter": "crusader-bench",
@@ -133,6 +135,42 @@
       "variant": "max",
       "effort": "max",
       "headingLabel": "Mistral 5 Nano"
+    },
+    {
+      "adapter": "artificial-analysis",
+      "model": "claude-sonnet-5.6",
+      "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6",
+      "label": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "version": "5.1",
+      "variant": "max-default-fallback",
+      "effort": "max",
+      "headingLabel": "Claude Sonnet 5.6"
+    },
+    {
+      "adapter": "artificial-analysis",
+      "model": "claude-opus-5.6",
+      "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+      "label": "Claude Opus 5.6 (Max, Default Fallback)",
+      "version": "5.1",
+      "variant": "max-default-fallback",
+      "effort": "max",
+      "headingLabel": "Claude Opus 5.6"
+    },
+    {
+      "adapter": "artificial-analysis",
+      "model": "subq-savant-1.5",
+      "url": "https://artificialanalysis.ai/models/subq-savant-1-5",
+      "label": "SubQ Savant 1.5",
+      "version": "5.1",
+      "variant": "default"
+    },
+    {
+      "adapter": "artificial-analysis",
+      "model": "kimi-k3.2-flash",
+      "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+      "label": "Kimi K3.2 Flash",
+      "version": "5.1",
+      "variant": "default"
     }
   ]
 }

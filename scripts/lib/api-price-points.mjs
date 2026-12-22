@@ -1,8 +1,9 @@
-import { isPriceDate, isPriceVariantActive } from '../../web/src/priceValidity.mjs';
+import { apiPriceDay, isPriceDate, isPriceVariantActive } from '../../web/src/priceValidity.mjs';
 // Only explicitly reviewed tiers become chart points. Maintaining a reference
 // price alone never creates a point or rewrites an adopted subscription quota.
-export function addApiPricePoints(data, catalog, manifest, asOf = new Date().toISOString().slice(0, 10)) {
-  if (!isPriceDate(asOf)) throw Error('Invalid API point asOf date');
+export function addApiPricePoints(data, catalog, manifest, asOf) {
+  if (asOf !== undefined && !isPriceDate(asOf)) throw Error('Invalid API point asOf date');
+  const instant = new Date();
   if (manifest.version !== 1 || !Array.isArray(manifest.entries)) throw Error('Invalid API point manifest');
   const mix = data.conventions.standardTokenMix, ids = new Set(data.points.map(p=>p.id)), added=[];
   if (![mix.cache,mix.input,mix.output].every(n=>Number.isFinite(n)&&n>=0) || Math.abs(mix.cache+mix.input+mix.output-1)>1e-9)
@@ -14,7 +15,7 @@ export function addApiPricePoints(data, catalog, manifest, asOf = new Date().toI
     if (!model || !variant || variant.currency!=='USD' || variant.context.min!==context.min || variant.context.max!==context.max)
       throw Error(`API point requires an exact reviewed USD tier and context band: ${entry.model}`);
     // Validate tier identity before skipping an out-of-date reference.
-    if (!isPriceVariantActive(variant, asOf)) continue;
+    if (!isPriceVariantActive(variant, asOf ?? apiPriceDay(entry.model, instant))) continue;
     const {input,cachedInput,output,cacheWrite}=variant.rates;
     if (![input,cachedInput,output].every(n=>typeof n==='number'&&Number.isFinite(n)&&n>=0)) throw Error('API point has incomplete rates');
     const writes=entry.inputBilling==='cache-write';
@@ -36,7 +37,7 @@ export function addApiPricePoints(data, catalog, manifest, asOf = new Date().toI
       vendor:model.maker,channel:entry.channel??model.maker,label,billing:'metered',confidence:'high',tier:'main',
       price_usd:null,original_price:null,currency:'USD',monthly_yi:null,monthly_tokens:null,
       real_usd_per_mtok:cost,list_blended_usd_per_mtok:cost,
-      list_price:{cached:cachedInput,input,output,currency:'USD'},workload:writes?'cacheWrite':'standard',d:1,
+      list_price:{cached:cachedInput,input,output,currency:'USD'},workload:writes?(model.maker==='Anthropic'?'anthropic':'cacheWrite'):'standard',d:1,
       unmetered:false,promo_until:variant.validUntil??null,data_date:price.checkedAt,data_date_kind:'official',source:price.source,
       note:noteZh+(price.notes?.zh??''),decision_note:noteZh,
       note_en:noteEn+' '+(price.notes?.en??''),decision_note_en:noteEn,

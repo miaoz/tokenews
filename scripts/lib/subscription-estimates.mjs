@@ -115,6 +115,25 @@ export function mergeSubscriptionEstimates(data, manifest) {
       en=`${e.note.en} Estimated raw tokens per four weeks, ${calc}.`;
       zh=`${e.note.zh} 四周原始 token 估算为 ${calc}。`;
       ja=`${e.note.ja ?? e.note.en} 4週間の生トークン推計は ${calc}。`;
+    } else if (c?.meter === 'kimi-monthly') {
+      // These are monthly quota fractions per million tokens, not API rates.
+      const mix=data.conventions.standardTokenMix;
+      if (e.model!=='kimi-k3.2-flash' || rates!=null || e.freshInputBilling!=null ||
+          ![c.cache,c.input,c.output,c.planRatio].every(positive) ||
+          [c.cache,c.input,c.output].some(n=>n>1) ||
+          Object.keys(c).some(k=>!['meter','cache','input','output','planRatio'].includes(k)) ||
+          (e.planId==='kimi_allegretto_cn' ? c.planRatio!==1 : e.confidence!=='low') ||
+          mix?.cache!==.97 || mix.input!==.025 || mix.output!==.005)
+        fail(`invalid Kimi monthly fractions: ${e.id}`);
+      const fraction=mix.cache*c.cache+mix.input*c.input+mix.output*c.output;
+      tokens=1e6*c.planRatio/fraction;
+      price=e.monthlyUsd*1e6/tokens;
+      workload='standard';
+      blend=null;
+      const formula=`${c.planRatio} ÷ (0.97 × ${c.cache} + 0.025 × ${c.input} + 0.005 × ${c.output}) ≈ ${(tokens/1e6).toFixed(1)} MTok`;
+      en=`Estimated from reported Allegretto monthly quota fractions per million cache reads, fresh input and output tokens. ${formula}. ${e.note.en}`;
+      zh=`按 Allegretto 每百万缓存读、新输入和输出 token 各自消耗的月额度比例估算。每月 ${formula}。${e.note.zh}`;
+      ja=`Allegretto でのキャッシュ読込・新規入力・出力各100万トークンの月枠消費率から推計。月間 ${formula}。${e.note.ja ?? e.note.en}`;
     } else if (c?.meter === 'anchor-pool') {
       const std = data.conventions?.standardTokenMix;
       if (std?.cache !== .97 || std.input !== .025 || std.output !== .005) fail('normalization conventions changed');
@@ -161,19 +180,22 @@ export function mergeSubscriptionEstimates(data, manifest) {
         const monthlyMt = tokens / 1e6;
         worth = monthlyMt * blend;
         price = e.monthlyUsd / monthlyMt;
-        const carryMixEn = workloadMix === 'lowCache' ? '85% cache reads, 14.5% fresh input, 0.5% output' : workloadMix === 'gemini' ? '90% cache reads, 9.5% fresh input, 0.5% output' : `97% cache reads, 2.5% ${usesWrite ? '30m cache writes' : 'fresh input'}, 0.5% output`;
-        const carryMixZh = workloadMix === 'lowCache' ? '85% 缓存读、14.5% 新输入、0.5% 输出' : workloadMix === 'gemini' ? '90% 缓存读、9.5% 新输入、0.5% 输出' : `97% 缓存读、2.5% ${usesWrite ? '30 分钟缓存写' : '新输入'}、0.5% 输出`;
-        const carryMixJa = workloadMix === 'lowCache' ? 'キャッシュ読込 85%・通常入力 14.5%・出力 0.5%' : workloadMix === 'gemini' ? 'キャッシュ読込 90%・通常入力 9.5%・出力 0.5%' : `キャッシュ読込 97%・${usesWrite ? '30分キャッシュ書込' : '通常入力'} 2.5%・出力 0.5%`;
+        const writeMinutes=model.maker==='Anthropic'?5:30;
+        const carryMixEn = workloadMix === 'lowCache' ? '85% cache reads, 14.5% fresh input, 0.5% output' : workloadMix === 'gemini' ? '90% cache reads, 9.5% fresh input, 0.5% output' : `97% cache reads, 2.5% ${usesWrite ? writeMinutes+'m cache writes' : 'fresh input'}, 0.5% output`;
+        const carryMixZh = workloadMix === 'lowCache' ? '85% 缓存读、14.5% 新输入、0.5% 输出' : workloadMix === 'gemini' ? '90% 缓存读、9.5% 新输入、0.5% 输出' : `97% 缓存读、2.5% ${usesWrite ? writeMinutes+' 分钟缓存写' : '新输入'}、0.5% 输出`;
+        const carryMixJa = workloadMix === 'lowCache' ? 'キャッシュ読込 85%・通常入力 14.5%・出力 0.5%' : workloadMix === 'gemini' ? 'キャッシュ読込 90%・通常入力 9.5%・出力 0.5%' : `キャッシュ読込 97%・${usesWrite ? writeMinutes+'分キャッシュ書込' : '通常入力'} 2.5%・出力 0.5%`;
         en = `Conservative token-carry quota estimate (not directly measured for this model or guaranteed). Carries over ${c.anchorPointId} (${(anchor.monthly_tokens/1e8).toFixed(2)}×10⁸ tokens/mo × plan ratio ${c.planRatio}) without assuming any extra allowance from API price cuts. Reference mix: ${carryMixEn} ($${blend.toFixed(5)}/MTok). ${e.note.en}`;
         zh = `保守沿用 token 量估算额度（非本模型直接实测，亦非官方保证）。沿用同系列锚点 ${c.anchorPointId}（月 ${(anchor.monthly_tokens/1e8).toFixed(2)} 亿 tokens × 套餐倍率 ${c.planRatio}），不额外计入降价红利。参考负载：${carryMixZh}（$${blend.toFixed(5)}/MTok）。${e.note.zh}`;
         ja = `トークン数の引き継ぎに基づく保守的な上限推計（本モデルの直接実測値でも公式保証でもありません）。基準点 ${c.anchorPointId}（月 ${(anchor.monthly_tokens/1e8).toFixed(2)} 億トークン × プラン倍率 ${c.planRatio}）をそのまま引き継ぎ、API 値下げによる増加分は仮定しません。参考負荷：${carryMixJa}（$${blend.toFixed(5)}/MTok）。${e.note.ja ?? e.note.en}`;
       }
-      workload = workloadMix === 'standard' ? (usesWrite ? 'cacheWrite' : 'standard') : workloadMix;
-    } else if (c?.meter === 'codex-window') {
+      workload = workloadMix === 'standard' ? (usesWrite ? (model.maker==='Anthropic'?'anthropic':'cacheWrite') : 'standard') : workloadMix;
+    } else if (c?.meter === 'codex-window' || c?.meter === 'codex-week') {
       const std = data.conventions.standardTokenMix;
+      const weekly = c.meter==='codex-week';
       if (model.maker!=='OpenAI' || e.confidence!=='low' || e.freshInputBilling!=='cache-write' ||
-          ![rates?.cache,rates?.input,rates?.cacheWrite,rates?.output,c.windowUsd,c.weeklyShare,c.weeklyUsd].every(positive) ||
-          c.weeklyShare>1 || c.weeklyUsd>c.windowUsd/c.weeklyShare ||
+          ![rates?.cache,rates?.input,rates?.cacheWrite,rates?.output,c.windowUsd,c.weeklyUsd].every(positive) ||
+          (weekly ? c.weeklyShare!==undefined || c.windowUsd>c.weeklyUsd :
+            !positive(c.weeklyShare) || c.weeklyShare>1 || c.weeklyUsd>c.windowUsd/c.weeklyShare) ||
           Object.keys(c).some(k=>!['meter','windowUsd','weeklyShare','weeklyUsd'].includes(k)) ||
           std?.cache!==.97 || std.input!==.025 || std.output!==.005) fail(`invalid Codex window: ${e.id}`);
       blend=std.cache*rates.cache+std.input*rates.cacheWrite+std.output*rates.output;
@@ -181,10 +203,11 @@ export function mergeSubscriptionEstimates(data, manifest) {
       tokens=worth/blend*1e6;
       price=e.monthlyUsd*1e6/tokens;
       workload='cacheWrite';
-      const formula=`$${c.windowUsd} ÷ ${c.weeklyShare*100}% ≈ $${(c.windowUsd/c.weeklyShare).toFixed(2)} → $${c.weeklyUsd} × 4 ÷ $${blend.toFixed(3)}/MTok ≈ ${(tokens/1e6).toFixed(1)} MTok`;
-      en=`Four-week estimate from one reported 5-hour window, ${formula}. ${e.note.en}`;
-      zh=`按一位用户报告的 5 小时窗口估算四周用量，${formula}。${e.note.zh}`;
-      ja=`利用者1名の5時間枠の報告に基づく4週間の推計は ${formula}。${e.note.ja}`;
+      const prefix=weekly?'':`$${c.windowUsd} ÷ ${c.weeklyShare*100}% ≈ $${(c.windowUsd/c.weeklyShare).toFixed(2)} → `;
+      const formula=`${prefix}$${c.weeklyUsd} × 4 ÷ $${blend.toFixed(3)}/MTok ≈ ${(tokens/1e6).toFixed(1)} MTok`;
+      en=`Four-week estimate from ${weekly?'reported weekly usage':'one reported 5-hour window'}, ${formula}. ${e.note.en}`;
+      zh=`按用户报告的${weekly?'周用量':' 5 小时窗口'}估算四周用量，${formula}。${e.note.zh}`;
+      ja=`利用者の${weekly?'週間利用量':'5時間枠'}に基づく4週間の推計は ${formula}。${e.note.ja ?? e.note.en}`;
     } else if (c?.meter === 'direct-weekly') {
       if (!positive(c.weeklyWorthUsd) || c.monthWeeks !== 4 || !['standard','lowCache','gemini'].includes(c.workloadMix)) fail(`invalid calibration: ${e.id}`);
       if (Object.keys(c).some(k=>!['meter','weeklyWorthUsd','monthWeeks','workloadMix'].includes(k))) fail(`unreviewed calibration field: ${e.id}`);
