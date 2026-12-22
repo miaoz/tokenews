@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-22",
-  "reviewedAt": "2026-12-22T08:31:21.294Z",
+  "reviewedAt": "2026-12-22T08:42:23.384Z",
   "sources": [
     "https://opencode.ai/inference/go/v1/models",
     "https://x.com/opencode/status/2134566744224362592",
@@ -33,8 +33,8 @@
     "https://docs.subq.ai/using-the-api/models/"
   ],
   "followUp": {
-    "events": 128,
-    "accepted": 64,
+    "events": 129,
+    "accepted": 65,
     "items": [
       {
         "id": "ebcf2b3dc72a7bb7c43ca35ba6a31d57e5d52249507ce767c84e758a31ae67bf",
@@ -931,6 +931,13 @@
         "reviewedAt": "2026-12-22T08:31:21.294Z",
         "reason": "Partnership or launch teaser without additional terms.",
         "category": "non-billing"
+      },
+      {
+        "id": "cc443cfe51d693e7e7f1cb874e919ea8cc8d40b23f127bfa0e06f9024d1f98e9",
+        "status": "accepted",
+        "reviewedAt": "2026-12-22T08:42:23.384Z",
+        "reason": "Grok 4.7 now has limited_regions enabled. Confirmed the same token rates and monthly limits for both context bands in all three OpenCode Go tiers.",
+        "category": "access"
       }
     ]
   },
@@ -1311,7 +1318,53 @@
       "Kimi Code offers k3.2-flash with 1M context on Plus or legacy Andante and above. The public developer platform still directs API customers to sales.",
       "OpenCode announced both versions. The current Go catalog has no included credit entry for them.",
       "Explorer costs $50 per month. Adventurer costs $100 for 2.5× the usage. API keys share organization credit and unused credit rolls over. The absolute monthly credit amount is unspecified.",
-      "Snap returns structured decisions with free output. Excluded from generation costs."
-    ]
+      "Snap returns structured decisions with free output. Excluded from generation costs.",
+      "OpenCode flags regional restrictions for Grok 4.7. The two context bands share one monthly cap. Above 200,000 tokens the input, cache read and output rates double."
+    ],
+    "grok47": {
+      "limitedRegions": true,
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "pricing": {
+        "text": {
+          "input": {
+            "price": 2,
+            "cache": {
+              "read": 0.5
+            },
+            "overrides": [
+              {
+                "when": {
+                  "context": {
+                    "gt": 200000
+                  }
+                },
+                "price": 4,
+                "cache": {
+                  "read": 1
+                }
+              }
+            ]
+          },
+          "output": {
+            "price": 6,
+            "overrides": [
+              {
+                "when": {
+                  "context": {
+                    "gt": 200000
+                  }
+                },
+                "price": 12
+              }
+            ]
+          }
+        }
+      },
+      "monthly": {
+        "go": 15,
+        "go-plus": 60,
+        "go-teams": 20
+      }
+    }
   }
 }

@@ -2,75 +2,9 @@
   "version": 1,
   "checkedAt": "2026-12-22T08:40:26.860Z",
   "intervalHours": 24,
-  "newEvents": 1,
-  "pending": [
-    {
-      "id": "cc443cfe51d693e7e7f1cb874e919ea8cc8d40b23f127bfa0e06f9024d1f98e9",
-      "sourceId": "opencode-go-catalog",
-      "channel": "OpenCode",
-      "kind": "terms-changed",
-      "detectedAt": "2026-12-22T08:40:26.860Z",
-      "url": "https://opencode.ai/inference/go/v1/models",
-      "before": {
-        "key": "row:v2:opencode:grok-4.7",
-        "type": "table-row",
-        "heading": "OpenCode Go",
-        "label": "Grok 4.7",
-        "columns": [
-          "Model",
-          "Endpoint",
-          "Checkpoint",
-          "Pricing",
-          "Monthly limits",
-          "Regions"
-        ],
-        "cells": [
-          "Grok 4.7",
-          "grok-4.7",
-          "xai/grok-4.7",
-          "{\"text\":{\"input\":{\"price\":2,\"cache\":{\"read\":0.5},\"overrides\":[{\"when\":{\"context\":{\"gt\":200000}},\"price\":4,\"cache\":{\"read\":1}}]},\"output\":{\"price\":6,\"overrides\":[{\"when\":{\"context\":{\"gt\":200000}},\"price\":12}]}}}",
-          "{\"go\":15,\"go-plus\":60,\"go-teams\":20}",
-          "false"
-        ],
-        "signals": [
-          "version",
-          "pricing"
-        ],
-        "url": "https://opencode.ai/inference/go/v1/models",
-        "hash": "7348e6a47f4a6fd19cac195aae67b3affdb2fd69aaf93f77f19501f358445cb2"
-      },
-      "after": {
-        "key": "row:v2:opencode:grok-4.7",
-        "type": "table-row",
-        "heading": "OpenCode Go",
-        "label": "Grok 4.7",
-        "columns": [
-          "Model",
-          "Endpoint",
-          "Checkpoint",
-          "Pricing",
-          "Monthly limits",
-          "Regions"
-        ],
-        "cells": [
-          "Grok 4.7",
-          "grok-4.7",
-          "xai/grok-4.7",
-          "{\"text\":{\"input\":{\"price\":2,\"cache\":{\"read\":0.5},\"overrides\":[{\"when\":{\"context\":{\"gt\":200000}},\"price\":4,\"cache\":{\"read\":1}}]},\"output\":{\"price\":6,\"overrides\":[{\"when\":{\"context\":{\"gt\":200000}},\"price\":12}]}}}",
-          "{\"go\":15,\"go-plus\":60,\"go-teams\":20}",
-          "true"
-        ],
-        "signals": [
-          "version",
-          "pricing"
-        ],
-        "url": "https://opencode.ai/inference/go/v1/models",
-        "hash": "5a47f7a98003e6ea49d3d2f1cc8e29b97e8f3c90a7a00238a349762c5cbe42d3"
-      },
-      "status": "pending"
-    }
-  ],
-  "resolvedCount": 2820,
+  "newEvents": 0,
+  "pending": [],
+  "resolvedCount": 2821,
   "sources": [
     {
       "id": "opencode-go-catalog",

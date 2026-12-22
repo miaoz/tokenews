@@ -175029,7 +175029,14 @@
         "url": "https://opencode.ai/inference/go/v1/models",
         "hash": "5a47f7a98003e6ea49d3d2f1cc8e29b97e8f3c90a7a00238a349762c5cbe42d3"
       },
-      "status": "pending"
+      "status": "accepted",
+      "resolution": {
+        "id": "cc443cfe51d693e7e7f1cb874e919ea8cc8d40b23f127bfa0e06f9024d1f98e9",
+        "status": "accepted",
+        "reviewedAt": "2026-12-22T08:42:23.384Z",
+        "reason": "Grok 4.7 now has limited_regions enabled. Confirmed the same token rates and monthly limits for both context bands in all three OpenCode Go tiers.",
+        "category": "access"
+      }
     }
   ],
   "checkedAt": "2026-12-22T08:40:26.860Z"
