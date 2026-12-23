@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { buildComparisons, compareTokenCosts, compareModels, comparisonModel, readPair, searchModels } from "./comparisons";
+import { COMPARISON_PAIRS, comparisonPath, publishedPair, buildComparisons, compareTokenCosts, compareModels, comparisonModel, readPair, searchModels } from "./comparisons";
 import { comparePagePath, customComparePath } from "./pageLinks";
 import type { Point, SiteData } from "./types";
 
@@ -26,6 +26,26 @@ test("Comparison URLs are stable for all naming orders and languages", () => {
     assert.equal(path, comparePagePath("claude-opus-5.5", "gpt-6-astra", lang));
     assert.equal(path, `${lang === "en" ? "" : `/${lang}`}/compare/claude-opus-5-5-vs-gpt-6-astra/`);
   }
+});
+
+test("Published links round-trip in all languages and preserve column order without duplicating pages", () => {
+  for (const [a, b] of COMPARISON_PAIRS) for (const lang of ["en", "zh", "ja"] as const) {
+    const path = comparePagePath(a, b, lang);
+    assert.equal(comparisonPath(lang, a, b), path);
+    assert.equal(comparisonPath(lang, b, a), path + "#swap");
+    assert.deepEqual(publishedPair(path, lang, ""), [a, b]);
+    assert.deepEqual(publishedPair(path, lang, "#plans"), [a, b]);
+    assert.deepEqual(publishedPair(path, lang, "#swap"), [b, a]);
+    assert.deepEqual(readPair("?a=" + b + "&b=" + a, data.models!), [b, a]);
+  }
+});
+
+test("New, incomplete and disjoint selections stay on the free-form tool", () => {
+  assert.deepEqual(readPair("", data.models!), ["", ""]);
+  assert.equal(comparisonPath("zh", "", ""), "/zh/compare/");
+  assert.equal(comparisonPath("ja", "", "glm-5.4"), "/ja/compare/?b=glm-5.4");
+  assert.equal(comparisonPath("en", "crux-alpha", "apertus-8b-instruct"), "/compare/?a=crux-alpha&b=apertus-8b-instruct");
+  assert.equal(publishedPair("/compare/", "en", ""), undefined);
 });
 
 test("Matching normalized workloads yield symmetric price ratios and real ties", () => {
@@ -90,8 +110,7 @@ test("Unsupported pairs, duplicate orders and inconsistent plan fees stop public
   assert.throws(() => buildComparisons(models(undefined, [point({ model: "b", price_usd: 40 })]), pair), /inconsistent provider or monthly fees/);
 });
 
-test("Curated comparisons include latest GPT-6.2, Gemini 4, Kimi, Qwen4, Hy4 and Inkling pairs", async () => {
-  const { COMPARISON_PAIRS } = await import("./comparisons");
+test("Curated comparisons include latest GPT-6.2, Gemini 4, Kimi, Qwen4, Hy4 and Inkling pairs", () => {
   const keys = new Set(COMPARISON_PAIRS.map((p) => [...p].sort().join(" ")));
   for (const [a, b] of [
     ["gpt-6.2-astra", "gemini-4-neon"],
@@ -154,9 +173,10 @@ test("Current scores survive missing prices, retain flags and never mix board ve
   const model = data.models![0];
   const base = { ...data.configurations[0], model: model.id, board: "current" };
   const best = { ...base, score: 2, score_is_preliminary: true, fallback_enabled: true };
-  const site = { ...data, points: [], currentBoards: ["current"],
+  const site = { ...data, boards: { current: data.boards[base.board], archive: data.boards[base.board] }, points: [], currentBoards: ["current"],
     configurations: [{ ...base, score: 1 }, best, { ...base, board: "archive", score: 3 }] };
   const unpriced = comparisonModel(site, model);
   assert.deepEqual(unpriced.points, []);
   assert.deepEqual(unpriced.benchmarks, [{ board: "current", best }]);
+  assert.equal(unpriced.archived[0].best.score, 3);
 });

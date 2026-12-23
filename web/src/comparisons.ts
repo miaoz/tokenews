@@ -1,4 +1,5 @@
-import type { Configuration, Point, SiteData } from "./types";
+import { comparePagePath, customComparePath } from "./pageLinks";
+import type { Configuration, Lang, Point, SiteData } from "./types";
 
 // Curated comparisons only. A data sync must still leave each pair with a
 // comparable subscription and three shared leaderboard snapshots.
@@ -197,16 +198,33 @@ export function comparisonModel(data: SiteData, model: CatalogModel) {
     if (run.model !== model.id || !Number.isFinite(run.score)) continue;
     if (run.score > (best.get(run.board)?.score ?? -Infinity)) best.set(run.board, run);
   }
-  const benchmarks = (data.currentBoards ?? Object.keys(data.boards)).flatMap(board =>
+  const current = data.currentBoards ?? Object.keys(data.boards);
+  const select = (ids: string[]) => ids.flatMap(board =>
     best.has(board) ? [{ board, best: best.get(board)! }] : []);
-  return { ...model, points, benchmarks };
+  return {
+    ...model, points, benchmarks: select(current),
+    archived: select(Object.keys(data.boards).filter(id => !current.includes(id))),
+  };
 }
 
-export function readPair(search: string, catalog: CatalogModel[]): [string, string] {
+export type Pair = [string, string];
+
+// The path is independent of column order. A fragment retains a reader's
+// preferred order without creating a second indexable document.
+export function comparisonPath(lang: Lang, a: string, b: string): string {
+  const pair = COMPARISON_PAIRS.find(([x, y]) => (a === x && b === y) || (a === y && b === x));
+  if (!pair) return customComparePath(lang, a, b);
+  return comparePagePath(a, b, lang) + (a === pair[0] ? "" : "#swap");
+}
+
+export function publishedPair(path: string, lang: Lang, hash: string): Pair | undefined {
+  const pair = COMPARISON_PAIRS.find(([a, b]) => comparePagePath(a, b, lang) === path);
+  if (pair) return hash === "#swap" ? [pair[1], pair[0]] : [pair[0], pair[1]];
+}
+
+export function readPair(search: string, catalog: CatalogModel[]): Pair {
   const params = new URLSearchParams(search);
   const valid = (id: string | null) => id && catalog.some(m => m.id === id) ? id : "";
-  if (!params.has("a") && !params.has("b"))
-    return [valid("gpt-6.3-astra"), valid("claude-opus-5.6")];
   const a = valid(params.get("a"));
   const b = valid(params.get("b"));
   return [a, b === a ? "" : b];

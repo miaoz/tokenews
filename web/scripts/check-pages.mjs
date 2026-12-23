@@ -28,7 +28,6 @@ const SORTABLE_LIST_PAGES = new Set([
   "/makers/", "/zh/makers/", "/ja/makers/",
   "/providers/", "/zh/providers/", "/ja/providers/",
   "/models/", "/zh/models/", "/ja/models/",
-  "/compare/", "/zh/compare/", "/ja/compare/",
 ]);
 const SPA_HASH_ALLOWLIST = /^\/#(?:lang|lock|channels|vendors|sel|board)=/;
 const activeBoards = new Set(JSON.parse(await readFile(path.join(dist,"data/current-leaderboards.json"),"utf8")).sources.map(s=>s.id));
@@ -48,7 +47,9 @@ const firstColumnLinks = (sectionHtml) => {
 };
 
 for (const [url, { file, html }] of pages) {
-  if (/^\/(?:zh\/|ja\/)?compare\/$/.test(url)) {
+  if (/^\/(?:zh\/|ja\/)?compare\//.test(url)) {
+    if (html.includes('id="featured"') || html.includes("data-sortable") || html.includes('class="compare-action"'))
+      fail(file, "legacy comparison UI found");
     const entry = html.match(/<script type="module" src="\/(assets\/compare-[^"]+\.js)"/)?.[1];
     if (!html.includes('id="model-comparison"') || !entry || !existsSync(path.join(dist, entry)))
       fail(file, "missing interactive comparison");
@@ -239,6 +240,8 @@ else {
 }
 
 // A reverse pair is an HTTP redirect, never a second indexable comparison.
+const siteData = JSON.parse(await readFile(path.join(dist, "data/site.json"), "utf8"));
+const modelIds = new Set(siteData.models.map(m => m.id));
 const redirects = new Map();
 if (existsSync(path.join(dist, "_redirects"))) {
   for (const line of (await readFile(path.join(dist, "_redirects"), "utf8")).split("\n")) {
@@ -246,20 +249,30 @@ if (existsSync(path.join(dist, "_redirects"))) {
     const [from, to, status] = line.trim().split(/\s+/);
     if (redirects.has(from)) fail("_redirects", `duplicate source ${from}`);
     redirects.set(from, to);
-    if (status !== "301" || !pages.has(to) || from === to || pages.has(from))
+    const [target, search] = to.split("?");
+    const query = new URLSearchParams(search);
+    const validPair = !search || (target.endsWith("/compare/") && ["a", "b"].every(k => modelIds.has(query.get(k)))
+      && query.get("a") !== query.get("b"));
+    if (status !== "301" || !pages.has(target) || !validPair || from === to || pages.has(from))
       fail("_redirects", `invalid comparison redirect ${line}`);
   }
 }
 for (const [url, { file, html }] of pages) {
   if (!/^(\/(?:zh|ja))?\/compare\/[^/]+\/$/.test(url)) continue;
   const [a, b] = url.split("/").at(-2).split("-vs-");
-  if (!html.includes('class="compare-action"') || !html.includes('/compare/?a=') || !html.includes('&amp;b='))
-    fail(file, "missing prefilled custom comparison");
+  for (const id of ["list", "bench", "plans", "basis"])
+    if (!html.includes(`id="${id}"`)) fail(file, `missing static comparison section ${id}`);
+  if (!html.includes('class="pair-results"') || !html.includes('class="pair-choice"') || !html.includes("<tbody>"))
+    fail(file, "missing pre-rendered comparison or selectors");
+  const prefix = url.split("/compare/")[0];
+  for (const model of [a, b]) {
+    if (!pages.get(`${prefix}/models/${model}/`)?.html.includes(`href="${url}"`))
+      fail(file, `missing inbound link from ${model}`);
+  }
   const reverse = url.replace(`${a}-vs-${b}/`, `${b}-vs-${a}/`);
   for (const alias of [reverse, reverse.slice(0, -1)])
     if (redirects.get(alias) !== url) fail(file, `missing reverse redirect ${alias}`);
   if (!existsSync(path.join(dist, file.replace(/\.html$/, ".md")))) fail(file, "missing Markdown copy");
-  if (!html.includes('id="basis"')) fail(file, "missing comparison methodology");
   try {
     const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"];
     const about = graph.find((o) => o["@type"] === "WebPage")?.about;
@@ -274,7 +287,6 @@ for (const [url, { file, html }] of pages) {
 }
 
 // Every catalog model must remain publishable even without any price points.
-const siteData = JSON.parse(await readFile(path.join(dist, "data/site.json"), "utf8"));
 for (const model of siteData.models ?? []) {
   const slug = model.id.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   const priced = siteData.points.some(p => p.model === model.id);

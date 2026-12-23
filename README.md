@@ -6,7 +6,7 @@
 
 Every AI model, maker (厂商) and provider (供应商) has its own page: what each product includes, what each model really costs — a subscription's monthly fee divided by the tokens you can actually use — set against official API list prices and independent leaderboards. An interactive explorer plots price against capability.
 
-Curated model comparisons at `/compare/` (Chinese: `/zh/compare/`, Japanese: `/ja/compare/`) put shared subscriptions, token costs and archived benchmark configurations side by side. Price ratios require matching normalized workloads; raw measurements retain their dates and evidence without contributing to the price comparison counts.
+Compare any two catalog models at [Compare](https://tokenews.xyz/compare/), [模型对比](https://tokenews.xyz/zh/compare/) or [モデル比較](https://tokenews.xyz/ja/compare/). The tool compares API prices, subscription allowances and current benchmark results. Shared historical snapshots appear separately. Price ratios require matching normalized workloads. Share links preserve the selected models and their column order.
 
 ## How it is built
 

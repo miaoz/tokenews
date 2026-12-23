@@ -84,7 +84,7 @@
 .pair-results table small a { color: var(--ink-2); }
 .pair-results .better { color: var(--accent); }
 .pair-results details { max-width: none; margin-block: 14px; }
-.pair-results details > div {
+.pair-results details:not(.pair-archive) > div {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;

@@ -175,6 +175,15 @@ const {
   subscriptionEstimatesUpdatedAt: _subEstimatesUpdatedAt,
   ...explorerData
 } = data;
+// Comparisons use the model's own scores, including separately labelled
+// historical runs. They never need the explorer's point-to-score mappings.
+await writeFile(path.join(out, "compare.json"), JSON.stringify({
+  models: data.models, boards: data.boards, currentBoards: data.currentBoards,
+  conventions: data.conventions, apiPrices: data.apiPrices, apiPointSchedules: data.apiPointSchedules,
+  points: points.core, configurations: configurations.core.map(c => ({
+    ...c, archive_url: configurations.notes[c.configuration_id]?.archive_url,
+  })), mappings: [],
+}));
 await writeFile(
   path.join(out, "explorer.json"),
   JSON.stringify({

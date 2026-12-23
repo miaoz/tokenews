@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 import { apiPriceReference, apiPriceScope, formatApiAmount } from "./apiPrices";
 import { compareModels, comparisonModel, sharedPlanKey, type CatalogModel } from "./comparisons";
-import { allowance, displayPlan, effortLabel, number, price, referenceTags, safeUrl, tr, unmeteredNote, variantLabel } from "./domain";
-import { planPagePath } from "./pageLinks";
+import { allowance, dataDateLine, displayPlan, effortLabel, firstUrl, number, price, referenceTags, safeUrl, tr, unmeteredNote, variantLabel, workloadLine } from "./domain";
+import { explorerPath, methodologyPath, modelPagePath, pageSlug, planPagePath } from "./pageLinks";
 import type { Configuration, Lang, Point, SiteData } from "./types";
 
 export function ComparisonResults({ data, lang, a, b }: {
@@ -16,6 +16,13 @@ export function ComparisonResults({ data, lang, a, b }: {
   const shared = new Set(plans.map(row => sharedPlanKey(row.a)));
   const others = sides.map(m => m.points.filter(p => p.billing === "subscription" && !shared.has(sharedPlanKey(p))));
   const boardIds = [...new Set([...boards.map(r => r.board), ...sides.flatMap(m => m.benchmarks.map(x => x.board))])];
+
+  const snapshots = sides[0].archived.flatMap(left => {
+    const right = sides[1].archived.find(row => row.board === left.board);
+    return right ? [{ board: left.board, runs: [left.best, right.best] }] : [];
+  });
+  const workloads = new Map(plans.flatMap(row => [row.a, row.b]).map(p => [p.workload, p]));
+  const selection = sides.flatMap(model => model.points.map(p => "sel=" + encodeURIComponent(p.id))).join("&");
 
   function table(label: string, rows: ReactNode) {
     return <div className="table-wrap"><table aria-label={label}>
@@ -38,7 +45,8 @@ export function ComparisonResults({ data, lang, a, b }: {
     ].filter(Boolean);
     return <>
       <strong className={higher ? "better" : ""}>{number(run.score, lang, 2)}</strong>
-      <small><a href={safeUrl(run.source)}>{variantLabel(run.board_label || run.variant, lang)}</a></small>
+      {run.source_rank != null && <span> · #{run.source_rank}{run.source_total ? " / " + run.source_total : ""}</span>}
+      <small><a href={safeUrl(run.archive_url ?? "") ?? safeUrl(firstUrl(run.source) ?? "")}>{variantLabel(run.board_label || run.variant, lang)}</a></small>
       {config.length > 0 && <small>{config.join(" · ")}</small>}
       {run.score_low != null && run.score_high != null && <small>
         {t("Interval", "分数区间", "区間")} {number(run.score_low, lang, 2)}–{number(run.score_high, lang, 2)}
@@ -56,6 +64,9 @@ export function ComparisonResults({ data, lang, a, b }: {
       <strong className={lower ? "better" : ""}>{p.unmetered ? unmeteredNote(p, lang) || t("Unmetered", "不计额度", "従量制限なし") : price(p.real_usd_per_mtok)}</strong>
       {p.monthly_yi != null && !p.unmetered && <small>{allowance(p, lang)} tokens{t("/mo", "/月", "/月")}</small>}
       {tags.length > 0 && <small>{tags.join(" · ")}</small>}
+      <small><a href={modelPagePath(p.model, lang) + "#ev-" + pageSlug(p.id)}>
+        {dataDateLine(p, lang) || t("Evidence", "查看依据", "出典")}
+      </a></small>
     </>;
   }
 
@@ -69,8 +80,12 @@ export function ComparisonResults({ data, lang, a, b }: {
     <p className="pair-meta" role="status">
       <span>{t("Shared plans", "共同套餐", "共通プラン")} <b>{plans.length}</b></span>
       <span>{t("Matching workloads", "同口径套餐", "同一負荷")} <b>{comparablePlans.length}</b></span>
-      <span>{t("Shared boards", "共同榜单", "共通の評価")} <b>{boards.length}</b></span>
+      <span>{t("Shared current boards", "当前共同榜单", "現在の共通評価")} <b>{boards.length}</b></span>
     </p>
+    {comparablePlans.length > 0 && <p className="pair-summary">
+      {t("Lower token cost on matching plans", "同口径套餐中单价更低的次数", "同条件で単価が安いプラン数")} · {a.name} {result.plansWon.a} / {comparablePlans.length}
+      {" · "}{b.name} {result.plansWon.b} / {comparablePlans.length}
+    </p>}
     {sides.some((m, i) => !m.benchmarks.length && !m.points.length && !api[i]) &&
       table(t("Model info", "模型资料", "モデル情報"), <>
         <tr><th scope="row">{t("Maker", "厂商", "開発元")}</th>{sides.map(m => <td key={m.id}>{m.maker}</td>)}</tr>
@@ -78,7 +93,7 @@ export function ComparisonResults({ data, lang, a, b }: {
           <td key={m.id}><a href={safeUrl(m.source)}>{m.id}</a></td>)}</tr>
         <tr><th scope="row">{t("Release", "发布日期", "公開日")}</th>{sides.map(m => <td key={m.id}>{m.releaseDate ?? "—"}</td>)}</tr>
       </>)}
-    <h2>{t("API prices", "API 标价", "API 料金")}</h2>
+    <h2 id="list">{t("API prices", "API 标价", "API 料金")}</h2>
     {api.some(Boolean) ? table(t("Per 1M tokens", "每百万 token", "100万トークンあたり"), <>
       {apiRows.map(([key, label]) => <tr key={key}><th scope="row">{label}</th>
         {api.map((ref, i) => <td key={i}>{ref ? formatApiAmount(ref.variant.rates[key], ref.variant.currency) : "—"}</td>)}</tr>)}
@@ -87,7 +102,7 @@ export function ComparisonResults({ data, lang, a, b }: {
           {apiPriceScope(ref.variant, lang)}</a></small> : "—"}</td>)}</tr>
     </>) : <p>{t("No API prices recorded for these models.", "两款模型均未收录 API 标价。", "両モデルの API 料金は未収録です。")}</p>}
 
-    <h2>{t("Leaderboards", "榜单成绩", "評価スコア")}</h2>
+    <h2 id="bench">{t("Leaderboards", "榜单成绩", "評価スコア")}</h2>
     <p>{boards.length ? t("Highest score per current board. Configurations can differ.", "每个当前榜单取最高分，评测配置可能不同。", "各現行評価の最高スコアです。設定は異なる場合があります。")
       : t("No shared leaderboard in the current data.", "当前收录的榜单中没有两者共同的成绩。", "現在のデータに共通の評価はありません。")}</p>
     {boardIds.length > 0 && table(t("Leaderboard", "榜单", "評価"), boardIds.map(id => {
@@ -100,7 +115,16 @@ export function ComparisonResults({ data, lang, a, b }: {
       </tr>;
     }))}
 
-    <h2>{t("Subscription costs", "订阅成本", "サブスクリプション料金")}</h2>
+    {snapshots.length > 0 && <details className="pair-archive">
+      <summary>{t("Historical scores", "历史榜单成绩", "過去の評価")} · {snapshots.length}</summary>
+      {table(t("Snapshot", "历史快照", "履歴"), snapshots.map(({ board, runs }) =>
+        <tr key={board}><th scope="row">{data.boards[board].name.replace(/ — snapshot .*/, "")}
+          <small>{data.boards[board].snapshot}</small></th>
+          {runs.map(run => <td key={run.model}>{score(run, false)}</td>)}
+        </tr>))}
+    </details>}
+
+    <h2 id="plans">{t("Subscription costs", "订阅成本", "サブスクリプション料金")}</h2>
     <p>{plans.length ? t("Lowest recorded rate per plan, in USD per 1M tokens. Ratios require matching workloads.",
       "每个套餐取最低记录单价，单位为美元/百万 token。仅在负载口径一致时计算倍数。",
       "各プランの最低記録単価（米ドル/100万トークン）。同じ負荷条件の場合のみ倍率を表示します。")
@@ -127,7 +151,19 @@ export function ComparisonResults({ data, lang, a, b }: {
         {ps.map(p => <p key={p.id}><a href={planPagePath(p.channel, p.plan_id, lang)}>{planName(p)}</a><br/>{cost(p)}</p>)}
       </div>)}</div>
     </details>}
+    <h2 id="basis">{t("How to read the comparison", "如何理解这些数据", "比較データの見方")}</h2>
     <p>{t("A dash means no recorded value. Green marks a higher score or a lower comparable cost.",
       "横线表示暂无数据。绿色表示该项分数较高或同口径成本较低。", "横線は未収録です。緑色はより高いスコアまたは同条件での安い単価です。")}</p>
+    {workloads.size > 0 && <>
+      <p>{t("Monthly allowances assume full use of the plan. Actual costs depend on usage, caching and output volume.",
+        "月额度按充分使用套餐估算，实际成本取决于使用率、缓存命中率和输出量。",
+        "月間枠は使い切った場合の値です。実際の費用は利用率、キャッシュ率、出力量に左右されます。")}</p>
+      {[...workloads].map(([key, p]) => <p key={key}>{workloadLine(p, data.conventions, lang)}</p>)}
+    </>}
+    <p><a href={methodologyPath(lang)}>{t("Methodology and sources", "计算方法与来源", "計算方法と出典")}</a>
+      {sides.every(m => m.points.length) && <> · <a href={explorerPath(lang, selection)}>
+        {t("View both on the price–capability chart", "在价格与能力图中查看两者", "価格と性能のグラフで確認")}
+      </a></>}
+    </p>
   </div>;
 }
