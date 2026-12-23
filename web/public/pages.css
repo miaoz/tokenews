@@ -973,3 +973,13 @@ ul.note {
 .static-page .method-grid p {
   margin-bottom: 12px;
 }
+
+.static-page .compare-action {
+  display: inline-block;
+  padding: 8px 14px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-s);
+  font-size: 14px;
+  font-weight: 600;
+}

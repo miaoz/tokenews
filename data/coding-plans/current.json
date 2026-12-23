@@ -13924,6 +13924,66 @@
         "zh": "Fast 加速",
         "ja": "Fast"
       }
+    },
+    {
+      "plan": "opencode_go",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "kimi-k3.2-flash",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/docs/console/go",
+      "identityNote": {
+        "en": "Monthly caps from the Go catalog. Teams is per member.",
+        "zh": "按 Go 目录列明的月额度换算，Teams 按成员计。",
+        "ja": "Go の月間枠で換算。Teams はメンバー単位。"
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006,
+        "cacheWrite": 0.3
+      },
+      "monthlyCreditsUsd": 15
+    },
+    {
+      "plan": "opencode_go_plus",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "kimi-k3.2-flash",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/docs/console/go",
+      "identityNote": {
+        "en": "Monthly caps from the Go catalog. Teams is per member.",
+        "zh": "按 Go 目录列明的月额度换算，Teams 按成员计。",
+        "ja": "Go の月間枠で換算。Teams はメンバー単位。"
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006,
+        "cacheWrite": 0.3
+      },
+      "monthlyCreditsUsd": 60
+    },
+    {
+      "plan": "opencode_go_teams",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "kimi-k3.2-flash",
+      "checkedAt": "2026-12-22",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/docs/console/go",
+      "identityNote": {
+        "en": "Monthly caps from the Go catalog. Teams is per member.",
+        "zh": "按 Go 目录列明的月额度换算，Teams 按成员计。",
+        "ja": "Go の月間枠で換算。Teams はメンバー単位。"
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006,
+        "cacheWrite": 0.3
+      },
+      "monthlyCreditsUsd": 20
     }
   ],
   "legacyPlanIds": [
@@ -14175,12 +14235,12 @@
       "models": [
         "crux-alpha"
       ],
-      "status": "promotion-expired",
-      "source": "https://commandcode.ai/docs/resources/pricing-limits",
+      "status": "temporary-free",
+      "source": "https://commandcode.ai/docs/resources/pricing-limits#crux-alpha-free",
       "note": {
-        "en": "The free preview ended at 00:00 UTC on Dec 22. The free endpoint has left the CLI catalog.",
-        "zh": "免费预览于 12 月 22 日 UTC 零点结束，免费端点已从 CLI 目录移除。",
-        "ja": "無料プレビューは12月22日 UTC 0時に終了。無料版は CLI 一覧から削除されました。"
+        "en": "The free preview is back through January 5 at 00:00 UTC, up to 1,000 requests a day. Monthly token volume is unspecified.",
+        "zh": "免费预览已恢复，至 2027 年 1 月 5 日 UTC 00:00，每日最多 1,000 次请求。没有固定月 token 额度。",
+        "ja": "無料プレビューが再開。2027年1月5日 00:00 UTC まで1日最大1,000リクエスト。月間トークン枠は未公表です。"
       },
       "checkedAt": "2026-12-22"
     },
@@ -14482,11 +14542,14 @@
         "deepseek-v4-flash-0731",
         "deepseek-v4-pro",
         "muse-spark-1.2",
-        "minimax-m2.7"
+        "minimax-m2.7",
+        "glm-5.2-fast",
+        "nemotron-3-ultra",
+        "deepseek-v4.1-flash"
       ],
       "status": "deprecated",
       "source": "https://docs.factory.com/models.md",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-22",
       "note": {
         "en": "Factory marks these models as deprecated. They remain available for now. No removal date is specified.",
         "zh": "Factory 已将这些模型标为弃用，目前仍可调用，尚未列明下线日期。",
@@ -14834,6 +14897,34 @@
         "en": "OpenCode flags regional restrictions for Grok 4.7. The two context bands share one monthly cap. Above 200,000 tokens the input, cache read and output rates double.",
         "zh": "OpenCode 已将 Grok 4.7 标记为有地区限制。两个上下文档位共用月额度，超过 20 万 token 后输入、缓存读和输出单价均翻倍。",
         "ja": "OpenCode では Grok 4.7 に地域制限があります。両区分の月枠は共通で、20万トークンを超えると入力・キャッシュ読込・出力単価が2倍になります。"
+      }
+    },
+    {
+      "channel": "OpenCode",
+      "models": [
+        "kimi-k3.2-flash"
+      ],
+      "status": "available",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "checkedAt": "2026-12-22",
+      "note": {
+        "en": "Kimi K3.2 Flash monthly credits are $15 on Go, $60 on Go Plus and $20 per member on Go Teams.",
+        "zh": "Kimi K3.2 Flash 每月可用额度为 Go 15 美元、Go Plus 60 美元、Go Teams 每人 20 美元。",
+        "ja": "Kimi K3.2 Flash の月間枠は Go が15ドル、Go Plus が60ドル、Go Teams がメンバーあたり20ドルです。"
+      }
+    },
+    {
+      "channel": "Command Code",
+      "models": [
+        "subq-snap-1.3"
+      ],
+      "status": "not-comparable",
+      "checkedAt": "2026-12-22",
+      "source": "https://commandcode.ai/docs/reference/cli/models",
+      "note": {
+        "en": "Snap 1.3 is a decision model for headless and API use. It is absent from the interactive model selector.",
+        "zh": "Snap 1.3 是用于无界面调用和 API 的决策模型，交互式模型选择器不提供该选项。",
+        "ja": "Snap 1.3 はヘッドレス実行と API 向けの意思決定モデルで、対話用モデル一覧には表示されません。"
       }
     }
   ],

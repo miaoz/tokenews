@@ -1,4 +1,4 @@
-import type { Configuration, Point } from "./types";
+import type { Configuration, Point, SiteData } from "./types";
 
 // Curated comparisons only. A data sync must still leave each pair with a
 // comparable subscription and three shared leaderboard snapshots.
@@ -124,7 +124,7 @@ const COMPARABLE_PLAN_ALIASES: Record<string, string> = {
   claude_max_estimate: "claude_max_5x",
   claude_ultra_estimate: "claude_max_20x",
 };
-const sharedPlanKey = (p: Point) => COMPARABLE_PLAN_ALIASES[p.plan_id] ?? p.plan_id;
+export const sharedPlanKey = (p: Point) => COMPARABLE_PLAN_ALIASES[p.plan_id] ?? p.plan_id;
 
 /** Works with the static generator's model aggregates without copying data or
  * mixing leaderboard versions. Throws before publication if a pair gets thin.
@@ -142,38 +142,81 @@ export function buildComparisons<T extends ComparisonModel>(
     const b = models.get(idb);
     if (!a || !b) throw new Error(`Comparison names a model not in the dataset: ${!a ? ida : idb}`);
 
-    const subscriptions = (m: T) => m.points.filter((p) => p.billing === "subscription");
-    const aa = subscriptions(a);
-    const bb = subscriptions(b);
-    const cheapest = (ps: Point[]) => ps.slice().sort((x, y) => x.real_usd_per_mtok - y.real_usd_per_mtok || x.id.localeCompare(y.id))[0];
-    const plans = [...new Set(aa.map(sharedPlanKey))]
-      .filter((id) => bb.some((p) => sharedPlanKey(p) === id))
-      .map((id) => {
-        const pa = cheapest(aa.filter((p) => sharedPlanKey(p) === id));
-        const pb = cheapest(bb.filter((p) => sharedPlanKey(p) === id));
-        if (pa.channel !== pb.channel || pa.price_usd == null || pb.price_usd == null ||
-          !Number.isFinite(pa.price_usd) || pa.price_usd < 0 || pa.price_usd !== pb.price_usd)
-          throw new Error(`Shared plan ${id} has inconsistent provider or monthly fees`);
-        return { a: pa, b: pb, win: compareTokenCosts(pa, pb) };
-      })
-      .sort((x, y) => x.a.price_usd! - y.a.price_usd! || sharedPlanKey(x.a).localeCompare(sharedPlanKey(y.a)));
-    const boards = a.benchmarks.flatMap((x) => {
-      const y = b.benchmarks.find((z) => z.board === x.board);
-      if (!y) return [];
-      if (![x.best.score, y.best.score].every(Number.isFinite)) throw new Error(`Invalid score on ${x.board}`);
-      return [{
-        board: x.board, a: x, b: y,
-        win: { side: x.best.score === y.best.score ? null : x.best.score > y.best.score ? "a" as const : "b" as const, diff: Math.abs(x.best.score - y.best.score) },
-      }];
-    });
-    const comparablePlans = plans.filter((p) => p.win.reason === "comparable");
+    const result = compareModels(a, b, true);
+    const { comparablePlans, boards } = result;
     if (comparablePlans.length < 1 || boards.length < 3)
       throw new Error(`Comparison ${ida} vs ${idb} needs at least 1 comparable subscription and 3 common leaderboards; found ${comparablePlans.length} and ${boards.length}`);
-    const count = (rows: { win: { side: Side | null } }[], side: Side) => rows.filter((r) => r.win.side === side).length;
-    return {
-      a, b, plans, boards, comparablePlans,
-      plansWon: { a: count(comparablePlans, "a"), b: count(comparablePlans, "b") },
-      boardsWon: { a: count(boards, "a"), b: count(boards, "b") },
-    };
+    return result;
+  });
+}
+
+/** User-selected pairs can have no overlap. Only the publishing gate rejects inconsistent fees. */
+export function compareModels<T extends ComparisonModel>(a: T, b: T, strict = false) {
+  if (a.id === b.id) throw new Error("Cannot compare a model to itself");
+  const subscriptions = (m: T) => m.points.filter((p) => p.billing === "subscription");
+  const aa = subscriptions(a);
+  const bb = subscriptions(b);
+  const cheapest = (ps: Point[]) => ps.slice().sort((x, y) => x.real_usd_per_mtok - y.real_usd_per_mtok || x.id.localeCompare(y.id))[0];
+  const plans = [...new Set(aa.map(sharedPlanKey))]
+    .filter((id) => bb.some((p) => sharedPlanKey(p) === id))
+    .flatMap((id) => {
+      const pa = cheapest(aa.filter((p) => sharedPlanKey(p) === id));
+      const pb = cheapest(bb.filter((p) => sharedPlanKey(p) === id));
+      if (pa.channel !== pb.channel || pa.price_usd == null || pb.price_usd == null ||
+        !Number.isFinite(pa.price_usd) || pa.price_usd < 0 || pa.price_usd !== pb.price_usd) {
+        if (!strict) return [];
+        throw new Error(`Shared plan ${id} has inconsistent provider or monthly fees`);
+      }
+      return [{ a: pa, b: pb, win: compareTokenCosts(pa, pb) }];
+    })
+    .sort((x, y) => x.a.price_usd! - y.a.price_usd! || sharedPlanKey(x.a).localeCompare(sharedPlanKey(y.a)));
+  const boards = a.benchmarks.flatMap((x) => {
+    const y = b.benchmarks.find((z) => z.board === x.board);
+    if (!y) return [];
+    if (![x.best.score, y.best.score].every(Number.isFinite)) throw new Error(`Invalid score on ${x.board}`);
+    return [{
+      board: x.board, a: x, b: y,
+      win: { side: x.best.score === y.best.score ? null : x.best.score > y.best.score ? "a" as const : "b" as const, diff: Math.abs(x.best.score - y.best.score) },
+    }];
+  });
+  const comparablePlans = plans.filter((p) => p.win.reason === "comparable");
+  const count = (rows: { win: { side: Side | null } }[], side: Side) => rows.filter((r) => r.win.side === side).length;
+  return {
+    a, b, plans, boards, comparablePlans,
+    plansWon: { a: count(comparablePlans, "a"), b: count(comparablePlans, "b") },
+    boardsWon: { a: count(boards, "a"), b: count(boards, "b") },
+  };
+}
+
+export type CatalogModel = NonNullable<SiteData["models"]>[number];
+
+export function comparisonModel(data: SiteData, model: CatalogModel) {
+  const points = data.points.filter(p => p.model === model.id);
+  const best = new Map<string, Configuration>();
+  for (const run of data.configurations) {
+    if (run.model !== model.id || !Number.isFinite(run.score)) continue;
+    if (run.score > (best.get(run.board)?.score ?? -Infinity)) best.set(run.board, run);
+  }
+  const benchmarks = (data.currentBoards ?? Object.keys(data.boards)).flatMap(board =>
+    best.has(board) ? [{ board, best: best.get(board)! }] : []);
+  return { ...model, points, benchmarks };
+}
+
+export function readPair(search: string, catalog: CatalogModel[]): [string, string] {
+  const params = new URLSearchParams(search);
+  const valid = (id: string | null) => id && catalog.some(m => m.id === id) ? id : "";
+  if (!params.has("a") && !params.has("b"))
+    return [valid("gpt-6.3-astra"), valid("claude-opus-5.6")];
+  const a = valid(params.get("a"));
+  const b = valid(params.get("b"));
+  return [a, b === a ? "" : b];
+}
+
+const normalize = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
+export function searchModels(catalog: CatalogModel[], query: string, exclude: string) {
+  const terms = query.trim().split(/\s+/).map(normalize);
+  return catalog.filter(m => {
+    const text = normalize([m.name, m.id, m.maker].join(" "));
+    return m.id !== exclude && terms.every(term => text.includes(term));
   });
 }

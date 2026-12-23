@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { buildComparisons, compareTokenCosts } from "./comparisons";
-import { comparePagePath } from "./pageLinks";
+import { buildComparisons, compareTokenCosts, compareModels, comparisonModel, readPair, searchModels } from "./comparisons";
+import { comparePagePath, customComparePath } from "./pageLinks";
 import type { Point, SiteData } from "./types";
 
 const data: SiteData = JSON.parse(readFileSync(new URL("../public/data/site.json", import.meta.url), "utf8"));
@@ -118,4 +118,45 @@ test("Equivalent upstream and reviewed estimate plan IDs pair on matching fee, c
   assert.ok(Math.abs(c.plans[0].win.ratio! - 2) < 1e-12);
   const badFee = [point({ id: "estimate:google-ai-pro:b", plan_id: "google_ai_pro_estimate", channel: "Google", model: "b", price_usd: 20, workload: "gemini" })];
   assert.throws(() => buildComparisons(models(aa, badFee), pair), /inconsistent provider or monthly fees/);
+});
+
+test("Interactive comparisons accept disjoint coverage and skip conflicting fees", () => {
+  const sparse = models(undefined, [point({ model: "b", price_usd: 30 })]);
+  const a = sparse.get("a")!, b = sparse.get("b")!;
+  b.benchmarks = b.benchmarks.slice(1);
+  const result = compareModels(a, b);
+  assert.equal(result.plans.length, 0);
+  assert.equal(result.boards.length, 2);
+  assert.equal(result.boardsWon.a, 1);
+  assert.equal(result.boardsWon.b, 0);
+  assert.throws(() => compareModels(a, a), /itself/);
+  const empty = compareModels(a, { ...b, points: [], benchmarks: [] });
+  assert.deepEqual(empty.plans, []);
+  assert.deepEqual(empty.boards, []);
+});
+
+test("Interactive pairs preserve order, reject unknown and duplicate IDs, and search the full catalog", () => {
+  const catalog = data.models!;
+  const id = "kimi-k3.2-flash", other = "gpt-6.3-astra";
+  for (const lang of ["en", "zh", "ja"] as const) {
+    const url = new URL(customComparePath(lang, id, other), "https://tokenews.xyz");
+    assert.deepEqual(readPair(url.search, catalog), [id, other]);
+  }
+  assert.deepEqual(readPair("?a=" + id + "&b=" + id, catalog), [id, ""]);
+  assert.deepEqual(readPair("?a=unknown&b=" + id, catalog), ["", id]);
+  assert.equal(searchModels(catalog, "KIMI K32 Flash", other)[0].id, id);
+  assert.equal(searchModels(catalog, "openai astra", other).some(m => m.id === other), false);
+  assert.ok(searchModels(catalog, "OpenAI", id).some(m => m.id === other));
+  assert.equal(searchModels(catalog, "", other).length, catalog.length - 1);
+});
+
+test("Current scores survive missing prices, retain flags and never mix board versions", () => {
+  const model = data.models![0];
+  const base = { ...data.configurations[0], model: model.id, board: "current" };
+  const best = { ...base, score: 2, score_is_preliminary: true, fallback_enabled: true };
+  const site = { ...data, points: [], currentBoards: ["current"],
+    configurations: [{ ...base, score: 1 }, best, { ...base, board: "archive", score: 3 }] };
+  const unpriced = comparisonModel(site, model);
+  assert.deepEqual(unpriced.points, []);
+  assert.deepEqual(unpriced.benchmarks, [{ board: "current", best }]);
 });

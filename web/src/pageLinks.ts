@@ -55,6 +55,13 @@ export const modelPagePath = (model: string, lang: Lang): string =>
 
 export const compareIndexPath = (lang: Lang): string => `${prefix(lang)}/compare/`;
 
+export const customComparePath = (lang: Lang, a: string, b = ""): string => {
+  const query = new URLSearchParams();
+  if (a) query.set("a", a);
+  if (b) query.set("b", b);
+  return compareIndexPath(lang) + (query.size ? `?${query}` : "");
+};
+
 /** Stable for both naming orders, including after the curated list is edited. */
 export const comparePagePath = (a: string, b: string, lang: Lang): string =>
   `${compareIndexPath(lang)}${[pageSlug(a), pageSlug(b)].sort().join("-vs-")}/`;

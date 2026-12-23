@@ -1,0 +1,149 @@
+#model-comparison {
+  margin: 24px 0 42px;
+  min-height: 150px;
+  overflow-wrap: anywhere;
+}
+.pair-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+.pair-choice {
+  width: 100%;
+  height: 100%;
+  justify-content: space-between;
+  padding: 16px 20px;
+  text-align: left;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-m);
+  box-shadow: var(--shadow-1);
+}
+.pair-choice:hover, .pair-choice:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.pair-choice small {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+.pair-choice strong {
+  display: block;
+  margin-top: 6px;
+  font-size: clamp(17px, 2.1vw, 24px);
+  letter-spacing: -0.02em;
+}
+.pair-choice svg { flex: none; color: var(--muted); }
+.pair-swap {
+  grid-column: 2;
+  grid-row: 1;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+}
+.pair-tools, .pair-meta, .model-picker header, .model-picker label, #model-options [role=option] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pair-tools, .pair-meta {
+  flex-wrap: wrap;
+  font-size: 14px;
+  margin: 12px 0;
+}
+.pair-tools button { margin-left: auto; }
+.pair-url { width: 100%; background: var(--surface); }
+.pair-meta {
+  padding: 12px 0;
+  border-block: 1px solid var(--line);
+  column-gap: 28px;
+}
+.pair-meta b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.pair-results h2 { margin: 30px 0 10px; }
+.pair-results p { color: var(--ink-2); font-size: 14px; }
+.pair-results table { table-layout: fixed; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.pair-results table thead th {
+  white-space: normal;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--ink-2);
+  font: 600 14px/1.4 var(--font-sans);
+}
+.pair-results table thead th:first-child { width: 28%; }
+.pair-results table tbody th { min-width: 0; }
+.pair-results table small, .pair-results details small {
+  display: block;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.45;
+  margin-top: 3px;
+  color: var(--muted);
+}
+.pair-results table small a { color: var(--ink-2); }
+.pair-results .better { color: var(--accent); }
+.pair-results details { max-width: none; margin-block: 14px; }
+.pair-results details > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.pair-results details p { margin-top: 12px; }
+.pair-results .table-wrap { margin-bottom: 14px; }
+
+body:has(.model-picker[open]) { overflow: hidden; }
+.model-picker {
+  margin: auto;
+  width: min(520px, 92vw);
+  padding: 0;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+}
+.model-picker::backdrop { background: rgb(12 22 21 / 40%); }
+.model-picker > div { padding: 16px; }
+.model-picker header, #model-options [role=option] { justify-content: space-between; }
+.model-picker label {
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-s);
+  padding: 9px 12px;
+  margin: 12px 0;
+}
+.model-picker input {
+  background: transparent;
+  font-size: 16px;
+  border: 0;
+  outline: none;
+  min-width: 0;
+  flex: 1;
+}
+#model-options {
+  height: min(47dvh, 400px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+#model-options [role=option] {
+  cursor: pointer;
+  padding: 10px;
+  border-radius: var(--radius-s);
+  font-weight: 500;
+}
+#model-options .active { background: var(--accent-soft); color: var(--accent); }
+#model-options [role=option]:hover { background: var(--surface-3); }
+#model-options svg { vertical-align: middle; margin-left: 6px; }
+#model-options small { color: var(--muted); text-align: right; }
+@media (max-width: 640px) {
+  .pair-bar { gap: 4px; }
+  .pair-choice { padding: 12px 9px; gap: 2px; }
+  .pair-choice svg { width: 13px; }
+  .pair-choice small { font-size: 12px; }
+  .pair-swap { width: 34px; height: 34px; }
+  .pair-tools, .pair-results .pair-meta { font-size: 12px; gap: 8px; }
+  .pair-results table thead th, .pair-results table tbody :is(th,td) {
+    padding: 9px 6px;
+    font-size: 13px;
+  }
+  .pair-results table small { font-size: 12px; }
+}

@@ -13,6 +13,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import sharp from "sharp";
 import {
   compareIndexPath,
+  customComparePath,
   comparePagePath,
   explorerPath,
   makerPagePath,
@@ -78,6 +79,7 @@ const OG = {
 const data = JSON.parse(
   await readFile(path.join(root, "public/data/site.json"), "utf8"),
 );
+const compareEntry = JSON.parse(await readFile(path.join(dist, ".vite/manifest.json"), "utf8"))["src/compare-entry.tsx"];
 const updated = data.conventions.updatedAt || data.generatedAt;
 const pageUpdates = new Map();
 const pageFingerprints = new Map();
@@ -691,6 +693,9 @@ ${news.length ? `<link rel="alternate" type="application/rss+xml" title="${SITE_
 ${FONT_PRELOAD}
 <link rel="stylesheet" href="${appCss}" />
 <link rel="stylesheet" href="/pages.css" />
+${urlPath === U.compares(lang) ? `<link rel="preload" href="/data/explorer.json" as="fetch" crossorigin />
+${compareEntry.css.map(file => `<link rel="stylesheet" href="/${file}" />`).join("")}
+<script type="module" src="/${compareEntry.file}"></script>` : ""}
 <meta property="og:type" content="${ogType}" />
 <meta property="og:site_name" content="${NAME[lang]}" />
 <meta property="og:title" content="${esc(title)}" />
@@ -1171,6 +1176,7 @@ function modelPage(m, lang) {
   };
 
   const body = `
+<p><a class="compare-action" href="${esc(customComparePath(lang, m.id))}">${t("Compare with another model", "与其他模型对比", "他のモデルと比較")} ↗</a></p>
 <p class="answer">${esc(answer)}${listSentence ? " " + esc(listSentence) : ""}${benchSentence ? " " + esc(benchSentence) : ""}</p>
 ${overview(
   t("Overview", "概览", "概要"),
@@ -1865,6 +1871,7 @@ ${v.score_low != null && v.score_high != null ? `<small class="block">${t("Repor
   const cmpNews = news.filter((x) => x.models.includes(a.id) || x.models.includes(b.id));
 
   const body = `
+<p><a class="compare-action" href="${esc(customComparePath(lang, a.id, b.id))}">${t("Change either model", "更换对比模型", "比較モデルを変更")} ↗</a></p>
 <p class="answer">${esc(priceSentence)} ${esc(boardSentence)}</p>
 ${overview(
   t("Overview", "概览", "概要"),
@@ -2224,7 +2231,8 @@ function indexPage({ lang, section, paths, title, description, keywords, kicker,
     kicker: `${tr(lang, "Directory", "目录", "ディレクトリ")} · ${esc(kicker)}`,
     h1,
     lead: esc(lead),
-    body: table(caption, head, rows, sorting),
+    body: (section === "compare" ? `<div id="model-comparison" data-lang="${lang}"><noscript>${tr(lang, "Enable JavaScript to pick two models.", "开启 JavaScript 即可自选两个模型。", "モデル選択には JavaScript が必要です。")}</noscript></div>
+<h2 id="featured">${tr(lang, "Featured comparisons", "热门对比", "注目の比較")}</h2>` : "") + table(caption, head, rows, sorting),
     crumbs: [
       [NAME[lang], U.home(lang)],
       [h1, urlPath],
@@ -2408,28 +2416,21 @@ const comparesIndex = (lang) => {
     lang,
     section: "compare",
     paths: { en: U.compares("en"), zh: U.compares("zh"), ja: U.compares("ja") },
-    title: t(
-      `AI Model Comparisons (${comparisons.length} Pairs)`,
-      `AI 模型对比（${comparisons.length} 组）`,
-      `AIモデル徹底比較（${comparisons.length}組）`,
-    ),
-    description: clip(
-      t(
-        `Explore ${comparisons.length} AI model comparisons — GPT-6.2 vs Gemini 4, Claude vs GPT, Kimi vs Qwen, DeepSeek vs GLM — across shared subscriptions and leaderboards.`,
-        `精选 ${comparisons.length} 组热门 AI 模型深度对比，覆盖 GPT-6.2 对 Gemini 4、Claude 对 GPT、Kimi 对通义千问、DeepSeek 对 GLM 等组合：在共同订阅套餐的同口径负载与共同独立榜单上逐项比较真实每百万 token 单价、可用额度、榜单分数与可追溯来源。`,
-        `GPT-6.2 対 Gemini 4、Claude 対 GPT、Kimi 対 Qwen、DeepSeek 対 GLM など厳選 ${comparisons.length} 組の AI モデル比較：共通サブスクリプションの同一正規化負荷での実質100万トークン単価、月間利用枠、共通リーダーボード成績を出典付きで比較。`,
-      ),
-      lang,
+    title: t("Compare any two AI models", "AI 模型对比 · 自选任意两个模型", "AIモデル比較 · 任意の2モデルを選択"),
+    description: t(
+      `Choose any two of ${modelList.length} AI models. Compare API prices, subscription costs, monthly tokens and current leaderboard scores. Share a link to your selection.`,
+      `从 ${modelList.length} 个 AI 模型中任选两个，按名称或厂商搜索，查看 API 标价、订阅套餐每百万 token 成本、月额度及独立榜单成绩，复制对比链接即可分享。每个榜单可查看评测配置和来源，订阅单价仅在相同负载下计算价格倍数，也可浏览已整理的热门模型对比。`,
+      `${modelList.length} 件の AI モデルから任意の2つを選択。API 料金、サブスクリプション単価、月間枠と最新の評価スコアを比較し、リンクで共有できます。モデル名や開発元で検索し、各評価の設定と出典を確認できます。単価の倍率は同じ負荷条件のプランに限って算出します。`,
     ),
     keywords: [t("AI model comparison", "AI 模型对比", "AIモデル比較"), t("LLM comparison", "大模型对比", "LLM比較"), ...comparisons.map(compareName)],
-    kicker: t(plural(comparisons.length, "comparison"), `${comparisons.length} 组对比`, `${comparisons.length} 組の比較`),
-    h1: t("AI model comparisons", "AI 模型对比", "AIモデル比較"),
+    kicker: t(`${modelList.length} models`, `${modelList.length} 个模型`, `${modelList.length} モデル`),
+    h1: t("Compare AI models", "AI 模型对比", "AIモデル比較"),
     lead: t(
-      "Curated model pairs with shared subscriptions and leaderboard snapshots. Compare token costs under matching workloads, inspect the recorded allowances, and follow each benchmark's configuration and evidence. Click a column heading to sort.",
-      "精选具有共同订阅套餐和榜单快照的模型组合：在相同负载下比较单价，查看记录的额度，并追溯每项成绩的配置与证据；点击表头可切换排序。",
-      "共通のサブスクリプションおよびリーダーボードスナップショットを持つ注目モデルのペアを比較しています。同一ワークロードでの単価・利用枠・評価設定と根拠を確認でき、列見出しクリックで並べ替え可能です。",
+      "Choose any two models to compare API prices, subscription allowances and benchmark scores.",
+      "点击下方模型名即可搜索和更换，比较 API 标价、订阅额度和榜单成绩。",
+      "任意の2モデルを選び、API 料金、月間利用枠、評価スコアを比較できます。",
     ),
-    caption: t("Comparisons · click a column heading to sort", "全部对比 · 点击表头切换排序", "モデル比較 · 見出しクリックで並べ替え"),
+    caption: t("Featured pairs · click a column heading to sort", "热门组合 · 点击表头排序", "注目の組み合わせ · 見出しクリックで並べ替え"),
     head: [t("Comparison", "对比", "比較"), t("Makers", "厂商", "開発元"), t("Shared subscriptions", "共同订阅", "共通サブスク"), t("Matching workloads", "同口径套餐", "同一ワークロード"), t("Shared leaderboards", "共同榜单", "共通リーダーボード")],
     rows: comparisons.map((c) => [
       compareLink(c, lang),

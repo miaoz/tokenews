@@ -48,6 +48,11 @@ const firstColumnLinks = (sectionHtml) => {
 };
 
 for (const [url, { file, html }] of pages) {
+  if (/^\/(?:zh\/|ja\/)?compare\/$/.test(url)) {
+    const entry = html.match(/<script type="module" src="\/(assets\/compare-[^"]+\.js)"/)?.[1];
+    if (!html.includes('id="model-comparison"') || !entry || !existsSync(path.join(dist, entry)))
+      fail(file, "missing interactive comparison");
+  }
   if (SORTABLE_LIST_PAGES.has(url) && !html.includes("<table data-sortable>")) fail(file, "directory page missing sortable table");
   if (html.includes("data-sortable") && !html.includes('<script src="/table-sort.js" defer></script>'))
     fail(file, "sortable page missing /table-sort.js");
@@ -123,7 +128,7 @@ for (const [url, { file, html }] of pages) {
       continue;
     }
     const [target, anchor] = href.split("#");
-    const resolved = target === "" ? url : target;
+    const resolved = target === "" ? url : target.split("?")[0];
     if (!resolved.startsWith("/")) continue;
     if (resolved.endsWith("/")) {
       const page = pages.get(resolved);
@@ -248,6 +253,8 @@ if (existsSync(path.join(dist, "_redirects"))) {
 for (const [url, { file, html }] of pages) {
   if (!/^(\/(?:zh|ja))?\/compare\/[^/]+\/$/.test(url)) continue;
   const [a, b] = url.split("/").at(-2).split("-vs-");
+  if (!html.includes('class="compare-action"') || !html.includes('/compare/?a=') || !html.includes('&amp;b='))
+    fail(file, "missing prefilled custom comparison");
   const reverse = url.replace(`${a}-vs-${b}/`, `${b}-vs-${a}/`);
   for (const alias of [reverse, reverse.slice(0, -1)])
     if (redirects.get(alias) !== url) fail(file, `missing reverse redirect ${alias}`);
@@ -276,6 +283,7 @@ for (const model of siteData.models ?? []) {
     const p = pages.get(url);
     if (!p) { fail(url, "catalog model page missing"); continue; }
     if (!pages.get(`${prefix}/models/`)?.html.includes(`href="${url}"`)) fail(url, "missing from model directory");
+    if (!p.html.includes(`href="${prefix}/compare/?a=${encodeURIComponent(model.id)}"`)) fail(url, "missing custom comparison link");
     if (!priced) {
       if (/unmetered on every channel|所有渠道均不计额度|すべてのチャネルで上限なし/.test(p.html)) fail(url, "missing price misrepresented as unmetered");
       if (p.html.includes(`lock=${encodeURIComponent(`model:${model.id}`)}`)) fail(url, "unpriced model links to empty price chart");
