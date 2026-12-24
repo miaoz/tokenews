@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-24",
+  "reviewedAt": "2026-12-24T09:45:00.000Z",
+  "sources": [
+    "https://opencode.ai/inference/go/v1/models",
+    "https://opencode.ai/docs/console/go",
+    "https://x.com/opencode/status/2135888736705753373",
+    "https://x.com/opencode/status/2135888021639794691",
+    "https://commandcode.ai/models/hy4-1-flash",
+    "https://commandcode.ai/docs/reference/cli/models",
+    "https://commandcode.ai/docs/plans/go",
+    "https://commandcode.ai/docs/plans/goat",
+    "https://commandcode.ai/docs/plans/pro",
+    "https://commandcode.ai/docs/plans/max",
+    "https://commandcode.ai/docs/resources/pricing-limits",
+    "https://x.com/CommandCodeAI/status/2135874868642202053",
+    "https://x.com/CommandCodeAI/status/2135653888464236959",
+    "https://ollama.com/pricing#model-pricing",
+    "https://ollama.com/library/nemotron-3.5-super",
+    "https://docs.factory.com/models.md"
+  ],
+  "decisions": [
+    {
+      "channel": "OpenCode",
+      "models": ["subq-savant-1.4", "subq-savant-1.5"],
+      "action": "added-paid-entries",
+      "summary": "Added paid subq-savant-1.4 and subq-savant-1.5 across OpenCode Go ($30), Go Plus ($120), and Go Teams ($35 per member) at $0.10 input / $0.01 cache read / $0.50 output. Both carry regional restrictions and 30-day retention (not ZDR). Marked the retired subq-savant-1.4-free promotion as expired."
+    },
+    {
+      "channel": "OpenCode",
+      "models": ["hy4-flash", "hy4.1-flash"],
+      "action": "held-version-unverified",
+      "summary": "Display name moved from 'Hy4 flash' to 'Hy4.1 flash', but the API endpoint id ('hy4-flash'), canonical_id ('tencent/hy4-flash'), and last_updated ('2026-11-30') are unchanged. Existing rows remain mapped to hy4-flash pending explicit checkpoint confirmation."
+    },
+    {
+      "channel": "Command Code",
+      "models": ["hy4.1-flash"],
+      "action": "added-entries",
+      "summary": "Added tencent/hy4.1-flash (released Dec 24, 2026; $0.07/$0.003/$0.281) across Go ($6), GOAT ($15), Pro ($25), Max 10x ($150), and Max 20x ($300)."
+    },
+    {
+      "channel": "Command Code",
+      "models": ["deepseek-v4.1-flash-1214"],
+      "action": "added-fast-1214-pairs",
+      "summary": "Command Code now labels deepseek/deepseek-v4.1-flash-fast explicitly as 'DeepSeek V4.1 Flash Fast 1214 (latest)'. Added paired off-peak ($0.16/$0.016/$0.58) and peak ($0.32/$0.032/$1.16) entries across Go ($6), GOAT ($45, replacing upstream command_code_goat::deepseek-v4.1-flash-fast), Pro ($55), Max 10x ($150), and Max 20x ($300). Removed the superseded Nov 4 version-unverified review."
+    },
+    {
+      "channel": "Ollama",
+      "models": ["nemotron-3.5-super-vl"],
+      "action": "added-entries",
+      "summary": "Added nemotron-3.5-super ($0.19 input / $0.025 cache read / $0.63 output) across Ollama Pro ($60), Pro annual ($60), Max ($300), and Team ($1000)."
+    },
+    {
+      "channel": "Factory",
+      "models": ["deepseek-v4.1-flash-1214"],
+      "action": "recorded-availability",
+      "summary": "Recorded DeepSeek V4.1 Flash 1214 at 0.1x consumption multiplier (default high effort). Corresponding Droid Pro/Plus/Max estimates added in data/subscription-estimates/current.json."
+    }
+  ]
+}

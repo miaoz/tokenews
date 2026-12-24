@@ -13984,6 +13984,559 @@
         "cacheWrite": 0.3
       },
       "monthlyCreditsUsd": 20
+    },
+    {
+      "id": "opencode_go::subq-savant-1.4",
+      "plan": "opencode_go",
+      "model": "subq-savant-1.4",
+      "endpoint": "subq-savant-1.4",
+      "checkedAt": "2026-12-24",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://x.com/opencode/status/2135888736705753373",
+      "identityNote": {
+        "en": "Paid OpenCode Go endpoint with regional restrictions and 30-day retention (not ZDR). Replaces the temporary free endpoint.",
+        "zh": "OpenCode Go 付费端点，限部分地区，保留 30 天（非零数据留存），替代临时免费端点。",
+        "ja": "OpenCode Go の有料エンドポイント。地域制限と30日保持（ZDR対象外）があり、一時的な無料版を置き換えます。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 30
+    },
+    {
+      "id": "opencode_go_plus::subq-savant-1.4",
+      "plan": "opencode_go_plus",
+      "model": "subq-savant-1.4",
+      "endpoint": "subq-savant-1.4",
+      "checkedAt": "2026-12-24",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://x.com/opencode/status/2135888736705753373",
+      "identityNote": {
+        "en": "Paid OpenCode Go Plus endpoint with regional restrictions and 30-day retention (not ZDR).",
+        "zh": "OpenCode Go Plus 付费端点，限部分地区，保留 30 天（非零数据留存）。",
+        "ja": "OpenCode Go Plus の有料エンドポイント。地域制限と30日保持（ZDR対象外）があります。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 120
+    },
+    {
+      "id": "opencode_go_teams::subq-savant-1.4",
+      "plan": "opencode_go_teams",
+      "model": "subq-savant-1.4",
+      "endpoint": "subq-savant-1.4",
+      "checkedAt": "2026-12-24",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://x.com/opencode/status/2135888736705753373",
+      "identityNote": {
+        "en": "Paid OpenCode Go Teams endpoint with regional restrictions and 30-day retention (not ZDR). Teams caps are per member.",
+        "zh": "OpenCode Go Teams 付费端点，限部分地区，保留 30 天（非零数据留存）。Teams 额度按成员计。",
+        "ja": "OpenCode Go Teams の有料エンドポイント。地域制限と30日保持（ZDR対象外）があり、枠はメンバー単位です。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 35
+    },
+    {
+      "id": "opencode_go::subq-savant-1.5",
+      "plan": "opencode_go",
+      "model": "subq-savant-1.5",
+      "endpoint": "subq-savant-1.5",
+      "checkedAt": "2026-12-24",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://x.com/opencode/status/2135888736705753373",
+      "identityNote": {
+        "en": "Paid OpenCode Go endpoint with regional restrictions and 30-day retention (not ZDR).",
+        "zh": "OpenCode Go 付费端点，限部分地区，保留 30 天（非零数据留存）。",
+        "ja": "OpenCode Go の有料エンドポイント。地域制限と30日保持（ZDR対象外）があります。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 30
+    },
+    {
+      "id": "opencode_go_plus::subq-savant-1.5",
+      "plan": "opencode_go_plus",
+      "model": "subq-savant-1.5",
+      "endpoint": "subq-savant-1.5",
+      "checkedAt": "2026-12-24",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://x.com/opencode/status/2135888736705753373",
+      "identityNote": {
+        "en": "Paid OpenCode Go Plus endpoint with regional restrictions and 30-day retention (not ZDR).",
+        "zh": "OpenCode Go Plus 付费端点，限部分地区，保留 30 天（非零数据留存）。",
+        "ja": "OpenCode Go Plus の有料エンドポイント。地域制限と30日保持（ZDR対象外）があります。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 120
+    },
+    {
+      "id": "opencode_go_teams::subq-savant-1.5",
+      "plan": "opencode_go_teams",
+      "model": "subq-savant-1.5",
+      "endpoint": "subq-savant-1.5",
+      "checkedAt": "2026-12-24",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://x.com/opencode/status/2135888736705753373",
+      "identityNote": {
+        "en": "Paid OpenCode Go Teams endpoint with regional restrictions and 30-day retention (not ZDR). Teams caps are per member.",
+        "zh": "OpenCode Go Teams 付费端点，限部分地区，保留 30 天（非零数据留存）。Teams 额度按成员计。",
+        "ja": "OpenCode Go Teams の有料エンドポイント。地域制限と30日保持（ZDR対象外）があり、枠はメンバー単位です。"
+      },
+      "rates": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache": 0.01
+      },
+      "monthlyCreditsUsd": 35
+    },
+    {
+      "id": "command_code_go::hy4.1-flash",
+      "plan": "command_code_go",
+      "model": "hy4.1-flash",
+      "endpoint": "tencent/hy4.1-flash",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID matches the Command Code Go plan table (released Dec 24, 2026).",
+        "zh": "按 CLI 型号与 Command Code Go 套餐价表核对（2026 年 12 月 24 日发布）。",
+        "ja": "CLI モデル ID と Command Code Go プラン表を照合（2026年12月24日公開）。"
+      },
+      "rates": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 6
+    },
+    {
+      "id": "command_code_goat::hy4.1-flash",
+      "plan": "command_code_goat",
+      "model": "hy4.1-flash",
+      "endpoint": "tencent/hy4.1-flash",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID matches the Command Code GOAT plan table. Monthly credits are the single-model ceiling.",
+        "zh": "按 CLI 型号与 Command Code GOAT 套餐价表核对。月额度为单独使用该模型的上限。",
+        "ja": "CLI モデル ID と Command Code GOAT プラン表を照合。月枠はこのモデル単独利用時の上限です。"
+      },
+      "rates": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 15
+    },
+    {
+      "id": "command_code_pro::hy4.1-flash",
+      "plan": "command_code_pro",
+      "model": "hy4.1-flash",
+      "endpoint": "tencent/hy4.1-flash",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID matches the Command Code Pro plan table. Monthly credits are the single-model ceiling.",
+        "zh": "按 CLI 型号与 Command Code Pro 套餐价表核对。月额度为单独使用该模型的上限。",
+        "ja": "CLI モデル ID と Command Code Pro プラン表を照合。月枠はこのモデル単独利用時の上限です。"
+      },
+      "rates": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 25
+    },
+    {
+      "id": "command_code_max_10::hy4.1-flash",
+      "plan": "command_code_max_10",
+      "model": "hy4.1-flash",
+      "endpoint": "tencent/hy4.1-flash",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID matches the Command Code Max 10× plan table.",
+        "zh": "按 CLI 型号与 Command Code Max 10× 套餐价表核对。",
+        "ja": "CLI モデル ID と Command Code Max 10× プラン表を照合。"
+      },
+      "rates": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 150
+    },
+    {
+      "id": "command_code_max_20::hy4.1-flash",
+      "plan": "command_code_max_20",
+      "model": "hy4.1-flash",
+      "endpoint": "tencent/hy4.1-flash",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID matches the Command Code Max 20× plan table.",
+        "zh": "按 CLI 型号与 Command Code Max 20× 套餐价表核对。",
+        "ja": "CLI モデル ID と Command Code Max 20× プラン表を照合。"
+      },
+      "rates": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": 300
+    },
+    {
+      "id": "command_code_go::deepseek-v4.1-flash-fast::off-peak",
+      "plan": "command_code_go",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.16,
+        "output": 0.58,
+        "cache": 0.016
+      },
+      "monthlyCreditsUsd": 6,
+      "scope": {
+        "en": "Fast · Off-peak",
+        "zh": "Fast · 低峰",
+        "ja": "Fast · オフピーク"
+      }
+    },
+    {
+      "id": "command_code_go::deepseek-v4.1-flash-fast",
+      "plan": "command_code_go",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.32,
+        "output": 1.16,
+        "cache": 0.032
+      },
+      "monthlyCreditsUsd": 6,
+      "scope": {
+        "en": "Fast · Peak",
+        "zh": "Fast · 高峰",
+        "ja": "Fast · ピーク"
+      }
+    },
+    {
+      "id": "command_code_goat::deepseek-v4.1-flash-fast::off-peak",
+      "plan": "command_code_goat",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.16,
+        "output": 0.58,
+        "cache": 0.016
+      },
+      "monthlyCreditsUsd": 45,
+      "scope": {
+        "en": "Fast · Off-peak",
+        "zh": "Fast · 低峰",
+        "ja": "Fast · オフピーク"
+      }
+    },
+    {
+      "id": "command_code_goat::deepseek-v4.1-flash-fast",
+      "plan": "command_code_goat",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.32,
+        "output": 1.16,
+        "cache": 0.032
+      },
+      "monthlyCreditsUsd": 45,
+      "scope": {
+        "en": "Fast · Peak",
+        "zh": "Fast · 高峰",
+        "ja": "Fast · ピーク"
+      },
+      "replaces": [
+        "command_code_goat::deepseek-v4.1-flash-fast"
+      ]
+    },
+    {
+      "id": "command_code_pro::deepseek-v4.1-flash-fast::off-peak",
+      "plan": "command_code_pro",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.16,
+        "output": 0.58,
+        "cache": 0.016
+      },
+      "monthlyCreditsUsd": 55,
+      "scope": {
+        "en": "Fast · Off-peak",
+        "zh": "Fast · 低峰",
+        "ja": "Fast · オフピーク"
+      }
+    },
+    {
+      "id": "command_code_pro::deepseek-v4.1-flash-fast",
+      "plan": "command_code_pro",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.32,
+        "output": 1.16,
+        "cache": 0.032
+      },
+      "monthlyCreditsUsd": 55,
+      "scope": {
+        "en": "Fast · Peak",
+        "zh": "Fast · 高峰",
+        "ja": "Fast · ピーク"
+      }
+    },
+    {
+      "id": "command_code_max_10::deepseek-v4.1-flash-fast::off-peak",
+      "plan": "command_code_max_10",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.16,
+        "output": 0.58,
+        "cache": 0.016
+      },
+      "monthlyCreditsUsd": 150,
+      "scope": {
+        "en": "Fast · Off-peak",
+        "zh": "Fast · 低峰",
+        "ja": "Fast · オフピーク"
+      }
+    },
+    {
+      "id": "command_code_max_10::deepseek-v4.1-flash-fast",
+      "plan": "command_code_max_10",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.32,
+        "output": 1.16,
+        "cache": 0.032
+      },
+      "monthlyCreditsUsd": 150,
+      "scope": {
+        "en": "Fast · Peak",
+        "zh": "Fast · 高峰",
+        "ja": "Fast · ピーク"
+      }
+    },
+    {
+      "id": "command_code_max_20::deepseek-v4.1-flash-fast::off-peak",
+      "plan": "command_code_max_20",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.16,
+        "output": 0.58,
+        "cache": 0.016
+      },
+      "monthlyCreditsUsd": 300,
+      "scope": {
+        "en": "Fast · Off-peak",
+        "zh": "Fast · 低峰",
+        "ja": "Fast · オフピーク"
+      }
+    },
+    {
+      "id": "command_code_max_20::deepseek-v4.1-flash-fast",
+      "plan": "command_code_max_20",
+      "model": "deepseek-v4.1-flash-1214",
+      "endpoint": "deepseek/deepseek-v4.1-flash-fast",
+      "checkedAt": "2026-12-24",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/resources/pricing-limits",
+      "identityNote": {
+        "en": "Command Code now labels the Fast endpoint as 1214. Weekday peak hours are 01–04 and 06–10 UTC; peak and off-peak share one cap.",
+        "zh": "Command Code 现已将 Fast 端点明确标注为 1214 版。工作日 UTC 01–04、06–10 为高峰，峰谷共用额度。",
+        "ja": "Command Code は Fast エンドポイントを 1214 版として明記しました。平日 UTC 01–04、06–10 がピークで両時間帯で枠を共有します。"
+      },
+      "rates": {
+        "input": 0.32,
+        "output": 1.16,
+        "cache": 0.032
+      },
+      "monthlyCreditsUsd": 300,
+      "scope": {
+        "en": "Fast · Peak",
+        "zh": "Fast · 高峰",
+        "ja": "Fast · ピーク"
+      }
+    },
+    {
+      "id": "ollama_pro_credits::nemotron-3.5-super-vl",
+      "plan": "ollama_pro_credits",
+      "model": "nemotron-3.5-super-vl",
+      "endpoint": "nemotron-3.5-super",
+      "checkedAt": "2026-12-24",
+      "source": "https://ollama.com/pricing#model-pricing",
+      "identitySource": "https://ollama.com/library/nemotron-3.5-super",
+      "identityNote": {
+        "en": "Ollama library page identifies nemotron-3.5-super as NVIDIA's vision-language model. Credits are shared across models.",
+        "zh": "Ollama 模型页确认 nemotron-3.5-super 为 NVIDIA 的视觉语言模型，混用其他模型共享月额度。",
+        "ja": "Ollama モデルページで NVIDIA の視覚言語モデルと確認。月間クレジットは全モデルで共有します。"
+      },
+      "rates": {
+        "input": 0.19,
+        "cache": 0.025,
+        "output": 0.63
+      },
+      "monthlyCreditsUsd": 60
+    },
+    {
+      "id": "ollama_pro_credits_annual::nemotron-3.5-super-vl",
+      "plan": "ollama_pro_credits_annual",
+      "model": "nemotron-3.5-super-vl",
+      "endpoint": "nemotron-3.5-super",
+      "checkedAt": "2026-12-24",
+      "source": "https://ollama.com/pricing#model-pricing",
+      "identitySource": "https://ollama.com/library/nemotron-3.5-super",
+      "identityNote": {
+        "en": "Annual Pro ($200/yr, $16.67/mo equivalent) with the same $60 monthly credit pool. Credits are shared across models.",
+        "zh": "年付 Pro（$200/年，折合 $16.67/月），同样含 $60 月额度，混用其他模型共享。",
+        "ja": "年額 Pro（年$200、月額換算$16.67）で同じく月$60クレジット枠を共有。"
+      },
+      "rates": {
+        "input": 0.19,
+        "cache": 0.025,
+        "output": 0.63
+      },
+      "monthlyCreditsUsd": 60
+    },
+    {
+      "id": "ollama_max_credits::nemotron-3.5-super-vl",
+      "plan": "ollama_max_credits",
+      "model": "nemotron-3.5-super-vl",
+      "endpoint": "nemotron-3.5-super",
+      "checkedAt": "2026-12-24",
+      "source": "https://ollama.com/pricing#model-pricing",
+      "identitySource": "https://ollama.com/library/nemotron-3.5-super",
+      "identityNote": {
+        "en": "Ollama library page identifies nemotron-3.5-super as NVIDIA's vision-language model. Credits are shared across models.",
+        "zh": "Ollama 模型页确认 nemotron-3.5-super 为 NVIDIA 的视觉语言模型，混用其他模型共享月额度。",
+        "ja": "Ollama モデルページで NVIDIA の視覚言語モデルと確認。月間クレジットは全モデルで共有します。"
+      },
+      "rates": {
+        "input": 0.19,
+        "cache": 0.025,
+        "output": 0.63
+      },
+      "monthlyCreditsUsd": 300
+    },
+    {
+      "id": "ollama_team_credits::nemotron-3.5-super-vl",
+      "plan": "ollama_team_credits",
+      "model": "nemotron-3.5-super-vl",
+      "endpoint": "nemotron-3.5-super",
+      "checkedAt": "2026-12-24",
+      "source": "https://ollama.com/pricing#model-pricing",
+      "identitySource": "https://ollama.com/library/nemotron-3.5-super",
+      "identityNote": {
+        "en": "Ollama library page identifies nemotron-3.5-super as NVIDIA's vision-language model. Team pool covers the entire team.",
+        "zh": "Ollama 模型页确认 nemotron-3.5-super 为 NVIDIA 的视觉语言模型，Team 池由全队共享。",
+        "ja": "Ollama モデルページで NVIDIA の視覚言語モデルと確認。Team 枠はチーム全体で共有。"
+      },
+      "rates": {
+        "input": 0.19,
+        "cache": 0.025,
+        "output": 0.63
+      },
+      "monthlyCreditsUsd": 1000
     }
   ],
   "legacyPlanIds": [
@@ -14144,20 +14697,6 @@
       }
     },
     {
-      "channel": "Command Code",
-      "models": [
-        "deepseek-v4.1-flash-fast"
-      ],
-      "status": "version-unverified",
-      "checkedAt": "2026-11-04",
-      "source": "https://commandcode.ai/docs/reference/cli/models",
-      "note": {
-        "en": "Fast remains a separate service endpoint. The standard DeepSeek 1017 rollout does not explicitly establish the Fast checkpoint; no checkpoint score is reassigned.",
-        "zh": "Fast 为独立服务端点；标准版 DeepSeek 1017 上线公告没有明确 Fast 的检查点，不转移 1017 成绩。",
-        "ja": "Fast は独立したサービスエンドポイントです。通常版 DeepSeek 1017 の展開告知では Fast のチェックポイントが明示されていないため、1017 スコアの流用は行いません。"
-      }
-    },
-    {
       "channel": "Anthropic",
       "models": [
         "claude-fable-5.2"
@@ -14309,14 +14848,14 @@
       "models": [
         "subq-savant-1.4"
       ],
-      "status": "temporary-free",
+      "status": "promotion-expired",
       "source": "https://opencode.ai/inference/go/v1/models",
       "note": {
-        "en": "The free endpoint is region limited. The catalog rules out training but does not promise zero data retention. No fixed credit amount is listed.",
-        "zh": "免费端点限部分地区，目录标注不用于训练，未承诺零数据留存，未列出固定额度。",
-        "ja": "無料版には地域制限があります。学習利用はなく、保存ゼロの保証や固定枠はありません。"
+        "en": "The temporary subq-savant-1.4-free endpoint was removed on December 24 and replaced by paid subq-savant-1.4 and subq-savant-1.5 entries ($30 Go / $120 Go Plus / $35 Go Teams).",
+        "zh": "临时免费的 subq-savant-1.4-free 端点已于 12 月 24 日下线，并由付费的 subq-savant-1.4 与 subq-savant-1.5（Go $30 / Go Plus $120 / Go Teams $35）替代。",
+        "ja": "一時無料版の subq-savant-1.4-free は12月24日に終了し、有料の subq-savant-1.4 / 1.5（Go $30 / Go Plus $120 / Go Teams $35）へ移行しました。"
       },
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2026-12-24"
     },
     {
       "channel": "OpenCode",
@@ -14926,6 +15465,35 @@
         "zh": "Snap 1.3 是用于无界面调用和 API 的决策模型，交互式模型选择器不提供该选项。",
         "ja": "Snap 1.3 はヘッドレス実行と API 向けの意思決定モデルで、対話用モデル一覧には表示されません。"
       }
+    },
+    {
+      "channel": "OpenCode",
+      "models": [
+        "hy4-flash",
+        "hy4.1-flash"
+      ],
+      "status": "version-unverified",
+      "checkedAt": "2026-12-24",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "note": {
+        "en": "The Go catalog changed the display name to Hy4.1 flash while keeping endpoint id hy4-flash, canonical_id tencent/hy4-flash, and last_updated 2026-11-30. Rows stay mapped to hy4-flash pending checkpoint confirmation.",
+        "zh": "Go 目录将显示名称改为 Hy4.1 flash，但端点 ID 仍为 hy4-flash、canonical_id 仍为 tencent/hy4-flash 且 last_updated 仍为 2026-11-30。在确认检查点前暂维持映射到 hy4-flash。",
+        "ja": "Go カタログの表示名は Hy4.1 flash に変更されましたが、ID（hy4-flash）、canonical_id（tencent/hy4-flash）、last_updated（2026-11-30）は未変更のため、確認が取れるまで hy4-flash の対応を維持します。"
+      }
+    },
+    {
+      "channel": "Factory",
+      "models": [
+        "deepseek-v4.1-flash-1214"
+      ],
+      "status": "available",
+      "checkedAt": "2026-12-24",
+      "source": "https://docs.factory.com/models.md",
+      "note": {
+        "en": "DeepSeek V4.1 Flash 1214 consumes 0.1× and defaults to high effort. Estimates use the same shared budget as Opus 5.5.",
+        "zh": "DeepSeek V4.1 Flash 1214 消耗 0.1 倍额度，默认 High。估算沿用同套餐 Opus 5.5 共享池。",
+        "ja": "DeepSeek V4.1 Flash 1214 は消費倍率 0.1 倍、標準は High。同一プランの Opus 5.5 共有枠で推計。"
+      }
     }
   ],
   "evidenceFiles": [
@@ -14945,7 +15513,8 @@
     "evidence-2026-12-16.json",
     "evidence-2026-12-17.json",
     "evidence-2026-12-19.json",
-    "evidence-2026-12-22.json"
+    "evidence-2026-12-22.json",
+    "evidence-2026-12-24.json"
   ],
   "retiredUpstream": [
     {

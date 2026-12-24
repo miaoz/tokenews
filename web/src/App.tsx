@@ -97,6 +97,7 @@ import {
 } from "./domain";
 
 const boardLabels: Record<string, string> = {
+  aa_intelligence_index_v5_1_1: "AA Intelligence v5.1.1",
   aa_intelligence_index_v5_1: "AA Intelligence v5.1",
   aa_intelligence_index_v5_0_1: "AA Intelligence v5.0.1",
   aa_coding_agent_index_v2_0: "AA Coding Agent v2.0",
@@ -121,6 +122,7 @@ const boardLabels: Record<string, string> = {
   deepswe_1_1: "DeepSWE v1.1",
 };
 const boardZh: Record<string, string> = {
+  aa_intelligence_index_v5_1_1: "AA 智力榜 v5.1.1",
   aa_intelligence_index_v5_1: "AA 智力榜 v5.1",
   aa_intelligence_index_v5_0_1: "AA 智力榜 v5.0.1",
   aa_coding_agent_index_v2_0: "AA 编程 Agent v2.0",
@@ -145,6 +147,7 @@ const boardZh: Record<string, string> = {
   deepswe_1_1: "DeepSWE v1.1",
 };
 const boardJa: Record<string, string> = {
+  aa_intelligence_index_v5_1_1: "AA 知能指数 v5.1.1",
   aa_intelligence_index_v5_1: "AA 知能指数 v5.1",
   aa_intelligence_index_v5_0_1: "AA 知能指数 v5.0.1",
   aa_coding_agent_index_v2_0: "AA コーディング Agent v2.0",

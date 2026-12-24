@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-12-24",
+  "googleAi": {
+    "sources": [
+      {
+        "label": "local-samples-round8-2026-12-20",
+        "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
+      },
+      {
+        "label": "local-samples-round7-2026-12-19",
+        "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round7-2026-12-19.json"
+      },
+      {
+        "label": "Google Antigravity model availability by plan",
+        "url": "https://antigravity.google/docs/models"
+      },
+      {
+        "label": "Google Antigravity plan quota rules",
+        "url": "https://antigravity.google/docs/plans"
+      },
+      {
+        "label": "Gemini Developer API pricing (Helium)",
+        "url": "https://aistudio.google.com/docs/pricing#gemini-helium"
+      }
+    ],
+    "workloadMix": {
+      "id": "gemini",
+      "cache": 0.9,
+      "input": 0.095,
+      "output": 0.005,
+      "neonBlendedUsdPerMtok": 0.495,
+      "heliumBlendedUsdPerMtok": 0.2475,
+      "note": "Retains Tokenews's 90% cache-read Gemini workload mix for direct comparability with existing Google AI rows and Gemini Helium's measured ~90.3%-90.5% cache share across Antigravity clients."
+    },
+    "sharedPoolVerification": {
+      "heliumRatesUsdPerMtok": {
+        "cache": 0.075,
+        "input": 1.5,
+        "output": 7.5
+      },
+      "neonRatesUsdPerMtok": {
+        "cache": 0.15,
+        "input": 3,
+        "output": 15
+      },
+      "ratio": "1:2 flat across the 1M context window (no >200k 2x multiplier)",
+      "availablePlans": [
+        "Free & Google AI Plus",
+        "Google AI Pro ($19.99/mo)",
+        "Google AI Ultra 5x ($99.99/mo)",
+        "Google AI Ultra 20x ($199.99/mo)",
+        "Enterprise"
+      ]
+    },
+    "postDec5UltraPools": {
+      "ultra5x": {
+        "planId": "google_ai_ultra_5x_us",
+        "window": "2026-12-05~2026-12-19",
+        "totalPp": 352.392972,
+        "totalWorthUsd": 1999.229701,
+        "weeklyWorthUsd": 567.32962,
+        "segments": [
+          { "pp": 100, "worthUsd": 570.501138, "note": "Account B W1 (HTTP 429 full weekly depletion)" },
+          { "pp": 100, "worthUsd": 557.310277, "note": "Account A W1 (HTTP 429 full weekly depletion)" },
+          { "pp": 52.392972, "worthUsd": 303.947252, "note": "Account B W2 (round7 Sample C exact API delta)" },
+          { "pp": 100, "worthUsd": 567.471034, "note": "Account A W2 (HTTP 429 full weekly depletion)" }
+        ]
+      },
+      "ultra20x": {
+        "planId": "google_ai_ultra_20x_us",
+        "window": "2026-12-05~2026-12-19",
+        "totalPp": 200,
+        "totalWorthUsd": 4571.065034,
+        "weeklyWorthUsd": 2285.53252,
+        "ratioVsUltra5x": 4.03,
+        "segments": [
+          { "pp": 100, "worthUsd": 2244.707304, "note": "Account E W1 (HTTP 429 full weekly depletion)" },
+          { "pp": 100, "worthUsd": 2326.35773, "note": "Account E W2 (HTTP 429 full weekly depletion)" }
+        ]
+      },
+      "pro": {
+        "planId": "google_ai_pro_us",
+        "note": "Unchanged pre-2026-12-05 pooled 109pp sample ($87.89251/wk) pending post-2026-12-05 Pro observations."
+      }
+    },
+    "limitations": "Helium entries on Google AI Pro, Ultra 5x, and Ultra 20x are derived from each tier's Neon shared-pool benchmark under the 90/9.5/0.5 workload mix; no full pure-Helium weekly exhaustion exists yet. Carbon remains Ultra-only because trial Pro excludes Carbon."
+  },
+  "factory": {
+    "addedModels": {
+      "deepseek-v4.1-flash-1214": 0.1
+    },
+    "source": "https://docs.factory.com/models.md",
+    "note": "Added deepseek-v4.1-flash-1214 at 0.1x consumption multiplier across Droid Pro, Plus, and Max using the existing shared Opus 5.5 pool anchor."
+  }
+}

@@ -4,9 +4,10 @@
   "results": [
     {
       "board": "aa_intelligence_index",
-      "status": "retained-previous",
-      "error": "Methodology review required: aa_intelligence_index 5.1.1",
-      "retainedCheckedAt": "2026-12-23"
+      "status": "updated",
+      "reviewRequired": 0,
+      "identityReview": [],
+      "retainedCheckedAt": "2026-12-24"
     },
     {
       "board": "terminal_bench_4",
@@ -25,21 +26,11 @@
     {
       "board": "arena_code",
       "status": "updated",
-      "reviewRequired": 3,
+      "reviewRequired": 1,
       "identityReview": [
-        {
-          "label": "Claude Opus 5.6 (High)",
-          "sourceId": "hf:webdev:Claude Opus 5.6 (High)",
-          "releaseSlug": null
-        },
         {
           "label": "Seed-2.2-turbo",
           "sourceId": "hf:webdev:Seed-2.2-turbo",
-          "releaseSlug": null
-        },
-        {
-          "label": "Muse Ember 1.0 (Max)",
-          "sourceId": "hf:webdev:Muse Ember 1.0 (Max)",
           "releaseSlug": null
         }
       ],
@@ -48,19 +39,8 @@
     {
       "board": "arena_agent_mode",
       "status": "updated",
-      "reviewRequired": 2,
-      "identityReview": [
-        {
-          "label": "Claude Opus 5.6 (High)",
-          "sourceId": "hf:agent:Claude Opus 5.6 (High)",
-          "releaseSlug": null
-        },
-        {
-          "label": "Muse Ember 1.0 (Max)",
-          "sourceId": "hf:agent:Muse Ember 1.0 (Max)",
-          "releaseSlug": null
-        }
-      ],
+      "reviewRequired": 0,
+      "identityReview": [],
       "retainedCheckedAt": "2026-12-24"
     },
     {

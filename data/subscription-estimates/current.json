@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-24",
   "evidenceFiles": [
     "evidence-2026-11-13.json",
     "evidence-2026-11-18.json",
@@ -9,7 +9,8 @@
     "evidence-2026-12-11.json",
     "evidence-2026-12-16.json",
     "evidence-2026-12-19.json",
-    "evidence-2026-12-22.json"
+    "evidence-2026-12-22.json",
+    "evidence-2026-12-24.json"
   ],
   "archivedPointIds": [
     {
@@ -204,7 +205,7 @@
       "model": "gemini-4-hydrogen",
       "monthlyUsd": 99.99,
       "confidence": "low",
-      "sampleDate": "2026-12-05",
+      "sampleDate": "2026-12-19",
       "sampleFrom": "Google AI Ultra 5x · gemini-4-neon",
       "calibration": {
         "meter": "anchor-pool",
@@ -224,6 +225,10 @@
         "output": 7.5
       },
       "sources": [
+        {
+          "label": "local-samples-round8-2026-12-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
+        },
         {
           "label": "local-samples-round6-2026-12-05",
           "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round6-2026-12-05.json"
@@ -246,9 +251,9 @@
         }
       ],
       "note": {
-        "zh": "沿用同档 Neon 的合并周样本，按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
-        "en": "Uses pooled Neon weeks on this plan with 90% cache reads and regular API prices. No independent weekly log for the target model.",
-        "ja": "同じプランの Neon の週間記録を統合し、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
+        "zh": "沿用同档 Neon 在 12 月 5 日调池后的合并周样本（352.39pp，约 $567.33/周），按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
+        "en": "Uses the post-Dec-5 pooled Neon weeks on this plan (352.39pp, ~$567.33/week) with 90% cache reads and regular API prices. No independent weekly log for the target model.",
+        "ja": "同じプランの 12月5日以降に統合した Neon の週間記録（352.39pp、約 $567.33/週）を用い、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
       }
     },
     {
@@ -262,7 +267,7 @@
       "model": "gemini-4-hydrogen",
       "monthlyUsd": 199.99,
       "confidence": "low",
-      "sampleDate": "2026-11-25",
+      "sampleDate": "2026-12-19",
       "sampleFrom": "Google AI Ultra 20x · gemini-4-neon",
       "calibration": {
         "meter": "anchor-pool",
@@ -283,6 +288,10 @@
       },
       "sources": [
         {
+          "label": "local-samples-round8-2026-12-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
+        },
+        {
           "label": "Upstream geminiTokenMix adoption (google_ai_ultra_20x_us::gemini-4-neon)",
           "url": "https://github.com/Fei2411/real-api-pricing/blob/cce3f28a1e02/data/research/gemini-token-mix-round1-2026-11-24.json"
         },
@@ -300,8 +309,9 @@
         }
       ],
       "note": {
-        "en": "Directly anchored to the upstream-adopted Google AI Ultra 20x Gemini 4 Neon measurement (14,155M Gemini-mix tokens/mo) without cross-plan 20x scaling, converted by API worth under the 90/9.5/0.5 Gemini workload mix; not directly measured on Hydrogen.",
-        "zh": "直接以并入上游的 Google AI Ultra 20x Gemini 4 Neon 实测（月 141.55 亿 Gemini 负载 tokens）为锚，按 90/9.5/0.5 Gemini 负载与官方 API 单价等比折算（不再跨套餐 20 倍外推）；未经 Hydrogen 独立实测。"
+        "en": "Anchored to the post-Dec-5 Google AI Ultra 20x Gemini 4 Neon measurement (two consecutive 100% weekly depletions, ~$2,285.53/week), converted by API worth under the 90/9.5/0.5 Gemini workload mix; not directly measured on Hydrogen.",
+        "zh": "以 12 月 5 日调池后的 Google AI Ultra 20x Gemini 4 Neon 实测（连续两整周打满，约 $2,285.53/周）为锚，按 90/9.5/0.5 Gemini 负载与官方 API 单价等比折算；未经 Hydrogen 独立实测。",
+        "ja": "12月5日以降の Google AI Ultra 20x Gemini 4 Neon 実測（2週連続100%消費、約 $2,285.53/週）を基準に、90/9.5/0.5 の Gemini 負荷と公式 API 単価で換算。Hydrogen 単独の週次実測はありません。"
       }
     },
     {
@@ -315,7 +325,7 @@
       "model": "gemini-4-carbon",
       "monthlyUsd": 99.99,
       "confidence": "low",
-      "sampleDate": "2026-12-05",
+      "sampleDate": "2026-12-19",
       "sampleFrom": "Google AI Ultra 5x · gemini-4-neon",
       "calibration": {
         "meter": "anchor-pool",
@@ -335,6 +345,10 @@
         "output": 20
       },
       "sources": [
+        {
+          "label": "local-samples-round8-2026-12-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
+        },
         {
           "label": "local-samples-round6-2026-12-05",
           "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round6-2026-12-05.json"
@@ -357,9 +371,9 @@
         }
       ],
       "note": {
-        "zh": "沿用同档 Neon 的合并周样本，按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
-        "en": "Uses pooled Neon weeks on this plan with 90% cache reads and regular API prices. No independent weekly log for the target model.",
-        "ja": "同じプランの Neon の週間記録を統合し、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
+        "zh": "沿用同档 Neon 在 12 月 5 日调池后的合并周样本（352.39pp，约 $567.33/周），按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
+        "en": "Uses the post-Dec-5 pooled Neon weeks on this plan (352.39pp, ~$567.33/week) with 90% cache reads and regular API prices. No independent weekly log for the target model.",
+        "ja": "同じプランの 12月5日以降に統合した Neon の週間記録（352.39pp、約 $567.33/週）を用い、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
       }
     },
     {
@@ -373,7 +387,7 @@
       "model": "gemini-4-carbon",
       "monthlyUsd": 199.99,
       "confidence": "low",
-      "sampleDate": "2026-11-25",
+      "sampleDate": "2026-12-19",
       "sampleFrom": "Google AI Ultra 20x · gemini-4-neon",
       "calibration": {
         "meter": "anchor-pool",
@@ -394,6 +408,10 @@
       },
       "sources": [
         {
+          "label": "local-samples-round8-2026-12-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
+        },
+        {
           "label": "Upstream geminiTokenMix adoption (google_ai_ultra_20x_us::gemini-4-neon)",
           "url": "https://github.com/Fei2411/real-api-pricing/blob/cce3f28a1e02/data/research/gemini-token-mix-round1-2026-11-24.json"
         },
@@ -411,8 +429,183 @@
         }
       ],
       "note": {
-        "en": "Gemini 4 Carbon requires Google AI Ultra (excluded from Pro). Directly anchored to the upstream-adopted Google AI Ultra 20x Gemini 4 Neon measurement (14,155M Gemini-mix tokens/mo) without cross-plan scaling, and conservatively valued at Carbon's post-December 1 regular API rates ($4/$20/$0.20) under 90/9.5/0.5 mix rather than introductory pricing; not directly measured on Carbon Ultra 20x.",
-        "zh": "Gemini 4 Carbon 仅限 Google AI Ultra（Pro 不可用）。直接以并入上游的 Google AI Ultra 20x Gemini 4 Neon 实测（月 141.55 亿 Gemini 负载 tokens）为锚，按 90/9.5/0.5 Gemini 负载保守采用 12 月 1 日后的常规 API 单价（$4/$20/$0.20）而非引入价折算（不再跨套餐放大）；未经 Ultra 20x Carbon 独立实测。"
+        "en": "Gemini 4 Carbon requires Google AI Ultra (excluded from Pro). Anchored to the post-Dec-5 Google AI Ultra 20x Gemini 4 Neon measurement (two consecutive 100% weekly depletions, ~$2,285.53/week), conservatively valued at Carbon's post-December 1 regular API rates ($4/$20/$0.20) under 90/9.5/0.5 mix rather than introductory pricing; not directly measured on Carbon Ultra 20x.",
+        "zh": "Gemini 4 Carbon 仅限 Google AI Ultra（Pro 不可用）。以 12 月 5 日调池后的 Google AI Ultra 20x Gemini 4 Neon 实测（连续两整周打满，约 $2,285.53/周）为锚，按 90/9.5/0.5 Gemini 负载保守采用 12 月 1 日后的常规 API 单价（$4/$20/$0.20）而非引入价折算；未经 Ultra 20x Carbon 独立实测。",
+        "ja": "Gemini 4 Carbon は Google AI Ultra 専用（Pro 非対応）。12月5日以降の Google AI Ultra 20x Gemini 4 Neon 実測（2週連続100%消費、約 $2,285.53/週）を基準に、90/9.5/0.5 の Gemini 負荷のもと12月1日以降の通常 API 単価（$4/$20/$0.20）で保守的に換算。Ultra 20x Carbon 単独の実測はありません。"
+      }
+    },
+    {
+      "id": "estimate:google-ai-pro:gemini-helium",
+      "planId": "google_ai_pro_estimate",
+      "upstreamPlanIds": [
+        "google_ai_pro_us",
+        "google_ai_pro"
+      ],
+      "name": "Google AI Pro",
+      "model": "gemini-helium",
+      "monthlyUsd": 19.99,
+      "confidence": "low",
+      "sampleDate": "2026-12-19",
+      "sampleFrom": "Google AI Pro · gemini-4-neon",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "worth-ratio",
+        "anchorPointId": "google_ai_pro_us::gemini-4-neon",
+        "planRatio": 1,
+        "workloadMix": "gemini",
+        "anchorRates": {
+          "cache": 0.15,
+          "input": 3,
+          "output": 15
+        }
+      },
+      "rates": {
+        "cache": 0.075,
+        "input": 1.5,
+        "output": 7.5
+      },
+      "sources": [
+        {
+          "label": "local-samples-round7-2026-12-19",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round7-2026-12-19.json"
+        },
+        {
+          "label": "google-ai-pro-neon-community-issue279-2026-12-02",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/google-ai-pro-neon-community-issue279-2026-12-02.json"
+        },
+        {
+          "label": "Google Antigravity model availability by plan",
+          "url": "https://antigravity.google/docs/models"
+        },
+        {
+          "label": "Google Antigravity plan quota rules",
+          "url": "https://antigravity.google/docs/plans"
+        },
+        {
+          "label": "Gemini Developer API pricing (Helium)",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-helium"
+        }
+      ],
+      "note": {
+        "zh": "沿用同档 Neon 合并周样本（109pp，约 $87.89/周），按已核验的扁平 1:2 同池标价（$1.50/$0.075/$7.50，1M 上下文统一费率）和 90% 缓存读折算。各模型共享 Gemini 额度池；Pro 尚无纯 Helium 整周实测。",
+        "en": "Uses pooled Neon weeks on this plan (109pp, ~$87.89/week) with verified flat 1:2 shared-pool billing ($1.50/$0.075/$7.50 across 1M context) and 90% cache reads. Shared with other Gemini models; no standalone pure-Helium weekly log on Pro.",
+        "ja": "同じプランの統合 Neon 週間記録（109pp、約 $87.89/週）と、検証済みの一律 1:2 共有プール単価（1M コンテキスト全体で $1.50/$0.075/$7.50）およびキャッシュ読込90%で換算。他 Gemini モデルと共有枠で、Pro の Helium 単独週次記録は未確認。"
+      }
+    },
+    {
+      "id": "estimate:google-ai-ultra-5x:gemini-helium",
+      "planId": "google_ai_ultra_5x_estimate",
+      "upstreamPlanIds": [
+        "google_ai_ultra_5x_us",
+        "google_ai_ultra_5x"
+      ],
+      "name": "Google AI Ultra 5x",
+      "model": "gemini-helium",
+      "monthlyUsd": 99.99,
+      "confidence": "low",
+      "sampleDate": "2026-12-19",
+      "sampleFrom": "Google AI Ultra 5x · gemini-4-neon",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "worth-ratio",
+        "anchorPointId": "google_ai_ultra_5x_us::gemini-4-neon",
+        "planRatio": 1,
+        "workloadMix": "gemini",
+        "anchorRates": {
+          "cache": 0.15,
+          "input": 3,
+          "output": 15
+        }
+      },
+      "rates": {
+        "cache": 0.075,
+        "input": 1.5,
+        "output": 7.5
+      },
+      "sources": [
+        {
+          "label": "local-samples-round8-2026-12-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
+        },
+        {
+          "label": "local-samples-round7-2026-12-19",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round7-2026-12-19.json"
+        },
+        {
+          "label": "Google Antigravity model availability by plan",
+          "url": "https://antigravity.google/docs/models"
+        },
+        {
+          "label": "Google Antigravity plan quota rules",
+          "url": "https://antigravity.google/docs/plans"
+        },
+        {
+          "label": "Gemini Developer API pricing (Helium)",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-helium"
+        }
+      ],
+      "note": {
+        "zh": "沿用同档 Neon 在 12 月 5 日调池后的合并周样本（352.39pp，约 $567.33/周），按已核验的扁平 1:2 同池标价（$1.50/$0.075/$7.50，1M 上下文统一费率）和 90% 缓存读折算。已由本档含 Helium 的 5 小时/25 分钟精确浮点增量佐证，但尚无纯 Helium 整周打满记录。",
+        "en": "Uses the post-Dec-5 pooled Neon weeks on this plan (352.39pp, ~$567.33/week) with verified flat 1:2 shared-pool billing ($1.50/$0.075/$7.50 across 1M context) and 90% cache reads. Corroborated by Helium-heavy 5h/25m exact API deltas; no pure-Helium full weekly exhaustion yet.",
+        "ja": "同じプランの 12月5日以降の統合 Neon 週間記録（352.39pp、約 $567.33/週）と、検証済みの一律 1:2 共有プール単価（1M コンテキスト全体で $1.50/$0.075/$7.50）およびキャッシュ読込90%で換算。Helium 比率の高い 5時間/25分 API 差分で裏付け済みですが、純粋な Helium 週次枯渇記録は未確認。"
+      }
+    },
+    {
+      "id": "estimate:google-ai-ultra-20x:gemini-helium",
+      "planId": "google_ai_ultra_20x_estimate",
+      "upstreamPlanIds": [
+        "google_ai_ultra_20x_us",
+        "google_ai_ultra_20x"
+      ],
+      "name": "Google AI Ultra 20x",
+      "model": "gemini-helium",
+      "monthlyUsd": 199.99,
+      "confidence": "low",
+      "sampleDate": "2026-12-20",
+      "sampleFrom": "Google AI Ultra 20x · gemini-4-neon",
+      "calibration": {
+        "meter": "anchor-pool",
+        "anchorMode": "worth-ratio",
+        "anchorPointId": "google_ai_ultra_20x_us::gemini-4-neon",
+        "planRatio": 1,
+        "workloadMix": "gemini",
+        "anchorRates": {
+          "cache": 0.15,
+          "input": 3,
+          "output": 15
+        }
+      },
+      "rates": {
+        "cache": 0.075,
+        "input": 1.5,
+        "output": 7.5
+      },
+      "sources": [
+        {
+          "label": "local-samples-round8-2026-12-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
+        },
+        {
+          "label": "local-samples-round7-2026-12-19",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round7-2026-12-19.json"
+        },
+        {
+          "label": "Google Antigravity model availability by plan",
+          "url": "https://antigravity.google/docs/models"
+        },
+        {
+          "label": "Google Antigravity plan quota rules",
+          "url": "https://antigravity.google/docs/plans"
+        },
+        {
+          "label": "Gemini Developer API pricing (Helium)",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-helium"
+        }
+      ],
+      "note": {
+        "zh": "以 12 月 5 日调池后的 Google AI Ultra 20x Neon 实测（连续两整周打满，约 $2,285.53/周）为锚，按已核验的扁平 1:2 同池标价（$1.50/$0.075/$7.50，1M 上下文统一费率）和 90% 缓存读折算。已由本档含 27.4% Helium 价值的 25 分钟精确浮点增量佐证，但尚无纯 Helium 整周打满记录。",
+        "en": "Anchored to the post-Dec-5 Google AI Ultra 20x Neon measurement (two consecutive 100% weekly depletions, ~$2,285.53/week) with verified flat 1:2 shared-pool billing ($1.50/$0.075/$7.50 across 1M context) and 90% cache reads. Corroborated by a 25m exact API delta (27.4% Helium worth); no pure-Helium full weekly exhaustion yet.",
+        "ja": "12月5日以降の Google AI Ultra 20x Neon 実測（2週連続100%消費、約 $2,285.53/週）を基準に、検証済みの一律 1:2 共有プール単価（1M コンテキスト全体で $1.50/$0.075/$7.50）およびキャッシュ読込90%で換算。Helium 比率 27.4% の 25分 API 差分で裏付け済みですが、純粋な Helium 週次枯渇記録は未確認。"
       }
     },
     {
@@ -3877,38 +4070,72 @@
       "id": "google_ai_ultra_5x_us::gemini-4-neon",
       "expectedDate": "2026-11-23~2026-11-25",
       "expectedTokens": 4306000000,
-      "start": "2026-11-23",
-      "end": "2026-12-05",
+      "start": "2026-12-05",
+      "end": "2026-12-19",
       "confidence": "high",
       "expectedBlend": 0.495,
       "segments": [
         {
-          "pp": 36,
-          "worthUsd": 191.83576
+          "pp": 100,
+          "worthUsd": 570.501138
         },
         {
           "pp": 100,
-          "worthUsd": 529.317607
+          "worthUsd": 557.310277
         },
         {
-          "pp": 72,
-          "worthUsd": 394.031176
+          "pp": 52.392972,
+          "worthUsd": 303.947252
+        },
+        {
+          "pp": 100,
+          "worthUsd": 567.471034
         }
       ],
       "sources": [
         {
-          "label": "local-samples-round6-2026-12-05",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round6-2026-12-05.json"
+          "label": "local-samples-round8-2026-12-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
         },
         {
-          "label": "local-samples-round5-2026-11-25",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round5-2026-11-25.json"
+          "label": "local-samples-round7-2026-12-19",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round7-2026-12-19.json"
         }
       ],
       "note": {
-        "zh": "合并三段周表截图与日志（36%、100%、72%），维持 90% 缓存读。排除重置前的调用及缺少云端记录的 Ultra 20× 样本。",
-        "en": "Three weekly meter captures and logs (36%, 100%, 72%) at a 90% cache-read mix. Excludes pre-reset calls and the incomplete Ultra 20× cloud log.",
-        "ja": "週枠の画像とログ3件（36%、100%、72%）を集計し、キャッシュ読込90%で換算。リセット前の呼び出しと不完全な Ultra 20× の記録は除外。"
+        "zh": "合并 12 月 5 日调池后两个 Ultra 5x 账号的四段已完成周样本（100%、100%、52.39%、100%，合计 352.39pp，约 $567.33/周），维持本站 90% 缓存读口径。",
+        "en": "Four completed post-Dec-5 weekly segments across two Ultra 5x accounts (100%, 100%, 52.39%, 100%; 352.39pp total, ~$567.33/week) at a 90% cache-read mix.",
+        "ja": "12月5日以降の Ultra 5x 2アカウントにおける完了済み週間記録4件（100%、100%、52.39%、100%、計352.39pp、約 $567.33/週）を集計し、キャッシュ読込90%で換算。"
+      }
+    },
+    {
+      "id": "google_ai_ultra_20x_us::gemini-4-neon",
+      "expectedDate": "2026-11-23~2026-11-25",
+      "expectedTokens": 14155000000,
+      "start": "2026-12-05",
+      "end": "2026-12-19",
+      "confidence": "high",
+      "expectedBlend": 0.495,
+      "segments": [
+        {
+          "pp": 100,
+          "worthUsd": 2244.707304
+        },
+        {
+          "pp": 100,
+          "worthUsd": 2326.35773
+        }
+      ],
+      "sources": [
+        {
+          "label": "local-samples-round8-2026-12-20",
+          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
+        }
+      ],
+      "note": {
+        "zh": "合并 12 月 5 日调池后 Ultra 20x 账号连续两整周 100% 打满记录（合计 200pp，约 $2,285.53/周，为 Ultra 5x 的 4.03 倍），维持本站 90% 缓存读口径。",
+        "en": "Two consecutive post-Dec-5 100% weekly depletions on Ultra 20x (200pp total, ~$2,285.53/week; 4.03× Ultra 5x) at a 90% cache-read mix.",
+        "ja": "12月5日以降の Ultra 20x における2週連続100%消費記録（計200pp、約 $2,285.53/週、Ultra 5x の4.03倍）を集計し、キャッシュ読込90%で換算。"
       }
     }
   ],
@@ -3931,7 +4158,8 @@
       "mistral-5-nano": 0.042,
       "glm-5.4": 0.56,
       "claude-opus-5.6": 1.6,
-      "claude-sonnet-5.6": 0.8
+      "claude-sonnet-5.6": 0.8,
+      "deepseek-v4.1-flash-1214": 0.1
     },
     "plans": [
       {
@@ -3955,7 +4183,8 @@
           "mistral-5-nano",
           "glm-5.4",
           "claude-opus-5.6",
-          "claude-sonnet-5.6"
+          "claude-sonnet-5.6",
+          "deepseek-v4.1-flash-1214"
         ]
       },
       {
@@ -3980,7 +4209,8 @@
           "mistral-5-nano",
           "glm-5.4",
           "claude-opus-5.6",
-          "claude-sonnet-5.6"
+          "claude-sonnet-5.6",
+          "deepseek-v4.1-flash-1214"
         ]
       },
       {
@@ -4003,7 +4233,8 @@
           "mistral-5-nano",
           "glm-5.4",
           "claude-opus-5.6",
-          "claude-sonnet-5.6"
+          "claude-sonnet-5.6",
+          "deepseek-v4.1-flash-1214"
         ]
       }
     ],

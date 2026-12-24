@@ -112,7 +112,11 @@ export function parseAuditSource(adapter, body, board, releaseDirectory) {
         source: legacy ? `https://artificialanalysis.ai/models/${m.slug}` : `https://artificialanalysis.ai/models/releases/${release.slug}` }];
     });
     if (!version) throw new Error('AA version missing');
-    const recordNote = adapter === 'aa-models' && version === '5.1' ? {
+    const recordNote = adapter === 'aa-models' && version === '5.1.1' ? {
+      en: 'AA Intelligence Index 5.1.1 combines nine evaluations. Terminal-Bench 4.1 and Terminal-Bench-Science 0.1 move to mini-swe-agent 3.1.0 with context compaction, and FrontierPhysics grading includes runs reaching the 20-hour time limit during a tool call. Scores cannot be compared directly with 5.1.',
+      zh: 'AA 智力指数 5.1.1 综合九项评测。Terminal-Bench 4.1 与 Terminal-Bench-Science 0.1 升级至支持上下文压缩的 mini-swe-agent 3.1.0，FrontierPhysics 评分纳入工具调用期间达到 20 小时上限的运行。分数不能与 5.1 直接比较。',
+      ja: 'AA 知能指数 5.1.1 は9項目の総合評価です。Terminal-Bench 4.1 と Terminal-Bench-Science 0.1 はコンテキスト圧縮付きの mini-swe-agent 3.1.0 に更新され、FrontierPhysics の採点にはツール呼び出し中に20時間の上限に達した実行も含まれます。5.1 と直接比較できません。'
+    } : adapter === 'aa-models' && version === '5.1' ? {
       en: 'AA Intelligence Index 5.1 combines nine evaluations. FrontierPhysics replaces the CritPt v2 hard subset at 10% weight. AutomationBench-AA moves to 1.5 and GDP.pdf to 1.1. Scores cannot be compared directly with 5.0.2.',
       zh: 'AA 智力指数 5.1 综合九项评测。FrontierPhysics 取代 CritPt v2 高难度子集，权重为 10%。AutomationBench-AA 升至 1.5，GDP.pdf 升至 1.1。分数不能与 5.0.2 直接比较。',
       ja: 'AA 知能指数 5.1 は9項目の総合評価です。CritPt v2 の高難度問題に代わり FrontierPhysics が10%を占めます。AutomationBench-AA は 1.5、GDP.pdf は 1.1 に更新され、5.0.2 と直接比較できません。'

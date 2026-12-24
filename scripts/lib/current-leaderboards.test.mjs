@@ -29,7 +29,7 @@ test('every current board has real price references and only its own current con
  assert.deepEqual(merged.points,baseline.points);
  assert.ok(historical.every(c=>merged.configurations.includes(c)));
  assert.equal(merged.boards.aa_intelligence_index.current,false);
- assert.equal(merged.boards.aa_intelligence_index_v5_1.current,true);
+ assert.equal(merged.boards.aa_intelligence_index_v5_1_1.current,true);
 });
 test('unpriced models, dated releases and composite agents never borrow another model’s quota',()=>{
  const currentMappings=merged.mappings.filter(m=>m.configuration_id.startsWith('current:'));
@@ -44,7 +44,7 @@ test('unpriced models, dated releases and composite agents never borrow another 
   assert.ok(expected.length);
   assert.deepEqual(coverage.excluded.filter(r=>r.reason===reason).map(r=>r.sourceId),expected);
  }
- assert.ok(merged.leaderboardCoverage.aa_intelligence_index_v5_1.unpriced.some(r=>r.model==='muse-wonder-full'));
+ assert.ok(merged.leaderboardCoverage.aa_intelligence_index_v5_1_1.unpriced.some(r=>r.model==='muse-wonder-full'));
  assert.notEqual(identities.aaReleases['deepseek-v4-pro'],'deepseek-v4-pro');
  assert.notEqual(identities.arenaConfigurations['NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)'],'nemotron-3.5-super-vl');
 });
@@ -53,8 +53,8 @@ test('publication rejects broken structure/methodology but quarantines unknown i
  const duplicate=structuredClone(snapshot);duplicate.sources[0].rows.push(duplicate.sources[0].rows[0]);
  assert.throws(()=>mergeCurrentLeaderboards(baseline,duplicate));
  const source={board:'aa_intelligence_index',adapter:'aa-models',url:'https://artificialanalysis.ai/leaderboards/models'};
- const parsed={version:'5.1',rows:[{sourceId:'unknown',identity:'unknown',label:'unknown',score:42}]};
- assert.throws(()=>prepareCurrentSource(source,{...parsed,version:'5.0.2'},'2026-12-19',catalog,identities));
+ const parsed={version:'5.1.1',rows:[{sourceId:'unknown',identity:'unknown',label:'unknown',score:42}]};
+ assert.throws(()=>prepareCurrentSource(source,{...parsed,version:'5.1'},'2026-12-24',catalog,identities));
  assert.throws(()=>prepareCurrentSource(source,{...parsed,version:'6.0'},'2026-11-04',catalog,identities));
  const quarantined=prepareCurrentSource(source,parsed,'2026-11-04',catalog,identities);
  assert.equal(quarantined.rows[0].model,null);
@@ -96,7 +96,7 @@ test('enabled fallback is an explicit primary-model reference; unknown identity 
  {sourceId:'unknown',releaseSlug:'unreviewed-new-model',identity:'New',label:'New',score:50},
  {sourceId:'fallback',identity:model,label:'Default Fallback',score:60,fallbackEnabled:true},
  {sourceId:'observed',identity:model,label:'Observed Fallback',score:70,fallbackEnabled:true,fallback:true}];
- const prepared=prepareCurrentSource(source,{version:'5.1',rows},'2026-11-13',catalog,identities);
+ const prepared=prepareCurrentSource(source,{version:'5.1.1',rows},'2026-11-13',catalog,identities);
  assert.equal(prepared.rows[0].exclusion,null);
  assert.equal(prepared.rows[2].exclusion,'fallback-enabled');
  const result=mergeCurrentLeaderboards(baseline,{...snapshot,sources:snapshot.sources.map(s=>s.board===source.board?prepared:s)});

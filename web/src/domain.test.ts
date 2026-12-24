@@ -546,7 +546,7 @@ test("Unknown enum values in a short link warn and fall back to defaults", () =>
   assert.equal(restored.state.view, "pareto");
   assert.equal(restored.state.lang, "zh");
   assert.equal(restore("#board=__proto__", data).warning, true);
-  assert.equal(restore("#board=__proto__", data).state.board, "aa_intelligence_index_v5_1");
+  assert.equal(restore("#board=__proto__", data).state.board, "aa_intelligence_index_v5_1_1");
 });
 test("Invalid saved values are ignored with notice; an explicit URL language overrides the local preference", () => {
   const s = {
@@ -562,7 +562,7 @@ test("Invalid saved values are ignored with notice; an explicit URL language ove
   // …while an explicit lang in the URL (older share links included) still wins.
   assert.equal(restore("#lang=en", data, "zh").state.lang, "en");
   assert.equal(restore(serialize({ ...defaultState(), lang: "zh" }), data, "en").state.lang, "zh");
-  assert.equal(result.state.board, "aa_intelligence_index_v5_1");
+  assert.equal(result.state.board, "aa_intelligence_index_v5_1_1");
   assert.deepEqual(result.state.selected, [data.points[0].id]);
   assert.deepEqual(result.state.channels, []);
   assert.equal(restore("#s=%notjson", data).warning, true);

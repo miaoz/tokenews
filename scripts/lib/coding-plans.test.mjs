@@ -51,14 +51,14 @@ test('New third-party points join current benchmarks by exact identity; official
   const lingIds=new Set(d.configurations.filter(c=>c.model==='ling-3.1-flash-1019').map(c=>c.configuration_id));
   assert.ok(d.mappings.filter(m=>m.point_id==='command_code_goat::ling-3.1-flash-1019').every(m=>lingIds.has(m.configuration_id)));
   const upgraded=result.points.filter(p=>p.price_origin==='maintained-plan'&&['OpenCode','Command Code'].includes(p.channel)&&p.id.includes('::deepseek-v4.1-flash')&&!p.id.endsWith('-ultrafast'));
-  assert.equal(upgraded.length,22);
+  assert.equal(upgraded.length,32);
   const ultrafast=result.points.filter(p=>p.price_origin==='maintained-plan'&&p.id.endsWith('::deepseek-v4.1-flash-ultrafast'));
   assert.equal(ultrafast.length,4);
   assert.ok(ultrafast.every(p=>p.model==='deepseek-v4.1-flash-ultrafast'));
   assert.ok(!result.points.some(p=>p.id==='command_code_go::deepseek-v4.1-flash-ultrafast'));
   for(const p of upgraded){
     assert.equal(p.model,'deepseek-v4.1-flash-1214');
-    assert.ok(p.evidence.some(e=>e.url.startsWith('https://x.com/')));
+    assert.ok(p.evidence.some(e=>e.url.startsWith('https://x.com/')||e.url.startsWith('https://commandcode.ai/docs/resources/pricing-limits')),p.id);
     const configIds=new Set(d.mappings.filter(m=>m.point_id===p.id).map(m=>m.configuration_id));
     assert.ok(configIds.size>0);
     assert.ok(d.configurations.filter(c=>configIds.has(c.configuration_id)).every(c=>c.model==='deepseek-v4.1-flash-1214'));
@@ -114,14 +114,15 @@ test('Checkpoint upgrades remove stale mappings while preserving unrelated and o
   const originalMappings=read('upstream/derived/benchmark-points.json');
   const source={...base,configurations:history,mappings:originalMappings};
   const merged=mergeCodingPlans(source,manifest);
-  const changed=new Set(['opencode_go::deepseek-v4.1-flash','command_code_goat::deepseek-v4.1-flash']);
+  const changed=new Set(['opencode_go::deepseek-v4.1-flash','command_code_goat::deepseek-v4.1-flash','command_code_goat::deepseek-v4.1-flash-fast']);
   for(const entry of manifest.retiredUpstream)changed.add(entry.id);
   assert.ok(originalMappings.some(m=>changed.has(m.point_id)));
   assert.ok(!merged.mappings.some(m=>changed.has(m.point_id)));
   assert.deepEqual(merged.mappings,originalMappings.filter(m=>!changed.has(m.point_id)));
   assert.equal(source.mappings,originalMappings);
   assert.ok(source.points.find(p=>p.id==='opencode_go::deepseek-v4.1-flash').model==='deepseek-v4.1-flash');
-  assert.ok(merged.points.find(p=>p.id==='command_code_goat::deepseek-v4.1-flash-fast').model==='deepseek-v4.1-flash-fast');
+  assert.ok(source.points.find(p=>p.id==='command_code_goat::deepseek-v4.1-flash-fast').model==='deepseek-v4.1-flash-fast');
+  assert.ok(merged.points.find(p=>p.id==='command_code_goat::deepseek-v4.1-flash-fast').model==='deepseek-v4.1-flash-1214');
 });
 
 test('New upstream OpenCode Kimi and MiniMax rows are explicitly reviewed and archived without weakening guards',()=>{

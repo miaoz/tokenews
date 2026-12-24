@@ -91,7 +91,7 @@ test("Coverage shows actual remaining gaps and precise refresh failures in all l
 
 test("all nine current boards distinguish published Fable, Carbon and Hydrogen scores from source absences", () => {
   const expected: Record<string, [boolean,boolean,boolean]> = {
-    aa_intelligence_index_v5_1:[true,true,true], terminal_bench_v4_1:[true,true,true],
+    aa_intelligence_index_v5_1_1:[true,true,true], terminal_bench_v4_1:[true,true,true],
     aa_terminal_bench_v4_1:[true,true,true], arena_code_current:[true,true,true],
     arena_agent_mode_current:[true,true,true], aa_coding_agent_index_v2_1:[false,true,true],
     open_design_arena_current:[false,false,false], vals_vibe_code_v1_1_1:[true,true,true],
@@ -187,6 +187,15 @@ test("Helium and Mistral plans distinguish published credits from Factory projec
     assert.equal(factory.length, 3);
     assert.ok(factory.every(p => p.quota_is_estimated && p.confidence === "low"));
   }
+  const heliumSubs = data.points
+    .filter(p => p.model === "gemini-helium" && p.billing === "subscription")
+    .sort((a, b) => a.real_usd_per_mtok - b.real_usd_per_mtok);
+  for (const id of ["estimate:google-ai-pro:gemini-helium", "estimate:google-ai-ultra-5x:gemini-helium", "estimate:google-ai-ultra-20x:gemini-helium"]) {
+    const p = heliumSubs.find(x => x.id === id);
+    assert.ok(p && p.channel === "Google" && p.quota_is_estimated && p.workload === "gemini", id);
+  }
+  assert.equal(heliumSubs[0].id, "estimate:google-ai-ultra-20x:gemini-helium");
+  assert.ok(heliumSubs[0].real_usd_per_mtok < heliumSubs.find(p => p.id === "estimate:droid_max:gemini-helium")!.real_usd_per_mtok);
 });
 
 test("December quota records separate direct samples, plan proxies, raw usage and official caps",()=>{
