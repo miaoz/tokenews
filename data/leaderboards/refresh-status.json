@@ -1,12 +1,11 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-23",
+  "attemptedAt": "2026-12-24",
   "results": [
     {
       "board": "aa_intelligence_index",
-      "status": "updated",
-      "reviewRequired": 0,
-      "identityReview": [],
+      "status": "retained-previous",
+      "error": "Methodology review required: aa_intelligence_index 5.1.1",
       "retainedCheckedAt": "2026-12-23"
     },
     {
@@ -14,20 +13,25 @@
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-23"
+      "retainedCheckedAt": "2026-12-24"
     },
     {
       "board": "aa_terminal_bench_4",
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-23"
+      "retainedCheckedAt": "2026-12-24"
     },
     {
       "board": "arena_code",
       "status": "updated",
-      "reviewRequired": 2,
+      "reviewRequired": 3,
       "identityReview": [
+        {
+          "label": "Claude Opus 5.6 (High)",
+          "sourceId": "hf:webdev:Claude Opus 5.6 (High)",
+          "releaseSlug": null
+        },
         {
           "label": "Seed-2.2-turbo",
           "sourceId": "hf:webdev:Seed-2.2-turbo",
@@ -39,20 +43,25 @@
           "releaseSlug": null
         }
       ],
-      "retainedCheckedAt": "2026-12-23"
+      "retainedCheckedAt": "2026-12-24"
     },
     {
       "board": "arena_agent_mode",
       "status": "updated",
-      "reviewRequired": 1,
+      "reviewRequired": 2,
       "identityReview": [
+        {
+          "label": "Claude Opus 5.6 (High)",
+          "sourceId": "hf:agent:Claude Opus 5.6 (High)",
+          "releaseSlug": null
+        },
         {
           "label": "Muse Ember 1.0 (Max)",
           "sourceId": "hf:agent:Muse Ember 1.0 (Max)",
           "releaseSlug": null
         }
       ],
-      "retainedCheckedAt": "2026-12-23"
+      "retainedCheckedAt": "2026-12-24"
     },
     {
       "board": "aa_coding_agent_index",
@@ -70,28 +79,28 @@
           "releaseSlug": null
         }
       ],
-      "retainedCheckedAt": "2026-12-23"
+      "retainedCheckedAt": "2026-12-24"
     },
     {
       "board": "open_design_arena",
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-23"
+      "retainedCheckedAt": "2026-12-24"
     },
     {
       "board": "vals_vibe_code",
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-23"
+      "retainedCheckedAt": "2026-12-24"
     },
     {
       "board": "vals_programbench",
       "status": "updated",
       "reviewRequired": 0,
       "identityReview": [],
-      "retainedCheckedAt": "2026-12-23"
+      "retainedCheckedAt": "2026-12-24"
     }
   ]
 }
