@@ -8248,14 +8248,14 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "7a04e744b782232d6d1bbc7be358bbcf202b9488b664500a5c5dcfda153ce9df",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "c9f60e73b3b12b556abb259ebb1b935c8466e23a37a71a073ad762192f18a4c9",
         "records": [
           {
             "key": "text:0a215347b8aa4bb41d9c3b5fa1d75ac2ef3daf53bab6c3128816ba36aef80f69",
@@ -8551,14 +8551,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "4ad19baacd0b2f202f47d7873f6bf57999dd4e194c6a9cd6a98b280a0687f5f7",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "b7bead75a811a9a1ff64568f8577cb6ec069dd4be720d251d488870a454a01d0",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -8748,14 +8748,45 @@
             "url": "https://commandcode.ai/docs/plans/goat"
           },
           {
-            "key": "text:8284c6db61978f810efbd76a950c323112df815d4390f3177fb7ed898a7b518e",
-            "hash": "8284c6db61978f810efbd76a950c323112df815d4390f3177fb7ed898a7b518e",
+            "key": "text:e80cf2d38f099a27d01580f9779a7b5f8d412c22b9be191258c7aa034605aaba",
+            "hash": "e80cf2d38f099a27d01580f9779a7b5f8d412c22b9be191258c7aa034605aaba",
             "type": "announcement",
             "signals": [
               "promotion"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/go"
+          },
+          {
+            "key": "row:v2:e9602f4baf5bb37d:0:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "1M",
+              "—",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "611324d0093c8a8c7073fcce4df1b0c9b20674caec4fb646b307fdc34cc15fd1"
           },
           {
             "key": "row:v2:e9602f4baf5bb37d:0:SubQ Savant 1.5:0",
@@ -8882,9 +8913,9 @@
             "hash": "13513e75b7c973989448048fa496cac20b0ac6cd64f9e69cdce7603df6bb761a"
           },
           {
-            "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
+            "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
             "heading": "Models included",
             "columns": [
               "Model ↕",
@@ -8897,7 +8928,7 @@
               "Caps"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+              "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
               "—",
               "$0.16 +1",
@@ -8910,7 +8941,7 @@
               "pricing"
             ],
             "url": "https://commandcode.ai/docs/plans/go",
-            "hash": "a8afecdbac097f3c19f11190bcb23ef48d8d6b29bf01425d5e041f5f27841ec4"
+            "hash": "4f9a5f789fb8fb8147dc44dc3709091c42eb7f6e634eb552fb43100cfb909c4a"
           },
           {
             "key": "row:v2:e9602f4baf5bb37d:0:Muse Ember 1.1:0",
@@ -10898,8 +10929,8 @@
             "hash": "7c12b5f472ef6a5905482e80a798fc3aa488b62504e104ccb2baca674e066b37"
           },
           {
-            "key": "text:dee85c70ec92b6cac7ccd67962e1a6232666aea1bdd94409f7d6663cfe76d27f",
-            "hash": "dee85c70ec92b6cac7ccd67962e1a6232666aea1bdd94409f7d6663cfe76d27f",
+            "key": "text:923f114dd33985cc80e9d881be1cb5a1bd57c920fc56948523a452694aebab8e",
+            "hash": "923f114dd33985cc80e9d881be1cb5a1bd57c920fc56948523a452694aebab8e",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -11021,9 +11052,9 @@
             "hash": "4035a1eb374ffc167abc80d050b55f47f311ffb6c58d798bb9881b333bd25421"
           },
           {
-            "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash Fast (latest):0",
+            "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest)",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
             "heading": "Usage limits",
             "columns": [
               "Model",
@@ -11032,14 +11063,14 @@
               "Requests / month"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest)",
+              "DeepSeek V4.1 Flash Fast 1214 (latest)",
               "1,720",
               "3,450",
               "5,750"
             ],
             "signals": [],
             "url": "https://commandcode.ai/docs/plans/go",
-            "hash": "a6b8b883beb4bd398c64c1c5147088418aa05839ad701fad4b87d4229ae06262"
+            "hash": "ffade60ff034177b03a7d56fa7e2a261a8281e30fc71da068f793bd009ddc90b"
           },
           {
             "key": "row:v2:0630e53ae39d0083:0:GLM-5.2:0",
@@ -11567,6 +11598,27 @@
             "signals": [],
             "url": "https://commandcode.ai/docs/plans/go",
             "hash": "7f1b7094633d0120c8c9b77e851cbf22ae221fb89e7b5e73734128c12700bbd2"
+          },
+          {
+            "key": "row:v2:0630e53ae39d0083:0:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Requests / 5 hours",
+              "Requests / week",
+              "Requests / month"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "6,860",
+              "13,700",
+              "22,900"
+            ],
+            "signals": [],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "c2e3e42e4fa699fe87494e484c61745648f2e37a041d61cb75fa339ccffe82ba"
           },
           {
             "key": "row:v2:0630e53ae39d0083:0:Tencent Hy4 Flash:0",
@@ -12696,9 +12748,9 @@
             "hash": "f55ae6f87aa6532cce2af6be4bd4bed2334205b8ae53666085ae9a7089f65229"
           },
           {
-            "key": "row:v2:0630e53ae39d0083:2:DeepSeek V4.1 Flash Fast (latest):0",
+            "key": "row:v2:0630e53ae39d0083:2:DeepSeek V4.1 Flash Fast 1214 (latest):0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest)",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
             "heading": "Usage limits",
             "columns": [
               "Model",
@@ -12709,7 +12761,7 @@
               "Monthly credits"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest)",
+              "DeepSeek V4.1 Flash Fast 1214 (latest)",
               "$0.16",
               "$0.58",
               "$0.016",
@@ -12720,7 +12772,7 @@
               "pricing"
             ],
             "url": "https://commandcode.ai/docs/plans/go",
-            "hash": "302a7943e0cacf117b03a4a370fd73ac097282d4b0c89175fba0e4c20a38ea96"
+            "hash": "05e2b7773e39b834c963fb01a6297085dfb7a668c9d6f7d7dfd9f32fb4eb6028"
           },
           {
             "key": "row:v2:0630e53ae39d0083:2:GPT-5.6 Luna:0",
@@ -13073,6 +13125,33 @@
             ],
             "url": "https://commandcode.ai/docs/plans/go",
             "hash": "7690fd49dcf4798dea9a0c7ced89781046e1b49dbe61a4850d54f768b7118481"
+          },
+          {
+            "key": "row:v2:0630e53ae39d0083:2:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Input",
+              "Output",
+              "Cache Read",
+              "Cache Write",
+              "Monthly credits"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "-",
+              "$6"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/go",
+            "hash": "6a388ff9da3a85c764757f5e63b1de786d8a013919238b70cc2aa77eea40eff4"
           },
           {
             "key": "row:v2:0630e53ae39d0083:2:Tencent Hy4 Flash:0",
@@ -14185,7 +14264,7 @@
             "url": "https://commandcode.ai/docs/plans/go"
           }
         ],
-        "hash": "af8afd41f50ba80b0258311eda2ece7ee2d26ba421decd0a4e1268fc49954d70"
+        "hash": "8902ebddbd55cbfa0f1e897260de9d74c2e7d01e695cb45658c505e7d254aa47"
       }
     },
     "command-code-goat": {
@@ -14193,14 +14272,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "bfca03c10d0a73bf0486059234147bfa69bd43b11fca4e508fff5b70f3ac6461",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "588e60604378bb0005e07f8793c91cabfdfeac2a25918b69d15f2fe3a83b4d58",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -14437,14 +14516,45 @@
             "url": "https://commandcode.ai/docs/plans/pro"
           },
           {
-            "key": "text:99150083ddfadf147da1001a768e9c64656e618707b83af9c2314b336a68c4a2",
-            "hash": "99150083ddfadf147da1001a768e9c64656e618707b83af9c2314b336a68c4a2",
+            "key": "text:8b899385fc3ae80e99e036fed6252c65891c5d586f0bc9f7766a04dc71997cc4",
+            "hash": "8b899385fc3ae80e99e036fed6252c65891c5d586f0bc9f7766a04dc71997cc4",
             "type": "announcement",
             "signals": [
               "promotion"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/goat"
+          },
+          {
+            "key": "row:v2:5fc247816328732d:0:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "1M",
+              "—",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "611324d0093c8a8c7073fcce4df1b0c9b20674caec4fb646b307fdc34cc15fd1"
           },
           {
             "key": "row:v2:5fc247816328732d:0:SubQ Snap 1.3 Decision model · headless (cmd -p) and the API only, not in /model:0",
@@ -14665,9 +14775,9 @@
             "hash": "13513e75b7c973989448048fa496cac20b0ac6cd64f9e69cdce7603df6bb761a"
           },
           {
-            "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
+            "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
             "heading": "Models included",
             "columns": [
               "Model ↕",
@@ -14680,7 +14790,7 @@
               "Caps"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+              "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
               "—",
               "$0.16 +1",
@@ -14693,7 +14803,7 @@
               "pricing"
             ],
             "url": "https://commandcode.ai/docs/plans/goat",
-            "hash": "a8afecdbac097f3c19f11190bcb23ef48d8d6b29bf01425d5e041f5f27841ec4"
+            "hash": "4f9a5f789fb8fb8147dc44dc3709091c42eb7f6e634eb552fb43100cfb909c4a"
           },
           {
             "key": "row:v2:5fc247816328732d:0:Muse Ember 1.1:0",
@@ -17179,8 +17289,8 @@
             "hash": "7c12b5f472ef6a5905482e80a798fc3aa488b62504e104ccb2baca674e066b37"
           },
           {
-            "key": "text:5f97a18ea2085a6fb3b04f9e63fe3e7f33e33d7e49b908adef871fb929caa9c0",
-            "hash": "5f97a18ea2085a6fb3b04f9e63fe3e7f33e33d7e49b908adef871fb929caa9c0",
+            "key": "text:b3430b5e0dbfa70430ddb4fe8a921171deb1a50b2439c471516c0ec74a53dd7b",
+            "hash": "b3430b5e0dbfa70430ddb4fe8a921171deb1a50b2439c471516c0ec74a53dd7b",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -17314,9 +17424,9 @@
             "hash": "3cb0297eee87eccfe1bf3c64d2810358661942c84290ef4947863e3c50804b63"
           },
           {
-            "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash Fast (latest):0",
+            "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest)",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
             "heading": "Usage limits",
             "columns": [
               "Model",
@@ -17325,14 +17435,14 @@
               "Requests / month"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest)",
+              "DeepSeek V4.1 Flash Fast 1214 (latest)",
               "8,620",
               "21,600",
               "43,100"
             ],
             "signals": [],
             "url": "https://commandcode.ai/docs/plans/goat",
-            "hash": "72f7ee4156a9a32cd30705130ce34283763fadddadd71ff11d3c466df6aca17a"
+            "hash": "598ef21862babb0a4d0f175a49f756bfb8a85df3156457a903ea31040c323c37"
           },
           {
             "key": "row:v2:ba75eaf2cac81cb2:0:GLM-5.2:0",
@@ -17944,6 +18054,27 @@
             "signals": [],
             "url": "https://commandcode.ai/docs/plans/goat",
             "hash": "649aec8de495e85d43d230735f16f996d7c8d8c3af0b05f4b59aef089cee040c"
+          },
+          {
+            "key": "row:v2:ba75eaf2cac81cb2:0:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Requests / 5 hours",
+              "Requests / week",
+              "Requests / month"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "11,400",
+              "28,600",
+              "57,200"
+            ],
+            "signals": [],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "718ffcf9e3a61ac40f17c0709f16750825fbca241b54ab6587f295bb6800990f"
           },
           {
             "key": "row:v2:ba75eaf2cac81cb2:0:Tencent Hy4 Flash:0",
@@ -19206,9 +19337,9 @@
             "hash": "3da4388483a68205d302c20c190960cf4393da4132bf17f83e1bf1c4ee1b275b"
           },
           {
-            "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash Fast (latest):0",
+            "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash Fast 1214 (latest):0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest)",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
             "heading": "Usage limits",
             "columns": [
               "Model",
@@ -19219,7 +19350,7 @@
               "Monthly credits"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest)",
+              "DeepSeek V4.1 Flash Fast 1214 (latest)",
               "$0.16",
               "$0.58",
               "$0.016",
@@ -19230,7 +19361,7 @@
               "pricing"
             ],
             "url": "https://commandcode.ai/docs/plans/goat",
-            "hash": "b60fe1a07b72958fbc103ad001f02f9cbda47d12b8dd98a967514cc5b057f8ee"
+            "hash": "8be4da89bb318bcf118845a67577d2e1f3cd8fd0b4e4c313b67f0237e17339fc"
           },
           {
             "key": "row:v2:ba75eaf2cac81cb2:1:Gemini 3.8 Flash:0",
@@ -19597,8 +19728,8 @@
             "hash": "230f8fdb5745d1d2cc5c27e33f3dddbe1786e4d6c027a2095166072862e0d6ee"
           },
           {
-            "key": "text:e164cd0b0a8107a9f8cf3fd0ce10d8361f1b59c0a116d3589f9d9b6af3a6f9fa",
-            "hash": "e164cd0b0a8107a9f8cf3fd0ce10d8361f1b59c0a116d3589f9d9b6af3a6f9fa",
+            "key": "text:f8eaed5deeafbdb9cb19cd7a32839ac7fd00407d81b077ec6ceebd1ef2713699",
+            "hash": "f8eaed5deeafbdb9cb19cd7a32839ac7fd00407d81b077ec6ceebd1ef2713699",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -19801,6 +19932,33 @@
             ],
             "url": "https://commandcode.ai/docs/plans/goat",
             "hash": "0a232618ac9fdc798a51476f294f7548af5e5e3698d3f1dabd9eb1e41569372c"
+          },
+          {
+            "key": "row:v2:ba75eaf2cac81cb2:3:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Input",
+              "Output",
+              "Cache Read",
+              "Cache Write",
+              "Monthly credits"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "-",
+              "$15"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/goat",
+            "hash": "e714453a2d9dc3dbbabb5e4776254ebdc0ae0c320c8e2e460d00e25e307afeba"
           },
           {
             "key": "row:v2:ba75eaf2cac81cb2:3:Tencent Hy4 Flash:0",
@@ -21296,7 +21454,7 @@
             "url": "https://commandcode.ai/docs/resources/zdr#what-zdr-costs"
           }
         ],
-        "hash": "110fa40ffb4440b5d653866aaadb674b9ab7aea8f79a74c3c8941d46f5b80259"
+        "hash": "4fe3937b7f4a5d8f1f0b6d3f72b023eb6733f3249f609bdadddfef833dcbd13d"
       }
     },
     "command-code-pro": {
@@ -21304,14 +21462,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "aee2a9989c78ccbcb3c10f3bb61ca94778183cf9edd574eafd78e9fd4029afd9",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "f52234c0bd148aa90eb9e7e5792f65935862a86baf979cdfe0de25c71b8a0a50",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -21566,14 +21724,45 @@
             "url": "https://commandcode.ai/models"
           },
           {
-            "key": "text:0bca7c13128532028e733e430567cf7352e9eef4bf123590303e4c3d89b2ca58",
-            "hash": "0bca7c13128532028e733e430567cf7352e9eef4bf123590303e4c3d89b2ca58",
+            "key": "text:e8cb026c3bec35563e8bfb314b80ca1ce309def1671ff6efb6c42c279d5378ae",
+            "hash": "e8cb026c3bec35563e8bfb314b80ca1ce309def1671ff6efb6c42c279d5378ae",
             "type": "announcement",
             "signals": [
               "promotion"
             ],
             "models": [],
             "url": "https://commandcode.ai/docs/plans/pro"
+          },
+          {
+            "key": "row:v2:20d53e007c5a4d72:0:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Models included",
+            "columns": [
+              "Model ↕",
+              "Context ↕",
+              "Intelligence ↕",
+              "Input ↕",
+              "Output ↕",
+              "Cache read ↕",
+              "Cache write ↕",
+              "Caps"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "1M",
+              "—",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "—",
+              "+ 1"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "611324d0093c8a8c7073fcce4df1b0c9b20674caec4fb646b307fdc34cc15fd1"
           },
           {
             "key": "row:v2:20d53e007c5a4d72:0:SubQ Snap 1.3 Decision model · headless (cmd -p) and the API only, not in /model:0",
@@ -21794,9 +21983,9 @@
             "hash": "13513e75b7c973989448048fa496cac20b0ac6cd64f9e69cdce7603df6bb761a"
           },
           {
-            "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
+            "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
             "heading": "Models included",
             "columns": [
               "Model ↕",
@@ -21809,7 +21998,7 @@
               "Caps"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+              "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
               "1M",
               "—",
               "$0.16 +1",
@@ -21822,7 +22011,7 @@
               "pricing"
             ],
             "url": "https://commandcode.ai/docs/plans/pro",
-            "hash": "a8afecdbac097f3c19f11190bcb23ef48d8d6b29bf01425d5e041f5f27841ec4"
+            "hash": "4f9a5f789fb8fb8147dc44dc3709091c42eb7f6e634eb552fb43100cfb909c4a"
           },
           {
             "key": "row:v2:20d53e007c5a4d72:0:Muse Ember 1.1:0",
@@ -24897,8 +25086,8 @@
             "hash": "03f581c211c9e38fb50ca42f7a28c6442b7157bad768f52a5874f3758e1d8682"
           },
           {
-            "key": "text:166f1c62919610d4bd4b64f6377115578fa02c8025263ebc1edb668007ef21fe",
-            "hash": "166f1c62919610d4bd4b64f6377115578fa02c8025263ebc1edb668007ef21fe",
+            "key": "text:9644a9f21374ec633d35441b51af13c1a83b4617ee3ce07a8df560f05d7b70f5",
+            "hash": "9644a9f21374ec633d35441b51af13c1a83b4617ee3ce07a8df560f05d7b70f5",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -25031,9 +25220,9 @@
             "hash": "08715c24d4ccaa90c73a6035f29e9688a47c66bdb71548ffc2b07e9cb8bde1ec"
           },
           {
-            "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash Fast (latest):0",
+            "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest)",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
             "heading": "Usage limits",
             "columns": [
               "Model",
@@ -25042,14 +25231,14 @@
               "Requests / month"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest)",
+              "DeepSeek V4.1 Flash Fast 1214 (latest)",
               "10,500",
               "26,300",
               "52,700"
             ],
             "signals": [],
             "url": "https://commandcode.ai/docs/plans/pro",
-            "hash": "6b63174ba29b5ed62eae4f6d32f26ee7d1d66ca1b5ca26ebd1795c229e222e11"
+            "hash": "faf1c43e7e16ff1f4f8d878934a7b908d3e5ed1299ce6b3141550119e76057f0"
           },
           {
             "key": "row:v2:00a20accdbd25290:0:GLM-5.2:0",
@@ -25598,6 +25787,27 @@
             "signals": [],
             "url": "https://commandcode.ai/docs/plans/pro",
             "hash": "5a1773738086ea26ede39344faf7eb7ae95b0e2f3d5afa077a6c9daf2d147c14"
+          },
+          {
+            "key": "row:v2:00a20accdbd25290:0:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Requests / 5 hours",
+              "Requests / week",
+              "Requests / month"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "19,100",
+              "47,700",
+              "95,300"
+            ],
+            "signals": [],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "49dd7c2a5e6c7fb95ece93d6c26dacfd2eafc290984b3596978f8a0c73658fcf"
           },
           {
             "key": "row:v2:00a20accdbd25290:0:Tencent Hy4 Flash:0",
@@ -27323,9 +27533,9 @@
             "hash": "4a853c5bb2afb15f36ee742444354a9b70a3e04ac6dcea0328dbfa009b46b3ae"
           },
           {
-            "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash Fast (latest):0",
+            "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest)",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
             "heading": "Model credits",
             "columns": [
               "Model",
@@ -27336,7 +27546,7 @@
               "Monthly credits"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest)",
+              "DeepSeek V4.1 Flash Fast 1214 (latest)",
               "$0.16",
               "$0.58",
               "$0.016",
@@ -27347,7 +27557,7 @@
               "pricing"
             ],
             "url": "https://commandcode.ai/docs/plans/pro",
-            "hash": "f6c82a429b31c9fd46598f9e9614235ecc129d4289cdac0ce050b8901027f03a"
+            "hash": "1c1763fafef3fbba65e4c7cc2838c5cdcaef413e04b06a83034c749cb84bcee9"
           },
           {
             "key": "row:v2:0fd26aa116dfd72c:0:Gemini 3.8 Flash:0",
@@ -28252,8 +28462,8 @@
             "url": "https://commandcode.ai/docs/plans/pro"
           },
           {
-            "key": "text:322543f3322e29631f02efac43df82de199bd229a8a6ad63918ce6884f83ac26",
-            "hash": "322543f3322e29631f02efac43df82de199bd229a8a6ad63918ce6884f83ac26",
+            "key": "text:b5c82902a9c1ec9fbebbee31dc450418f01d547912e4cfc5429591f4d244b739",
+            "hash": "b5c82902a9c1ec9fbebbee31dc450418f01d547912e4cfc5429591f4d244b739",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -28455,6 +28665,33 @@
             ],
             "url": "https://commandcode.ai/docs/plans/pro",
             "hash": "6cacec4a4b79f14cdc1976cf21fdb1ed778a22c298d8b7122f6549755f4267eb"
+          },
+          {
+            "key": "row:v2:37ebc8270b944870:0:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "New open models",
+            "columns": [
+              "Model",
+              "Input",
+              "Output",
+              "Cache Read",
+              "Cache Write",
+              "Monthly credits"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "-",
+              "$25"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/pro",
+            "hash": "74bd8e8936bc0611d6be2893df96d2c66e6ea62b5648f860df9905dc01e16a63"
           },
           {
             "key": "row:v2:37ebc8270b944870:0:Tencent Hy4 Flash:0",
@@ -29949,7 +30186,7 @@
             "url": "https://commandcode.ai/billing?plan=pro"
           }
         ],
-        "hash": "e62325f4339cc0875a2bab5adcc9450a36a79bdeb82104ece03bd8c029f410b2"
+        "hash": "a30fbce6c746b1a37acfa3439f9fefcd21043a3ad238e0baf98c84f1d662b590"
       }
     },
     "command-code-max": {
@@ -29957,14 +30194,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "e8813b70dae2c5576878358b2abe84f672e9e1646df77c9920de4f467b86f910",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "6e09f331dd66a8c1b77d7e5e307eeae6ea8a839628cf8ba5caab71159e12d4c8",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -30381,8 +30618,8 @@
             "url": "https://commandcode.ai/docs/plans/max"
           },
           {
-            "key": "text:7084709fe17eefc0e2c9a052f6a8ebf6b59b1036786c7c1494a38aa7d2f64ef8",
-            "hash": "7084709fe17eefc0e2c9a052f6a8ebf6b59b1036786c7c1494a38aa7d2f64ef8",
+            "key": "text:e5025e974219737b3ac6813a5c1ba4d0ef8ee4ca9b752adbf18d911e02af732e",
+            "hash": "e5025e974219737b3ac6813a5c1ba4d0ef8ee4ca9b752adbf18d911e02af732e",
             "type": "announcement",
             "signals": [
               "availability"
@@ -30609,6 +30846,27 @@
             ],
             "url": "https://commandcode.ai/docs/plans/max",
             "hash": "81726d8dac5629c7cee9a32fe568dd145a01e7832e6cc4618e08576cfcef23e4"
+          },
+          {
+            "key": "row:v2:49da236506327215:0:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Requests / 5 hours",
+              "Requests / week",
+              "Requests / month"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "172,000",
+              "343,000",
+              "572,000"
+            ],
+            "signals": [],
+            "url": "https://commandcode.ai/docs/plans/max",
+            "hash": "b2d4efc8d020f20ab1c5f09aaf5e6c415ffe51270bdb43340e98c25ef774b94d"
           },
           {
             "key": "row:v2:49da236506327215:0:Tencent Hy4 Flash:0",
@@ -31199,9 +31457,9 @@
             "hash": "e7610e893d2c0dd6c83f5b8a7409730666f7b5345912aef33424bd12d31a5d11"
           },
           {
-            "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash Fast (latest):0",
+            "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest)",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
             "heading": "Usage limits",
             "columns": [
               "Model",
@@ -31210,14 +31468,14 @@
               "Requests / month"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest)",
+              "DeepSeek V4.1 Flash Fast 1214 (latest)",
               "43,100",
               "86,200",
               "144,000"
             ],
             "signals": [],
             "url": "https://commandcode.ai/docs/plans/max",
-            "hash": "fadae352e609ff351423a92e6a4334fe3764530faa2f3c7b76f002203d6bf057"
+            "hash": "fe5040627c816994a7eadd5dfbb73d2ed7c50ea0f6374d619b4956170e439eab"
           },
           {
             "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash Ultrafast:0",
@@ -33220,6 +33478,35 @@
             "hash": "5f739702d97cb68c0ff9e5644ef705383912fa25ab3eddaf306acbb30e053083"
           },
           {
+            "key": "row:v2:49da236506327215:1:Tencent Hy4.1 Flash:0",
+            "type": "table-row",
+            "label": "Tencent Hy4.1 Flash",
+            "heading": "Usage limits",
+            "columns": [
+              "Model",
+              "Input",
+              "Output",
+              "Cache Read",
+              "Cache Write",
+              "Max 10× credits",
+              "Max 20× credits"
+            ],
+            "cells": [
+              "Tencent Hy4.1 Flash",
+              "$0.07",
+              "$0.281",
+              "$0.003",
+              "-",
+              "$150",
+              "$300"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://commandcode.ai/docs/plans/max",
+            "hash": "57cb1cbb1f09e6f9ea794f60c3a2777e89dfb66d9f316ed0d5bc7fb028938048"
+          },
+          {
             "key": "row:v2:49da236506327215:1:Tencent Hy4 Flash:0",
             "type": "table-row",
             "label": "Tencent Hy4 Flash",
@@ -34032,9 +34319,9 @@
             "hash": "818d84e9fbeda5c7bc7003a67b0162587dfe6b5efdb1eaa2eca00d5459bd4eb1"
           },
           {
-            "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash Fast (latest):0",
+            "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash Fast 1214 (latest):0",
             "type": "table-row",
-            "label": "DeepSeek V4.1 Flash Fast (latest)",
+            "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
             "heading": "Usage limits",
             "columns": [
               "Model",
@@ -34046,7 +34333,7 @@
               "Max 20× credits"
             ],
             "cells": [
-              "DeepSeek V4.1 Flash Fast (latest)",
+              "DeepSeek V4.1 Flash Fast 1214 (latest)",
               "$0.16",
               "$0.58",
               "$0.016",
@@ -34058,7 +34345,7 @@
               "pricing"
             ],
             "url": "https://commandcode.ai/docs/plans/max",
-            "hash": "35c00ae19aadd2dfd6d3d986d460bd6a7e9e0ce447baf43dc69e4d9cbbc9f08c"
+            "hash": "c1ad4e1431135a659588d90fb31b553a615623daeacb044e0e7df072b40797ef"
           },
           {
             "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash Ultrafast:0",
@@ -36899,7 +37186,7 @@
             "url": "https://commandcode.ai/billing"
           }
         ],
-        "hash": "66ac8722bb524bf1aaa1bb7b15c9a5d97d1e196d111dd0316accff985939ebbf"
+        "hash": "a281485cfdd6d4cf2cd1b0d743eb5ad3d92b8f36ef8f8bf9625783d8bcccadf7"
       }
     },
     "command-code-models": {
@@ -36907,14 +37194,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "018496f8a6ff35e0bd80c9fb716724dccf4234a938bedb2c69fbb4a65e55824b",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "e7677c4f85a6b0b255fd928f52b25c9b43fab037154f94a71ac9fe39a9e67376",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -39443,6 +39730,30 @@
             "hash": "dfad7e7646be2d200aa9c64e7ff81a7da50a7847993667c8d60725e1ab8a1e04"
           },
           {
+            "key": "row:v2:2dc6ed601faf378f:0:tencent/hy4.1-flash Copy model id:0",
+            "type": "table-row",
+            "label": "tencent/hy4.1-flash Copy model id",
+            "heading": "Tencent",
+            "columns": [
+              "Model ID",
+              "Name",
+              "Capabilities",
+              "Best for"
+            ],
+            "cells": [
+              "tencent/hy4.1-flash Copy model id",
+              "Tencent Hy4.1 Flash",
+              "+ 1",
+              "upgraded Hy4 Flash for coding, frontend & agentic work"
+            ],
+            "signals": [
+              "version",
+              "availability"
+            ],
+            "url": "https://commandcode.ai/docs/reference/cli/models",
+            "hash": "ed3cddfea0f3c39d59edea7d3bcbefa4c6eeeef83531277d767f26e6b4139097"
+          },
+          {
             "key": "row:v2:4891f56ff33e5c92:0:thinkingmachines/inkling Copy model id:0",
             "type": "table-row",
             "label": "thinkingmachines/inkling Copy model id",
@@ -39992,7 +40303,7 @@
             "url": "https://commandcode.ai/docs/interactive-mode"
           }
         ],
-        "hash": "f52e9c7d8a804c9e60b7808dfb8a3cec7af82b31144f125aec012fb0ccc36b5e"
+        "hash": "3455ba701b664900a1e2962e9b8711776bc2b464031dbf80302f88691e950daa"
       }
     },
     "command-code-terms": {
@@ -40000,14 +40311,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "403ac8efe4427596d066ff9d08c86b944a90ac521f1afe6576de9924a2da164d",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "3112d58976ec69aa42ba8ed44094f3e1c16b28d9902fe684c7770d30f838b4fe",
         "records": [
           {
             "key": "text:b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
@@ -40978,8 +41289,8 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:ca4effbe2c7f1fdde2a105b242cfc09908e86467e1ab1815a32cf463308b02a0",
-            "hash": "ca4effbe2c7f1fdde2a105b242cfc09908e86467e1ab1815a32cf463308b02a0",
+            "key": "text:1e7c2f60c910d4cf4491b83173cd2eb99a7aa2bcc79196da1a36c99d38af3767",
+            "hash": "1e7c2f60c910d4cf4491b83173cd2eb99a7aa2bcc79196da1a36c99d38af3767",
             "type": "announcement",
             "signals": [],
             "models": [],
@@ -41186,8 +41497,8 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:7a3525247a7eea5e63c8bfd45453dee0fccfebe188300e776cab8a1ddd6f1417",
-            "hash": "7a3525247a7eea5e63c8bfd45453dee0fccfebe188300e776cab8a1ddd6f1417",
+            "key": "text:6f072cabf7e08bced4fb64cce68aeff9ac910801a22dec05e529b28e79787a3e",
+            "hash": "6f072cabf7e08bced4fb64cce68aeff9ac910801a22dec05e529b28e79787a3e",
             "type": "announcement",
             "signals": [
               "promotion"
@@ -42060,12 +42371,12 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:fcbd41af8b1c83c077a4049941dcfc263342e9bae98ea184dbc8ddd4f7c30c68",
-            "hash": "fcbd41af8b1c83c077a4049941dcfc263342e9bae98ea184dbc8ddd4f7c30c68",
+            "key": "text:baf40f0db2565865f8358286d7796aaf7fddeb384daec2cf84e0de52a8eae386",
+            "hash": "baf40f0db2565865f8358286d7796aaf7fddeb384daec2cf84e0de52a8eae386",
             "type": "announcement",
             "signals": [],
             "models": [
-              "DeepSeek V4.1 Flash Fast "
+              "DeepSeek V4.1 Flash Fast 1214 "
             ],
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
@@ -43544,8 +43855,8 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           },
           {
-            "key": "text:727755c03d2617183bbfc569c722c59c249bd150b4c95e7a73bd35cabdab7502",
-            "hash": "727755c03d2617183bbfc569c722c59c249bd150b4c95e7a73bd35cabdab7502",
+            "key": "text:53812bee33d1d5f58f28e25a912d1796976b4dccc1c0ba5f33f27208bf66d862",
+            "hash": "53812bee33d1d5f58f28e25a912d1796976b4dccc1c0ba5f33f27208bf66d862",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -45682,7 +45993,7 @@
             "url": "https://commandcode.ai/docs/resources/pricing-limits"
           }
         ],
-        "hash": "0ac69d13ba1df4153fb3de09c0444be6c1b7f50bd764a67744beef3be414f20e"
+        "hash": "a4e3d913f19e70ed9f23e35505de46cb707c9b5744785f953eec7c706d2f61bd"
       }
     },
     "command-code-releases": {
@@ -45690,14 +46001,14 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "f4183635c197991bbf73887dcc166a0a47c13b70ebdb5618dd25af97087b0077",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "1b2949b67573e197556ffd54af35b3ca3cc717585335cc27a5dd0acc24e7c33e",
         "records": [
           {
             "key": "text:bd8dd4dffb1815aee0594f932f11f97d5d8c758be925e2b3ca3d2274d31060a6",
@@ -50212,14 +50523,14 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "bcfe6e8979cd6044d8d8b025a5c8d1ce7d79b6df81bea6d652837940e58cba7d",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "d72731a92a5c5254a65f9bee6a510c34f3e5765ca289c7e1cfeba5aac9a10a35",
         "records": [
           {
             "key": "text:dfe95783edfef7918760312f94edd764f4ce3ffd38b90c2c955a0cc3b250f040",
@@ -51041,6 +51352,29 @@
             "hash": "06baca4102231ac91200babfab5c5f2ebcb7cc8bf68d6175e15ce2ee9145a01a"
           },
           {
+            "key": "row:v2:c3aa2030d9013733:0:nemotron-3.5-super:0",
+            "type": "table-row",
+            "label": "nemotron-3.5-super",
+            "heading": "Model pricing",
+            "columns": [
+              "Model",
+              "Input",
+              "Cached input",
+              "Output"
+            ],
+            "cells": [
+              "nemotron-3.5-super",
+              "$0.19",
+              "$0.025",
+              "$0.63"
+            ],
+            "signals": [
+              "pricing"
+            ],
+            "url": "https://ollama.com/pricing#model-pricing",
+            "hash": "3543d6c3832fe8a637de7d8a014a3646354b5847f6f5ef52361c52aa94453d96"
+          },
+          {
             "key": "row:v2:c3aa2030d9013733:0:nemotron-3-super:0",
             "type": "table-row",
             "label": "nemotron-3-super",
@@ -51373,7 +51707,7 @@
             "url": "https://ollama.com/pricing"
           }
         ],
-        "hash": "df88ddc1b96b4433505e2ada302014f44559374a3917225830b5af0bf8561718"
+        "hash": "324dac8b8f3ab9defeff8aac09ea1e0d21415d76816ff3a52dc17a3bfe787760"
       }
     },
     "ollama-announcements": {
@@ -51381,14 +51715,14 @@
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "7a63565ce6bd8eab198c388566db36a4f8acfce28627a5bb2576915d6a945b38",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "4b7f6fef62e7a8dd5c349127d01d3926bf2d945c13718faf3bb69984c257ecaa",
         "records": [
           {
             "key": "text:ab3c438e769e5ab5a3d07b57c25a52b9c414b88a7334e486dcf6c70f96b0073c",
@@ -51980,14 +52314,14 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "3968ac763c7a86054e6b02c5727c466597b8c1fb6e8a2860ff8421e643b3d3cb",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "38d7da929e003482adcefa3dc8bfa5e66c12628eb94a660478747c05d7a84fbc",
         "records": [
           {
             "key": "text:0b28deb982605f12b721a450cd577fb09cb57b68ebe576202b079d4053c492d0",
@@ -53791,6 +54125,27 @@
             "hash": "86ba8001fd42167485e1bf8cd260ac1f504ba85df7b1a1889b3a8de67e3c6673"
           },
           {
+            "key": "row:v2:756de38a724d3e9b:0:DeepSeek V4.1 Flash 1214:0",
+            "type": "table-row",
+            "label": "DeepSeek V4.1 Flash 1214",
+            "heading": "<span className=\"provider-heading\"><img src=\"/brand-guidelines/logos/rotor-black.svg\" alt=\"Factory logo\" className=\"provider-icon\" />Droid Core (Open ",
+            "columns": [
+              "Model",
+              "Model ID",
+              "Multiplier",
+              "Reasoning"
+            ],
+            "cells": [
+              "DeepSeek V4.1 Flash 1214",
+              "`deepseek-v4.1-flash-1214`",
+              "0.1×",
+              "`off`, `low`, `high` (default), `max`"
+            ],
+            "signals": [],
+            "url": "https://docs.factory.com/models.md",
+            "hash": "6cfbaeafbc0e38e77d0edd08f8540371eeb9009696d00852b0b4cdf477b87c2d"
+          },
+          {
             "key": "row:v2:756de38a724d3e9b:0:DeepSeek V4.1 Flash 1017:0",
             "type": "table-row",
             "label": "DeepSeek V4.1 Flash 1017",
@@ -54092,7 +54447,7 @@
             "url": "https://docs.factory.com/models.md"
           }
         ],
-        "hash": "1c36317d365800120eaf0e50e23cac260f3b266a08c5251162bc0327893acd9d"
+        "hash": "731e1b453a673b24bfcd4ec666fbe2a6fe544ad4199a8abc87ef3867b620f345"
       }
     },
     "factory-plans": {
@@ -54100,13 +54455,13 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
         "bodySha256": "9789b1dca2967612587ad6be0a7714fcb6cd2dd9749c0e883a10fb23773cfa7c",
         "records": [
           {
@@ -54355,14 +54710,14 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "8f952d3de649eaaf4ce7e74ca08d5b73a1c3779926a90d5c2a0daedc7d241659",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "5c0678071a256f174ccd29568fe82fc013d9eba98a36557ff1b5fc1186d434bb",
         "records": [
           {
             "key": "text:4b2a7b83e173b0e26dac5f08ef7066abfb6495cca65afbfdbbb4b00ecac94c33",
@@ -60470,14 +60825,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "0b04ea8801ec859bc0359736646b3ddbc4473fe27c7e2cfee7080361043e43d2",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "a1874987db3bfb69ebaaffcfe0d7f06a380bc6ebc905f886e6660667b8e0bd78",
         "records": [
           {
             "key": "text:255c516ca1c11b5d1b920ef0a5cfcfb4169666481ba9ce651bc5796b0c44ee54",
@@ -65346,14 +65701,14 @@
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "dfbb0d206e73ae4d1486bded16fe7c1d1e5db5aae72966956fbe88dbf0cde496",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "49d1f9dc1e2a7af094478a6bbc32e44ab1c0e3f3f73fe8fad1f5f59ecd440ec6",
         "records": [
           {
             "key": "text:4b6928ce6cac2ac0ceb96310e8f373ccfde46581a8d00524c088ed04f08ce7f9",
@@ -65494,14 +65849,14 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "9eb105360c0ededa4b5e3297e744da53c6054935ee39a1ff54e8046dbb6c68ad",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "5763d3678488bfaf8adcc60ede2ff964bac36a05eea9fe45207ab4aa5b87ac5c",
         "records": [
           {
             "key": "text:8f188bc90439c5b341aca73eb4d84c3dd04eb3bbd57acda295334fbde1178a0f",
@@ -66540,14 +66895,14 @@
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "6ece899b517108e5368026b3c94b9681a52c4cd37012cb2dd4ca900709663556",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "c5a78f53aebb7e49065a99e332b9501be93668c46be6109440a3fec227689d7c",
         "records": [
           {
             "key": "text:0686d515f782875e3d4496656bed3259cca990eb3f6893deb942abc5bd278f24",
@@ -67033,14 +67388,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "04fee1685a7c407c9a59695bf01ff5129237693f7edadafa53e13c8ebcb1d0e7",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "37ef29628b3b7796219392ae20bde8b82ca1bebdae80d602c1946e0c3d5ba98c",
         "records": [
           {
             "key": "text:775eabf14c55f66ea3e7ef7b3737a001f72434663b87e260b4d68fe798af9495",
@@ -67486,14 +67841,14 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "427e8205f5e620f6fc5bce290945481d2e7986a09104379528a80f52dc4b80a2",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "5189b9c50a81d40f9829aba5e40b2296779da5beea85f33a7e19bf04883eccdd",
         "records": [
           {
             "key": "text:c6331a8c511a8bcbc3875d6eab0b268db2d55d5b5e18db81347f58611f6c7435",
@@ -68470,13 +68825,48 @@
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
+          {
+            "key": "post:2135888736705753373",
+            "type": "announcement",
+            "hash": "406a7c44748b0fce5aba7722fe7565baed44b433485b7e5c209f62926e295f33",
+            "signals": [
+              "promotion",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://x.com/opencode/status/2135888736705753373",
+            "relevant": true
+          },
+          {
+            "key": "post:2135888021639794691",
+            "type": "announcement",
+            "hash": "6cc96ce3bc05505e5a1dd854ff99674f4bb5b6c05c06e7273c5b1b3dcc3767c8",
+            "signals": [
+              "promotion",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://x.com/opencode/status/2135888021639794691",
+            "relevant": true
+          },
+          {
+            "key": "post:2135839794999496852",
+            "type": "announcement",
+            "hash": "839631463d8e8a94e9fb8cb9431256ab7b7833c4d599ff6166bb4e52e6db9f10",
+            "signals": [
+              "availability"
+            ],
+            "models": [],
+            "url": "https://x.com/opencode/status/2135839794999496852",
+            "relevant": false
+          },
           {
             "key": "post:2135397222821073210",
             "type": "announcement",
@@ -68575,45 +68965,10 @@
             ],
             "url": "https://x.com/opencode/status/2132813611437314179",
             "relevant": true
-          },
-          {
-            "key": "post:2132808706794668426",
-            "type": "announcement",
-            "hash": "c04bba3524531903d29186c9f5bd5c2806db8d36d66325475b4812acd022ca15",
-            "signals": [
-              "promotion"
-            ],
-            "models": [
-              "DeepSeek V4.1 Flash 1214 is now free in OpenCode "
-            ],
-            "url": "https://x.com/opencode/status/2132808706794668426",
-            "relevant": true
-          },
-          {
-            "key": "post:2132532491500376566",
-            "type": "announcement",
-            "hash": "eae5cd03088ca95689addf10b811cc2156083ddf7726879a259064de574bdf34",
-            "signals": [
-              "pricing"
-            ],
-            "models": [
-              "DeepSeek V4.1 Flash updated to 1214 in OpenCode Go "
-            ],
-            "url": "https://x.com/opencode/status/2132532491500376566",
-            "relevant": true
-          },
-          {
-            "key": "post:2131442151129018728",
-            "type": "announcement",
-            "hash": "2d9ddb7bd2109dba82871b755b0c6b9bf21837bf541d431c6c75f45ac369404b",
-            "signals": [],
-            "models": [],
-            "url": "https://x.com/opencode/status/2131442151129018728",
-            "relevant": false
           }
         ],
-        "hash": "2add6484c64c6bb5ed0b536858d8f2ff58392fa251babf3ed458b223c335c600",
-        "checkedAt": "2026-12-23T07:52:37.497Z",
+        "hash": "7feea6b2d7aeaa13006ab7dfa25c49a2d8e86c503c8a463ac0ec3b0bbc57f898",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
         "discoveredVia": "https://teapawt.net/opencode"
       }
     },
@@ -68622,13 +68977,36 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
       "snapshot": {
         "records": [
+          {
+            "key": "post:2135874868642202053",
+            "type": "announcement",
+            "hash": "d96b9edd159bee83584c447545dcc4a9c581a781893c2d61a8ff368ceed0915c",
+            "signals": [],
+            "models": [
+              "GLM-5.4 is now open source. "
+            ],
+            "url": "https://x.com/CommandCodeAI/status/2135874868642202053",
+            "relevant": true
+          },
+          {
+            "key": "post:2135653888464236959",
+            "type": "announcement",
+            "hash": "8ccf40fb4c93d543efe7e58fa2925bc7623dab7a1e56c3f6e1135ea03f91fd99",
+            "signals": [
+              "promotion",
+              "availability"
+            ],
+            "models": [],
+            "url": "https://x.com/CommandCodeAI/status/2135653888464236959",
+            "relevant": true
+          },
           {
             "key": "post:2135550067578896763",
             "type": "announcement",
@@ -68748,32 +69126,10 @@
             ],
             "url": "https://x.com/CommandCodeAI/status/2134129528608006251",
             "relevant": true
-          },
-          {
-            "key": "post:2133966458787168670",
-            "type": "announcement",
-            "hash": "c88b599ebdea78dfd58a46b06f428c94345a6a0887fd3bcef5636dd4c7a1fc66",
-            "signals": [],
-            "models": [
-              "Gemini Helium "
-            ],
-            "url": "https://x.com/CommandCodeAI/status/2133966458787168670",
-            "relevant": true
-          },
-          {
-            "key": "post:2133933301450878997",
-            "type": "announcement",
-            "hash": "7f9aa74fd340f5b7e2905b29dd7b6f752a93c0d5d5393459e844d68a297e5926",
-            "signals": [],
-            "models": [
-              "Grok 4.8 next week. "
-            ],
-            "url": "https://x.com/CommandCodeAI/status/2133933301450878997",
-            "relevant": true
           }
         ],
-        "hash": "b463a163665f81698d1cfe91ab802d6483f4a94603c33808a5e5521be7bd18fe",
-        "checkedAt": "2026-12-23T07:52:37.497Z",
+        "hash": "737756d36455625a13f37a5d7a3e1054deb4cf8b054e508235957cae7ae1c281",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
         "discoveredVia": "https://teapawt.net/CommandCodeAI"
       }
     },
@@ -68782,14 +69138,14 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/inference/go/v1/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http-json",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "d774b2c9156017aec108af1339cf8dc2d01e2e9508c8bcf55a913e559b52bc81",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "6ec71647fa883d8533176cb4f9681ce1d73b98be2b965d80286b534e03acccf6",
         "records": [
           {
             "key": "row:v2:opencode:deepseek-v4.1-flash",
@@ -69607,7 +69963,7 @@
             "key": "row:v2:opencode:hy4-flash",
             "type": "table-row",
             "heading": "OpenCode Go",
-            "label": "Hy4 flash",
+            "label": "Hy4.1 flash",
             "columns": [
               "Model",
               "Endpoint",
@@ -69617,7 +69973,7 @@
               "Regions"
             ],
             "cells": [
-              "Hy4 flash",
+              "Hy4.1 flash",
               "hy4-flash",
               "tencent/hy4-flash",
               "{\"text\":{\"input\":{\"price\":0.07,\"cache\":{\"read\":0.003}},\"output\":{\"price\":0.281}}}",
@@ -69629,7 +69985,7 @@
               "pricing"
             ],
             "url": "https://opencode.ai/inference/go/v1/models",
-            "hash": "de204e178cd141836e974de33e60ce207a502733fae3eb83bfe517e2176cbeb1"
+            "hash": "9ad859ea174b4bb0c07245cea97a9e723c24e0bf22736a35d8f53349b2eafdd4"
           },
           {
             "key": "row:v2:opencode:beam-contributor",
@@ -69714,34 +70070,6 @@
             ],
             "url": "https://opencode.ai/inference/go/v1/models",
             "hash": "9038a6ff124e3876611c872488b267dbb54c3074c0c2ca77f44a798a974cc0e2"
-          },
-          {
-            "key": "row:v2:opencode:subq-savant-1.4-free",
-            "type": "table-row",
-            "heading": "OpenCode Go",
-            "label": "SubQ Savant 1.4 Free",
-            "columns": [
-              "Model",
-              "Endpoint",
-              "Checkpoint",
-              "Pricing",
-              "Monthly limits",
-              "Regions"
-            ],
-            "cells": [
-              "SubQ Savant 1.4 Free",
-              "subq-savant-1.4-free",
-              "subquadratic/subq-savant-1.4",
-              "{\"text\":{\"input\":{\"price\":0,\"cache\":{\"read\":0}},\"output\":{\"price\":0}}}",
-              "null",
-              "true"
-            ],
-            "signals": [
-              "version",
-              "pricing"
-            ],
-            "url": "https://opencode.ai/inference/go/v1/models",
-            "hash": "2610cc7044df61dfcefc932d2671df319190141ce6d3fc18e44cffdc02ab7c69"
           },
           {
             "key": "row:v2:opencode:muse-ember-1.1",
@@ -69938,9 +70266,65 @@
             ],
             "url": "https://opencode.ai/inference/go/v1/models",
             "hash": "30811c1b0a4e17097bf57b92a2b05135af5160e5d8a47b67260cfe86f3bf0a77"
+          },
+          {
+            "key": "row:v2:opencode:subq-savant-1.4",
+            "type": "table-row",
+            "heading": "OpenCode Go",
+            "label": "SubQ Savant 1.4",
+            "columns": [
+              "Model",
+              "Endpoint",
+              "Checkpoint",
+              "Pricing",
+              "Monthly limits",
+              "Regions"
+            ],
+            "cells": [
+              "SubQ Savant 1.4",
+              "subq-savant-1.4",
+              "subquadratic/subq-savant-1.4",
+              "{\"text\":{\"input\":{\"price\":0.1,\"cache\":{\"read\":0.01}},\"output\":{\"price\":0.5}}}",
+              "{\"go\":30,\"go-plus\":120,\"go-teams\":35}",
+              "true"
+            ],
+            "signals": [
+              "version",
+              "pricing"
+            ],
+            "url": "https://opencode.ai/inference/go/v1/models",
+            "hash": "a2435c68b363039ab1b0f645f6f87d7b06313e7c1203b23a75db1c9c708e7d8f"
+          },
+          {
+            "key": "row:v2:opencode:subq-savant-1.5",
+            "type": "table-row",
+            "heading": "OpenCode Go",
+            "label": "SubQ Savant 1.5",
+            "columns": [
+              "Model",
+              "Endpoint",
+              "Checkpoint",
+              "Pricing",
+              "Monthly limits",
+              "Regions"
+            ],
+            "cells": [
+              "SubQ Savant 1.5",
+              "subq-savant-1.5",
+              "subquadratic/subq-savant-1.5",
+              "{\"text\":{\"input\":{\"price\":0.1,\"cache\":{\"read\":0.01}},\"output\":{\"price\":0.5}}}",
+              "{\"go\":30,\"go-plus\":120,\"go-teams\":35}",
+              "true"
+            ],
+            "signals": [
+              "version",
+              "pricing"
+            ],
+            "url": "https://opencode.ai/inference/go/v1/models",
+            "hash": "8288d8ec57a81dc7817deb5d2d8f298a0d8b504ca13e42cc7b428c0b84e38eeb"
           }
         ],
-        "hash": "6e680bc84920d568f47108c044b31650f5708fd562e9e8cde6bc99e655206cfd"
+        "hash": "7905d0303840cd4e62353c6f030fbfe8239f4cb0b441581decd5edf35e5d37b8"
       }
     },
     "opencode-go-docs": {
@@ -69948,14 +70332,14 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/docs/console/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-23T07:52:37.497Z",
-      "lastSuccessAt": "2026-12-23T07:52:37.497Z",
+      "attemptedAt": "2026-12-24T06:25:16.422Z",
+      "lastSuccessAt": "2026-12-24T06:25:16.422Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
       "snapshot": {
-        "checkedAt": "2026-12-23T07:52:37.497Z",
-        "bodySha256": "eddb500c206ea1537074e1f8ed57c0a31d88e6582f5703678256dcdeabd453dc",
+        "checkedAt": "2026-12-24T06:25:16.422Z",
+        "bodySha256": "b33baebee2339a46a0a5075e7791efb377ab6505130eb55bb3d19f39197a7044",
         "records": [
           {
             "key": "text:0ab61f7fc122a5631bc29248a6fa6ab7421ee026fdde6d50271dd4ad9afce488",
@@ -70335,8 +70719,8 @@
             "url": "https://opencode.ai/docs/console/go"
           },
           {
-            "key": "text:0ba21e3336828f2b7f2b57d4c1f440385e8d60bdd36d3fd1a7a26df9aa54e0e0",
-            "hash": "0ba21e3336828f2b7f2b57d4c1f440385e8d60bdd36d3fd1a7a26df9aa54e0e0",
+            "key": "text:6308b3f89b85ad85667915d2fa265c801b8280ad543a78d19ffcca3173c271c9",
+            "hash": "6308b3f89b85ad85667915d2fa265c801b8280ad543a78d19ffcca3173c271c9",
             "type": "announcement",
             "signals": [],
             "models": [
@@ -70651,17 +71035,6 @@
             "models": [
               "Beam Contributor: Free. Not available in Angola"
             ],
-            "url": "https://opencode.ai/docs/console/go"
-          },
-          {
-            "key": "text:a8ad3f5ac566bfcee78d13b117636625a8012068f567379c0ebd5f8b9f063cdb",
-            "hash": "a8ad3f5ac566bfcee78d13b117636625a8012068f567379c0ebd5f8b9f063cdb",
-            "type": "announcement",
-            "signals": [
-              "pricing",
-              "promotion"
-            ],
-            "models": [],
             "url": "https://opencode.ai/docs/console/go"
           },
           {
@@ -71622,6 +71995,40 @@
             "hash": "e1bf9360e8d62f6de0e3495a0fb4f451e8cf97bd7bea26278a24fb8e81cbd63e"
           },
           {
+            "key": "row:v2:572bd409ebc86d3f:0:SubQ Savant 1.5:0",
+            "type": "table-row",
+            "label": "SubQ Savant 1.5",
+            "heading": "Privacy",
+            "columns": [
+              "Model",
+              "Data retention"
+            ],
+            "cells": [
+              "SubQ Savant 1.5",
+              "30 days"
+            ],
+            "signals": [],
+            "url": "https://opencode.ai/docs/console/go",
+            "hash": "c14c0f61fee1a7849f302d3ec28b469a619328823336e038597154e52b0371f3"
+          },
+          {
+            "key": "row:v2:572bd409ebc86d3f:0:SubQ Savant 1.4:0",
+            "type": "table-row",
+            "label": "SubQ Savant 1.4",
+            "heading": "Privacy",
+            "columns": [
+              "Model",
+              "Data retention"
+            ],
+            "cells": [
+              "SubQ Savant 1.4",
+              "30 days"
+            ],
+            "signals": [],
+            "url": "https://opencode.ai/docs/console/go",
+            "hash": "1a569cc449ad98d60ca52a6ccfa58be04c4d39faa49619c1ecfe75b50c9f3dcb"
+          },
+          {
             "key": "row:v2:572bd409ebc86d3f:0:Beam Contributor:0",
             "type": "table-row",
             "label": "Beam Contributor",
@@ -71656,25 +72063,6 @@
             ],
             "url": "https://opencode.ai/docs/console/go",
             "hash": "2cdbcab93b8ad49ba5cabccd2ba1b6dab3cf54b9eff7bd24f40406553e699e18"
-          },
-          {
-            "key": "row:v2:572bd409ebc86d3f:0:SubQ Savant 1.4 Free:0",
-            "type": "table-row",
-            "label": "SubQ Savant 1.4 Free",
-            "heading": "Privacy",
-            "columns": [
-              "Model",
-              "Data retention"
-            ],
-            "cells": [
-              "SubQ Savant 1.4 Free",
-              "Not ZDR"
-            ],
-            "signals": [
-              "promotion"
-            ],
-            "url": "https://opencode.ai/docs/console/go",
-            "hash": "ce040590994a0969e552dca2cc0b4881c8d42cc71a43d291c06e52ce9a1fe3b6"
           },
           {
             "key": "row:v2:572bd409ebc86d3f:0:Hy4 flash:0",
@@ -71748,20 +72136,18 @@
             "url": "https://ai.developer.meta.com/legal/geographic-use-policy"
           },
           {
-            "key": "text:0021ca90e60f75ad627d02ea7a5dd7caa82f788b7e80943049262f6eaa65cc44",
-            "hash": "0021ca90e60f75ad627d02ea7a5dd7caa82f788b7e80943049262f6eaa65cc44",
+            "key": "text:4080af776897286000f945f29ec8c74d58a499a6dcada47fb15df348550cbd98",
+            "hash": "4080af776897286000f945f29ec8c74d58a499a6dcada47fb15df348550cbd98",
             "type": "announcement",
             "signals": [
-              "pricing",
-              "promotion",
               "availability"
             ],
             "models": [],
             "url": "https://opencode.ai/docs/console/go"
           },
           {
-            "key": "text:306bba570c4a6bca0de67c3578de064475e3ff798132be6867a428d60668ac6c",
-            "hash": "306bba570c4a6bca0de67c3578de064475e3ff798132be6867a428d60668ac6c",
+            "key": "text:0021ca90e60f75ad627d02ea7a5dd7caa82f788b7e80943049262f6eaa65cc44",
+            "hash": "0021ca90e60f75ad627d02ea7a5dd7caa82f788b7e80943049262f6eaa65cc44",
             "type": "announcement",
             "signals": [
               "pricing",
@@ -71873,7 +72259,7 @@
             "url": "https://opencode.ai/docs/console/go"
           }
         ],
-        "hash": "7923c179ff3b88ce00e0ed94b1ad288f184c8e5f6bf8b9f723851de0135e3e70"
+        "hash": "c3ae45d5bfcbe660ba7d780dcbc6331481ab4b48891f365efdfb2e88287c12e6"
       }
     }
   },
@@ -178660,7 +179046,1963 @@
         "reason": "Demo cost and recap of already reviewed deals. Model-specific plan documents take precedence.",
         "category": "repeat"
       }
+    },
+    {
+      "id": "f703a95f65506e349e5cba52e218e4659d0663bfb668484a65f152e8121ed04f",
+      "sourceId": "opencode-go-catalog",
+      "channel": "OpenCode",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "before": {
+        "key": "row:v2:opencode:hy4-flash",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "Hy4 flash",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "Hy4 flash",
+          "hy4-flash",
+          "tencent/hy4-flash",
+          "{\"text\":{\"input\":{\"price\":0.07,\"cache\":{\"read\":0.003}},\"output\":{\"price\":0.281}}}",
+          "{\"go\":100,\"go-plus\":200,\"go-teams\":105}",
+          "false"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "de204e178cd141836e974de33e60ce207a502733fae3eb83bfe517e2176cbeb1"
+      },
+      "after": {
+        "key": "row:v2:opencode:hy4-flash",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "Hy4.1 flash",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "Hy4.1 flash",
+          "hy4-flash",
+          "tencent/hy4-flash",
+          "{\"text\":{\"input\":{\"price\":0.07,\"cache\":{\"read\":0.003}},\"output\":{\"price\":0.281}}}",
+          "{\"go\":100,\"go-plus\":200,\"go-teams\":105}",
+          "false"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "9ad859ea174b4bb0c07245cea97a9e723c24e0bf22736a35d8f53349b2eafdd4"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c05c9dce22bd0730b33d6f5fbd7358813c645bce570866d9fa6b8a97d76aad7e",
+      "sourceId": "opencode-go-catalog",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:opencode:subq-savant-1.4",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "SubQ Savant 1.4",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "subq-savant-1.4",
+          "subquadratic/subq-savant-1.4",
+          "{\"text\":{\"input\":{\"price\":0.1,\"cache\":{\"read\":0.01}},\"output\":{\"price\":0.5}}}",
+          "{\"go\":30,\"go-plus\":120,\"go-teams\":35}",
+          "true"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "a2435c68b363039ab1b0f645f6f87d7b06313e7c1203b23a75db1c9c708e7d8f"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "42b4d18290a5ed3d9ba5acf9c803bdcf55d911aea4af80246f7c2b8b239c2c90",
+      "sourceId": "opencode-go-catalog",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:opencode:subq-savant-1.5",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "SubQ Savant 1.5",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "subq-savant-1.5",
+          "subquadratic/subq-savant-1.5",
+          "{\"text\":{\"input\":{\"price\":0.1,\"cache\":{\"read\":0.01}},\"output\":{\"price\":0.5}}}",
+          "{\"go\":30,\"go-plus\":120,\"go-teams\":35}",
+          "true"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "8288d8ec57a81dc7817deb5d2d8f298a0d8b504ca13e42cc7b428c0b84e38eeb"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "6edc791d92bd643a6f2f210336959eee3886d43652abcb7803d860b10b2a0203",
+      "sourceId": "opencode-go-catalog",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "before": {
+        "key": "row:v2:opencode:subq-savant-1.4-free",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "SubQ Savant 1.4 Free",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "SubQ Savant 1.4 Free",
+          "subq-savant-1.4-free",
+          "subquadratic/subq-savant-1.4",
+          "{\"text\":{\"input\":{\"price\":0,\"cache\":{\"read\":0}},\"output\":{\"price\":0}}}",
+          "null",
+          "true"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "2610cc7044df61dfcefc932d2671df319190141ce6d3fc18e44cffdc02ab7c69"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "d1cc3baa33cce9c49c4df89ee6df16e383b235286dbf4cf6b5cde584931b5e7e",
+      "sourceId": "opencode-go-docs",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://opencode.ai/docs/console/harnesses",
+      "before": null,
+      "after": {
+        "key": "text:6308b3f89b85ad85667915d2fa265c801b8280ad543a78d19ffcca3173c271c9",
+        "hash": "6308b3f89b85ad85667915d2fa265c801b8280ad543a78d19ffcca3173c271c9",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Claude Code"
+        ],
+        "url": "https://opencode.ai/docs/console/harnesses"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ce13e6c3b64b70bab4f7dd8d3deb3700025f147ab6c948c92f07e81dac7aba47",
+      "sourceId": "opencode-go-docs",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://opencode.ai/docs/console/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:572bd409ebc86d3f:0:SubQ Savant 1.5:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.5",
+        "heading": "Privacy",
+        "columns": [
+          "Model",
+          "Data retention"
+        ],
+        "cells": [
+          "SubQ Savant 1.5",
+          "30 days"
+        ],
+        "signals": [],
+        "url": "https://opencode.ai/docs/console/go",
+        "hash": "c14c0f61fee1a7849f302d3ec28b469a619328823336e038597154e52b0371f3"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "035794fdf9d1c2ccd7a0c2f3f4e8d9f19565e70c716f5fc3697f09aa8ff1b065",
+      "sourceId": "opencode-go-docs",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://opencode.ai/docs/console/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:572bd409ebc86d3f:0:SubQ Savant 1.4:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4",
+        "heading": "Privacy",
+        "columns": [
+          "Model",
+          "Data retention"
+        ],
+        "cells": [
+          "SubQ Savant 1.4",
+          "30 days"
+        ],
+        "signals": [],
+        "url": "https://opencode.ai/docs/console/go",
+        "hash": "1a569cc449ad98d60ca52a6ccfa58be04c4d39faa49619c1ecfe75b50c9f3dcb"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c854f9ea16a301adae9c94e10cc895444aa0f72508f583062a7c439ea5967a75",
+      "sourceId": "opencode-go-docs",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://opencode.ai/docs/console/go",
+      "before": null,
+      "after": {
+        "key": "text:4080af776897286000f945f29ec8c74d58a499a6dcada47fb15df348550cbd98",
+        "hash": "4080af776897286000f945f29ec8c74d58a499a6dcada47fb15df348550cbd98",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [],
+        "url": "https://opencode.ai/docs/console/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f5b4e45b99587e717879aa06a8634dabf99259f2b4c9d3e11d10bc4dd420012d",
+      "sourceId": "opencode-go-docs",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://opencode.ai/docs/console/go",
+      "before": {
+        "key": "row:v2:572bd409ebc86d3f:0:SubQ Savant 1.4 Free:0",
+        "type": "table-row",
+        "label": "SubQ Savant 1.4 Free",
+        "heading": "Privacy",
+        "columns": [
+          "Model",
+          "Data retention"
+        ],
+        "cells": [
+          "SubQ Savant 1.4 Free",
+          "Not ZDR"
+        ],
+        "signals": [
+          "promotion"
+        ],
+        "url": "https://opencode.ai/docs/console/go",
+        "hash": "ce040590994a0969e552dca2cc0b4881c8d42cc71a43d291c06e52ce9a1fe3b6"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "a96ebcd5b727c3acbea923be9c8a9edea0a22a2f12744336926351b7c4817ec4",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:e80cf2d38f099a27d01580f9779a7b5f8d412c22b9be191258c7aa034605aaba",
+        "hash": "e80cf2d38f099a27d01580f9779a7b5f8d412c22b9be191258c7aa034605aaba",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "80b919faf28d15c596116450cb529a10f6cee3c0817ee5b30d4c4525e7c57be7",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "1M",
+          "—",
+          "$0.07",
+          "$0.281",
+          "$0.003",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "611324d0093c8a8c7073fcce4df1b0c9b20674caec4fb646b307fdc34cc15fd1"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5d7e81d417e883a12632f52090717870f3bd8df39d7e79e5d05a4af3f7bcb222",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "—",
+          "$0.16 +1",
+          "$0.58 +1",
+          "$0.016 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "4f9a5f789fb8fb8147dc44dc3709091c42eb7f6e634eb552fb43100cfb909c4a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "afd581a1809a2c6b5ebdcf1ce4e5b7a8f361358dce095e80d0ecb89e3c7bf7a0",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "text:923f114dd33985cc80e9d881be1cb5a1bd57c920fc56948523a452694aebab8e",
+        "hash": "923f114dd33985cc80e9d881be1cb5a1bd57c920fc56948523a452694aebab8e",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "444663c4d3783e54e0095a2b52c3af5ae0a8ae79a97e7e075d69fa2bb496a565",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest)",
+          "1,720",
+          "3,450",
+          "5,750"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "ffade60ff034177b03a7d56fa7e2a261a8281e30fc71da068f793bd009ddc90b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f742af82fe9b29aa963e178b70bfdcb981db0e63fcb47525c942e518cce85d27",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:0:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "6,860",
+          "13,700",
+          "22,900"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "c2e3e42e4fa699fe87494e484c61745648f2e37a041d61cb75fa339ccffe82ba"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "02a96e877b0ec9a452dfcdf0a9d0bf5a83b2cb71e027a4efe51e81e6eb20da30",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:DeepSeek V4.1 Flash Fast 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest)",
+          "$0.16",
+          "$0.58",
+          "$0.016",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "05e2b7773e39b834c963fb01a6297085dfb7a668c9d6f7d7dfd9f32fb4eb6028"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a8f655a3ebbc20af4c6491f21668f54aabd83834cba68342ded293ba4913e92a",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:0630e53ae39d0083:2:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "$0.07",
+          "$0.281",
+          "$0.003",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "6a388ff9da3a85c764757f5e63b1de786d8a013919238b70cc2aa77eea40eff4"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "06ac2d2c40b62c1ebe2ad9dece44b0cd0d00ed255b0777e0cec34df4eba037e4",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:e9602f4baf5bb37d:0:DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "—",
+          "$0.16 +1",
+          "$0.58 +1",
+          "$0.016 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "a8afecdbac097f3c19f11190bcb23ef48d8d6b29bf01425d5e041f5f27841ec4"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "948eac388cdaf7a70974e92d8f044ad36e8aa848d80f7c56c1f775ddc87e80ac",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:0630e53ae39d0083:0:DeepSeek V4.1 Flash Fast (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest)",
+          "1,720",
+          "3,450",
+          "5,750"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "a6b8b883beb4bd398c64c1c5147088418aa05839ad701fad4b87d4229ae06262"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "5515ac5534e1dcd76405cabc99dd3aa6d38f4c9118963f3f7aa1db12bff0574c",
+      "sourceId": "command-code-go",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/go",
+      "before": {
+        "key": "row:v2:0630e53ae39d0083:2:DeepSeek V4.1 Flash Fast (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest)",
+          "$0.16",
+          "$0.58",
+          "$0.016",
+          "-",
+          "$6"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/go",
+        "hash": "302a7943e0cacf117b03a4a370fd73ac097282d4b0c89175fba0e4c20a38ea96"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "10928f695af992897182f252dae5d6aee4f4b6a404358ae19654f074f8586c4e",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:8b899385fc3ae80e99e036fed6252c65891c5d586f0bc9f7766a04dc71997cc4",
+        "hash": "8b899385fc3ae80e99e036fed6252c65891c5d586f0bc9f7766a04dc71997cc4",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5614f8c751c7b2c4cf34152db1b050c844f8e19f90c989fd4246f5ce26a9156d",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "1M",
+          "—",
+          "$0.07",
+          "$0.281",
+          "$0.003",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "611324d0093c8a8c7073fcce4df1b0c9b20674caec4fb646b307fdc34cc15fd1"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "cb627b4b7ed2f047b4213fc4ac4d552b0443010382720178cb60a71c6dbf977d",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "—",
+          "$0.16 +1",
+          "$0.58 +1",
+          "$0.016 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "4f9a5f789fb8fb8147dc44dc3709091c42eb7f6e634eb552fb43100cfb909c4a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "85e793402fede780369c1899f5ef2386d45b48f45eadd3bf953b09cd25aee4a2",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:b3430b5e0dbfa70430ddb4fe8a921171deb1a50b2439c471516c0ec74a53dd7b",
+        "hash": "b3430b5e0dbfa70430ddb4fe8a921171deb1a50b2439c471516c0ec74a53dd7b",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3017cececfbafe4a73e82db942ac188f8e280f6282ced08387f7e39aff346ede",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest)",
+          "8,620",
+          "21,600",
+          "43,100"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "598ef21862babb0a4d0f175a49f756bfb8a85df3156457a903ea31040c323c37"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d91a2e7aff9e2f370766eaa25e56e633c6ab0fb6d02385eec52ef3dfc2f3ac5c",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "11,400",
+          "28,600",
+          "57,200"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "718ffcf9e3a61ac40f17c0709f16750825fbca241b54ab6587f295bb6800990f"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "cffb384724aa7fc6bcf580eea2e917cef9159c33a59fa4390c611719c5642ae0",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash Fast 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest)",
+          "$0.16",
+          "$0.58",
+          "$0.016",
+          "-",
+          "$45"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "8be4da89bb318bcf118845a67577d2e1f3cd8fd0b4e4c313b67f0237e17339fc"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "88de3ff9e77958ce4fa45047d96a62d6be6b44826ba3b9f0c1f8f0369527104c",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "text:f8eaed5deeafbdb9cb19cd7a32839ac7fd00407d81b077ec6ceebd1ef2713699",
+        "hash": "f8eaed5deeafbdb9cb19cd7a32839ac7fd00407d81b077ec6ceebd1ef2713699",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion",
+          "availability"
+        ],
+        "models": [
+          "Qwen 4 Max ",
+          "GLM-5.4 ",
+          "Mistral 5 Flash ",
+          "Mistral 5 Nano and Gemini Helium start at "
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a4e78f7bb2299576cbf84dd5119e3e3db7daa250f849fd892446670a74f30348",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": null,
+      "after": {
+        "key": "row:v2:ba75eaf2cac81cb2:3:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "$0.07",
+          "$0.281",
+          "$0.003",
+          "-",
+          "$15"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "e714453a2d9dc3dbbabb5e4776254ebdc0ae0c320c8e2e460d00e25e307afeba"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f7a350b331cbbf84e121599398ed7f0e56a239a383ccd5198337cc408241ab8d",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:5fc247816328732d:0:DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "—",
+          "$0.16 +1",
+          "$0.58 +1",
+          "$0.016 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "a8afecdbac097f3c19f11190bcb23ef48d8d6b29bf01425d5e041f5f27841ec4"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "1adb15cc6d7a74b61c9d5f5ecd9ea1ca0cb67acc1a3e6f0cb09c12d681e467ee",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:ba75eaf2cac81cb2:0:DeepSeek V4.1 Flash Fast (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest)",
+          "8,620",
+          "21,600",
+          "43,100"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "72f7ee4156a9a32cd30705130ce34283763fadddadd71ff11d3c466df6aca17a"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "5d4b4ef9cd16b489b4dbd32173ae411d175defac2e562d08723da93e28f58b47",
+      "sourceId": "command-code-goat",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/goat",
+      "before": {
+        "key": "row:v2:ba75eaf2cac81cb2:1:DeepSeek V4.1 Flash Fast (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest)",
+          "$0.16",
+          "$0.58",
+          "$0.016",
+          "-",
+          "$45"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/goat",
+        "hash": "b60fe1a07b72958fbc103ad001f02f9cbda47d12b8dd98a967514cc5b057f8ee"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "eb2c686ec4283f5287d9fc531ca085605667c34964da8fdfd59ead05a2768bbd",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:e8cb026c3bec35563e8bfb314b80ca1ce309def1671ff6efb6c42c279d5378ae",
+        "hash": "e8cb026c3bec35563e8bfb314b80ca1ce309def1671ff6efb6c42c279d5378ae",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5e516d20dad29bd393e5018a2e5f94670ee8ee2a39307b14ee7211ea9ffc1a4b",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "1M",
+          "—",
+          "$0.07",
+          "$0.281",
+          "$0.003",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "611324d0093c8a8c7073fcce4df1b0c9b20674caec4fb646b307fdc34cc15fd1"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8de4a27b3d23a73a8d7eb4310ec4da4e8c38e189c5488dea00a5735c5eb23c27",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "—",
+          "$0.16 +1",
+          "$0.58 +1",
+          "$0.016 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "4f9a5f789fb8fb8147dc44dc3709091c42eb7f6e634eb552fb43100cfb909c4a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "dcaeacb0727916616ab6174e0df28ada693548e907c62730b6b9043fa74c1840",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:9644a9f21374ec633d35441b51af13c1a83b4617ee3ce07a8df560f05d7b70f5",
+        "hash": "9644a9f21374ec633d35441b51af13c1a83b4617ee3ce07a8df560f05d7b70f5",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f78425f0ed7208db4bbdca497c2eabd2592f9784b87199b9a442b199c6d77680",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest)",
+          "10,500",
+          "26,300",
+          "52,700"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "faf1c43e7e16ff1f4f8d878934a7b908d3e5ed1299ce6b3141550119e76057f0"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "61f647e337919a0de4fc0e06e903039306660ab9a7b297f6bbecdcfdf03b22af",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:00a20accdbd25290:0:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "19,100",
+          "47,700",
+          "95,300"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "49dd7c2a5e6c7fb95ece93d6c26dacfd2eafc290984b3596978f8a0c73658fcf"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3385a45fab298d382c4b7f87567e09fec0651ddecbd02881be1058125533fa08",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
+        "heading": "Model credits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest)",
+          "$0.16",
+          "$0.58",
+          "$0.016",
+          "-",
+          "$55"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "1c1763fafef3fbba65e4c7cc2838c5cdcaef413e04b06a83034c749cb84bcee9"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "df8b6ff3a9ee047550d7a0098aad35f6f819681d79333f0906e0fd6533f4dd06",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "text:b5c82902a9c1ec9fbebbee31dc450418f01d547912e4cfc5429591f4d244b739",
+        "hash": "b5c82902a9c1ec9fbebbee31dc450418f01d547912e4cfc5429591f4d244b739",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [
+          "Qwen 4 Max ",
+          "GLM-5.4 ",
+          "Mistral 5 Flash ",
+          "Mistral 5 Nano and Gemini Helium start at "
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ad4417cce3f67194c814df9ee34750f62575ee1448e872102f196a17aaf5a256",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": null,
+      "after": {
+        "key": "row:v2:37ebc8270b944870:0:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "New open models",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "$0.07",
+          "$0.281",
+          "$0.003",
+          "-",
+          "$25"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "74bd8e8936bc0611d6be2893df96d2c66e6ea62b5648f860df9905dc01e16a63"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ad844f12f17583ab1b9b6eb8eb54348d254281769f857fbf8088e329fe8450f0",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:20d53e007c5a4d72:0:DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+        "heading": "Models included",
+        "columns": [
+          "Model ↕",
+          "Context ↕",
+          "Intelligence ↕",
+          "Input ↕",
+          "Output ↕",
+          "Cache read ↕",
+          "Cache write ↕",
+          "Caps"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest) Off-peak shown (17h/day) · peak $0.32 / $1.16 01–04 & 06–10 UTC, Mon–Fri",
+          "1M",
+          "—",
+          "$0.16 +1",
+          "$0.58 +1",
+          "$0.016 +1",
+          "—",
+          "+ 1"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "a8afecdbac097f3c19f11190bcb23ef48d8d6b29bf01425d5e041f5f27841ec4"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "8972359f3845fa2d8adb86bb18c892a267157feb5be37873d9fb130b571fa2b3",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:00a20accdbd25290:0:DeepSeek V4.1 Flash Fast (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest)",
+          "10,500",
+          "26,300",
+          "52,700"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "6b63174ba29b5ed62eae4f6d32f26ee7d1d66ca1b5ca26ebd1795c229e222e11"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "02387ec5ddc6802e42436ed18a352ce6da87464a5892ce8e578c2020ff054635",
+      "sourceId": "command-code-pro",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/pro",
+      "before": {
+        "key": "row:v2:0fd26aa116dfd72c:0:DeepSeek V4.1 Flash Fast (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest)",
+        "heading": "Model credits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Monthly credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest)",
+          "$0.16",
+          "$0.58",
+          "$0.016",
+          "-",
+          "$55"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/pro",
+        "hash": "f6c82a429b31c9fd46598f9e9614235ecc129d4289cdac0ce050b8901027f03a"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "d20631ba63effa876e8f4998e2da9d000f9fa07359a19c348f7b313e124f13c0",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/models",
+      "before": null,
+      "after": {
+        "key": "text:e5025e974219737b3ac6813a5c1ba4d0ef8ee4ca9b752adbf18d911e02af732e",
+        "hash": "e5025e974219737b3ac6813a5c1ba4d0ef8ee4ca9b752adbf18d911e02af732e",
+        "type": "announcement",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "Claude Opus",
+          "Claude Fable"
+        ],
+        "url": "https://commandcode.ai/models"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5dc8d38dde5afea4ecfde7e068edef628ce193320abc9343d0a4c3b1d94f0a34",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "172,000",
+          "343,000",
+          "572,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "b2d4efc8d020f20ab1c5f09aaf5e6c415ffe51270bdb43340e98c25ef774b94d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "53e028f010689acefa906f054e7a25a56ea5cafc8d7d43c6da95ce80f61e9c65",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash Fast 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest)",
+          "43,100",
+          "86,200",
+          "144,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "fe5040627c816994a7eadd5dfbb73d2ed7c50ea0f6374d619b4956170e439eab"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0024d97f29711b98f94d4c87b1f7fa07c661f67cd433350d12c5435a9143b575",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:Tencent Hy4.1 Flash:0",
+        "type": "table-row",
+        "label": "Tencent Hy4.1 Flash",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "Tencent Hy4.1 Flash",
+          "$0.07",
+          "$0.281",
+          "$0.003",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "57cb1cbb1f09e6f9ea794f60c3a2777e89dfb66d9f316ed0d5bc7fb028938048"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c5f6715b92c939c2bbfd3eb88ae69aa6e3c10538c9cd35dcc55af9bde1d06f9a",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": null,
+      "after": {
+        "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash Fast 1214 (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast 1214 (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast 1214 (latest)",
+          "$0.16",
+          "$0.58",
+          "$0.016",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "c1ad4e1431135a659588d90fb31b553a615623daeacb044e0e7df072b40797ef"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "41bfefc088244107f7e005e8e883cc1164fae84ee3e6db1f80b201596670dbdd",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:0:DeepSeek V4.1 Flash Fast (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Requests / 5 hours",
+          "Requests / week",
+          "Requests / month"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest)",
+          "43,100",
+          "86,200",
+          "144,000"
+        ],
+        "signals": [],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "fadae352e609ff351423a92e6a4334fe3764530faa2f3c7b76f002203d6bf057"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "421fd296910d9ffce2112aad365ea30abc2a337ac746b77d21439124cb26748f",
+      "sourceId": "command-code-max",
+      "channel": "Command Code",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/plans/max",
+      "before": {
+        "key": "row:v2:49da236506327215:1:DeepSeek V4.1 Flash Fast (latest):0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash Fast (latest)",
+        "heading": "Usage limits",
+        "columns": [
+          "Model",
+          "Input",
+          "Output",
+          "Cache Read",
+          "Cache Write",
+          "Max 10× credits",
+          "Max 20× credits"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash Fast (latest)",
+          "$0.16",
+          "$0.58",
+          "$0.016",
+          "-",
+          "$150",
+          "$300"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://commandcode.ai/docs/plans/max",
+        "hash": "35c00ae19aadd2dfd6d3d986d460bd6a7e9e0ce447baf43dc69e4d9cbbc9f08c"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "5a2ba3014d1ffd41855e1d1a4a4ddd0377c40988296d2bc832df084c77e02598",
+      "sourceId": "command-code-models",
+      "channel": "Command Code",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/reference/cli/models",
+      "before": null,
+      "after": {
+        "key": "row:v2:2dc6ed601faf378f:0:tencent/hy4.1-flash Copy model id:0",
+        "type": "table-row",
+        "label": "tencent/hy4.1-flash Copy model id",
+        "heading": "Tencent",
+        "columns": [
+          "Model ID",
+          "Name",
+          "Capabilities",
+          "Best for"
+        ],
+        "cells": [
+          "tencent/hy4.1-flash Copy model id",
+          "Tencent Hy4.1 Flash",
+          "+ 1",
+          "upgraded Hy4 Flash for coding, frontend & agentic work"
+        ],
+        "signals": [
+          "version",
+          "availability"
+        ],
+        "url": "https://commandcode.ai/docs/reference/cli/models",
+        "hash": "ed3cddfea0f3c39d59edea7d3bcbefa4c6eeeef83531277d767f26e6b4139097"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d8fd63b8384660a15bfb47f400c08ca9aa731c3469e12893cb41212858475ec8",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:1e7c2f60c910d4cf4491b83173cd2eb99a7aa2bcc79196da1a36c99d38af3767",
+        "hash": "1e7c2f60c910d4cf4491b83173cd2eb99a7aa2bcc79196da1a36c99d38af3767",
+        "type": "announcement",
+        "signals": [],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "5be4ebc445f71705a7955aa9591cb9a9809cd71e9a3fe7a431c4e1ece2c76ff8",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:6f072cabf7e08bced4fb64cce68aeff9ac910801a22dec05e529b28e79787a3e",
+        "hash": "6f072cabf7e08bced4fb64cce68aeff9ac910801a22dec05e529b28e79787a3e",
+        "type": "announcement",
+        "signals": [
+          "promotion"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fc6fbc64f2603407e33e22197bd8ee8bfc57e4ff9a0d5f30076c59deec650c1e",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:baf40f0db2565865f8358286d7796aaf7fddeb384daec2cf84e0de52a8eae386",
+        "hash": "baf40f0db2565865f8358286d7796aaf7fddeb384daec2cf84e0de52a8eae386",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "DeepSeek V4.1 Flash Fast 1214 "
+        ],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d19f62dfaab5c02112bda40815e4aa718c1873fec4ef30a310a30598d6de5c6e",
+      "sourceId": "command-code-terms",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "before": null,
+      "after": {
+        "key": "text:53812bee33d1d5f58f28e25a912d1796976b4dccc1c0ba5f33f27208bf66d862",
+        "hash": "53812bee33d1d5f58f28e25a912d1796976b4dccc1c0ba5f33f27208bf66d862",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "01dffd373090f466c46ac8af56a7fd42567d43a0a9e327286291b682fcf50457",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://ollama.com/pricing#model-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:c3aa2030d9013733:0:nemotron-3.5-super:0",
+        "type": "table-row",
+        "label": "nemotron-3.5-super",
+        "heading": "Model pricing",
+        "columns": [
+          "Model",
+          "Input",
+          "Cached input",
+          "Output"
+        ],
+        "cells": [
+          "nemotron-3.5-super",
+          "$0.19",
+          "$0.025",
+          "$0.63"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://ollama.com/pricing#model-pricing",
+        "hash": "3543d6c3832fe8a637de7d8a014a3646354b5847f6f5ef52361c52aa94453d96"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "ed61c3aeb20edf2d79f0932f179ad37c03caaeeac84cfc1fedf8084b927cfa7a",
+      "sourceId": "factory-models",
+      "channel": "Factory",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://docs.factory.com/models.md",
+      "before": null,
+      "after": {
+        "key": "row:v2:756de38a724d3e9b:0:DeepSeek V4.1 Flash 1214:0",
+        "type": "table-row",
+        "label": "DeepSeek V4.1 Flash 1214",
+        "heading": "<span className=\"provider-heading\"><img src=\"/brand-guidelines/logos/rotor-black.svg\" alt=\"Factory logo\" className=\"provider-icon\" />Droid Core (Open ",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Multiplier",
+          "Reasoning"
+        ],
+        "cells": [
+          "DeepSeek V4.1 Flash 1214",
+          "`deepseek-v4.1-flash-1214`",
+          "0.1×",
+          "`off`, `low`, `high` (default), `max`"
+        ],
+        "signals": [],
+        "url": "https://docs.factory.com/models.md",
+        "hash": "6cfbaeafbc0e38e77d0edd08f8540371eeb9009696d00852b0b4cdf477b87c2d"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "a7e38fbc179437bee528dbf8b577683df21895f1b477e3283470ff490649c83f",
+      "sourceId": "opencode-social",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://x.com/opencode/status/2135888736705753373",
+      "before": null,
+      "after": {
+        "key": "post:2135888736705753373",
+        "type": "announcement",
+        "hash": "406a7c44748b0fce5aba7722fe7565baed44b433485b7e5c209f62926e295f33",
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/opencode/status/2135888736705753373",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "4db1e244cd8f386ebde3487965c89a4fef193a6a4e796266e6e2d69e8d95c0f1",
+      "sourceId": "opencode-social",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://x.com/opencode/status/2135888021639794691",
+      "before": null,
+      "after": {
+        "key": "post:2135888021639794691",
+        "type": "announcement",
+        "hash": "6cc96ce3bc05505e5a1dd854ff99674f4bb5b6c05c06e7273c5b1b3dcc3767c8",
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/opencode/status/2135888021639794691",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "526971fa6c2efa87c234be87a353bf9042ba9396caa6be3482fbb6e86e2b4c00",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://x.com/CommandCodeAI/status/2135874868642202053",
+      "before": null,
+      "after": {
+        "key": "post:2135874868642202053",
+        "type": "announcement",
+        "hash": "d96b9edd159bee83584c447545dcc4a9c581a781893c2d61a8ff368ceed0915c",
+        "signals": [],
+        "models": [
+          "GLM-5.4 is now open source. "
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2135874868642202053",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "8a27bef129a7f832f7a972f260f14bb31537069fa7785eb6b78857a75ffafca7",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-24T06:25:16.422Z",
+      "url": "https://x.com/CommandCodeAI/status/2135653888464236959",
+      "before": null,
+      "after": {
+        "key": "post:2135653888464236959",
+        "type": "announcement",
+        "hash": "8ccf40fb4c93d543efe7e58fa2925bc7623dab7a1e56c3f6e1135ea03f91fd99",
+        "signals": [
+          "promotion",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://x.com/CommandCodeAI/status/2135653888464236959",
+        "relevant": true
+      },
+      "status": "pending"
     }
   ],
-  "checkedAt": "2026-12-23T07:52:37.497Z"
+  "checkedAt": "2026-12-24T06:25:16.422Z"
 }
