@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "baselineCommit": "9d3b85d15b58c600f619d0a5859c6a57e20d9468",
   "note": "Source audit is separate from publication. Unverified sources are never reported as unchanged. Identity-review rows may be aliases, historical models, or new releases. Scores across changed versions must not be mixed.",
   "results": [
@@ -12,7 +12,7 @@
       "currentVersion": "5.1.1",
       "versionChanged": true,
       "baselineConfigurations": 82,
-      "observedConfigurations": 99,
+      "observedConfigurations": 100,
       "sourceUpdatedAt": null,
       "coverage": "Current non-deprecated configurations in the public page payload with a non-null score; not all historical releases.",
       "configurationReviewRequired": true,
@@ -50,7 +50,9 @@
         "muse-wonder-full",
         "mistral-large-4"
       ],
-      "unresolvedIdentities": [],
+      "unresolvedIdentities": [
+        "Ling 3.3 Flash"
+      ],
       "rows": [
         {
           "identity": "Muse Ember 1.1",
@@ -861,6 +863,21 @@
           "source": "https://artificialanalysis.ai/models/releases/gpt-6-2-sol",
           "model": "gpt-6.2-sol",
           "status": "tracked-model"
+        },
+        {
+          "identity": "Ling 3.3 Flash",
+          "sourceId": "local:aa-configuration:[\"ling-3-3-flash\",\"Ling 3.3 Flash\"]",
+          "sourceIdKind": "local-release-name-key",
+          "label": "Ling 3.3 Flash",
+          "score": 41.1036552121003,
+          "fallbackEnabled": false,
+          "maker": "InclusionAI",
+          "releaseDate": "2026-12-25",
+          "releaseSlug": "ling-3-3-flash",
+          "effort": null,
+          "source": "https://artificialanalysis.ai/models/releases/ling-3-3-flash",
+          "model": null,
+          "status": "identity-review"
         },
         {
           "identity": "Gemini 4 Hydrogen",
@@ -3509,7 +3526,7 @@
       "currentVersion": "4.1",
       "versionChanged": false,
       "baselineConfigurations": 87,
-      "observedConfigurations": 182,
+      "observedConfigurations": 183,
       "sourceUpdatedAt": null,
       "coverage": "Current non-deprecated configurations in the public page payload with a non-null score; not all historical releases.",
       "configurationReviewRequired": true,
@@ -3618,6 +3635,7 @@
         "GPT-6.2 Sol (Medium)",
         "DeepSeek V4 Pro 0813 (Max)",
         "Mi:dm K 3.0 Pro",
+        "Ling 3.3 Flash",
         "Gemini 4 Hydrogen (Low)",
         "GPT-6.3 Astra (Medium)",
         "Kimi K2.7 Code",
@@ -3793,7 +3811,9 @@
         "qwen3-coder-next",
         "gemma-4-12b"
       ],
-      "unresolvedIdentities": [],
+      "unresolvedIdentities": [
+        "Ling 3.3 Flash"
+      ],
       "rows": [
         {
           "identity": "Muse Ember 1.1",
@@ -5309,6 +5329,21 @@
           "source": "https://artificialanalysis.ai/models/releases/midm-k-3-0-pro",
           "model": "midm-k-3.0-pro",
           "status": "missing-from-board"
+        },
+        {
+          "identity": "Ling 3.3 Flash",
+          "sourceId": "local:aa-configuration:[\"ling-3-3-flash\",\"Ling 3.3 Flash\"]",
+          "sourceIdKind": "local-release-name-key",
+          "label": "Ling 3.3 Flash",
+          "score": 61.11111111111111,
+          "fallbackEnabled": false,
+          "maker": "InclusionAI",
+          "releaseDate": "2026-12-25",
+          "releaseSlug": "ling-3-3-flash",
+          "effort": null,
+          "source": "https://artificialanalysis.ai/models/releases/ling-3-3-flash",
+          "model": null,
+          "status": "identity-review"
         },
         {
           "identity": "Gemini 4 Hydrogen",
@@ -21363,6 +21398,16 @@
       "releaseDate": "2026-12-17",
       "source": "https://artificialanalysis.ai/models/releases/inkling-interaction",
       "catalogModel": "inkling-interaction",
+      "inUpstreamDirectory": false,
+      "inUpstreamBenchmarks": false
+    },
+    {
+      "name": "Ling 3.3 Flash",
+      "slug": "ling-3-3-flash",
+      "maker": "InclusionAI",
+      "releaseDate": "2026-12-25",
+      "source": "https://artificialanalysis.ai/models/releases/ling-3-3-flash",
+      "catalogModel": null,
       "inUpstreamDirectory": false,
       "inUpstreamBenchmarks": false
     },
