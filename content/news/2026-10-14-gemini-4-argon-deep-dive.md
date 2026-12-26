@@ -1,5 +1,6 @@
 ---
 title: "A deep dive into Google Gemini 4 Argon: 1M-token Long Decode and frontier reasoning"
+seo_title: "Google Gemini 4 Argon: 1M Long Decode & Pricing"
 date: 2026-10-14
 summary: Gemini 4 Argon shares one 1M-token window across input, thinking and output, can generate up to 1M tokens with Long Decode, and launches at $2/$10 per MTok.
 makers: [Google]

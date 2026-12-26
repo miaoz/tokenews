@@ -43,7 +43,8 @@ lists, tables, `code`, images and `##` subheadings (no `#` heading: the title is
 
 | Field | Required | What it does |
 |---|---|---|
-| `title` | yes | Headline; also the page title. |
+| `title` | yes | Headline (`<h1>`); also the default `<title>`. |
+| `seo_title` | no | Shorter `<title>` for search results (keep under 59 characters so the full title with `\| Tokenews` stays within 70). |
 | `date` | yes | Publication date, `YYYY-MM-DD`. Articles sort newest first. |
 | `summary` | yes | One or two sentences, under 200 characters: the lead, the search snippet and the RSS description. |
 | `makers` | no | Makers the article is about, by the name on `/makers/` (e.g. `Anthropic`, `Zhipu`, `SpaceXAI`). |

@@ -1,7 +1,8 @@
 ---
 title: Tokenews launches a directory of AI models, makers and products
+seo_title: Tokenews Launches AI Model & Pricing Directory
 date: 2026-10-13
-summary: Every tracked AI model, maker and provider now has its own page with real per-token prices, plan contents and leaderboard scores.
+summary: Every tracked AI model, maker and provider now has a dedicated page with real per-token prices, subscription plan limits and independent leaderboard scores.
 tags: [announcement]
 sources:
   - title: Real API Pricing, the open data behind the prices

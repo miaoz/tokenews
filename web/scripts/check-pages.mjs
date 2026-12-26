@@ -141,8 +141,9 @@ for (const [url, { file, html }] of pages) {
   const description = rawDescription == null ? null : unescape(rawDescription);
   if (!description) fail(file, 'missing name="description"');
   else {
-    if (description.length < 120 || description.length > 160)
-      fail(file, `meta description is ${description.length} characters (needs 120–160)`);
+    if (description.length < 140 || description.length > 160)
+      fail(file, `meta description is ${description.length} characters (needs 140–160)`);
+    if (/(?:\bAI\s+AI\b|AIAI)/i.test(description)) fail(file, `duplicate "AI" in description: ${description}`);
     if (descriptions.has(description)) fail(file, `duplicate description (also ${descriptions.get(description)})`);
     descriptions.set(description, file);
   }
@@ -151,6 +152,13 @@ for (const [url, { file, html }] of pages) {
     alts[m[1]] = new URL(m[2]).pathname;
   if (!alts["x-default"]) fail(file, "missing hreflang alternates");
   pageAlternates.set(url, alts);
+  const title = unescape(html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? "");
+  if (titles.has(title)) fail(file, `duplicate title (also ${titles.get(title)})`);
+  titles.set(title, file);
+  if (/(?:\bAI\s+AI\b|AIAI)/i.test(title)) fail(file, `duplicate "AI" in <title>: ${title}`);
+  const isCjk = url.startsWith("/zh/") || url.startsWith("/ja/");
+  const maxLen = isCjk ? 65 : 70;
+  if (title.length > maxLen) fail(file, `<title> is ${title.length} chars (max ${maxLen}): ${title}`);
   if (url === "/") {
     if (!alts.en) fail(file, 'missing hreflang="en"');
     continue;
@@ -158,14 +166,6 @@ for (const [url, { file, html }] of pages) {
   for (const r of REQUIRED) if (!html.includes(r)) fail(file, `missing ${r}`);
   const canonical = html.match(/rel="canonical" href="([^"]*)"/)?.[1];
   if (canonical && new URL(canonical).pathname !== url) fail(file, `canonical points at a different page: ${canonical}`);
-  const title = unescape(html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? "");
-  if (titles.has(title)) fail(file, `duplicate title (also ${titles.get(title)})`);
-  titles.set(title, file);
-  if (!/^\/news\/.+/.test(url)) {
-    const isCjk = url.startsWith("/zh/") || url.startsWith("/ja/");
-    const maxLen = isCjk ? 68 : 80;
-    if (title.length > maxLen) fail(file, `<title> is ${title.length} chars (max ${maxLen}): ${title}`);
-  }
 }
 
 for (const { file, id } of referencedLdIds)
@@ -219,6 +219,21 @@ if (sitemapUrls.size !== locs.length) fail("sitemap.xml", "duplicate URLs");
 for (const [url, { file }] of pages) if (!sitemapUrls.has(url)) fail(file, "missing from sitemap");
 for (const f of ["404.html", "zh/404.html", "ja/404.html", "robots.txt", "llms.txt", "llms-full.txt", "_headers", "_redirects"])
   if (!existsSync(path.join(dist, f))) fail(f, "missing");
+
+if (existsSync(path.join(dist, "robots.txt"))) {
+  const robots = await readFile(path.join(dist, "robots.txt"), "utf8");
+  const bingSection = robots.match(/User-agent:\s*bingbot\b[\s\S]*?(?=\nUser-agent:|\nSitemap:|$)/i)?.[0] ?? "";
+  for (const directive of [
+    "Allow: /data/compare.json",
+    "Disallow: /index.md$",
+    "Disallow: /*/index.md$",
+    "Disallow: /compare/?",
+    "Disallow: /zh/compare/?",
+    "Disallow: /ja/compare/?",
+  ]) {
+    if (!bingSection.includes(directive)) fail("robots.txt", `bingbot section missing "${directive}"`);
+  }
+}
 
 const manifestPath = path.join(dist, "data/indexnow-manifest.json");
 if (!existsSync(manifestPath)) fail("data/indexnow-manifest.json", "missing");
@@ -295,7 +310,8 @@ for (const model of siteData.models ?? []) {
     const p = pages.get(url);
     if (!p) { fail(url, "catalog model page missing"); continue; }
     if (!pages.get(`${prefix}/models/`)?.html.includes(`href="${url}"`)) fail(url, "missing from model directory");
-    if (!p.html.includes(`href="${prefix}/compare/?a=${encodeURIComponent(model.id)}"`)) fail(url, "missing custom comparison link");
+    if (!p.html.includes(`rel="nofollow" href="${prefix}/compare/?a=${encodeURIComponent(model.id)}"`))
+      fail(url, "missing nofollow custom comparison link");
     if (!priced) {
       if (/unmetered on every channel|所有渠道均不计额度|すべてのチャネルで上限なし/.test(p.html)) fail(url, "missing price misrepresented as unmetered");
       if (p.html.includes(`lock=${encodeURIComponent(`model:${model.id}`)}`)) fail(url, "unpriced model links to empty price chart");

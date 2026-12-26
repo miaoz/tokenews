@@ -2,6 +2,33 @@ export const DEFAULT_MAX_URLS = 50;
 export const DEFAULT_DELAY_MS = 250;
 export const INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow";
 
+const HUB_SECTIONS = new Set(["models", "makers", "providers", "compare", "methodology"]);
+
+/**
+ * Priority tier for IndexNow submission ordering (lower = more important):
+ * 0: homepage `/` and news index/articles (`/news/`, `/news/.../`)
+ * 1: English directory hubs (`/models/`, `/makers/`, `/providers/`, `/compare/`, `/methodology/`)
+ * 2: Localized directory hubs (`/zh/.../`, `/ja/.../`)
+ * 3: English entity pages
+ * 4: Localized entity pages (`/zh/...`, `/ja/...`)
+ */
+export function pathPriority(pathname) {
+  if (pathname === "/" || pathname === "/news/" || pathname.startsWith("/news/")) return 0;
+  const localized = /^\/(?:zh|ja)(\/.*)$/.exec(pathname);
+  const inner = localized ? localized[1] : pathname;
+  const hubMatch = /^\/([^/]+)\/$/.exec(inner);
+  if (hubMatch && HUB_SECTIONS.has(hubMatch[1])) return localized ? 2 : 1;
+  return localized ? 4 : 3;
+}
+
+/** Whether a pathname is a core/hub page that should not be skipped during bulk updates. */
+export function isImportantPath(pathname) {
+  return pathPriority(pathname) <= 2;
+}
+
+const comparePathsByPriority = (a, b) =>
+  pathPriority(a) - pathPriority(b) || a.localeCompare(b);
+
 /** Parse <url><loc>...</loc> entries from sitemap XML into pathname strings. */
 export function parseSitemapPaths(xml) {
   const paths = new Set();
@@ -66,17 +93,47 @@ export function diffManifests(nextManifest, liveManifest, liveSitemapPaths = nul
 
 /**
  * Guard against IndexNow bulk/batch submissions: when total changes exceed
- * maxUrls (e.g. site-wide template updates), submit only genuinely new pages
- * (if within maxUrls) and let sitemap.xml handle bulk refreshes.
+ * maxUrls (e.g. leaderboard refreshes or template updates), still submit
+ * changed core/hub pages (homepage, news, directory indexes) plus new and
+ * removed URLs in priority order up to maxUrls, leaving bulk-modified entity
+ * tails for sitemap.xml.
  */
 export function selectSubmissionPaths({ added, modified, removed }, maxUrls = DEFAULT_MAX_URLS) {
   const total = added.length + modified.length + removed.length;
   if (total === 0) return { paths: [], skippedBulk: false, total: 0 };
-  if (total <= maxUrls) return { paths: [...added, ...modified, ...removed], skippedBulk: false, total };
-  if (added.length > 0 && added.length <= maxUrls) {
-    return { paths: [...added], skippedBulk: true, total };
+
+  const dedupeAppend = (target, items, limit) => {
+    const seen = new Set(target);
+    for (const p of items) {
+      if (target.length >= limit) break;
+      if (seen.has(p)) continue;
+      seen.add(p);
+      target.push(p);
+    }
+  };
+
+  if (total <= maxUrls) {
+    const kindRank = new Map();
+    for (const p of added) kindRank.set(p, 0);
+    for (const p of modified) if (!kindRank.has(p)) kindRank.set(p, 1);
+    for (const p of removed) if (!kindRank.has(p)) kindRank.set(p, 2);
+    const paths = [...kindRank.keys()].sort(
+      (a, b) =>
+        pathPriority(a) - pathPriority(b) ||
+        kindRank.get(a) - kindRank.get(b) ||
+        a.localeCompare(b),
+    );
+    return { paths, skippedBulk: false, total };
   }
-  return { paths: [], skippedBulk: true, total };
+
+  const paths = [];
+  const important = [...added, ...modified, ...removed]
+    .filter(isImportantPath)
+    .sort(comparePathsByPriority);
+  dedupeAppend(paths, important, maxUrls);
+  dedupeAppend(paths, [...added].sort(comparePathsByPriority), maxUrls);
+  dedupeAppend(paths, [...removed].sort(comparePathsByPriority), maxUrls);
+  return { paths, skippedBulk: true, total };
 }
 
 /**

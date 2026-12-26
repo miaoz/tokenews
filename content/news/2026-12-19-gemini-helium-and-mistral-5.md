@@ -1,5 +1,6 @@
 ---
 title: Gemini Helium beats Hydrogen on AA Intelligence but trails it in Antigravity CLI
+seo_title: Gemini Helium vs Hydrogen & Mistral 5 Benchmarks
 date: 2026-12-19
 summary: At the same standard token rates, Helium costs less per coding task in the AA test. We also compare Mistral 5 Flash and Nano with the same agent and reasoning setting.
 makers: [Google, Mistral]

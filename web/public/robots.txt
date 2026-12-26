@@ -1,15 +1,24 @@
 User-agent: *
 Allow: /
+Disallow: /compare/?
+Disallow: /zh/compare/?
+Disallow: /ja/compare/?
 
-# Focus Bingbot's crawl capacity on indexable HTML pages and the explorer's
-# runtime data instead of duplicate Markdown copies and raw JSON/CSV archives.
+# Focus Bingbot's crawl capacity on indexable HTML pages and runtime data
+# instead of duplicate Markdown copies, parameterized compare URLs, and raw archives.
 User-agent: bingbot
 Allow: /
 Allow: /data/explorer.json
 Allow: /data/explorer-notes.json
+Allow: /data/compare.json
+Disallow: /index.md$
 Disallow: /*/index.md$
 Disallow: /data/
+Disallow: /llms.txt
 Disallow: /llms-full.txt
+Disallow: /compare/?
+Disallow: /zh/compare/?
+Disallow: /ja/compare/?
 
 # AI search and answer engines are welcome to cite this open dataset.
 User-agent: GPTBot

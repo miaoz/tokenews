@@ -12,7 +12,7 @@ import { MEDIA_URL, loadMediaManifest, mediaKey, mediaUrl } from "./media.mjs";
 const FRONT_MATTER = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const FIELDS = new Set(["title", "date", "updated", "summary", "author", "makers", "models", "providers", "tags", "sources", "image", "draft"]);
+const FIELDS = new Set(["title", "seo_title", "date", "updated", "summary", "author", "makers", "models", "providers", "tags", "sources", "image", "draft"]);
 
 const attr = (s) => String(s).replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 
@@ -109,6 +109,8 @@ export async function loadNews({ dir, models, makers, providers, drafts = false 
     const date = day(meta.date);
     const updated = day(meta.updated);
     if (typeof meta.title !== "string" || !meta.title.trim()) fail("title is required");
+    if (meta.seo_title != null && (typeof meta.seo_title !== "string" || !meta.seo_title.trim()))
+      fail("seo_title must be a non-empty string");
     if (!DATE.test(date ?? "")) fail("date is required, as YYYY-MM-DD");
     if (updated != null && !DATE.test(updated)) fail("updated must be YYYY-MM-DD");
     if (typeof meta.summary !== "string" || !meta.summary.trim()) fail("summary is required");
@@ -146,6 +148,7 @@ export async function loadNews({ dir, models, makers, providers, drafts = false 
       file,
       slug,
       title: String(meta.title ?? "").trim(),
+      seoTitle: meta.seo_title != null ? String(meta.seo_title).trim() : String(meta.title ?? "").trim(),
       date,
       updated: updated ?? date,
       summary: String(meta.summary ?? "").trim(),

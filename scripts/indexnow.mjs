@@ -6,6 +6,7 @@
 //   node scripts/indexnow.mjs diff > changed.txt     before deploying: URLs whose content hash
 //                                                    in web/dist/data/indexnow-manifest.json
 //                                                    differs from the live manifest
+//   node scripts/indexnow.mjs core > core.txt        list core/hub URLs (homepage, news, indexes)
 //   node scripts/indexnow.mjs submit changed.txt     after deploying: stream each URL via GET
 //
 // The key is public by design: IndexNow checks that SITE/<key>.txt holds it
@@ -15,7 +16,9 @@ import {
   DEFAULT_DELAY_MS,
   DEFAULT_MAX_URLS,
   diffManifests,
+  isImportantPath,
   parseSitemapPaths,
+  pathPriority,
   selectSubmissionPaths,
   submitUrls,
 } from "./lib/indexnow.mjs";
@@ -60,7 +63,7 @@ if (mode === "diff") {
   }
   if (skippedBulk) {
     console.error(
-      `IndexNow: detected bulk update (${total} changed URLs > max ${maxUrls}); submitting ${paths.length} new URL(s) and relying on sitemap.xml for the rest.`,
+      `IndexNow: detected bulk update (${total} changed URLs > max ${maxUrls}); submitting ${paths.length} priority/new/removed URL(s) and relying on sitemap.xml for the rest.`,
     );
   } else {
     console.error(
@@ -69,9 +72,19 @@ if (mode === "diff") {
   }
 
   for (const p of paths) console.log(`${SITE}${p}`);
+} else if (mode === "core") {
+  const nextManifest = JSON.parse(
+    await readFile(new URL("../web/dist/data/indexnow-manifest.json", import.meta.url), "utf8"),
+  );
+  const paths = Object.keys(nextManifest.pages)
+    .filter(isImportantPath)
+    .sort((a, b) => pathPriority(a) - pathPriority(b) || a.localeCompare(b))
+    .slice(0, maxUrls);
+  console.error(`IndexNow: selected ${paths.length} core/hub URL(s).`);
+  for (const p of paths) console.log(`${SITE}${p}`);
 } else if (mode === "submit") {
   if (!file) {
-    console.error("Usage: node scripts/indexnow.mjs diff | submit <file>");
+    console.error("Usage: node scripts/indexnow.mjs diff | core | submit <file>");
     process.exit(1);
   }
   const urlList = (await readFile(file, "utf8")).split("\n").map((s) => s.trim()).filter(Boolean);
@@ -87,6 +100,6 @@ if (mode === "diff") {
     console.log(`IndexNow: streamed ${result.submitted} changed page(s) via single-URL GET.`);
   }
 } else {
-  console.error("Usage: node scripts/indexnow.mjs diff | submit <file>");
+  console.error("Usage: node scripts/indexnow.mjs diff | core | submit <file>");
   process.exit(1);
 }

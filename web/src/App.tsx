@@ -446,7 +446,12 @@ function Explorer({
     setState((s) => ({ ...s, ...update }));
   useEffect(() => {
     document.documentElement.lang = htmlLang(state.lang);
-    document.title = `${SITE_NAME} · ${TAGLINE[state.lang]}`;
+    document.title = `${tr(
+      state.lang,
+      "AI Model Pricing & Directory",
+      "AI 模型价格与目录",
+      "AIモデル料金・ディレクトリ",
+    )} | ${SITE_NAME}`;
     saveLanguage(state.lang);
   }, [state.lang]);
   useEffect(() => {

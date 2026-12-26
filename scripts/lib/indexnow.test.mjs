@@ -2,7 +2,9 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   diffManifests,
+  isImportantPath,
   parseSitemapPaths,
+  pathPriority,
   selectSubmissionPaths,
   submitUrls,
 } from "./indexnow.mjs";
@@ -49,34 +51,56 @@ test("diffManifests avoids bulk dump on first manifest deploy and only reports n
   });
 });
 
-test("selectSubmissionPaths enforces bulk guard and isolates new pages when templates change", () => {
-  const small = { added: ["/a/"], modified: ["/b/"], removed: [] };
+test("pathPriority ranks homepage, news, and directory hubs ahead of entity pages", () => {
+  assert.equal(pathPriority("/"), 0);
+  assert.equal(pathPriority("/news/"), 0);
+  assert.equal(pathPriority("/news/claude-5-6-programbench/"), 0);
+  assert.equal(pathPriority("/models/"), 1);
+  assert.equal(pathPriority("/compare/"), 1);
+  assert.equal(pathPriority("/zh/models/"), 2);
+  assert.equal(pathPriority("/ja/providers/"), 2);
+  assert.equal(pathPriority("/models/o3/"), 3);
+  assert.equal(pathPriority("/zh/models/o3/"), 4);
+  assert.equal(isImportantPath("/"), true);
+  assert.equal(isImportantPath("/ja/compare/"), true);
+  assert.equal(isImportantPath("/models/o3/"), false);
+});
+
+test("selectSubmissionPaths prioritizes core pages during bulk updates and sorts small updates by priority", () => {
+  const small = { added: ["/zh/models/a/"], modified: ["/", "/models/b/"], removed: [] };
   assert.deepEqual(selectSubmissionPaths(small, 5), {
-    paths: ["/a/", "/b/"],
+    paths: ["/", "/models/b/", "/zh/models/a/"],
     skippedBulk: false,
-    total: 2,
+    total: 3,
   });
 
-  const templateBump = {
-    added: ["/new-model/"],
-    modified: Array.from({ length: 10 }, (_, i) => `/m-${i}/`),
-    removed: [],
+  const dataRefresh = {
+    added: ["/zh/models/new-1/", "/models/new-1/"],
+    modified: ["/", "/models/", "/zh/models/", ...Array.from({ length: 10 }, (_, i) => `/models/m-${i}/`)],
+    removed: ["/models/old-1/"],
   };
-  assert.deepEqual(selectSubmissionPaths(templateBump, 5), {
-    paths: ["/new-model/"],
+  assert.deepEqual(selectSubmissionPaths(dataRefresh, 6), {
+    paths: ["/", "/models/", "/zh/models/", "/models/new-1/", "/zh/models/new-1/", "/models/old-1/"],
     skippedBulk: true,
-    total: 11,
+    total: 16,
   });
 
   const bulkAdd = {
-    added: Array.from({ length: 6 }, (_, i) => `/n-${i}/`),
-    modified: [],
+    added: [
+      "/zh/models/n-1/",
+      "/models/n-1/",
+      "/models/n-2/",
+      "/news/launch/",
+      "/ja/models/n-1/",
+      "/models/n-3/",
+    ],
+    modified: ["/"],
     removed: [],
   };
-  assert.deepEqual(selectSubmissionPaths(bulkAdd, 5), {
-    paths: [],
+  assert.deepEqual(selectSubmissionPaths(bulkAdd, 4), {
+    paths: ["/", "/news/launch/", "/models/n-1/", "/models/n-2/"],
     skippedBulk: true,
-    total: 6,
+    total: 7,
   });
 });
 

@@ -96,7 +96,7 @@ export function ComparisonTool({ data, lang, initial, preview = false }: {
         document.querySelectorAll("main h1, .crumbs [aria-current=page]").forEach(el => { el.textContent = name; });
         if (location.hash === "#swap") document.title = name + " | Tokenews";
       } else {
-        document.title = name + " · " + original;
+        document.title = name + " | Tokenews";
       }
     }
     document.querySelectorAll<HTMLAnchorElement>(".language-option[data-lang]").forEach(link => {

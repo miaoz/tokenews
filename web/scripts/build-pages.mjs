@@ -199,6 +199,20 @@ const clip = (s, lang) => {
   }
   return cut.replace(/[\s,;:.，；。：（(、・—–-「『【]+$/, "") + "…";
 };
+// Pick the richest title candidate that keeps `<title> | Tokenews` within Bing's limit.
+const fitTitle = (candidates, lang) => {
+  const maxFull = lang === "en" ? 70 : 65;
+  const maxCore = maxFull - ` | ${NAME[lang]}`.length;
+  return candidates.find((c) => c && c.length <= maxCore) ?? candidates.at(-1);
+};
+// Prefer a complete-sentence meta description inside 140–160 characters before clipping.
+const fitDescription = (candidates, lang) => {
+  const exact = candidates.find((c) => c && c.length >= 140 && c.length <= 160);
+  if (exact) return exact;
+  const over = candidates.find((c) => c && c.length > 160);
+  return clip(over ?? candidates[0], lang);
+};
+const endsWithAi = (name) => /(?:\b|\.)AI$/i.test(name);
 const plural = (n, word, words = word + "s") => `${n} ${n === 1 ? word : words}`;
 const unmetered = (p) => p.unmetered || p.real_usd_per_mtok === 0;
 const planName = (p, lang) => {
@@ -1029,36 +1043,80 @@ function modelPage(m, lang) {
     : "";
 
   const title = !m.points.length
-    ? t(`${m.name}: Benchmarks & Info`, `${m.name} 榜单与资料`, `${m.name} ベンチマーク・仕様`)
-    : zh
-      ? `${m.name} 价格与额度（${vName}）`
-      : ja
-        ? `${m.name} 料金・実質単価`
-        : `${m.name} Pricing & Token Cost`;
-  const description = clip(
+    ? fitTitle(
+        zh
+          ? [`${m.name} 榜单与资料`, `${m.name} 榜单`, m.name]
+          : ja
+            ? [`${m.name} ベンチマーク・仕様`, `${m.name} 仕様`, m.name]
+            : [`${m.name}: Benchmarks & Info`, `${m.name}: Benchmarks`, m.name],
+        lang,
+      )
+    : fitTitle(
+        zh
+          ? [`${m.name} 价格与额度（${vName}）`, `${m.name} 价格与额度`, m.name]
+          : ja
+            ? [`${m.name} 料金・実質単価`, `${m.name} 料金`, m.name]
+            : [`${m.name} Pricing & Token Cost`, `${m.name} Pricing`, m.name],
+        lang,
+      );
+  const est = c ? (estimateNote(c, lang) ? t("estimated", "估算", "推計") : t("real", "真实", "実質")) : "";
+  const description = fitDescription(
     c
       ? zh
-        ? `${m.name}（${vName}）${estimateNote(c, lang) ? "估算" : "真实"}单价低至 ${usd(c.real_usd_per_mtok)}/百万 token（${planName(c, lang)}）。对比 ${m.channels.length} 家供应商、${m.points.length} 个订阅套餐与按量 API 的月费、实际可用 token 额度、官方 API 标价${m.listBlended != null ? `（参考负载 ${usd(m.listBlended)}/百万 token）` : ""}${topBench ? `及 ${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等 ${m.benchmarks.length} 个独立榜单成绩` : "与独立榜单成绩"}，所有数据均附计算公式、置信度分级、采样日期与可追溯原始来源。`
+        ? [
+            `${m.name}（${vName}）${est}单价低至 ${usd(c.real_usd_per_mtok)}/百万 token（${planName(c, lang)}）。对比 ${m.channels.length} 家供应商、${m.points.length} 个订阅套餐与按量 API 的月费、可用额度、官方标价${topBench ? `及 ${boardName(topBench.board, lang)} 等独立榜单成绩` : "与独立榜单成绩"}，附计算依据与来源。`,
+            `${m.name}（${vName}）${est}单价低至 ${usd(c.real_usd_per_mtok)}/百万 token（${planName(c, lang)}）。对比 ${m.channels.length} 家供应商、${m.points.length} 个订阅套餐与按量 API 的月费、实际可用 token 额度、官方 API 标价${m.listBlended != null ? `（参考负载 ${usd(m.listBlended)}/百万 token）` : ""}${topBench ? `及 ${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等 ${m.benchmarks.length} 个独立榜单成绩` : "与独立榜单成绩"}，所有数据均附计算公式、置信度分级、采样日期与可追溯原始来源。`,
+          ]
         : ja
-          ? `${m.name}（${vName}）の${estimateNote(c, lang) ? "推計" : "実質"}単価は最安 ${usd(c.real_usd_per_mtok)}/100万トークン（${planName(c, lang)}）。${m.channels.length}社のプロバイダー・${m.points.length}件のサブスクリプションと従量課金 API の月額料金、月間利用可能トークン枠、公式 API 定価${topBench ? `、${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等の独立ベンチマーク成績` : "および独立ベンチマーク成績"}を計算根拠・出典付きで比較。`
-          : `${m.name} (${vName}) ${estimateNote(c, lang) ? "estimated" : "real"} cost from ${usd(c.real_usd_per_mtok)}/MTok via ${planName(c, lang)}. Compare ${plural(m.points.length, "plan")} across ${plural(m.channels.length, "provider")}: monthly fees, usable token limits, official API list prices${topBench ? `, and ${boardName(topBench.board, lang)} scores` : ", and independent benchmarks"}, with sources.`
+          ? [
+              `${m.name}（${vName}）の${est}単価は最安 ${usd(c.real_usd_per_mtok)}/100万トークン（${planName(c, lang)}）。${m.channels.length}社・${m.points.length}件のプランと従量 API の月額料金、月間トークン枠、公式定価、独立ベンチマーク成績を計算根拠・出典付きで比較。`,
+              `${m.name}（${vName}）の${est}単価は最安 ${usd(c.real_usd_per_mtok)}/100万トークン（${planName(c, lang)}）。${m.channels.length}社のプロバイダー・${m.points.length}件のサブスクリプションと従量課金 API の月額料金、月間利用可能トークン枠、公式 API 定価${topBench ? `、${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等の独立ベンチマーク成績` : "および独立ベンチマーク成績"}を計算根拠・出典付きで比較。`,
+            ]
+          : [
+              `${m.name} (${vName}) ${est} cost from ${usd(c.real_usd_per_mtok)}/MTok via ${planName(c, lang)}. Compare ${plural(m.points.length, "plan")} across ${plural(m.channels.length, "provider")}: fees, token limits & benchmarks.`,
+              `${m.name} by ${vName}: ${est} cost from ${usd(c.real_usd_per_mtok)}/MTok on ${planName(c, lang)}. Compare ${plural(m.points.length, "plan")} across ${plural(m.channels.length, "provider")} with limits and API prices.`,
+              `${m.name} (${vName}) ${est} cost from ${usd(c.real_usd_per_mtok)}/MTok via ${planName(c, lang)}. Compare ${plural(m.points.length, "plan")} across ${plural(m.channels.length, "provider")}: monthly fees, usable token limits, official API list prices${topBench ? `, and ${boardName(topBench.board, lang)} scores` : ", and independent benchmarks"}, with sources.`,
+            ]
       : m.free.length
         ? zh
-          ? `${m.name}（${vName}）在本站收录的 ${m.free.length} 个渠道中不计额度（真实单价约 $0/百万 token）。在 Tokenews 查看对应套餐使用条件、官方 API 标价${m.listBlended != null ? `（参考负载 ${usd(m.listBlended)}/百万 token）` : ""}${topBench ? `以及 ${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等 ${m.benchmarks.length} 个独立榜单成绩` : "与独立榜单成绩"}，所有记录均附采样日期、置信度说明与可追溯原始来源。`
+          ? [
+              `${m.name}（${vName}）在本站收录的 ${m.free.length} 个渠道中不计额度（真实单价约 $0/百万 token）。在 Tokenews 查看对应套餐使用条件、官方 API 标价${m.listBlended != null ? `（参考负载 ${usd(m.listBlended)}/百万 token）` : ""}${topBench ? `以及 ${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等 ${m.benchmarks.length} 个独立榜单成绩` : "与独立榜单成绩"}，所有记录均附采样日期、置信度说明与可追溯原始来源。`,
+            ]
           : ja
-            ? `${m.name}（${vName}）は収録 ${m.free.length} チャネルで上限なし（実質単価 約$0/100万トークン）。Tokenews で対象プランの利用条件、公式 API 定価${m.listBlended != null ? `（比較負荷 ${usd(m.listBlended)}/MTok）` : ""}${topBench ? `、${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）など ${m.benchmarks.length} 件の独立ベンチマーク成績` : "と独立ベンチマーク成績"}、サンプル日・出典を確認できます。`
-            : `${m.name} by ${vName} is unmetered (≈$0/MTok) across ${plural(m.free.length, "tracked channel")}. Inspect plan terms, official API list prices${topBench ? `, ${boardName(topBench.board, lang)} scores (${fmt(topBench.best.score, lang, 2)})` : ", and independent benchmark scores"}, sample dates, and traceable sources on Tokenews.`
+            ? [
+                `${m.name}（${vName}）は収録 ${m.free.length} チャネルで上限なし（実質単価 約$0/100万トークン）。Tokenews で対象プランの利用条件、公式 API 定価${m.listBlended != null ? `（比較負荷 ${usd(m.listBlended)}/MTok）` : ""}${topBench ? `、${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）など ${m.benchmarks.length} 件の独立ベンチマーク成績` : "と独立ベンチマーク成績"}、サンプル日・出典を確認できます。`,
+              ]
+            : [
+                `${m.name} by ${vName} is unmetered (≈$0/MTok) across ${plural(m.free.length, "tracked channel")}. View plan terms, official API list prices, benchmarks and sources on Tokenews.`,
+                `${m.name} by ${vName} is unmetered (≈$0/MTok) across ${plural(m.free.length, "tracked channel")}. Inspect plan terms, official API list prices${topBench ? `, ${boardName(topBench.board, lang)} scores (${fmt(topBench.best.score, lang, 2)})` : ", and independent benchmark scores"}, sample dates, and traceable sources on Tokenews.`,
+              ]
         : topBench
           ? zh
-            ? `${m.name}（${vName}）AI 模型资料与独立榜单成绩：已收录 ${m.benchmarks.length} 个独立榜单快照，代表成绩为 ${boardName(topBench.board, lang)} ${fmt(topBench.best.score, lang, 2)}（第 ${topBench.rank}/${topBench.of} 名）${m.listBlended != null ? `，官方 API 参考标价 ${usd(m.listBlended)}/百万 token` : "，订阅真实单价暂未收录"}；在 Tokenews 查看全部存档评测配置、推理强度、核对日期与可追溯原始来源。`
+            ? [
+                `${m.name}（${vName}）AI 模型资料与独立榜单成绩：已收录 ${m.benchmarks.length} 个独立榜单快照，代表成绩为 ${boardName(topBench.board, lang)} ${fmt(topBench.best.score, lang, 2)}（第 ${topBench.rank}/${topBench.of} 名）${m.listBlended != null ? `，官方 API 参考标价 ${usd(m.listBlended)}/百万 token` : "，订阅套餐额度与真实单价暂未收录"}；在 Tokenews 查看全部存档评测配置、推理强度、核对日期、可追溯原始来源与后续价格更新。`,
+              ]
             : ja
-              ? `${m.name}（${vName}）の AI モデル仕様と独立ベンチマーク成績：${m.benchmarks.length} 件のリーダーボードに収録され、最高順位は ${boardName(topBench.board, lang)} の ${fmt(topBench.best.score, lang, 2)}（${topBench.of} 件中 ${topBench.rank} 位）${m.listBlended != null ? `、公式 API 参考定価 ${usd(m.listBlended)}/MTok` : "、サブスク実質単価は未収録"}。評価設定や検証日・出典を Tokenews で確認できます。`
-              : `${m.name} by ${vName}: ${fmt(topBench.best.score, lang, 2)} on ${boardName(topBench.board, lang)} (#${topBench.rank} of ${topBench.of}) across ${plural(m.benchmarks.length, "independent leaderboard")}${m.listBlended != null ? `, official API list ${usd(m.listBlended)}/MTok` : ""}. View archived benchmark configurations, release metadata and traceable sources on Tokenews.`
+              ? [
+                  `${m.name}（${vName}）の AI モデル仕様と独立ベンチマーク成績：${m.benchmarks.length} 件のリーダーボードに収録され、最高順位は ${boardName(topBench.board, lang)} の ${fmt(topBench.best.score, lang, 2)}（${topBench.of} 件中 ${topBench.rank} 位）${m.listBlended != null ? `、公式 API 参考定価 ${usd(m.listBlended)}/MTok` : "、サブスク利用枠・実質単価は未収録"}。全評価設定・検証日・一次出典を Tokenews で確認できます。`,
+                ]
+              : [
+                  `${m.name} by ${vName}: ${fmt(topBench.best.score, lang, 2)} on ${boardName(topBench.board, lang)} (#${topBench.rank}/${topBench.of}) across ${plural(m.benchmarks.length, "leaderboard")}. View configs & sources.`,
+                  `${m.name} (${vName}): ${fmt(topBench.best.score, lang, 2)} on ${boardName(topBench.board, lang)} (#${topBench.rank} of ${topBench.of}). View archived benchmark configs and traceable sources.`,
+                  `${m.name} by ${vName}: ${fmt(topBench.best.score, lang, 2)} on ${boardName(topBench.board, lang)} (#${topBench.rank} of ${topBench.of}) across ${plural(m.benchmarks.length, "independent leaderboard")}${m.listBlended != null ? `, official API list ${usd(m.listBlended)}/MTok` : ""}. View archived benchmark configurations, release metadata and traceable sources on Tokenews.`,
+                ]
           : zh
-            ? `${m.name}（${vName}）AI 模型目录与价格追踪详情页：归属 ${vName} 模型家族${m.releaseDate ? `（发布日期 ${m.releaseDate}）` : ""}${m.listBlended != null ? `，官方 API 参考标价约 ${usd(m.listBlended)}/百万 token` : "，当前暂未收录订阅套餐额度与独立榜单成绩"}。欢迎在 Tokenews 查看完整模型 ID、官方资料来源、数据核对日期，以及同厂商其他模型的真实每百万 token 单价与评测对比。`
+            ? [
+                `${m.name}（${vName}）AI 模型目录与价格追踪详情页：归属 ${vName} 模型家族${m.releaseDate ? `（发布日期 ${m.releaseDate}）` : ""}${m.listBlended != null ? `，官方 API 参考标价约 ${usd(m.listBlended)}/百万 token` : "，当前暂未收录订阅套餐额度、真实单价与独立榜单成绩"}。欢迎在 Tokenews 查看完整模型 ID、官方资料来源与数据核对日期，并对比同厂商其他模型的真实每百万 token 单价、独立榜单成绩与后续更新。`,
+              ]
             : ja
-              ? `${m.name}（${vName}）の AI モデルディレクトリ・価格追跡ページ：${vName} のモデルラインナップ${m.releaseDate ? `（公開日 ${m.releaseDate}）` : ""}${m.listBlended != null ? `、公式 API 参考定価 約${usd(m.listBlended)}/100万トークン` : "、現在のサブスク上限枠および独立ベンチマーク成績は未収録"}。モデル ID・公式出典・検証日や同開発元の他モデルの実質トークン単価を Tokenews で比較できます。`
-              : `${m.name} by ${vName} in the Tokenews AI model directory${m.releaseDate ? ` (released ${m.releaseDate})` : ""}${m.listBlended != null ? `, with official API list pricing around ${usd(m.listBlended)}/MTok` : ""}. Check model metadata, official source links, sibling ${vName} model prices, and future benchmark or subscription updates.`,
+              ? [
+                  `${m.name}（${vName}）の AI モデルディレクトリ・価格追跡ページ：${vName} のモデルラインナップに収録${m.releaseDate ? `（公開日 ${m.releaseDate}）` : ""}${m.listBlended != null ? `、公式 API 参考定価 約${usd(m.listBlended)}/100万トークン` : "、現在のサブスク上限枠・実質単価および独立ベンチマーク成績は未収録"}。モデル ID・公式出典・検証日や同開発元の他モデルの実質トークン単価と今後の更新を Tokenews で確認できます。`,
+                ]
+              : [
+                  `${m.name} by ${vName} in the Tokenews AI model directory${m.releaseDate ? ` (released ${m.releaseDate})` : ""}. Check model metadata, official sources and sibling ${vName} model prices.`,
+                  `${m.name} by ${vName} in the Tokenews AI model directory${m.releaseDate ? ` (released ${m.releaseDate})` : ""}${m.listBlended != null ? `, API list ~${usd(m.listBlended)}/MTok` : ""}. View model metadata, sources and ${vName} pricing.`,
+                  `${m.name} by ${vName} in the Tokenews AI model directory${m.releaseDate ? ` (released ${m.releaseDate})` : ""}${m.listBlended != null ? `, with official API list pricing around ${usd(m.listBlended)}/MTok` : ""}. Check model metadata, official source links, sibling ${vName} model prices, and future benchmark or subscription updates.`,
+                ],
     lang,
   );
 
@@ -1187,7 +1245,7 @@ function modelPage(m, lang) {
   };
 
   const body = `
-<p><a class="compare-action" href="${esc(customComparePath(lang, m.id))}">${t("Compare with another model", "与其他模型对比", "他のモデルと比較")} ↗</a></p>
+<p><a class="compare-action" rel="nofollow" href="${esc(customComparePath(lang, m.id))}">${t("Compare with another model", "与其他模型对比", "他のモデルと比較")} ↗</a></p>
 <p class="answer">${esc(answer)}${listSentence ? " " + esc(listSentence) : ""}${benchSentence ? " " + esc(benchSentence) : ""}</p>
 ${overview(
   t("Overview", "概览", "概要"),
@@ -1380,17 +1438,33 @@ function makerPage(v, lang) {
   const best = v.models.find((m) => m.cheapest);
   const n = v.models.length;
   const isOther = v.name === "Other";
-  const title = ja
-    ? `${vName} AIモデル料金（${n}件）`
-    : isOther
-      ? n === 1
-        ? t(`Other AI Model Pricing: ${v.models[0].name}`, `其他厂商 AI 模型价格（1 个）`, "")
-        : t(`Other AI Models: Pricing (${n} Models)`, `其他厂商 AI 模型价格（${n} 个）`, "")
-      : zh
-        ? `${vName} AI 模型价格（${n} 个）`
-        : n === 1
-          ? `${v.name}${v.name.endsWith("AI") ? "" : " AI"} Model Pricing: ${v.models[0].name}`
-          : `${v.name.endsWith("AI") ? v.name : `${v.name} AI`} Models: Pricing (${n} Models)`;
+  const hasAi = endsWithAi(v.name);
+  const hasModels = /\bModels$/i.test(v.name);
+  const enMakerLabel = isOther ? "Other AI makers" : hasAi ? v.name : `${v.name} AI`;
+  const title = fitTitle(
+    ja
+      ? [`${vName}${hasAi ? " " : " AI"}モデル料金（${n}件）`, `${vName} モデル料金（${n}件）`, `${vName}（${n}件）`]
+      : isOther
+        ? n === 1
+          ? [t(`Other AI Model Pricing: ${v.models[0].name}`, `其他厂商 AI 模型价格（1 个）`, "")]
+          : [t(`Other AI Models: Pricing (${n} Models)`, `其他厂商 AI 模型价格（${n} 个）`, "")]
+        : zh
+          ? [`${vName}${hasAi ? "" : " AI"} 模型价格（${n} 个）`, `${vName} 模型价格（${n} 个）`, `${vName}（${n} 个）`]
+          : n === 1
+            ? [
+                `${v.name}${hasAi ? "" : " AI"} Model Pricing: ${v.models[0].name}`,
+                `${v.name}: ${v.models[0].name} Pricing`,
+                `${v.name}${hasAi ? "" : " AI"} Model Pricing`,
+              ]
+            : [
+                hasModels
+                  ? `${v.name}: Pricing (${n})`
+                  : `${v.name}${hasAi ? "" : " AI"} Models: Pricing (${n} Models)`,
+                `${v.name}: Pricing (${n} Models)`,
+                `${v.name} Pricing (${n})`,
+              ],
+    lang,
+  );
   const modelNames = v.models.map((m) => m.name);
   const names = (sep, more) => modelNames.slice(0, 3).join(sep) + (n > 3 ? more : "");
   const scored = v.models.filter((m) => m.benchmarks.length).length;
@@ -1403,18 +1477,33 @@ function makerPage(v, lang) {
   const topBenchEntry = benchEntries.sort((a, b) => a.b.rank / a.b.of - b.b.rank / b.b.of || b.b.best.score - a.b.best.score)[0] ?? null;
   const makerModified = latest(...v.models.map((m) => m.modified), ...newsFor.maker(v).map((a) => isoDay(a.updated)));
   const makerComparisons = comparisons.filter((c) => c.a.maker === v.name || c.b.maker === v.name);
-  const description = clip(
+  const zhPrefix = `${vName}${v.zhName ? `（${v.zhName}）` : ""}`;
+  const description = fitDescription(
     v.points.length > 0
       ? zh
-        ? `${vName}${v.zhName ? `（${v.zhName}）` : ""}全部 ${n} 个 AI 模型（${names("、", " 等")}）价格与榜单目录${best ? `，真实单价低至 ${usd(best.cheapest.real_usd_per_mtok)}/百万 token` : v.points.some(unmetered) ? "，收录渠道当前均不计额度（真实单价约 $0/百万 token）" : ""}。对比 ${v.channels.length} 家供应商、${v.plans.length} 个订阅套餐与按量 API 的月费、每月可用 token 额度、官方 API 标价及独立榜单成绩，附完整计算依据与原始来源。`
+        ? [
+            `${zhPrefix}${v.zhName ? "" : " "}全部 ${n} 个 AI 模型（${names("、", " 等")}）价格与榜单目录${best ? `，真实单价低至 ${usd(best.cheapest.real_usd_per_mtok)}/百万 token` : v.points.some(unmetered) ? "，收录渠道当前均不计额度（真实单价约 $0/百万 token）" : ""}。对比 ${v.channels.length} 家供应商、${v.plans.length} 个订阅套餐与按量 API 的月费、每月可用 token 额度、官方 API 标价及独立榜单成绩，附完整计算公式、置信度与原始来源。`,
+          ]
         : ja
-          ? `${vName} の全 ${n} AI モデル（${names("、", " ほか")}）の料金・ベンチマーク一覧${best ? `。実質単価は最安 ${usd(best.cheapest.real_usd_per_mtok)}/100万トークン` : v.points.some(unmetered) ? "（収録チャネルは上限なし・実質約$0/MTok）" : ""}。${v.channels.length}社のプロバイダー・${v.plans.length}件のサブスクリプションと従量課金 API の月額料金、月間利用可能トークン数、公式 API 定価、独立リーダーボード成績を出典付きで比較。`
-          : `${isOther ? "Other AI makers" : v.name} model lineup: ${plural(n, "tracked model")} (${names(", ", "…")})${best ? ` from ${usd(best.cheapest.real_usd_per_mtok)}/MTok real cost` : v.points.some(unmetered) ? " with unmetered access (≈$0/MTok)" : ""}. Compare ${plural(v.plans.length, "subscription and API plan", "subscriptions and APIs")} across ${plural(v.channels.length, "provider")} with fees, token limits, list prices and benchmarks.`
+          ? [
+              `${vName} の全 ${n} AI モデル（${names("、", " ほか")}）の料金・ベンチマーク一覧${best ? `。実質単価は最安 ${usd(best.cheapest.real_usd_per_mtok)}/100万トークン` : v.points.some(unmetered) ? "（収録チャネルは上限なし・実質約$0/MTok）" : ""}。${v.channels.length}社のプロバイダー・${v.plans.length}件のサブスクリプションと従量課金 API の月額料金、月間利用可能トークン数、公式 API 定価、独立リーダーボード成績を出典付きで比較。`,
+            ]
+          : [
+              `${isOther ? "Other AI makers" : v.name} models (${plural(n, "model")}${best ? `, from ${usd(best.cheapest.real_usd_per_mtok)}/MTok` : ""}): compare ${plural(v.plans.length, "plan")} across ${plural(v.channels.length, "provider")} with fees, token limits, API list prices & benchmarks.`,
+              `${isOther ? "Other AI makers" : v.name} model lineup: ${plural(n, "tracked model")} (${names(", ", "…")})${best ? ` from ${usd(best.cheapest.real_usd_per_mtok)}/MTok real cost` : v.points.some(unmetered) ? " with unmetered access (≈$0/MTok)" : ""}. Compare ${plural(v.plans.length, "subscription and API plan", "subscriptions and APIs")} across ${plural(v.channels.length, "provider")} with fees, token limits, list prices and benchmarks.`,
+            ]
       : zh
-        ? `${vName}${v.zhName ? `（${v.zhName}）` : ""}AI 模型目录与价格追踪详情页：共收录 ${n} 个模型（${names("、", " 等")}）${scored ? `，其中 ${scored} 个已有独立榜单成绩` : "，当前订阅套餐额度与真实单价暂未收录"}。欢迎在 Tokenews 查看 ${vName} 旗下各模型的独立评测分数、榜单排名、官方 API 参考标价、模型发布日期与可追溯原始来源，持续追踪后续每百万 token 单价更新。`
+        ? [
+            `${zhPrefix}${v.zhName ? "" : hasAi ? " " : " "}${hasAi && !v.zhName ? "" : "AI "}模型目录与价格追踪详情页：共收录 ${n} 个模型（${names("、", " 等")}）${scored ? `，其中 ${scored} 个已有独立榜单成绩` : "，当前订阅套餐额度与真实单价暂未收录"}。欢迎在 Tokenews 查看 ${vName} 旗下各模型的独立评测分数、榜单排名、官方 API 参考标价、模型发布日期与可追溯原始来源，持续追踪后续每百万 token 单价更新。`,
+          ]
         : ja
-          ? `${vName} の AI モデルディレクトリ・価格追跡ページ：全 ${n} モデル（${names("、", " ほか")}）を収録${scored ? `（うち ${scored} モデルに独立ベンチマーク成績あり）` : "（サブスクリプション上限枠と実質単価は未収録）"}。Tokenews で ${vName} 各モデルの評価スコア・順位、公式 API 参考定価、リリース日、検証可能な一次出典を確認し、今後のトークン単価更新を追跡できます。`
-          : `${isOther ? "Other AI makers" : v.name} AI model directory on Tokenews: ${plural(n, "tracked model")} (${names(", ", "…")})${scored ? `, including ${scored} with independent leaderboard scores` : ""}. Browse model details, official API list prices, benchmark records and traceable sources as pricing coverage expands.`,
+          ? [
+              `${vName} の AI モデルディレクトリ・価格追跡ページ：全 ${n} モデル（${names("、", " ほか")}）を収録${scored ? `（うち ${scored} モデルに独立ベンチマーク成績あり）` : "（サブスクリプション上限枠と実質単価は未収録）"}。Tokenews で ${vName} 各モデルの評価スコア・順位、公式 API 参考定価、リリース日、検証可能な一次出典を確認し、今後のトークン単価更新を追跡できます。`,
+            ]
+          : [
+              `${enMakerLabel} model directory on Tokenews: ${plural(n, "tracked model")}${scored ? ` (${scored} scored)` : ""}. Browse model details, official API list prices, benchmarks and sources.`,
+              `${enMakerLabel} model directory on Tokenews: ${plural(n, "tracked model")} (${names(", ", "…")})${scored ? `, including ${scored} with independent leaderboard scores` : ""}. Browse model details, official API list prices, benchmark records and traceable sources as pricing coverage expands.`,
+            ],
     lang,
   );
   const answer = best
@@ -1616,12 +1705,19 @@ function providerPage(pr, lang) {
     `${pr.name} プラン・実質トークン単価`,
   );
   const providerComparisons = comparisons.filter((c) => c.plans.some((r) => r.a.channel === pr.name));
-  const description = clip(
+  const description = fitDescription(
     zh
-      ? `对比 ${pr.name} 全部 ${nTiers} 个套餐与 API 档位${fees ? `（月费 ${fees}）` : ""}，覆盖 ${pr.makers.length} 家厂商的 ${nModels} 个 AI 模型${c ? `，真实单价低至 ${usd(c.real_usd_per_mtok)}/百万 token` : ""}。在 Tokenews 逐档查看各套餐包含的模型、每月实际可用 token 额度、官方 API 标价对比、数据日期、置信度与可追溯原始计算依据。`
+      ? [
+          `对比 ${pr.name} 全部 ${nTiers} 个套餐与 API 档位${fees ? `（月费 ${fees}）` : ""}，覆盖 ${pr.makers.length} 家厂商的 ${nModels} 个 AI 模型${c ? `，真实单价低至 ${usd(c.real_usd_per_mtok)}/百万 token` : ""}。在 Tokenews 逐档查看各套餐包含的模型、每月实际可用 token 额度、官方 API 标价对比、数据日期、置信度与可追溯原始计算依据。`,
+        ]
       : ja
-        ? `${pr.name} の全 ${nTiers} プラン・API ティアを徹底比較：${pr.makers.length} 社の開発元による ${nModels} 個の AI モデルに対応${c ? `し、実質単価は最安 ${usd(c.real_usd_per_mtok)}/100万トークン` : ""}。Tokenews で各プランの対象モデル、月額料金、月間利用可能トークン枠、公式 API 定価との倍率、データ取得日・信頼度と計算根拠を確認できます。`
-        : `Compare all ${plural(nTiers, "plan")} from ${pr.name}${fees ? ` (${fees}/mo)` : ""} covering ${plural(nModels, "AI model")} across ${plural(pr.makers.length, "maker")}${c ? `, with real costs from ${usd(c.real_usd_per_mtok)}/MTok` : ""}. Inspect included models, monthly token limits, official API price ratios, data dates and sources.`,
+        ? [
+            `${pr.name} の全 ${nTiers} プラン・API ティアを徹底比較：${pr.makers.length} 社の開発元による ${nModels} 個の AI モデルに対応${c ? `し、実質単価は最安 ${usd(c.real_usd_per_mtok)}/100万トークン` : ""}。Tokenews で各プランの対象モデル、月額料金、月間利用可能トークン枠、公式 API 定価との倍率、データ取得日・信頼度と計算根拠を確認できます。`,
+          ]
+        : [
+            `Compare ${plural(nTiers, "plan")} from ${pr.name}${fees ? ` (${fees}/mo)` : ""} across ${plural(nModels, "AI model")}${c ? `, from ${usd(c.real_usd_per_mtok)}/MTok real cost` : ""}. Check monthly token limits, API ratios & sources.`,
+            `Compare all ${plural(nTiers, "plan")} from ${pr.name}${fees ? ` (${fees}/mo)` : ""} covering ${plural(nModels, "AI model")} across ${plural(pr.makers.length, "maker")}${c ? `, with real costs from ${usd(c.real_usd_per_mtok)}/MTok` : ""}. Inspect included models, monthly token limits, official API price ratios, data dates and sources.`,
+          ],
     lang,
   );
   const overviewRows = pr.tierList.map((tier) => {
@@ -1807,13 +1903,28 @@ function comparePage(c, lang) {
   const comparisonDate = latest(a.modified, b.modified);
   // Keep both checkpoint dates while spelling out the shared model name once.
   const titleName = name.replace(/^(.+ )([0-9]{4}) vs \1([0-9]{4})$/, "$1$2 vs $3");
-  const title = t(`${titleName}: Price & Benchmarks`, `${titleName} 价格与榜单对比`, `${titleName} 価格・性能比較`);
-  const description = clip(
+  const title = fitTitle(
     zh
-      ? `${name} 深度对比：覆盖 ${n} 个同时包含两者的共同订阅套餐（其中 ${q} 个负载口径一致，可直接比较真实每百万 token 单价）以及 ${k} 个共同独立榜单快照。在 Tokenews 逐项查看套餐月费、可用额度、官方 API 标价、最高存档评测配置、采样日期与原始证据来源。`
+      ? [`${titleName} 价格与榜单对比`, `${titleName} 对比`, titleName]
       : ja
-        ? `${name} を徹底比較：両モデルを利用できる共通サブスクリプション ${n} 件（うち同一正規化負荷 ${q} 件で実質100万トークン単価を直接比較）と共通独立リーダーボード ${k} 件を収録。月額料金、利用可能トークン枠、公式 API 定価、最高評価設定と一次出典を Tokenews で並べて検証できます。`
-        : `${name}: head-to-head across ${plural(n, "shared subscription")} (${q} with matching workloads) and ${k} shared leaderboards. Compare real per-token costs, monthly allowances, official API list prices, archived benchmark configs and evidence.`,
+        ? [`${titleName} 価格・性能比較`, `${titleName} 比較`, titleName]
+        : [`${titleName}: Price & Benchmarks`, `${titleName} Comparison`, `${titleName}: Pricing`, titleName],
+    lang,
+  );
+  const description = fitDescription(
+    zh
+      ? [
+          `${name} 深度对比：覆盖 ${n} 个同时包含两者的共同订阅套餐（其中 ${q} 个负载口径一致，可直接比较真实每百万 token 单价）以及 ${k} 个共同独立榜单快照。在 Tokenews 逐项查看套餐月费、可用额度、官方 API 标价、最高存档评测配置、采样日期与原始证据来源。`,
+        ]
+      : ja
+        ? [
+            `${name} を徹底比較：両モデルを利用できる共通サブスクリプション ${n} 件（うち同一正規化負荷 ${q} 件で実質100万トークン単価を直接比較）と共通独立リーダーボード ${k} 件を収録。月額料金、利用可能トークン枠、公式 API 定価、最高評価設定と一次出典を Tokenews で並べて検証できます。`,
+          ]
+        : [
+            `${name}: compare ${plural(n, "shared plan")} (${q} matched) and ${k} leaderboards. Real per-token costs, token limits, official API prices and sources.`,
+            `${name}: head-to-head across ${plural(n, "shared subscription")} and ${k} leaderboards. Compare real per-token costs, monthly limits, API prices & sources.`,
+            `${name}: head-to-head across ${plural(n, "shared subscription")} (${q} with matching workloads) and ${k} shared leaderboards. Compare real per-token costs, monthly allowances, official API list prices, archived benchmark configs and evidence.`,
+          ],
     lang,
   );
 
@@ -1986,7 +2097,7 @@ ${others.length ? `<section aria-labelledby="more"><h2 id="more">More news</h2>$
     section: "news",
     path: U.article(a),
     alts: null,
-    title: a.title,
+    title: a.seoTitle,
     description,
     keywords: [...a.tags, ...a.makers, ...a.models.map((id) => models.get(id).name), ...a.providers, "AI news"],
     kicker: `<a href="${U.news()}">News</a> · ${readMeta(a, lang)}`,
@@ -2006,6 +2117,7 @@ ${others.length ? `<section aria-labelledby="more"><h2 id="more">More news</h2>$
     graph: { modified: a.updated, about: { "@id": article["@id"] }, mainEntity: { "@id": article["@id"] }, extra: [article] },
     fingerprint: {
       title: a.title,
+      seoTitle: a.seoTitle,
       description,
       date: a.date,
       updated: a.updated,
@@ -2103,7 +2215,7 @@ const makersIndex = (lang) => {
     description: clip(
       t(
         `Compare ${sorted.length} AI model makers — OpenAI, Anthropic, Google, DeepSeek, Qwen, Kimi, GLM and more — by real per-token cost across ${data.points.length} plans and APIs.`,
-        `对比 OpenAI、Anthropic、Google、DeepSeek、通义千问、Kimi、智谱等 ${sorted.length} 家 AI 模型厂商，覆盖 ${modelList.length} 个模型与 ${data.points.length} 个订阅及 API 组合的真实每百万 token 单价、月额度与官方标价，支持按列排序筛选。`,
+        `对比 OpenAI、Anthropic、Google、DeepSeek、通义千问、Kimi、智谱等全部 ${sorted.length} 家 AI 模型厂商，覆盖 ${modelList.length} 个模型与 ${data.points.length} 个订阅及 API 组合的真实每百万 token 单价、月额度、官方 API 标价、独立榜单成绩与可追溯来源，支持按列排序筛选。`,
         `OpenAI、Anthropic、Google、DeepSeek、Qwen、Kimi、GLM など全 ${sorted.length} 社の AI モデル開発元を比較：${modelList.length} モデル・${data.points.length} 件のサブスクリプションと API における実質100万トークン単価、月間利用上限、公式定価を一覧・並べ替えで確認できます。`,
       ),
       lang,
@@ -2158,7 +2270,7 @@ const providersIndex = (lang) => {
     description: clip(
       t(
         `Compare AI coding plans and subscriptions from ${sorted.length} providers — Cursor, Claude, ChatGPT, OpenCode, GLM and more: fees, included models and real token costs.`,
-        `对比 OpenCode、Command Code、Cursor、Claude、ChatGPT、GLM 等 ${sorted.length} 家 AI 供应商的订阅套餐与按量 API：查看各档月费、包含的模型、每月实际可用 token 额度与真实每百万 token 单价，支持点击表头排序对比。`,
+        `对比 OpenCode、Command Code、Cursor、Claude、ChatGPT、GLM 等全部 ${sorted.length} 家 AI 供应商的 ${totalTiers} 个订阅套餐与按量 API：查看各档月费、包含的模型、每月实际可用 token 额度与真实每百万 token 单价，支持点击表头排序对比与溯源。`,
         `OpenCode、Command Code、Cursor、Claude、ChatGPT、GLM など ${sorted.length} 社の AI プロバイダーのサブスクリプション・従量課金 API を比較：各プランの月額料金、対象モデル、月間利用可能トークン枠と実質100万トークン単価を並べ替えて検証できます。`,
       ),
       lang,
@@ -2217,7 +2329,7 @@ const modelsIndex = (lang) => {
     description: clip(
       t(
         `Browse ${sorted.length} AI models — GPT, Claude, Gemini, Grok, DeepSeek, Qwen, Kimi and GLM — with release dates, independent benchmarks and real cost per million tokens.`,
-        `浏览 GPT、Claude、Gemini、Grok、DeepSeek、通义千问、Kimi、GLM 等全部 ${sorted.length} 个 AI 模型：集中对比发布时间、订阅套餐最低真实每百万 token 单价、官方 API 参考标价与独立榜单成绩，默认按最新模型排序。`,
+        `浏览 GPT、Claude、Gemini、Grok、DeepSeek、通义千问、Kimi、GLM 等全部 ${sorted.length} 个 AI 模型：集中对比发布时间、订阅套餐最低真实每百万 token 单价、官方 API 参考标价、多项独立榜单成绩与可追溯原始来源，支持按列排序筛选，默认按最新模型排序。`,
         `GPT、Claude、Gemini、Grok、DeepSeek、Qwen、Kimi、GLM など全 ${sorted.length} 件の AI モデルを収録：リリース日、サブスクリプション最安の実質100万トークン単価、公式 API 参考定価、独立ベンチマーク成績を一覧比較できます（新着順・並べ替え対応）。`,
       ),
       lang,
@@ -2257,18 +2369,23 @@ const modelsIndex = (lang) => {
 const comparesIndex = (lang) => {
   const t = (en, cn, ja) => tr(lang, en, cn, ja);
   const h1 = t("Compare AI models", "AI 模型对比", "AIモデル比較");
+  const title = t("Compare any two AI models", "AI 模型对比 · 自选任意两个模型", "AIモデル比較 · 任意の2モデルを選択");
+  const description = clip(
+    t(
+      `Choose any two of ${modelList.length} AI models. Compare API prices, subscription costs, monthly tokens and current leaderboard scores. Share a link to your selection.`,
+      `从全部 ${modelList.length} 个 AI 模型中任选两个，按名称或厂商快速搜索，并排对比官方 API 标价、订阅套餐真实每百万 token 成本、月可用额度与多项独立榜单成绩，复制对比链接即可分享。每个榜单均附完整评测配置、核对日期与可追溯原始来源，同负载下自动计算真实价格倍数，也可查看各自独有的套餐。`,
+      `全 ${modelList.length} 件の AI モデルから任意の2つを選択し、モデル名や開発元で検索して比較。公式 API 定価、サブスクリプションの実質100万トークン単価、月間利用枠と最新の独立リーダーボード成績を並べて検証し、共有リンクを作成できます。評価設定・検証日・一次出典と価格倍率も確認できます。`,
+    ),
+    lang,
+  );
   const body = comparisonTool(lang);
   return page({
     lang,
     section: "compare",
     path: U.compares(lang),
     alts: { en: U.compares("en"), zh: U.compares("zh"), ja: U.compares("ja") },
-    title: t("Compare any two AI models", "AI 模型对比 · 自选任意两个模型", "AIモデル比較 · 任意の2モデルを選択"),
-    description: t(
-      `Choose any two of ${modelList.length} AI models. Compare API prices, subscription costs, monthly tokens and current leaderboard scores. Share a link to your selection.`,
-      `从 ${modelList.length} 个 AI 模型中任选两个，按名称或厂商搜索，查看 API 标价、订阅套餐每百万 token 成本、月额度及独立榜单成绩，复制对比链接即可分享。每个榜单可查看评测配置和来源，订阅单价仅在相同负载下计算价格倍数，也能查看各自独有的套餐和历史成绩。`,
-      `${modelList.length} 件の AI モデルから任意の2つを選択。API 料金、サブスクリプション単価、月間枠と最新の評価スコアを比較し、リンクで共有できます。モデル名や開発元で検索し、各評価の設定と出典を確認できます。単価の倍率は同じ負荷条件のプランに限って算出します。`,
-    ),
+    title,
+    description,
     keywords: [t("AI model comparison", "AI 模型对比", "AIモデル比較"), t("LLM comparison", "大模型对比", "LLM比較")],
     kicker: t(`${modelList.length} models`, `${modelList.length} 个模型`, `${modelList.length} モデル`),
     h1,
@@ -2276,7 +2393,7 @@ const comparesIndex = (lang) => {
     body,
     crumbs: [[NAME[lang], U.home(lang)], [h1, U.compares(lang)]],
     graph: { modified: data.siteUpdatedAt ?? updated },
-    fingerprint: { h1, body, models: modelList.length },
+    fingerprint: { title, description, h1, body, models: modelList.length },
   });
 };
 
@@ -2291,8 +2408,8 @@ function methodologyPage(lang) {
   const description = clip(
     t(
       "How Tokenews computes real AI costs per million tokens (monthly fee ÷ usable monthly tokens), standard workload mixes, leaderboard context and evidence grades.",
-      "深入了解 Tokenews 如何计算 AI 模型的真实每百万 token 单价（月费 ÷ 每月实际可用 token），以及统一比较负载、多档官方 API 参考标价、独立榜单评测配置语境与高/中/低证据置信度分级方法，所有原始数据源、计算公式与核对记录均开源可核查。",
-      "Tokenews における AI モデル実質100万トークン単価（月額料金 ÷ 月間利用可能トークン数）の算出方法、正規化ワークロード比率、公式 API 参考定価、独立リーダーボード評価設定の扱い、高・中・低の信頼度基準とオープンソース根拠データを詳しく解説します。",
+      "深入了解 Tokenews 如何计算 AI 模型的真实每百万 token 单价（月费 ÷ 每月实际可用 token），以及统一比较负载比例、多档官方 API 参考标价、独立榜单评测配置语境、高/中/低证据置信度分级与采样日期说明，所有原始数据源、计算公式与核对记录均开源公开可核查。",
+      "Tokenews における AI モデル実質100万トークン単価（月額料金 ÷ 月間利用可能トークン数）の算出方法、正規化ワークロード比率、公式 API 参考定価、独立リーダーボードの評価設定や条件の扱い、高・中・低の信頼度基準、更新日とオープンソース根拠データの検証手順を詳しく解説します。",
     ),
     lang,
   );
@@ -2746,8 +2863,9 @@ ${homeDescription}
 pageFingerprints.set(
   "/",
   hashFingerprint({
-    title: `${SITE_NAME} · ${TAGLINE.en}`,
+    title: "AI Model Pricing & Directory | Tokenews",
     description: homeDescription,
+    siteUpdated,
     points: data.points.length,
     models: modelList.length,
     makers: makerList.length,

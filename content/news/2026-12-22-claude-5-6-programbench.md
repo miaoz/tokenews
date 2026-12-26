@@ -1,5 +1,6 @@
 ---
 title: Claude Opus 5.6 fully solves 44 ProgramBench tasks while Astra leads on average test coverage
+seo_title: Claude Opus 5.6 vs GPT-6.3 Astra on ProgramBench
 date: 2026-12-22
 summary: Opus finished seven more programs than GPT-6.3 Astra. Astra passed a larger share of tests across the 200 tasks. Sonnet 5.6 had the lowest mean cost of the three.
 makers: [Anthropic, OpenAI]
