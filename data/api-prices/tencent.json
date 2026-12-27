@@ -38,12 +38,12 @@
       }
     },
     {
-      "id": "hy4-flash",
+      "id": "hy4.1-flash",
       "source": "https://cloud.tencent.com/product/tokenhub",
       "additionalSources": [
-        "https://cloud.tencent.com/tokenhub/hy4-flash"
+        "https://developer.cloud.tencent.com/article/2820650?policyId=1004"
       ],
-      "checkedAt": "2026-11-26",
+      "checkedAt": "2026-12-27",
       "defaultVariant": "cny-standard",
       "variants": [
         {
@@ -67,8 +67,9 @@
         }
       ],
       "notes": {
-        "en": "Official Tencent Cloud TokenHub CNY list prices (¥0.50 input / ¥0.02 cache hit / ¥2 output per MTok). Retained in original CNY currency; new-user 1M free trial quota excluded.",
-        "zh": "腾讯云 TokenHub 官方人民币刊例价（输入 0.5 元 / 缓存命中 0.02 元 / 输出 2 元每百万 tokens）。保留原始人民币币种，未计入新用户 100 万免费体验包。"
+        "en": "Tencent upgraded Hy4 Flash to Hy4.1 Flash on TokenHub. Direct rates are unchanged. Independent providers may still list the previous checkpoint separately.",
+        "zh": "腾讯云 TokenHub 已将 Hy4 Flash 静默升级为 Hy4.1 Flash，直连单价不变。第三方渠道仍可能单独提供旧版。",
+        "ja": "Tencent Cloud TokenHub の Hy4 Flash は料金据え置きで Hy4.1 Flash に更新されました。外部サービスでは旧版も別途提供される場合があります。"
       }
     }
   ]

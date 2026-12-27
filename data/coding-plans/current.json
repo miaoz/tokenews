@@ -4808,62 +4808,65 @@
     },
     {
       "plan": "opencode_go",
-      "model": "hy4-flash",
+      "model": "hy4.1-flash",
       "endpoint": "hy4-flash",
-      "source": "https://opencode.ai/docs/console/go",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/docs/console/go",
       "rates": {
         "input": 0.07,
         "output": 0.281,
         "cache": 0.003
       },
       "monthlyCreditsUsd": 100,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-27",
       "id": "opencode_go::hy4-flash",
       "replaces": [
         "opencode_go::hy4-flash"
       ],
       "identityNote": {
-        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
-        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+        "en": "Go lists Hy4.1 Flash under the existing hy4-flash endpoint. Tencent confirms a silent upgrade. The catalog retains tencent/hy4-flash as the canonical ID. The free endpoint has separate limits.",
+        "zh": "Go 官方目录和文档已将 hy4-flash 标为 Hy4.1 Flash，腾讯确认静默升级。目录仍使用 tencent/hy4-flash 标识。免费端点单独限额。",
+        "ja": "Go では既存の hy4-flash が Hy4.1 Flash と表示され、Tencent も自動更新を確認。カタログ ID は tencent/hy4-flash のままです。無料枠は別扱いです。"
       }
     },
     {
       "plan": "opencode_go_plus",
-      "model": "hy4-flash",
+      "model": "hy4.1-flash",
       "endpoint": "hy4-flash",
-      "source": "https://opencode.ai/docs/console/go",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/docs/console/go",
       "rates": {
         "input": 0.07,
         "output": 0.281,
         "cache": 0.003
       },
       "monthlyCreditsUsd": 200,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-27",
       "id": "opencode_go_plus::hy4-flash",
       "identityNote": {
-        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
-        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+        "en": "Go lists Hy4.1 Flash under the existing hy4-flash endpoint. Tencent confirms a silent upgrade. The catalog retains tencent/hy4-flash as the canonical ID. The free endpoint has separate limits.",
+        "zh": "Go 官方目录和文档已将 hy4-flash 标为 Hy4.1 Flash，腾讯确认静默升级。目录仍使用 tencent/hy4-flash 标识。免费端点单独限额。",
+        "ja": "Go では既存の hy4-flash が Hy4.1 Flash と表示され、Tencent も自動更新を確認。カタログ ID は tencent/hy4-flash のままです。無料枠は別扱いです。"
       }
     },
     {
       "plan": "opencode_go_teams",
-      "model": "hy4-flash",
+      "model": "hy4.1-flash",
       "endpoint": "hy4-flash",
-      "source": "https://opencode.ai/docs/console/go",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "identitySource": "https://opencode.ai/docs/console/go",
       "rates": {
         "input": 0.07,
         "output": 0.281,
         "cache": 0.003
       },
       "monthlyCreditsUsd": 105,
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-27",
       "id": "opencode_go_teams::hy4-flash",
       "identityNote": {
-        "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
-        "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
+        "en": "Go lists Hy4.1 Flash under the existing hy4-flash endpoint. Tencent confirms a silent upgrade. The catalog retains tencent/hy4-flash as the canonical ID. The free endpoint has separate limits.",
+        "zh": "Go 官方目录和文档已将 hy4-flash 标为 Hy4.1 Flash，腾讯确认静默升级。目录仍使用 tencent/hy4-flash 标识。免费端点单独限额。",
+        "ja": "Go では既存の hy4-flash が Hy4.1 Flash と表示され、Tencent も自動更新を確認。カタログ ID は tencent/hy4-flash のままです。無料枠は別扱いです。"
       }
     },
     {
@@ -15026,11 +15029,11 @@
       "status": "quota-unverified",
       "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "note": {
-        "en": "Token Plan offers 20k, 45k, 80k and 200k monthly credits for ¥39, ¥79, ¥139 and ¥312. Credit consumption varies by model and workload.",
-        "zh": "Token Plan 个人版四档月费依次为 39、79、139、312 元，对应 2 万、4.5 万、8 万、20 万 Credits。消耗随模型及负载变化。",
-        "ja": "個人版は月額39、79、139、312元でそれぞれ2万、4.5万、8万、20万クレジット。消費量はモデルや負荷で変動。"
+        "en": "Token Plan offers 20k, 45k, 80k and 200k monthly credits for ¥39, ¥79, ¥139 and ¥312. Credit consumption varies by model and workload. A personal account can create up to five API keys. All keys draw from one subscription balance.",
+        "zh": "Token Plan 个人版四档月费依次为 39、79、139、312 元，对应 2 万、4.5 万、8 万、20 万 Credits。消耗随模型及负载变化。每个阿里云账号最多可创建 5 个 API Key，主副 Key 共享同一份订阅额度。",
+        "ja": "個人版は月額39、79、139、312元でそれぞれ2万、4.5万、8万、20万クレジット。消費量はモデルや負荷で変動。 1アカウントにつき最大5個の API キーを作成できます。全キーで同じ契約枠を共有します。"
       },
-      "checkedAt": "2026-12-22"
+      "checkedAt": "2026-12-27"
     },
     {
       "channel": "Alibaba",
@@ -15472,13 +15475,13 @@
         "hy4-flash",
         "hy4.1-flash"
       ],
-      "status": "version-unverified",
-      "checkedAt": "2026-12-24",
+      "status": "available",
+      "checkedAt": "2026-12-27",
       "source": "https://opencode.ai/inference/go/v1/models",
       "note": {
-        "en": "The Go catalog changed the display name to Hy4.1 flash while keeping endpoint id hy4-flash, canonical_id tencent/hy4-flash, and last_updated 2026-11-30. Rows stay mapped to hy4-flash pending checkpoint confirmation.",
-        "zh": "Go 目录将显示名称改为 Hy4.1 flash，但端点 ID 仍为 hy4-flash、canonical_id 仍为 tencent/hy4-flash 且 last_updated 仍为 2026-11-30。在确认检查点前暂维持映射到 hy4-flash。",
-        "ja": "Go カタログの表示名は Hy4.1 flash に変更されましたが、ID（hy4-flash）、canonical_id（tencent/hy4-flash）、last_updated（2026-11-30）は未変更のため、確認が取れるまで hy4-flash の対応を維持します。"
+        "en": "Go lists Hy4.1 Flash under the existing hy4-flash endpoint. Tencent confirms a silent upgrade. The catalog retains tencent/hy4-flash as the canonical ID. The free endpoint has separate limits.",
+        "zh": "Go 官方目录和文档已将 hy4-flash 标为 Hy4.1 Flash，腾讯确认静默升级。目录仍使用 tencent/hy4-flash 标识。免费端点单独限额。",
+        "ja": "Go では既存の hy4-flash が Hy4.1 Flash と表示され、Tencent も自動更新を確認。カタログ ID は tencent/hy4-flash のままです。無料枠は別扱いです。"
       }
     },
     {
@@ -15493,6 +15496,48 @@
         "en": "DeepSeek V4.1 Flash 1214 consumes 0.1× and defaults to high effort. Estimates use the same shared budget as Opus 5.5.",
         "zh": "DeepSeek V4.1 Flash 1214 消耗 0.1 倍额度，默认 High。估算沿用同套餐 Opus 5.5 共享池。",
         "ja": "DeepSeek V4.1 Flash 1214 は消費倍率 0.1 倍、標準は High。同一プランの Opus 5.5 共有枠で推計。"
+      }
+    },
+    {
+      "channel": "OpenCode",
+      "models": [
+        "hy4.1-flash"
+      ],
+      "status": "temporary-free",
+      "checkedAt": "2026-12-27",
+      "source": "https://opencode.ai/docs/console/models",
+      "note": {
+        "en": "OpenCode lists hy4-flash-free as a free option. No guaranteed monthly token allowance is published.",
+        "zh": "OpenCode 提供 hy4-flash-free 免费端点，未公布固定月 token 额度。",
+        "ja": "OpenCode の hy4-flash-free は無料で利用できます。月間トークン保証枠は未公表です。"
+      }
+    },
+    {
+      "channel": "Devin",
+      "models": [
+        "claude-opus-5.6"
+      ],
+      "status": "available",
+      "checkedAt": "2026-12-27",
+      "source": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace",
+      "note": {
+        "en": "Devin sessions offer Claude Opus 5.6 (Preview) as an agent mode. In Slack, !opus starts a new session in this mode. No model-specific token allowance was announced.",
+        "zh": "Devin 会话可选 Claude Opus 5.6 预览模式，Slack 的 !opus 指令也会使用该模式创建新会话。公告未列出独立 token 额度。",
+        "ja": "Devin のセッションで Claude Opus 5.6（プレビュー）を選択できます。Slack の !opus も同モードで新規セッションを開始します。専用のトークン枠は未公表です。"
+      }
+    },
+    {
+      "channel": "OpenCode",
+      "models": [
+        "deepseek-v4.1-flash-1214"
+      ],
+      "status": "available",
+      "checkedAt": "2026-12-27",
+      "source": "https://opencode.ai/docs/console/models",
+      "note": {
+        "en": "The standard, Fast and Ultra Fast OpenCode API endpoints all serve the 1214 release. Paid Go quotas are listed separately.",
+        "zh": "OpenCode API 的标准、Fast 和 Ultra Fast 三个端点均已切换至 1214 版本。付费 Go 的额度单列。",
+        "ja": "OpenCode API の標準・Fast・Ultra Fast はいずれも 1214 版です。Go の利用枠は別に掲載しています。"
       }
     }
   ],
@@ -15514,7 +15559,8 @@
     "evidence-2026-12-17.json",
     "evidence-2026-12-19.json",
     "evidence-2026-12-22.json",
-    "evidence-2026-12-24.json"
+    "evidence-2026-12-24.json",
+    "evidence-2026-12-27.json"
   ],
   "retiredUpstream": [
     {

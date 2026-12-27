@@ -6,7 +6,7 @@
     {
       "id": "ling-3.1-flash",
       "source": "https://developer.ant-ling.com/en/docs/models/price",
-      "checkedAt": "2026-10-19",
+      "checkedAt": "2026-12-27",
       "defaultVariant": "list",
       "variants": [
         {
@@ -31,8 +31,9 @@
         {
           "id": "promotion",
           "label": {
-            "en": "Direct API · temporary 75% off",
-            "zh": "官方直连 API · 限时 2.5 折"
+            "en": "Direct API · 75% off through Dec 31 (UTC+8)",
+            "zh": "官方直连 API · 2.5 折至 12 月 31 日（北京时间）",
+            "ja": "公式 API・12月31日まで75%オフ（UTC+8）"
           },
           "currency": "CNY",
           "region": "Ling direct API",
@@ -45,18 +46,20 @@
             "input": 0.5,
             "cachedInput": 0.1,
             "output": 1.5
-          }
+          },
+          "validUntil": "2026-12-31"
         }
       ],
       "notes": {
-        "en": "Direct API model ID: Ling-3.1-flash. Default reference uses the published regular list; the temporary discount has no published end date. Third-party USD offers are separate. Requires an eligible Alipay account.",
-        "zh": "直连调用 ID：Ling-3.1-flash。默认参考采用官方常规标价；当前限时折扣未公布截止日。第三方平台美元报价另计；直连服务需具备符合要求的支付宝账户。"
+        "en": "The default reference is the regular price. The direct API discount ends at 00:00 on January 1, 2027 (UTC+8). Third-party offers may differ. Direct access requires linking an Alipay account and activating the service.",
+        "zh": "默认参考使用常规价。直连优惠截至北京时间 2027 年 1 月 1 日零时，第三方平台报价另计。直连需先绑定支付宝账号并开通服务。",
+        "ja": "通常料金を基準とします。公式 API の割引は2027年1月1日0時（UTC+8）に終了します。外部サービスの価格は異なる場合があります。 公式 API の利用には Alipay アカウントの連携とサービスの有効化が必要です。"
       }
     },
     {
       "id": "ling-3.2-flash",
       "source": "https://developer.ant-ling.com/en/docs/models/price",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-27",
       "defaultVariant": "list",
       "variants": [
         {
@@ -79,12 +82,17 @@
             "output": 6
           }
         }
-      ]
+      ],
+      "notes": {
+        "en": "Direct access requires linking an Alipay account and activating the service.",
+        "zh": "直连需先绑定支付宝账号并开通服务。",
+        "ja": "公式 API の利用には Alipay アカウントの連携とサービスの有効化が必要です。"
+      }
     },
     {
       "id": "ling-3.2-air",
       "source": "https://developer.ant-ling.com/en/docs/models/price",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-27",
       "defaultVariant": "list",
       "variants": [
         {
@@ -107,7 +115,48 @@
             "output": 1.5
           }
         }
-      ]
+      ],
+      "notes": {
+        "en": "Direct access requires linking an Alipay account and activating the service.",
+        "zh": "直连需先绑定支付宝账号并开通服务。",
+        "ja": "公式 API の利用には Alipay アカウントの連携とサービスの有効化が必要です。"
+      }
+    },
+    {
+      "id": "ling-3.3-flash",
+      "source": "https://developer.ant-ling.com/en/docs/models/price",
+      "checkedAt": "2026-12-27",
+      "defaultVariant": "list",
+      "variants": [
+        {
+          "id": "list",
+          "label": {
+            "en": "Ling direct API · list price",
+            "zh": "Ling 直连 API · 官方标价",
+            "ja": "Ling 公式 API · 通常料金"
+          },
+          "currency": "CNY",
+          "region": "Ling direct API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 2.2,
+            "cachedInput": 0.22,
+            "output": 8.8
+          }
+        }
+      ],
+      "additionalSources": [
+        "https://developer.ant-ling.com/en/docs/getting-started/changelog"
+      ],
+      "notes": {
+        "en": "Ling-3.3-flash accepts text and images with a native 1M context window. The rates shown are direct API prices in CNY. Direct access requires linking an Alipay account and activating the service.",
+        "zh": "Ling-3.3-flash 原生支持 100 万 token 上下文，可输入文本与图片。此处采用官方直连人民币价。直连需先绑定支付宝账号并开通服务。",
+        "ja": "Ling-3.3-flash は100万トークンのコンテキストとテキスト・画像入力に対応。公式 API の人民元料金です。 公式 API の利用には Alipay アカウントの連携とサービスの有効化が必要です。"
+      }
     }
   ]
 }

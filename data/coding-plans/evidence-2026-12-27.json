@@ -1,0 +1,165 @@
+{
+  "checkedAt": "2026-12-27",
+  "reviewedAt": "2026-12-27T13:36:08.620Z",
+  "sources": [
+    "https://opencode.ai/inference/go/v1/models",
+    "https://cloud.tencent.com/product/tokenhub",
+    "https://opencode.ai/docs/console/models",
+    "https://opencode.ai/docs/console/go",
+    "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+    "https://x.com/CommandCodeAI/status/2135990779768373422",
+    "https://x.com/opencode/status/2136115095973532103",
+    "https://x.com/CommandCodeAI/status/2136299973495165107",
+    "https://ollama.com/pricing",
+    "https://ollama.com/pricing#model-pricing",
+    "https://docs.devin.ai/release-notes/overview#sessions-&-workspace",
+    "https://x.com/opencode/status/2132813611437314179"
+  ],
+  "decisions": [
+    {
+      "channel": "OpenCode",
+      "models": [
+        "hy4.1-flash"
+      ],
+      "endpoint": "hy4-flash",
+      "canonicalId": "tencent/hy4-flash",
+      "displayName": "Hy4.1 flash",
+      "lastUpdated": "2026-11-30",
+      "rates": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache": 0.003
+      },
+      "monthlyCreditsUsd": {
+        "go": 100,
+        "go-plus": 200,
+        "go-teams": 105
+      },
+      "summary": "Tencent confirms a silent upgrade. Go documents and the catalog now label the paid endpoint Hy4.1 flash despite legacy identifiers and timestamp. The free endpoint is separate. Command Code still lists both checkpoints."
+    },
+    {
+      "channel": "Alibaba",
+      "models": [
+        "glm-5.4",
+        "glm-5.3",
+        "qwen4-max",
+        "qwen3.8-max",
+        "qwen3.8-flash",
+        "deepseek-v4.1-flash-1214",
+        "qwen4-35b-a3b"
+      ],
+      "summary": "A personal account can create up to five API keys. All keys draw from one subscription balance."
+    },
+    {
+      "channel": "OpenCode",
+      "models": [
+        "hy4.1-flash"
+      ],
+      "summary": "OpenCode lists hy4-flash-free as a free option. No guaranteed monthly token allowance is published."
+    },
+    {
+      "channel": "Devin",
+      "models": [
+        "claude-opus-5.6"
+      ],
+      "summary": "Devin sessions offer Claude Opus 5.6 (Preview) as an agent mode. In Slack, !opus starts a new session in this mode. No model-specific token allowance was announced."
+    },
+    {
+      "channel": "OpenCode",
+      "models": [
+        "deepseek-v4.1-flash-1214"
+      ],
+      "summary": "The standard, Fast and Ultra Fast OpenCode API endpoints all serve the 1214 release. Paid Go quotas are listed separately."
+    }
+  ],
+  "followUp": {
+    "events": 12,
+    "accepted": 7,
+    "items": [
+      {
+        "id": "7e96a7ed77f3c7c8886ecd472b9cd4bf9e9510a3e44af89132c7af2b694d8e53",
+        "status": "accepted",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "Go catalog and retention table now agree on Hy4.1 Flash. Tencent confirms a silent upgrade. Keep the original endpoint and all three plan limits. Do not carry over earlier scores.",
+        "category": "identity"
+      },
+      {
+        "id": "6ecb1cd29808d38d919eea803c3dd1c84ba345735b399255be0e2c711e17be05",
+        "status": "accepted",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "Go catalog and retention table now agree on Hy4.1 Flash. Tencent confirms a silent upgrade. Keep the original endpoint and all three plan limits. Do not carry over earlier scores.",
+        "category": "identity"
+      },
+      {
+        "id": "59276ce947daa006d6b46aba40316c7f4af09ca879e33905ee45cabfcff39be8",
+        "status": "accepted",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "Alibaba Token Plan Personal supports up to five API keys with one shared monthly credit balance. Added the sharing rule to plan notes.",
+        "category": "access"
+      },
+      {
+        "id": "e328c26091a9da1e21e90487a4ff686bf99be1011c6c8d8afc2ed736f9e51eaa",
+        "status": "accepted",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "Alibaba Token Plan Personal supports up to five API keys with one shared monthly credit balance. Added the sharing rule to plan notes.",
+        "category": "access"
+      },
+      {
+        "id": "9922bb49fbd97805298408c2bd5fc9a0761b72cebec8d9e3c74d84ee5956036e",
+        "status": "dismissed",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "Command Code already has distinct Hy4.1 Flash rates in all five tiers.",
+        "category": "repeat"
+      },
+      {
+        "id": "723e7d5e3fee8fa227a5bd8014c730527d6d5c4819ee44f624c6345866391542",
+        "status": "accepted",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "OpenCode confirmed the separate hy4-flash-free endpoint. No fixed monthly token volume published.",
+        "category": "access"
+      },
+      {
+        "id": "b28ac9a3459bc13b28824b623f120b050ca7ed95374da64c30a941a2e0a48a1f",
+        "status": "dismissed",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "DeepSeek social post contains no new rate, model ID or allowance.",
+        "category": "non-billing"
+      },
+      {
+        "id": "a0a68f6f38f815e23363eb24d92d93c552a1c76c6ffbd0901586d496e8a6b93b",
+        "status": "dismissed",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "Ollama reiterates the existing weekday 12:00–18:00 UTC peak window. All weekend hours are off-peak.",
+        "category": "repeat"
+      },
+      {
+        "id": "3e0d29eba8c55c4a5c5a6d97bd99b889ee9146b6c43d2c2b0bbd48ef155db413",
+        "status": "dismissed",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "Only the dash glyph changed. Clef and Clef 2 remain input-only at $0.24 per million.",
+        "category": "revised"
+      },
+      {
+        "id": "2e4a55c70bf7c1b17273ad026787954a1f12d01721f4181686d42d408fb4e97a",
+        "status": "dismissed",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "Only the dash glyph changed. Clef and Clef 2 remain input-only at $0.24 per million.",
+        "category": "revised"
+      },
+      {
+        "id": "09508e430936de732092d734f33d3b63d41a026eed8a1d9756e2c9d0edc8c1db",
+        "status": "accepted",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "Devin added Claude Opus 5.6 Preview in sessions and Slack !opus routing. No new quota stated.",
+        "category": "access"
+      },
+      {
+        "id": "81940cbb92189e92cb2755b2a3d2d2533dafb255ecbbe12ac1f2366b23382ef1",
+        "status": "accepted",
+        "reviewedAt": "2026-12-27T13:36:08.620Z",
+        "reason": "OpenCode confirmed all three DeepSeek V4.1 Flash API speed tiers use checkpoint 1214.",
+        "category": "identity"
+      }
+    ]
+  }
+}

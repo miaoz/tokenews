@@ -301,3 +301,29 @@ test('Solar Mini 4.5 switches rates at the UTC launch discount boundary', async 
     assert.equal(apiPriceReference(data, 'solar-mini-4.5', date)?.prices.input, input);
   }
 });
+
+test("Ling direct prices and the expired promotion label follow the Chinese billing date", async () => {
+  const { apiPriceDay } = await import("./priceValidity.mjs");
+  const before = apiPriceDay("ling-3.1-flash", new Date("2026-12-31T15:59:59Z"));
+  const after = apiPriceDay("ling-3.1-flash", new Date("2026-12-31T16:00:00Z"));
+  assert.equal(before, "2026-12-31");
+  assert.equal(after, "2027-01-01");
+  const render = (date: string) => renderToStaticMarkup(
+    <ApiPriceDetails lang="zh" reference={apiPriceReference(data, "ling-3.1-flash", date)} />,
+  );
+  assert.doesNotMatch(render(before), /已过期费率/);
+  assert.match(render(after), /已过期费率 · 2026-12-31/);
+  assert.equal(apiPriceReference(data, "ling-3.1-flash", after)!.variant.id, "list");
+  assert.deepEqual(apiPriceReference(data, "ling-3.3-flash")!.prices, { currency: "CNY", input: 2.2, cached: 0.22, output: 8.8 });
+  assert.ok(data.configurations.some(c => c.model === "ling-3.3-flash" && c.board.startsWith("aa_intelligence_index")));
+});
+
+test("Hy4.1 Flash replaces the TokenHub alias without absorbing Hy4 Flash scores", () => {
+  assert.deepEqual(apiPriceReference(data, "hy4.1-flash")!.prices, { currency: "CNY", input: 0.5, cached: 0.02, output: 2 });
+  const go = data.points.filter(p => p.id.startsWith("opencode_go") && p.id.endsWith("::hy4-flash"));
+  assert.equal(go.length, 3);
+  assert.ok(go.every(p => p.model === "hy4.1-flash"));
+  assert.ok(data.points.some(p => p.channel === "Command Code" && p.model === "hy4-flash"));
+  const olderRuns = new Set(data.configurations.filter(c => c.model === "hy4-flash").map(c => c.configuration_id));
+  assert.ok(!data.mappings.some(m => go.some(p => p.id === m.point_id) && olderRuns.has(m.configuration_id)));
+});
