@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-30T06:52:47.217Z",
+  "checkedAt": "2026-12-31T06:53:12.743Z",
   "intervalHours": 24,
-  "newEvents": 17,
+  "newEvents": 9,
   "pending": [
     {
       "id": "7cbea55b026556f3f2098c7143434c0fe74a90aa2b0cdfee4a6366b79f642c77",
@@ -3118,6 +3118,279 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "939437181deddd2d04bb687159f7d39e3904339ee6fbb16ab02cd4e3016fb663",
+      "sourceId": "opencode-go-catalog",
+      "channel": "OpenCode",
+      "kind": "terms-changed",
+      "detectedAt": "2026-12-31T06:53:12.743Z",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "before": {
+        "key": "row:v2:opencode:hy4",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "Hy4",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "Hy4",
+          "hy4",
+          "tencent/hy4",
+          "{\"text\":{\"input\":{\"price\":0.834,\"cache\":{\"read\":0.042}},\"output\":{\"price\":2.501}}}",
+          "{\"go\":60,\"go-plus\":240,\"go-teams\":65}",
+          "false"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "9205ebad3d485ade48d6ecbe8d74b36c8ac78cd229065c059d25c9a6b9e20aae"
+      },
+      "after": {
+        "key": "row:v2:opencode:hy4",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "Hy4",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "Hy4",
+          "hy4",
+          "tencent/hy4",
+          "{\"text\":{\"input\":{\"price\":0.834,\"cache\":{\"read\":0.042}},\"output\":{\"price\":2.501}}}",
+          "{\"go\":15,\"go-plus\":60,\"go-teams\":20}",
+          "false"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "e260255195fc6c9e216bff826a165ca1ac3eeec58c15678f14a41e235f7e2d1a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b37a78ae0b7f12bacb74cdebd0a82be0c77b08dacc6a9c379b9082ed6d795b5a",
+      "sourceId": "opencode-go-catalog",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-31T06:53:12.743Z",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "before": {
+        "key": "row:v2:opencode:glm-5.3-fast",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "GLM-5.3 Fast",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "GLM-5.3 Fast",
+          "glm-5.3-fast",
+          "zhipuai/glm-5.3",
+          "{\"text\":{\"input\":{\"price\":2.8,\"cache\":{\"read\":0.52}},\"output\":{\"price\":8.8}}}",
+          "{\"go\":20,\"go-plus\":80,\"go-teams\":25}",
+          "false"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "b9547c86de7d179b01433f318db3d266897c1c0b39f6131bdcdf4763a741309d"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "e2e886a375e8cf91e1960622977ccb0d5d2f77f7f0f676db4ff3629fa27fe0fd",
+      "sourceId": "opencode-go-catalog",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2026-12-31T06:53:12.743Z",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "before": {
+        "key": "row:v2:opencode:kimi-k3.1-pro-fast",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "Kimi K3.1 Pro Fast",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "Kimi K3.1 Pro Fast",
+          "kimi-k3.1-pro-fast",
+          "moonshotai/kimi-k3.1-pro",
+          "{\"text\":{\"input\":{\"price\":4,\"cache\":{\"read\":0.4,\"write\":4}},\"output\":{\"price\":20}}}",
+          "{\"go\":20,\"go-plus\":80,\"go-teams\":25}",
+          "false"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "2ed8cedd9ee5df4993831a916c777f9eaa246bbe226b62d8389c1f762f207b42"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "fb7cd16ad893a912cdc89efdb6a56abcb2198a232b3509e65a0402bd395d3aed",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-31T06:53:12.743Z",
+      "url": "https://docs.devin.ai/release-notes/overview#devin-review-2",
+      "before": null,
+      "after": {
+        "key": "text:dc77f71420a0f5b537b1b7d2af90f9dca602d45ca29f468841d0ee1f277941d6",
+        "hash": "dc77f71420a0f5b537b1b7d2af90f9dca602d45ca29f468841d0ee1f277941d6",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "availability"
+        ],
+        "models": [],
+        "url": "https://docs.devin.ai/release-notes/overview#devin-review-2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "290f04f943aa763d558cf9b8189a426b26c28de43edeb0a259839c8314ee154e",
+      "sourceId": "devin-releases",
+      "channel": "Devin",
+      "kind": "announcement",
+      "detectedAt": "2026-12-31T06:53:12.743Z",
+      "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-2",
+      "before": null,
+      "after": {
+        "key": "text:4e7b3d3d2f2b1e44c458135a3b50a7c535ea054f6400b36a5277c9495b7c7bff",
+        "hash": "4e7b3d3d2f2b1e44c458135a3b50a7c535ea054f6400b36a5277c9495b7c7bff",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://docs.devin.ai/release-notes/overview#sessions-&-workspace-2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "b72e6a93f773b3e56999410b15adc4c17df4804fc89bd2f1eafe6f1f6aa733b5",
+      "sourceId": "alibaba-coding-cn",
+      "channel": "Alibaba",
+      "kind": "announcement",
+      "detectedAt": "2026-12-31T06:53:12.743Z",
+      "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
+      "before": null,
+      "after": {
+        "key": "text:f8ae660f58f2551da11f5a70d5b96dcc74cf607216996291a43a50eff76efad1",
+        "hash": "f8ae660f58f2551da11f5a70d5b96dcc74cf607216996291a43a50eff76efad1",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [],
+        "url": "https://help.aliyun.com/zh/model-studio/coding-plan"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "db92f4d3dd746421dd6bba224042a45e0509999198cb45f706e45c8158caa400",
+      "sourceId": "alibaba-token-personal",
+      "channel": "Alibaba",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2026-12-31T06:53:12.743Z",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview#千问",
+      "before": null,
+      "after": {
+        "key": "row:v2:ddd934d1187ba7ff:0:qwen-image-3.5:0",
+        "type": "table-row",
+        "label": "qwen-image-3.5",
+        "heading": "千问",
+        "columns": [
+          "模型 ID（Model ID）",
+          "模型能力"
+        ],
+        "cells": [
+          "qwen-image-3.5",
+          "图片生成"
+        ],
+        "signals": [],
+        "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview#千问",
+        "hash": "df5388b2b345a7e658b3411526d9dcfe518513c3c38d48100c78d89d0f3c9a1c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2ef1c5d4be6bf0aef88771d1de70f2a7b7bed7bf495948356f71f6a02bffe89a",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-31T06:53:12.743Z",
+      "url": "https://x.com/CommandCodeAI/status/2138471781489082388",
+      "before": null,
+      "after": {
+        "key": "post:2138471781489082388",
+        "type": "announcement",
+        "hash": "8d528ccf8d9692cfe77d903e95960a39de08bce45519116534beb56eeece57e4",
+        "signals": [
+          "availability"
+        ],
+        "models": [
+          "DeepSeek Flash was the best open model of 2026. "
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2138471781489082388",
+        "relevant": true
+      },
+      "status": "pending"
+    },
+    {
+      "id": "decd67881b60a4b01f58dbd75c00c868b45623c0ee96fb3d3d336a0323a2453f",
+      "sourceId": "command-code-social",
+      "channel": "Command Code",
+      "kind": "announcement",
+      "detectedAt": "2026-12-31T06:53:12.743Z",
+      "url": "https://x.com/CommandCodeAI/status/2138171671349694689",
+      "before": null,
+      "after": {
+        "key": "post:2138171671349694689",
+        "type": "announcement",
+        "hash": "f9b372791dc45406c381bd2a092b53b420df27685ff69431f3732177d5884d4d",
+        "signals": [],
+        "models": [
+          "DeepSeek V4.1 Flash 1214 Ultrafast is now 60"
+        ],
+        "url": "https://x.com/CommandCodeAI/status/2138171671349694689",
+        "relevant": true
+      },
+      "status": "pending"
     }
   ],
   "resolvedCount": 2979,
@@ -3127,20 +3400,20 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/inference/go/v1/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http-json",
-      "recordCount": 42
+      "recordCount": 40
     },
     {
       "id": "opencode-go-docs",
       "channel": "OpenCode",
       "url": "https://opencode.ai/docs/console/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3151,8 +3424,8 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3163,8 +3436,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3175,8 +3448,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3187,8 +3460,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3199,8 +3472,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3211,8 +3484,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3223,8 +3496,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3235,8 +3508,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3247,8 +3520,8 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3259,8 +3532,8 @@
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3271,8 +3544,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3283,8 +3556,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3295,8 +3568,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3307,8 +3580,8 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3319,8 +3592,8 @@
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3331,20 +3604,20 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 94
+      "recordCount": 96
     },
     {
       "id": "alibaba-coding-global",
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3355,8 +3628,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3367,20 +3640,20 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 64
+      "recordCount": 65
     },
     {
       "id": "opencode-social",
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
@@ -3391,8 +3664,8 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-30T06:52:47.217Z",
-      "lastSuccessAt": "2026-12-30T06:52:47.217Z",
+      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "official-oembed; discovery may use mirror",
