@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T06:53:12.743Z",
+  "checkedAt": "2027-01-01T07:17:15.756Z",
   "intervalHours": 24,
-  "newEvents": 9,
+  "newEvents": 14,
   "pending": [
     {
       "id": "7cbea55b026556f3f2098c7143434c0fe74a90aa2b0cdfee4a6366b79f642c77",
@@ -3391,6 +3391,472 @@
         "relevant": true
       },
       "status": "pending"
+    },
+    {
+      "id": "c3cf32a4abc87488c693924124538e27e201216d9992570bc37dda29260e87b5",
+      "sourceId": "opencode-go-catalog",
+      "channel": "OpenCode",
+      "kind": "terms-changed",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://opencode.ai/inference/go/v1/models",
+      "before": {
+        "key": "row:v2:opencode:jev-1.16",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "Jev 1.16",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "Jev 1.16",
+          "jev-1.16",
+          "typesafe/jev-1.16.0",
+          "{\"text\":{\"input\":{\"price\":0.021},\"output\":{\"price\":0}}}",
+          "{\"go\":10,\"go-plus\":40,\"go-teams\":15}",
+          "true"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "1b693503d0b7753f0faada29cceef29c9827d538a51e6ee9b6b54cbdcc03ecb2"
+      },
+      "after": {
+        "key": "row:v2:opencode:jev-1.16",
+        "type": "table-row",
+        "heading": "OpenCode Go",
+        "label": "Jev 1.16",
+        "columns": [
+          "Model",
+          "Endpoint",
+          "Checkpoint",
+          "Pricing",
+          "Monthly limits",
+          "Regions"
+        ],
+        "cells": [
+          "Jev 1.16",
+          "jev-1.16",
+          "typesafe/jev-1.16.0",
+          "{\"text\":{\"input\":{\"price\":0.021},\"output\":{\"price\":0}},\"multipliers\":[{\"when\":{\"date\":{\"gte\":\"2027-01-01\"}},\"factor\":2}]}",
+          "{\"go\":10,\"go-plus\":40,\"go-teams\":15}",
+          "true"
+        ],
+        "signals": [
+          "version",
+          "pricing"
+        ],
+        "url": "https://opencode.ai/inference/go/v1/models",
+        "hash": "80d4d4b9a794378a63fb6f8375a0b73a776e9b32b7cefafb74b771e30d140256"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2736ee0b3c8b353a365173603bdcb99ae4c4d95c5519ea62b9c672f808974957",
+      "sourceId": "opencode-go-docs",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://opencode.ai/docs/console/go",
+      "before": null,
+      "after": {
+        "key": "row:v2:c86dec3940f80f65:0:Jev 1.16:0",
+        "type": "table-row",
+        "label": "Jev 1.16",
+        "heading": "Decision models",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Input",
+          "Output",
+          "Cached Read",
+          "Cached Write"
+        ],
+        "cells": [
+          "Jev 1.16",
+          "jev-1.16",
+          "$0.042",
+          "Free",
+          "-",
+          "-"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://opencode.ai/docs/console/go",
+        "hash": "5709e8a1102928128de7c9bbdb1adb1287b1a72891f514d6a0aaf02d82de5b2a"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "1297169e6b582eb1eb8524ab40b320d108a445de7436472322600d73ece682f3",
+      "sourceId": "opencode-go-docs",
+      "channel": "OpenCode",
+      "kind": "announcement",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://opencode.ai/docs/console/go",
+      "before": null,
+      "after": {
+        "key": "text:53ef5db4a3ace19eb64d13cb6a82bdae1513a341926da2977891136593cb3700",
+        "hash": "53ef5db4a3ace19eb64d13cb6a82bdae1513a341926da2977891136593cb3700",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "DeepSeek: ZDR agreement is renewed monthly. The current agreement is vali"
+        ],
+        "url": "https://opencode.ai/docs/console/go"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "2eaadbb2b2dfde998f513ab1cfb6d2eeff1d005bdb54c324fe39149cfede677e",
+      "sourceId": "opencode-go-docs",
+      "channel": "OpenCode",
+      "kind": "model-or-plan-removed",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://opencode.ai/docs/console/go",
+      "before": {
+        "key": "row:v2:c86dec3940f80f65:0:Jev 1.16 (50% off):0",
+        "type": "table-row",
+        "label": "Jev 1.16 (50% off)",
+        "heading": "Decision models",
+        "columns": [
+          "Model",
+          "Model ID",
+          "Input",
+          "Output",
+          "Cached Read",
+          "Cached Write"
+        ],
+        "cells": [
+          "Jev 1.16 (50% off)",
+          "jev-1.16",
+          "$0.042 $0.021",
+          "Free",
+          "-",
+          "-"
+        ],
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "url": "https://opencode.ai/docs/console/go",
+        "hash": "d0182a9a808fb9fe86c9fd7f87f0e0f0fa6867cd9ba9b47841d35454d25d89fe"
+      },
+      "after": null,
+      "status": "pending"
+    },
+    {
+      "id": "3e74890db329af8debd346d3d9d2f2b0f57419514b33fbbd945b5f6d4b509ebd",
+      "sourceId": "ollama-pricing",
+      "channel": "Ollama",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://ollama.com/pricing#model-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:c3aa2030d9013733:0:kimi-k3.2-flash:0",
+        "type": "table-row",
+        "label": "kimi-k3.2-flash",
+        "heading": "Model pricing",
+        "columns": [
+          "Model",
+          "Input",
+          "Cached input",
+          "Output"
+        ],
+        "cells": [
+          "kimi-k3.2-flash",
+          "$0.30",
+          "$0.006",
+          "$1.20"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://ollama.com/pricing#model-pricing",
+        "hash": "4c63b630ddfd69d3ae3e12f0421b652bb66b0832ff1e2437cce7d808e192b4a2"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "604ab90e25d90bedf856f8afc533f6b74d3ae79880ea31be30cf333827718962",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://cursor.com/build/agents-window/models/grok-5-beta",
+      "before": null,
+      "after": {
+        "key": "text:6454d2c9a354a37390125869c186ebab395bab1fbbfc0e4930adcd46c61c6f4a",
+        "hash": "6454d2c9a354a37390125869c186ebab395bab1fbbfc0e4930adcd46c61c6f4a",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 5 Beta"
+        ],
+        "url": "https://cursor.com/build/agents-window/models/grok-5-beta"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "fcd1073199dc728c89574d2d9ca8f9aaa6c43f4a97b70a4b23c432b928216c26",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://cursor.com/build/agents-window/models/grok-5-beta",
+      "before": null,
+      "after": {
+        "key": "text:89f80476762203847a5446d4b81dd687f9e8921ba8b1ca76be056e749eb3d87b",
+        "hash": "89f80476762203847a5446d4b81dd687f9e8921ba8b1ca76be056e749eb3d87b",
+        "type": "announcement",
+        "signals": [
+          "pricing"
+        ],
+        "models": [
+          "Grok 5 Beta has limited beta availability. Only accounts with beta ac"
+        ],
+        "url": "https://cursor.com/build/agents-window/models/grok-5-beta"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "0549b530c97ebcbf858c2f5cd064c958bff3fb09f3fbc94edda2e2ee5f10800a",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:32e8d3320b2b88204fa0581f9c626c2fdfff1ef78d1e54a70b0daa4f8de41474",
+        "hash": "32e8d3320b2b88204fa0581f9c626c2fdfff1ef78d1e54a70b0daa4f8de41474",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 5 Beta SpaceXSI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "d979ad8d3d3bd5fa2e3106301e98983a00994cbb2b4b1b43eaea1fdeb2bf7cb2",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:4867a5a9182ac11df03094fecc4bc10c6a8dea9deff9697a86bcd5ac0ce0ed08",
+        "hash": "4867a5a9182ac11df03094fecc4bc10c6a8dea9deff9697a86bcd5ac0ce0ed08",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 5 Beta 576k SpaceXSI"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "42dc09032d727729e3cd21eecccfec05289c10264ad3243077732df1b92a2948",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:c9cd58ebb9844877:0:Grok 5 Beta:0",
+        "type": "table-row",
+        "label": "Grok 5 Beta",
+        "heading": "Included models",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Grok 5 Beta",
+          "SpaceXSI",
+          "$ 1",
+          "-",
+          "$ 0.1",
+          "$ 3",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "3e0b88a7e395547987ea3f8ebd10ec71b3eeba4ffacb168f9bda74a2edceff6b"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "f513818fd8212841ccb6231f9910d97403691adeb22b4f5d0d461172d26ddc34",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "model-or-plan-added",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "row:v2:c9cd58ebb9844877:0:Grok 5 Beta 576k:0",
+        "type": "table-row",
+        "label": "Grok 5 Beta 576k",
+        "heading": "Included models",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Grok 5 Beta 576k",
+          "SpaceXSI",
+          "$ 2",
+          "-",
+          "$ 0.2",
+          "$ 6",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "a710f082385f547f0df5f45d2f489b3f2028a284f9414cd7f89e13137c2b6e7c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "3d26f5e413a632b01e1ff1badf7490cc7ce24a2a075bfadc928d3392c6dc47d1",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:80d2863fef315bfb60e1a057e0ef2d9a5bd7c85d523e3029a604b0d3b34330a8",
+        "hash": "80d2863fef315bfb60e1a057e0ef2d9a5bd7c85d523e3029a604b0d3b34330a8",
+        "type": "announcement",
+        "signals": [
+          "pricing",
+          "promotion"
+        ],
+        "models": [
+          "Grok 5 Beta",
+          "Grok 5 Beta 576k : Promotional pricing: rates include a 50"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "eefa333b7b063b6ffc223fb57b4530aa52956141a44a205f68b0f1273ea2a750",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "announcement",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": null,
+      "after": {
+        "key": "text:6dd1774dd1d4ddddb0905351b6c54baa942fc01ef74a9fff0be78658955aac33",
+        "hash": "6dd1774dd1d4ddddb0905351b6c54baa942fc01ef74a9fff0be78658955aac33",
+        "type": "announcement",
+        "signals": [],
+        "models": [
+          "Grok 5 Beta",
+          "Grok 5 Beta 576k : Long context "
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "c89974819eb6a530a11539971cf9d09c85ad94ff293f392882b82de344ff8569",
+      "sourceId": "cursor-pricing",
+      "channel": "Cursor",
+      "kind": "terms-changed",
+      "detectedAt": "2027-01-01T07:17:15.756Z",
+      "url": "https://cursor.com/docs/models-and-pricing",
+      "before": {
+        "key": "row:v2:056c36d7e31b2e4a:0:Gemini 3.8 Flash:0",
+        "type": "table-row",
+        "label": "Gemini 3.8 Flash",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Gemini 3.8 Flash",
+          "Google",
+          "$ 0.75",
+          "-",
+          "$ 0.075",
+          "$ 3.75",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "08703228cc015513aaf8dea1dd82bb9e63cbf35c1230df72bfed12bcc966f220"
+      },
+      "after": {
+        "key": "row:v2:056c36d7e31b2e4a:0:Gemini 3.8 Flash:0",
+        "type": "table-row",
+        "label": "Gemini 3.8 Flash",
+        "heading": "Model pricing",
+        "columns": [
+          "Name",
+          "Provider",
+          "Input",
+          "Cache write",
+          "Cache read",
+          "Output",
+          "US data residency"
+        ],
+        "cells": [
+          "Gemini 3.8 Flash",
+          "Google",
+          "$ 1.5",
+          "-",
+          "$ 0.15",
+          "$ 7.5",
+          "Yes"
+        ],
+        "signals": [
+          "pricing"
+        ],
+        "url": "https://cursor.com/docs/models-and-pricing",
+        "hash": "68d18ebae70eefb8a0118ce2049c9cad5771e4ed99877e9a3a4934b2ce1d9321"
+      },
+      "status": "pending"
     }
   ],
   "resolvedCount": 2979,
@@ -3400,8 +3866,8 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/inference/go/v1/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http-json",
@@ -3412,20 +3878,20 @@
       "channel": "OpenCode",
       "url": "https://opencode.ai/docs/console/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 137
+      "recordCount": 136
     },
     {
       "id": "opencode-releases",
       "channel": "OpenCode",
       "url": "https://opencode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3436,8 +3902,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/go",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3448,8 +3914,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/goat",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3460,8 +3926,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/pro",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3472,8 +3938,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/plans/max",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3484,8 +3950,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/reference/cli/models",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3496,8 +3962,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/docs/resources/pricing-limits",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3508,8 +3974,8 @@
       "channel": "Command Code",
       "url": "https://commandcode.ai/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3520,20 +3986,20 @@
       "channel": "Ollama",
       "url": "https://ollama.com/pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 80
+      "recordCount": 81
     },
     {
       "id": "ollama-announcements",
       "channel": "Ollama",
       "url": "https://ollama.com/blog",
       "kind": "document",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3544,8 +4010,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/models.md",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3556,8 +4022,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/pricing/individuals.md",
       "kind": "document",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3568,8 +4034,8 @@
       "channel": "Factory",
       "url": "https://docs.factory.com/changelog/release-notes.md",
       "kind": "document",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3580,20 +4046,20 @@
       "channel": "Cursor",
       "url": "https://cursor.com/docs/models-and-pricing",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
-      "recordCount": 341
+      "recordCount": 348
     },
     {
       "id": "cursor-releases",
       "channel": "Cursor",
       "url": "https://cursor.com/changelog",
       "kind": "document",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3604,8 +4070,8 @@
       "channel": "Devin",
       "url": "https://docs.devin.ai/release-notes/overview",
       "kind": "document",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3616,8 +4082,8 @@
       "channel": "Alibaba",
       "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3628,8 +4094,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3640,8 +4106,8 @@
       "channel": "Alibaba",
       "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
       "kind": "tables",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
-      "lastSuccessAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
+      "lastSuccessAt": "2027-01-01T07:17:15.756Z",
       "status": "checked",
       "consecutiveFailures": 0,
       "retrieval": "http",
@@ -3652,11 +4118,12 @@
       "channel": "OpenCode",
       "url": "https://x.com/opencode",
       "kind": "social",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
       "lastSuccessAt": "2026-12-31T06:53:12.743Z",
-      "status": "checked",
-      "consecutiveFailures": 0,
+      "status": "failed",
+      "consecutiveFailures": 1,
       "retrieval": "official-oembed; discovery may use mirror",
+      "error": "Announcement discovery unavailable; official social coverage is incomplete",
       "recordCount": 12
     },
     {
@@ -3664,13 +4131,14 @@
       "channel": "Command Code",
       "url": "https://x.com/CommandCodeAI",
       "kind": "social",
-      "attemptedAt": "2026-12-31T06:53:12.743Z",
+      "attemptedAt": "2027-01-01T07:17:15.756Z",
       "lastSuccessAt": "2026-12-31T06:53:12.743Z",
-      "status": "checked",
-      "consecutiveFailures": 0,
+      "status": "failed",
+      "consecutiveFailures": 1,
       "retrieval": "official-oembed; discovery may use mirror",
+      "error": "Announcement discovery unavailable; official social coverage is incomplete",
       "recordCount": 12
     }
   ],
-  "failedSources": 0
+  "failedSources": 2
 }
