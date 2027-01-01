@@ -52,16 +52,65 @@ function flightRecord(flight, id) {
 }
 export async function fetchAuditSource(source, get) {
   const body = await get(source.url);
-  if (['aa-models','aa-terminal'].includes(source.adapter) &&
+  if (['aa-models','aa-terminal','aa-omniscience','aa-frontiercode'].includes(source.adapter) &&
       !/"(?:modelsAndReleases|releases)":/.test(flightText(body))) {
     const releases = property(flightText(await get('https://artificialanalysis.ai/models/releases')), 'releases');
     return parseAuditSource(source.adapter, body, source.board, releases);
   }
+  if (source.adapter === 'frontier-cs') {
+    const match = body.match(/<script\b[^>]*src="([^"]*\/assets\/js\/fcs2-data\.js(?:\?[^"]*)?)"/i);
+    if (!match) throw new Error('FrontierCS 2 data script missing');
+    const dataUrl = new URL(match[1], source.url);
+    if (dataUrl.origin !== new URL(source.url).origin) throw new Error('FrontierCS 2 data script cross-origin');
+    return parseAuditSource(source.adapter, await get(dataUrl.href), source.board);
+  }
   return parseAuditSource(source.adapter,body,source.board);
+}
+// Parse static JS object/array literals (unquoted keys, leading-dot decimals)
+// without executing source scripts.
+function jsDataLiteral(source, name) {
+  const match = source.match(new RegExp(`(?:^|[;,\\s])${name}\\s*=`));
+  if (!match) throw new Error(`FrontierCS 2 data missing: ${name}`);
+  const start = match.index + match[0].length;
+  const open = source[start];
+  if (open !== '{' && open !== '[') throw new Error(`FrontierCS 2 literal invalid: ${name}`);
+  let depth = 0, quoted = false, escaped = false, end = -1;
+  for (let i = start; i < source.length; i++) {
+    const c = source[i];
+    if (quoted) {
+      if (escaped) escaped = false;
+      else if (c === '\\') escaped = true;
+      else if (c === '"') quoted = false;
+    } else if (c === '"') quoted = true;
+    else if (c === '{' || c === '[') depth++;
+    else if ((c === '}' || c === ']') && --depth === 0) { end = i + 1; break; }
+  }
+  if (end < 0) throw new Error(`Truncated FrontierCS 2 literal: ${name}`);
+  const raw = source.slice(start, end);
+  // Normalize only outside double-quoted strings so string values stay verbatim.
+  let out = '', i = 0;
+  while (i < raw.length) {
+    const q = raw.indexOf('"', i);
+    const segEnd = q < 0 ? raw.length : q;
+    const chunk = raw.slice(i, segEnd)
+      .replace(/([{,]\s*)([A-Za-z_$][\w$-]*)(\s*:)/g, '$1"$2"$3')
+      .replace(/(^|[:[,\s-])\.(\d)/g, '$10.$2');
+    out += chunk;
+    if (q < 0) break;
+    let j = q + 1;
+    while (j < raw.length) {
+      if (raw[j] === '\\') j += 2;
+      else if (raw[j] === '"') { j++; break; }
+      else j++;
+    }
+    out += raw.slice(q, j);
+    i = j;
+  }
+  return JSON.parse(out);
 }
 export function parseAuditSource(adapter, body, board, releaseDirectory) {
   const text = pageText(body);
-  if (adapter === 'aa-models' || adapter === 'aa-terminal') {
+  if (['aa-models', 'aa-terminal', 'aa-omniscience', 'aa-frontiercode'].includes(adapter)) {
     const flight = flightText(body);
     const legacy = flight.includes('"modelsAndReleases":');
     const meta = legacy ? property(flight, 'modelsAndReleases') : {releases:releaseDirectory?.map(r=>({...r,deprecated:r.isDeprecated})) ?? property(flight, 'releases')};
@@ -90,22 +139,35 @@ export function parseAuditSource(adapter, body, board, releaseDirectory) {
       const match=key.match(/^terminalbench-(\d+)-(\d+)$/);
       return match?[`${match[1]}.${match[2]}`]:[];
     }))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
-    const evaluations = adapter === 'aa-models' && !legacy ? property(flight, 'evaluations') : null;
+    const frontierCodeVersions = [...new Set(initial.flatMap(m=>Object.keys(m.scores??{})).flatMap(key=>{
+      const match=key.match(/^frontiercode-(\d+)-(\d+)$/);
+      return match?[`${match[1]}.${match[2]}`]:[];
+    }))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
+    const evaluations = ['aa-models', 'aa-omniscience'].includes(adapter) && !legacy ? property(flight, 'evaluations') : null;
     const indexEval = evaluations?.intelligenceIndex
       ?? evaluations?.generalEvaluations?.find(e => !e.deprecated && e.href === '/evaluations/artificial-analysis-intelligence-index')
       ?? evaluations?.headlineIndexes?.find(e => !e.deprecated && e.href === '/evaluations/artificial-analysis-intelligence-index');
+    const omniEval = evaluations?.generalEvaluations?.find(e => !e.deprecated && e.href === '/evaluations/omniscience');
     const version = adapter === 'aa-models'
       ? (legacy ? flight.match(/Artificial Analysis Intelligence Index v(\d+(?:\.\d+)+)/)?.[1]
         : indexEval?.name?.match(/^Artificial Analysis Intelligence Index v(\d+(?:\.\d+)+)$/)?.[1])
-      : terminalVersions.at(-1);
+      : adapter === 'aa-omniscience'
+        ? (legacy ? flight.match(/AA-Omniscience v(\d+(?:\.\d+)+)/)?.[1]
+          : omniEval?.name?.match(/\bAA-Omniscience v(\d+(?:\.\d+)+)\b/)?.[1])
+        : adapter === 'aa-frontiercode'
+          ? frontierCodeVersions.at(-1)
+          : terminalVersions.at(-1);
     const rows = initial.filter(m => !m.deprecated).flatMap(m => {
-      const score = adapter === 'aa-models' ? m.intelligenceIndex : m.scores?.[`terminalbench-${version?.replaceAll('.','-')}`];
+      const score = adapter === 'aa-models' ? m.intelligenceIndex
+        : adapter === 'aa-omniscience' ? m.omniscience
+        : adapter === 'aa-frontiercode' ? m.scores?.[`frontiercode-${version?.replaceAll('.','-')}`]
+        : m.scores?.[`terminalbench-${version?.replaceAll('.','-')}`];
       if (score == null) return [];
       if (!Number.isFinite(score)) throw new Error('Invalid AA score');
       const release = releaseBySlug.get(legacy ? releaseByVariant.get(m.slug) : m.release.slug);
       if (!release) throw new Error(`Missing AA release identity: ${m.slug}`);
       return [{ identity: release.name, sourceId: legacy ? m.slug : `local:aa-configuration:${JSON.stringify([release.slug,m.name])}`,
-        ...(!legacy ? {sourceIdKind:'local-release-name-key'} : {}), label: m.name, score: score * (adapter === 'aa-terminal' ? 100 : 1),
+        ...(!legacy ? {sourceIdKind:'local-release-name-key'} : {}), label: m.name, score: score * (adapter === 'aa-terminal' || adapter === 'aa-frontiercode' ? 100 : 1),
         fallbackEnabled: /\bDefault Fallback\b/i.test(m.name),
         maker: release.creator.name, releaseDate: release.releaseDate, releaseSlug: release.slug,
         effort: m.name.match(/\((Persistent|Max|Xhigh|High|Medium|Low|Minimal|Non-reasoning|Reasoning)\b/i)?.[1]?.toLowerCase() ?? null,
@@ -237,6 +299,32 @@ export function parseAuditSource(adapter, body, board, releaseDirectory) {
     return { version: '1.1', sourceUpdatedAt: data.generated_at, rows,
       coverage: 'Official v1.1 live JSON; excludes upstream additions sourced from vendor self-reports.' };
   }
+  if (adapter === 'frontier-cs') {
+    const models = requireRows(jsDataLiteral(body, 'MODELS'));
+    const eci = jsDataLiteral(body, 'ECI');
+    const cost = jsDataLiteral(body, 'COST');
+    const updatedMatch = body.match(/(?:^|[;,\s])UPDATED\s*=\s*"([^"]+)"/);
+    const updatedTime = updatedMatch ? Date.parse(`${updatedMatch[1]} UTC`) : NaN;
+    const sourceUpdatedAt = Number.isFinite(updatedTime) ? new Date(updatedTime).toISOString().slice(0, 10) : null;
+    const rows = requireRows(models.map(m => {
+      const scoreRow = eci[m.id];
+      if (!m?.id || !m.name || !m.h || !Array.isArray(scoreRow) || !Number.isFinite(scoreRow[0]))
+        throw new Error(`Invalid FrontierCS 2 row: ${m?.id ?? 'unknown'}`);
+      const costRow = cost[m.id];
+      return {
+        identity: m.name,
+        sourceId: m.id,
+        label: `${m.h} - ${m.name}`,
+        score: scoreRow[0],
+        scoreLow: Number.isFinite(scoreRow[1]) ? scoreRow[1] : null,
+        scoreHigh: Number.isFinite(scoreRow[2]) ? scoreRow[2] : null,
+        meanCost: Array.isArray(costRow) && Number.isFinite(costRow[0]) ? costRow[0] : null,
+        harness: m.h,
+        maker: m.lab ?? null,
+      };
+    }));
+    return { version: null, sourceUpdatedAt, rows, coverage: 'Official FrontierCS 2 FCI leaderboard rows from fcs2-data.js; model × harness configurations.' };
+  }
   if (adapter === 'arena') {
     const flight=flightText(body);
     let costs;
@@ -260,7 +348,7 @@ export function compareAudit(source, parsed, models, configurations, aliases = {
   const baselineVersionChanged = parsed.version !== null && source.baselineVersion !== parsed.version;
   const sourceId = c => {
     const raw = c.raw_record?.secondary ?? {};
-    return raw.slug ?? raw.entryId ?? raw.config ?? raw.officialName ?? null;
+    return raw.slug ?? raw.entryId ?? raw.config ?? raw.officialName ?? raw.frontierModelId ?? null;
   };
   const scoreDifferences = [], costDifferences = [], newConfigurations = [];
   if (!baselineVersionChanged) for (const row of parsed.rows) {

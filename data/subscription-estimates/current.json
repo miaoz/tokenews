@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2027-01-01",
   "evidenceFiles": [
     "evidence-2026-11-13.json",
     "evidence-2026-11-18.json",
@@ -10,19 +10,33 @@
     "evidence-2026-12-16.json",
     "evidence-2026-12-19.json",
     "evidence-2026-12-22.json",
-    "evidence-2026-12-24.json"
+    "evidence-2026-12-24.json",
+    "evidence-2027-01-01.json"
   ],
   "archivedPointIds": [
     {
-      "id": "claude_pro::claude-fable-5.2",
-      "model": "claude-fable-5.2",
-      "latestSampleDate": "2026-11-09",
+      "id": "droid_max::gemini-3.8-flash",
+      "model": "gemini-3.8-flash",
+      "latestSampleDate": "2026-09-29",
+      "expectedMonthlyTokens": 13472000000,
+      "expectedPriceUsdPerMillion": 0.014845606,
       "reason": {
-        "en": "Historical Pro launch-offer extrapolation uses the overall weekly meter without the Fable cap and extends temporary access to four weeks. Preserve the original in downloads; do not present it as an ongoing Pro allowance.",
-        "zh": "历史 Pro 发布优惠外推按主周表计算，未计 Fable 上限并把临时活动延长至四周。原记录保留供下载，不作为长期 Pro 额度展示。"
-      },
-      "expectedMonthlyTokens": 782000000,
-      "expectedPriceUsdPerMillion": 0.025575448
+        "en": "Factory ended the 0.3× promotional multiplier on 2027-01-01 and restored 0.6× on docs.factory.com/models.md; superseded by the 0.6× Factory estimate.",
+        "zh": "Factory 于 2027-01-01 结束 0.3× 促销倍率并恢复为 0.6×（见 docs.factory.com/models.md）；已由 0.6× Factory 倍率估算替代。",
+        "ja": "Factory は 2027-01-01 に 0.3倍のプロモーション倍率を終了し 0.6倍へ戻したため（docs.factory.com/models.md 確認）、0.6倍の推計へ置き換えました。"
+      }
+    },
+    {
+      "id": "droid_max::gemini-3.7-flash",
+      "model": "gemini-3.7-flash",
+      "latestSampleDate": "2026-09-29",
+      "expectedMonthlyTokens": 13472000000,
+      "expectedPriceUsdPerMillion": 0.014845606,
+      "reason": {
+        "en": "Factory ended the 0.3× promotional multiplier on 2027-01-01 and restored 0.6× on docs.factory.com/models.md; superseded by the 0.6× Factory estimate.",
+        "zh": "Factory 于 2027-01-01 结束 0.3× 促销倍率并恢复为 0.6×（见 docs.factory.com/models.md）；已由 0.6× Factory 倍率估算替代。",
+        "ja": "Factory は 2027-01-01 に 0.3倍のプロモーション倍率を終了し 0.6倍へ戻したため（docs.factory.com/models.md 確認）、0.6倍の推計へ置き換えました。"
+      }
     }
   ],
   "entries": [
@@ -189,9 +203,9 @@
         }
       ],
       "note": {
-        "zh": "沿用同档 Neon 的合并周样本，按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
-        "en": "Uses pooled Neon weeks on this plan with 90% cache reads and regular API prices. No independent weekly log for the target model.",
-        "ja": "同じプランの Neon の週間記録を統合し、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
+        "zh": "沿用同档 Neon 的合并周样本，按 94% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
+        "en": "Uses pooled Neon weeks on this plan with 94% cache reads and regular API prices. No independent weekly log for the target model.",
+        "ja": "同じプランの Neon の週間記録を統合し、キャッシュ読込94%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
       }
     },
     {
@@ -251,9 +265,9 @@
         }
       ],
       "note": {
-        "zh": "沿用同档 Neon 在 12 月 5 日调池后的合并周样本（352.39pp，约 $567.33/周），按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
-        "en": "Uses the post-Dec-5 pooled Neon weeks on this plan (352.39pp, ~$567.33/week) with 90% cache reads and regular API prices. No independent weekly log for the target model.",
-        "ja": "同じプランの 12月5日以降に統合した Neon の週間記録（352.39pp、約 $567.33/週）を用い、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
+        "zh": "沿用同档 Neon 在 12 月 5 日调池后的合并周样本（352.39pp，约 $567.33/周），按 94% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
+        "en": "Uses the post-Dec-5 pooled Neon weeks on this plan (352.39pp, ~$567.33/week) with 94% cache reads and regular API prices. No independent weekly log for the target model.",
+        "ja": "同じプランの 12月5日以降に統合した Neon の週間記録（352.39pp、約 $567.33/週）を用い、キャッシュ読込94%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
       }
     },
     {
@@ -309,9 +323,9 @@
         }
       ],
       "note": {
-        "en": "Anchored to the post-Dec-5 Google AI Ultra 20x Gemini 4 Neon measurement (two consecutive 100% weekly depletions, ~$2,285.53/week), converted by API worth under the 90/9.5/0.5 Gemini workload mix; not directly measured on Hydrogen.",
-        "zh": "以 12 月 5 日调池后的 Google AI Ultra 20x Gemini 4 Neon 实测（连续两整周打满，约 $2,285.53/周）为锚，按 90/9.5/0.5 Gemini 负载与官方 API 单价等比折算；未经 Hydrogen 独立实测。",
-        "ja": "12月5日以降の Google AI Ultra 20x Gemini 4 Neon 実測（2週連続100%消費、約 $2,285.53/週）を基準に、90/9.5/0.5 の Gemini 負荷と公式 API 単価で換算。Hydrogen 単独の週次実測はありません。"
+        "en": "Anchored to the post-Dec-5 Google AI Ultra 20x Gemini 4 Neon measurement (two consecutive 100% weekly depletions, ~$2,285.53/week), converted by API worth under the 94/5.5/0.5 Gemini workload mix; not directly measured on Hydrogen.",
+        "zh": "以 12 月 5 日调池后的 Google AI Ultra 20x Gemini 4 Neon 实测（连续两整周打满，约 $2,285.53/周）为锚，按 94/5.5/0.5 Gemini 负载与官方 API 单价等比折算；未经 Hydrogen 独立实测。",
+        "ja": "12月5日以降の Google AI Ultra 20x Gemini 4 Neon 実測（2週連続100%消費、約 $2,285.53/週）を基準に、94/5.5/0.5 の Gemini 負荷と公式 API 単価で換算。Hydrogen 単独の週次実測はありません。"
       }
     },
     {
@@ -371,9 +385,9 @@
         }
       ],
       "note": {
-        "zh": "沿用同档 Neon 在 12 月 5 日调池后的合并周样本（352.39pp，约 $567.33/周），按 90% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
-        "en": "Uses the post-Dec-5 pooled Neon weeks on this plan (352.39pp, ~$567.33/week) with 90% cache reads and regular API prices. No independent weekly log for the target model.",
-        "ja": "同じプランの 12月5日以降に統合した Neon の週間記録（352.39pp、約 $567.33/週）を用い、キャッシュ読込90%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
+        "zh": "沿用同档 Neon 在 12 月 5 日调池后的合并周样本（352.39pp，约 $567.33/周），按 94% 缓存读和常规 API 价格折算，目标模型尚无独立周用量记录。",
+        "en": "Uses the post-Dec-5 pooled Neon weeks on this plan (352.39pp, ~$567.33/week) with 94% cache reads and regular API prices. No independent weekly log for the target model.",
+        "ja": "同じプランの 12月5日以降に統合した Neon の週間記録（352.39pp、約 $567.33/週）を用い、キャッシュ読込94%と通常API料金で換算。対象モデル単独の週次記録は未確認。"
       }
     },
     {
@@ -429,183 +443,9 @@
         }
       ],
       "note": {
-        "en": "Gemini 4 Carbon requires Google AI Ultra (excluded from Pro). Anchored to the post-Dec-5 Google AI Ultra 20x Gemini 4 Neon measurement (two consecutive 100% weekly depletions, ~$2,285.53/week), conservatively valued at Carbon's post-December 1 regular API rates ($4/$20/$0.20) under 90/9.5/0.5 mix rather than introductory pricing; not directly measured on Carbon Ultra 20x.",
-        "zh": "Gemini 4 Carbon 仅限 Google AI Ultra（Pro 不可用）。以 12 月 5 日调池后的 Google AI Ultra 20x Gemini 4 Neon 实测（连续两整周打满，约 $2,285.53/周）为锚，按 90/9.5/0.5 Gemini 负载保守采用 12 月 1 日后的常规 API 单价（$4/$20/$0.20）而非引入价折算；未经 Ultra 20x Carbon 独立实测。",
-        "ja": "Gemini 4 Carbon は Google AI Ultra 専用（Pro 非対応）。12月5日以降の Google AI Ultra 20x Gemini 4 Neon 実測（2週連続100%消費、約 $2,285.53/週）を基準に、90/9.5/0.5 の Gemini 負荷のもと12月1日以降の通常 API 単価（$4/$20/$0.20）で保守的に換算。Ultra 20x Carbon 単独の実測はありません。"
-      }
-    },
-    {
-      "id": "estimate:google-ai-pro:gemini-helium",
-      "planId": "google_ai_pro_estimate",
-      "upstreamPlanIds": [
-        "google_ai_pro_us",
-        "google_ai_pro"
-      ],
-      "name": "Google AI Pro",
-      "model": "gemini-helium",
-      "monthlyUsd": 19.99,
-      "confidence": "low",
-      "sampleDate": "2026-12-19",
-      "sampleFrom": "Google AI Pro · gemini-4-neon",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "worth-ratio",
-        "anchorPointId": "google_ai_pro_us::gemini-4-neon",
-        "planRatio": 1,
-        "workloadMix": "gemini",
-        "anchorRates": {
-          "cache": 0.15,
-          "input": 3,
-          "output": 15
-        }
-      },
-      "rates": {
-        "cache": 0.075,
-        "input": 1.5,
-        "output": 7.5
-      },
-      "sources": [
-        {
-          "label": "local-samples-round7-2026-12-19",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round7-2026-12-19.json"
-        },
-        {
-          "label": "google-ai-pro-neon-community-issue279-2026-12-02",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/google-ai-pro-neon-community-issue279-2026-12-02.json"
-        },
-        {
-          "label": "Google Antigravity model availability by plan",
-          "url": "https://antigravity.google/docs/models"
-        },
-        {
-          "label": "Google Antigravity plan quota rules",
-          "url": "https://antigravity.google/docs/plans"
-        },
-        {
-          "label": "Gemini Developer API pricing (Helium)",
-          "url": "https://aistudio.google.com/docs/pricing#gemini-helium"
-        }
-      ],
-      "note": {
-        "zh": "沿用同档 Neon 合并周样本（109pp，约 $87.89/周），按已核验的扁平 1:2 同池标价（$1.50/$0.075/$7.50，1M 上下文统一费率）和 90% 缓存读折算。各模型共享 Gemini 额度池；Pro 尚无纯 Helium 整周实测。",
-        "en": "Uses pooled Neon weeks on this plan (109pp, ~$87.89/week) with verified flat 1:2 shared-pool billing ($1.50/$0.075/$7.50 across 1M context) and 90% cache reads. Shared with other Gemini models; no standalone pure-Helium weekly log on Pro.",
-        "ja": "同じプランの統合 Neon 週間記録（109pp、約 $87.89/週）と、検証済みの一律 1:2 共有プール単価（1M コンテキスト全体で $1.50/$0.075/$7.50）およびキャッシュ読込90%で換算。他 Gemini モデルと共有枠で、Pro の Helium 単独週次記録は未確認。"
-      }
-    },
-    {
-      "id": "estimate:google-ai-ultra-5x:gemini-helium",
-      "planId": "google_ai_ultra_5x_estimate",
-      "upstreamPlanIds": [
-        "google_ai_ultra_5x_us",
-        "google_ai_ultra_5x"
-      ],
-      "name": "Google AI Ultra 5x",
-      "model": "gemini-helium",
-      "monthlyUsd": 99.99,
-      "confidence": "low",
-      "sampleDate": "2026-12-19",
-      "sampleFrom": "Google AI Ultra 5x · gemini-4-neon",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "worth-ratio",
-        "anchorPointId": "google_ai_ultra_5x_us::gemini-4-neon",
-        "planRatio": 1,
-        "workloadMix": "gemini",
-        "anchorRates": {
-          "cache": 0.15,
-          "input": 3,
-          "output": 15
-        }
-      },
-      "rates": {
-        "cache": 0.075,
-        "input": 1.5,
-        "output": 7.5
-      },
-      "sources": [
-        {
-          "label": "local-samples-round8-2026-12-20",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
-        },
-        {
-          "label": "local-samples-round7-2026-12-19",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round7-2026-12-19.json"
-        },
-        {
-          "label": "Google Antigravity model availability by plan",
-          "url": "https://antigravity.google/docs/models"
-        },
-        {
-          "label": "Google Antigravity plan quota rules",
-          "url": "https://antigravity.google/docs/plans"
-        },
-        {
-          "label": "Gemini Developer API pricing (Helium)",
-          "url": "https://aistudio.google.com/docs/pricing#gemini-helium"
-        }
-      ],
-      "note": {
-        "zh": "沿用同档 Neon 在 12 月 5 日调池后的合并周样本（352.39pp，约 $567.33/周），按已核验的扁平 1:2 同池标价（$1.50/$0.075/$7.50，1M 上下文统一费率）和 90% 缓存读折算。已由本档含 Helium 的 5 小时/25 分钟精确浮点增量佐证，但尚无纯 Helium 整周打满记录。",
-        "en": "Uses the post-Dec-5 pooled Neon weeks on this plan (352.39pp, ~$567.33/week) with verified flat 1:2 shared-pool billing ($1.50/$0.075/$7.50 across 1M context) and 90% cache reads. Corroborated by Helium-heavy 5h/25m exact API deltas; no pure-Helium full weekly exhaustion yet.",
-        "ja": "同じプランの 12月5日以降の統合 Neon 週間記録（352.39pp、約 $567.33/週）と、検証済みの一律 1:2 共有プール単価（1M コンテキスト全体で $1.50/$0.075/$7.50）およびキャッシュ読込90%で換算。Helium 比率の高い 5時間/25分 API 差分で裏付け済みですが、純粋な Helium 週次枯渇記録は未確認。"
-      }
-    },
-    {
-      "id": "estimate:google-ai-ultra-20x:gemini-helium",
-      "planId": "google_ai_ultra_20x_estimate",
-      "upstreamPlanIds": [
-        "google_ai_ultra_20x_us",
-        "google_ai_ultra_20x"
-      ],
-      "name": "Google AI Ultra 20x",
-      "model": "gemini-helium",
-      "monthlyUsd": 199.99,
-      "confidence": "low",
-      "sampleDate": "2026-12-20",
-      "sampleFrom": "Google AI Ultra 20x · gemini-4-neon",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "worth-ratio",
-        "anchorPointId": "google_ai_ultra_20x_us::gemini-4-neon",
-        "planRatio": 1,
-        "workloadMix": "gemini",
-        "anchorRates": {
-          "cache": 0.15,
-          "input": 3,
-          "output": 15
-        }
-      },
-      "rates": {
-        "cache": 0.075,
-        "input": 1.5,
-        "output": 7.5
-      },
-      "sources": [
-        {
-          "label": "local-samples-round8-2026-12-20",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
-        },
-        {
-          "label": "local-samples-round7-2026-12-19",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round7-2026-12-19.json"
-        },
-        {
-          "label": "Google Antigravity model availability by plan",
-          "url": "https://antigravity.google/docs/models"
-        },
-        {
-          "label": "Google Antigravity plan quota rules",
-          "url": "https://antigravity.google/docs/plans"
-        },
-        {
-          "label": "Gemini Developer API pricing (Helium)",
-          "url": "https://aistudio.google.com/docs/pricing#gemini-helium"
-        }
-      ],
-      "note": {
-        "zh": "以 12 月 5 日调池后的 Google AI Ultra 20x Neon 实测（连续两整周打满，约 $2,285.53/周）为锚，按已核验的扁平 1:2 同池标价（$1.50/$0.075/$7.50，1M 上下文统一费率）和 90% 缓存读折算。已由本档含 27.4% Helium 价值的 25 分钟精确浮点增量佐证，但尚无纯 Helium 整周打满记录。",
-        "en": "Anchored to the post-Dec-5 Google AI Ultra 20x Neon measurement (two consecutive 100% weekly depletions, ~$2,285.53/week) with verified flat 1:2 shared-pool billing ($1.50/$0.075/$7.50 across 1M context) and 90% cache reads. Corroborated by a 25m exact API delta (27.4% Helium worth); no pure-Helium full weekly exhaustion yet.",
-        "ja": "12月5日以降の Google AI Ultra 20x Neon 実測（2週連続100%消費、約 $2,285.53/週）を基準に、検証済みの一律 1:2 共有プール単価（1M コンテキスト全体で $1.50/$0.075/$7.50）およびキャッシュ読込90%で換算。Helium 比率 27.4% の 25分 API 差分で裏付け済みですが、純粋な Helium 週次枯渇記録は未確認。"
+        "en": "Gemini 4 Carbon requires Google AI Ultra (excluded from Pro). Anchored to the post-Dec-5 Google AI Ultra 20x Gemini 4 Neon measurement (two consecutive 100% weekly depletions, ~$2,285.53/week), conservatively valued at Carbon's post-December 1 regular API rates ($4/$20/$0.20) under 94/5.5/0.5 mix rather than introductory pricing; not directly measured on Carbon Ultra 20x.",
+        "zh": "Gemini 4 Carbon 仅限 Google AI Ultra（Pro 不可用）。以 12 月 5 日调池后的 Google AI Ultra 20x Gemini 4 Neon 实测（连续两整周打满，约 $2,285.53/周）为锚，按 94/5.5/0.5 Gemini 负载保守采用 12 月 1 日后的常规 API 单价（$4/$20/$0.20）而非引入价折算；未经 Ultra 20x Carbon 独立实测。",
+        "ja": "Gemini 4 Carbon は Google AI Ultra 専用（Pro 非対応）。12月5日以降の Google AI Ultra 20x Gemini 4 Neon 実測（2週連続100%消費、約 $2,285.53/週）を基準に、94/5.5/0.5 の Gemini 負荷のもと12月1日以降の通常 API 単価（$4/$20/$0.20）で保守的に換算。Ultra 20x Carbon 単独の実測はありません。"
       }
     },
     {
@@ -744,198 +584,6 @@
       }
     },
     {
-      "id": "estimate:chatgpt-plus:gpt-6.2-astra",
-      "planId": "chatgpt_plus_estimate",
-      "upstreamPlanIds": [
-        "chatgpt_plus"
-      ],
-      "name": "ChatGPT Plus",
-      "model": "gpt-6.2-astra",
-      "monthlyUsd": 20,
-      "confidence": "low",
-      "sampleDate": "2026-11-18",
-      "sampleFrom": "ChatGPT Plus · gpt-6-astra",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "chatgpt_plus::gpt-6-astra",
-        "planRatio": 1
-      },
-      "rates": {
-        "cache": 0.4,
-        "input": 8,
-        "cacheWrite": 10,
-        "output": 40
-      },
-      "freshInputBilling": "cache-write",
-      "sources": [
-        {
-          "label": "OpenAI GPT-6.2 Astra model documentation",
-          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
-        },
-        {
-          "label": "OpenAI API pricing",
-          "url": "https://developers.openai.com/api/docs/pricing"
-        },
-        {
-          "label": "Current Pro tiers",
-          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
-        }
-      ],
-      "note": {
-        "zh": "依据较早的同系列用量记录推算。Pro 的 10× 和 20× 是历史档位标记，目前没有可复核的单模型周额度倍率。未叠加额外优惠。",
-        "en": "Based on older usage records from the same family. Pro 10× and 20× are historical tier labels. Current single-model weekly ratios are unverified. No extra bonuses included.",
-        "ja": "同シリーズの過去の利用記録から推計。Pro の10倍と20倍は従来の区分。現行モデル単独の週枠倍率は未確認。追加特典は除外。"
-      }
-    },
-    {
-      "id": "estimate:chatgpt-pro-10x:gpt-6.2-astra",
-      "planId": "chatgpt_pro_10x_estimate",
-      "upstreamPlanIds": [
-        "chatgpt_pro_10x"
-      ],
-      "name": "ChatGPT Pro 10x",
-      "model": "gpt-6.2-astra",
-      "monthlyUsd": 100,
-      "confidence": "low",
-      "sampleDate": "2026-11-18",
-      "sampleFrom": "ChatGPT Pro 10x · gpt-6-astra",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "chatgpt_pro_10x::gpt-6-astra",
-        "planRatio": 1
-      },
-      "rates": {
-        "cache": 0.4,
-        "input": 8,
-        "cacheWrite": 10,
-        "output": 40
-      },
-      "freshInputBilling": "cache-write",
-      "sources": [
-        {
-          "label": "OpenAI GPT-6.2 Astra model documentation",
-          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
-        },
-        {
-          "label": "OpenAI ChatGPT Pro tiers",
-          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
-        },
-        {
-          "label": "Current Pro tiers",
-          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
-        }
-      ],
-      "note": {
-        "zh": "依据较早的同系列用量记录推算。Pro 的 10× 和 20× 是历史档位标记，目前没有可复核的单模型周额度倍率。未叠加额外优惠。",
-        "en": "Based on older usage records from the same family. Pro 10× and 20× are historical tier labels. Current single-model weekly ratios are unverified. No extra bonuses included.",
-        "ja": "同シリーズの過去の利用記録から推計。Pro の10倍と20倍は従来の区分。現行モデル単独の週枠倍率は未確認。追加特典は除外。"
-      }
-    },
-    {
-      "id": "estimate:chatgpt-pro-20x:gpt-6.2-astra",
-      "planId": "chatgpt_pro_20x_estimate",
-      "upstreamPlanIds": [
-        "chatgpt_pro_20x"
-      ],
-      "name": "ChatGPT Pro 20x",
-      "model": "gpt-6.2-astra",
-      "monthlyUsd": 200,
-      "confidence": "low",
-      "sampleDate": "2026-11-18",
-      "sampleFrom": "ChatGPT Pro 20x · gpt-6-astra",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "chatgpt_pro_20x::gpt-6-astra",
-        "planRatio": 1
-      },
-      "rates": {
-        "cache": 0.4,
-        "input": 8,
-        "cacheWrite": 10,
-        "output": 40
-      },
-      "freshInputBilling": "cache-write",
-      "sources": [
-        {
-          "label": "OpenAI GPT-6.2 Astra model documentation",
-          "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
-        },
-        {
-          "label": "OpenAI ChatGPT Pro tiers",
-          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
-        },
-        {
-          "label": "Current Pro tiers",
-          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
-        }
-      ],
-      "note": {
-        "zh": "依据较早的同系列用量记录推算。Pro 的 10× 和 20× 是历史档位标记，目前没有可复核的单模型周额度倍率。未叠加额外优惠。",
-        "en": "Based on older usage records from the same family. Pro 10× and 20× are historical tier labels. Current single-model weekly ratios are unverified. No extra bonuses included.",
-        "ja": "同シリーズの過去の利用記録から推計。Pro の10倍と20倍は従来の区分。現行モデル単独の週枠倍率は未確認。追加特典は除外。"
-      }
-    },
-    {
-      "id": "estimate:chatgpt-plus:gpt-6.3-astra",
-      "planId": "chatgpt_plus_estimate",
-      "upstreamPlanIds": [
-        "chatgpt_plus"
-      ],
-      "name": "ChatGPT Plus",
-      "model": "gpt-6.3-astra",
-      "monthlyUsd": 20,
-      "confidence": "low",
-      "sampleDate": "2026-12-12",
-      "sampleFrom": "Plus / Team · GPT-6.3 Astra · 5h",
-      "calibration": {
-        "meter": "codex-window",
-        "windowUsd": 18.5,
-        "weeklyShare": 0.15,
-        "weeklyUsd": 120
-      },
-      "rates": {
-        "cache": 0.4,
-        "input": 8,
-        "output": 40,
-        "cacheWrite": 10
-      },
-      "freshInputBilling": "cache-write",
-      "sources": [
-        {
-          "label": "Plus / Team window report, December 12",
-          "url": "https://linux.do/t/topic/3347199"
-        },
-        {
-          "label": "GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-        },
-        {
-          "label": "Codex user reports",
-          "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
-        },
-        {
-          "label": "Codex plan limits",
-          "url": "https://developers.openai.com/codex/pricing"
-        },
-        {
-          "label": "gpt-6.3-astra",
-          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
-        },
-        {
-          "label": "Plus five-hour report, December 18",
-          "url": "https://linux.do/t/topic/3385764"
-        }
-      ],
-      "note": {
-        "en": "Dec 12 reported about 25M tokens and $18.50 of API value for 15% of a week. A Dec 18 Plus report estimated $11–12 per five hours without a weekly share. The $120 weekly estimate uses the earlier matched figures. No complete week or extra 3× factor.",
-        "zh": "12 月 12 日样本约 2500 万 token，API 等价 18.5 美元，占周额度约 15%。12 月 18 日另一位 Plus 用户估算每 5 小时仅 11–12 美元，未提供对应周占比。每周 120 美元仍按前一条配对数据估算，未叠加 3 倍，暂无完整周实测。",
-        "ja": "12月12日は約2,500万トークン、18.5ドル相当で週枠の約15%。12月18日の別の Plus 利用者は5時間で11〜12ドル相当と報告し、週の消費率は不明です。週120ドルは前者から推計。追加の3倍補正はなく、1週間の実測はありません。"
-      }
-    },
-    {
       "id": "estimate:chatgpt-plus:gpt-6.1-terra",
       "planId": "chatgpt_plus_estimate",
       "upstreamPlanIds": [
@@ -974,59 +622,6 @@
         "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。",
         "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates.",
         "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。"
-      }
-    },
-    {
-      "id": "estimate:chatgpt-pro-10x:gpt-6.3-astra",
-      "planId": "chatgpt_pro_10x_estimate",
-      "upstreamPlanIds": [
-        "chatgpt_pro_10x"
-      ],
-      "name": "ChatGPT Pro 10x",
-      "model": "gpt-6.3-astra",
-      "monthlyUsd": 100,
-      "confidence": "low",
-      "sampleDate": "2026-10-30",
-      "sampleFrom": "ChatGPT Pro 10x · gpt-6-astra",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "chatgpt_pro_10x::gpt-6-astra",
-        "planRatio": 2
-      },
-      "rates": {
-        "cache": 0.4,
-        "input": 8,
-        "output": 40,
-        "cacheWrite": 10
-      },
-      "freshInputBilling": "cache-write",
-      "sources": [
-        {
-          "label": "GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-        },
-        {
-          "label": "Codex user reports",
-          "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
-        },
-        {
-          "label": "Codex plan limits",
-          "url": "https://developers.openai.com/codex/pricing"
-        },
-        {
-          "label": "Pro tiers",
-          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
-        },
-        {
-          "label": "gpt-6.3-astra",
-          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
-        }
-      ],
-      "note": {
-        "zh": "同档 6.2 Astra 估值沿用 GPT-6 Astra。官方称可用量增至 3 倍，本站取不变与 3 倍之间的 2 倍情景。没有可核验的单模型整周 token 记录。 10×/20× 是本站历史档名，未叠加临时翻倍。",
-        "en": "The 6.2 baseline carries GPT-6 Astra forward. We model 2×, midway between flat usage and the announced 3× uplift. No verified single-model week. 10×/20× are historical labels. No extra bonus is assumed.",
-        "ja": "6.2の基準は GPT-6 Astra から引き継ぎ。横ばいと公表値3倍の中間の2倍を仮定。単独モデルの週次記録は未確認。 10×/20×は従来の区分。追加の倍増分は含めない。"
       }
     },
     {
@@ -1162,59 +757,6 @@
         "zh": "沿用历史档位与基准模型的用量，不按消息数或模型降价放大。 10×/20× 是本站历史档名，未叠加临时翻倍。",
         "en": "Uses historical tier ratios and baseline volumes without a boost for message counts or lower rates. 10×/20× are historical labels. No extra bonus is assumed.",
         "ja": "従来のプラン比率と基準モデルの利用量を採用。メッセージ数や値下げによる上乗せはなし。 10×/20×は従来の区分。追加の倍増分は含めない。"
-      }
-    },
-    {
-      "id": "estimate:chatgpt-pro-20x:gpt-6.3-astra",
-      "planId": "chatgpt_pro_20x_estimate",
-      "upstreamPlanIds": [
-        "chatgpt_pro_20x"
-      ],
-      "name": "ChatGPT Pro 20x",
-      "model": "gpt-6.3-astra",
-      "monthlyUsd": 200,
-      "confidence": "low",
-      "sampleDate": "2026-09-21",
-      "sampleFrom": "ChatGPT Pro 20x · gpt-6-astra",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "chatgpt_pro_20x::gpt-6-astra",
-        "planRatio": 2
-      },
-      "rates": {
-        "cache": 0.4,
-        "input": 8,
-        "output": 40,
-        "cacheWrite": 10
-      },
-      "freshInputBilling": "cache-write",
-      "sources": [
-        {
-          "label": "GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-        },
-        {
-          "label": "Codex user reports",
-          "url": "https://www.reddit.com/r/codex/comments/1yimnfu/for_those_who_have_tried_it_how_is_63_astra_usage/"
-        },
-        {
-          "label": "Codex plan limits",
-          "url": "https://developers.openai.com/codex/pricing"
-        },
-        {
-          "label": "Pro tiers",
-          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
-        },
-        {
-          "label": "gpt-6.3-astra",
-          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
-        }
-      ],
-      "note": {
-        "zh": "同档 6.2 Astra 估值沿用 GPT-6 Astra。官方称可用量增至 3 倍，本站取不变与 3 倍之间的 2 倍情景。没有可核验的单模型整周 token 记录。 10×/20× 是本站历史档名，未叠加临时翻倍。",
-        "en": "The 6.2 baseline carries GPT-6 Astra forward. We model 2×, midway between flat usage and the announced 3× uplift. No verified single-model week. 10×/20× are historical labels. No extra bonus is assumed.",
-        "ja": "6.2の基準は GPT-6 Astra から引き継ぎ。横ばいと公表値3倍の中間の2倍を仮定。単独モデルの週次記録は未確認。 10×/20×は従来の区分。追加の倍増分は含めない。"
       }
     },
     {
@@ -1912,108 +1454,6 @@
       }
     },
     {
-      "id": "estimate:kimi-plus-cn:kimi-k3.1-pro",
-      "planId": "kimi_plus_cn",
-      "upstreamPlanIds": [
-        "kimi_plus_cn"
-      ],
-      "name": "Kimi Plus",
-      "model": "kimi-k3.1-pro",
-      "monthlyUsd": 19,
-      "confidence": "low",
-      "sampleDate": "2026-11-28",
-      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
-        "planRatio": 0.1
-      },
-      "rates": {
-        "cache": 0.2,
-        "input": 2,
-        "output": 10
-      },
-      "sources": [
-        {
-          "label": "Kimi K3.1 Pro",
-          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
-        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
-        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
-      }
-    },
-    {
-      "id": "estimate:kimi-pro-cn:kimi-k3.1-pro",
-      "planId": "kimi_pro_cn",
-      "upstreamPlanIds": [
-        "kimi_pro_cn"
-      ],
-      "name": "Kimi Pro",
-      "model": "kimi-k3.1-pro",
-      "monthlyUsd": 39,
-      "confidence": "low",
-      "sampleDate": "2026-11-28",
-      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
-        "planRatio": 0.5
-      },
-      "rates": {
-        "cache": 0.2,
-        "input": 2,
-        "output": 10
-      },
-      "sources": [
-        {
-          "label": "Kimi K3.1 Pro",
-          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
-        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
-        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
-      }
-    },
-    {
       "id": "estimate:kimi-pro-cn:kimi-k3.1-pro-highspeed",
       "planId": "kimi_pro_cn",
       "upstreamPlanIds": [
@@ -2035,57 +1475,6 @@
         "cache": 0.2,
         "input": 4,
         "output": 20
-      },
-      "sources": [
-        {
-          "label": "Kimi K3.1 Pro",
-          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
-        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
-        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
-      }
-    },
-    {
-      "id": "estimate:kimi-max-cn:kimi-k3.1-pro",
-      "planId": "kimi_max_cn",
-      "upstreamPlanIds": [
-        "kimi_max_cn"
-      ],
-      "name": "Kimi Max",
-      "model": "kimi-k3.1-pro",
-      "monthlyUsd": 99,
-      "confidence": "low",
-      "sampleDate": "2026-11-28",
-      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
-        "planRatio": 0.95
-      },
-      "rates": {
-        "cache": 0.2,
-        "input": 2,
-        "output": 10
       },
       "sources": [
         {
@@ -2167,57 +1556,6 @@
       }
     },
     {
-      "id": "estimate:kimi-ultra-cn:kimi-k3.1-pro",
-      "planId": "kimi_ultra_cn",
-      "upstreamPlanIds": [
-        "kimi_ultra_cn"
-      ],
-      "name": "Kimi Ultra",
-      "model": "kimi-k3.1-pro",
-      "monthlyUsd": 199,
-      "confidence": "low",
-      "sampleDate": "2026-11-28",
-      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
-        "planRatio": 1.9
-      },
-      "rates": {
-        "cache": 0.2,
-        "input": 2,
-        "output": 10
-      },
-      "sources": [
-        {
-          "label": "Kimi K3.1 Pro",
-          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
-        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
-        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
-      }
-    },
-    {
       "id": "estimate:kimi-ultra-cn:kimi-k3.1-pro-highspeed",
       "planId": "kimi_ultra_cn",
       "upstreamPlanIds": [
@@ -2239,57 +1577,6 @@
         "cache": 0.2,
         "input": 4,
         "output": 20
-      },
-      "sources": [
-        {
-          "label": "Kimi K3.1 Pro",
-          "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "zh": "以旧版 Allegretto 同模型为基准。旧版 Allegro 按实测系数比取 1.9 倍。新版 Plus、Pro、Max 按旧同价档的一半，Ultra 按旧 Allegro。国内共享池用量配国际月价，未把 Agent 倍率当作 Code 额度。",
-        "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
-        "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
-      }
-    },
-    {
-      "id": "estimate:kimi-allegro-cn:kimi-k3.1-pro",
-      "planId": "kimi_allegro_cn",
-      "upstreamPlanIds": [
-        "kimi_allegro_cn"
-      ],
-      "name": "Kimi Allegro",
-      "model": "kimi-k3.1-pro",
-      "monthlyUsd": 99,
-      "confidence": "low",
-      "sampleDate": "2026-11-28",
-      "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro",
-        "planRatio": 1.9
-      },
-      "rates": {
-        "cache": 0.2,
-        "input": 2,
-        "output": 10
       },
       "sources": [
         {
@@ -2369,382 +1656,6 @@
         "en": "Based on legacy Allegretto for this model. Allegro uses a rounded-down 1.9× coefficient ratio. Plus, Pro and Max take half of matching legacy tiers, Ultra matches Allegro. Chinese shared quota and international fee. Agent ratios are excluded.",
         "ja": "旧 Allegretto の同モデルが基準。旧 Allegro は係数比を切り下げ1.9倍。Plus、Pro、Max は同価格の旧枠の半分、Ultra は旧 Allegro 相当。中国の共有枠と国際月額を使用。Agent 倍率は除外。"
       }
-    },
-    {
-      "id": "estimate:minimax-m-plan-go-cn:minimax-m4",
-      "planId": "minimax_m_plan_go_cn",
-      "upstreamPlanIds": [
-        "minimax_m_plan_go_cn"
-      ],
-      "name": "MiniMax M Plan Go (CN)",
-      "model": "minimax-m4",
-      "monthlyUsd": 7.23,
-      "confidence": "low",
-      "sampleDate": "2026-12-04",
-      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
-      "calibration": {
-        "meter": "m4-raw-week",
-        "weeklyTokens": 69000000,
-        "planRatio": 0.3333333333333333
-      },
-      "rates": {
-        "cache": 0.05,
-        "input": 0.8,
-        "output": 3.1
-      },
-      "sources": [
-        {
-          "label": "Explore weekly report",
-          "url": "https://linux.do/t/topic/3298656"
-        },
-        {
-          "label": "M Plan FAQ",
-          "url": "https://platform.minimax.cn/docs/m-plan/faq"
-        },
-        {
-          "label": "M Plan CN",
-          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
-        },
-        {
-          "label": "Scale CNY pricing",
-          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
-        }
-      ],
-      "note": {
-        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
-        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
-        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
-      },
-      "monthlyCny": 49
-    },
-    {
-      "id": "estimate:minimax-m-plan-go-cn-annual:minimax-m4",
-      "planId": "minimax_m_plan_go_cn_annual",
-      "upstreamPlanIds": [
-        "minimax_m_plan_go_cn_annual"
-      ],
-      "name": "MiniMax M Plan Go (CN Annual)",
-      "model": "minimax-m4",
-      "monthlyUsd": 6.02,
-      "confidence": "low",
-      "sampleDate": "2026-12-04",
-      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
-      "calibration": {
-        "meter": "m4-raw-week",
-        "weeklyTokens": 69000000,
-        "planRatio": 0.3333333333333333
-      },
-      "rates": {
-        "cache": 0.05,
-        "input": 0.8,
-        "output": 3.1
-      },
-      "sources": [
-        {
-          "label": "Explore weekly report",
-          "url": "https://linux.do/t/topic/3298656"
-        },
-        {
-          "label": "M Plan FAQ",
-          "url": "https://platform.minimax.cn/docs/m-plan/faq"
-        },
-        {
-          "label": "M Plan CN",
-          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
-        },
-        {
-          "label": "Scale CNY pricing",
-          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
-        }
-      ],
-      "note": {
-        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
-        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
-        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
-      },
-      "monthlyCny": 40.833333333333336
-    },
-    {
-      "id": "estimate:minimax-m-plan-explore-cn:minimax-m4",
-      "planId": "minimax_m_plan_explore_cn",
-      "upstreamPlanIds": [
-        "minimax_m_plan_explore_cn"
-      ],
-      "name": "MiniMax M Plan Explore (CN)",
-      "model": "minimax-m4",
-      "monthlyUsd": 17.55,
-      "confidence": "low",
-      "sampleDate": "2026-12-04",
-      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
-      "calibration": {
-        "meter": "m4-raw-week",
-        "weeklyTokens": 69000000,
-        "planRatio": 1
-      },
-      "rates": {
-        "cache": 0.05,
-        "input": 0.8,
-        "output": 3.1
-      },
-      "sources": [
-        {
-          "label": "Explore weekly report",
-          "url": "https://linux.do/t/topic/3298656"
-        },
-        {
-          "label": "M Plan FAQ",
-          "url": "https://platform.minimax.cn/docs/m-plan/faq"
-        },
-        {
-          "label": "M Plan CN",
-          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
-        },
-        {
-          "label": "Scale CNY pricing",
-          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
-        }
-      ],
-      "note": {
-        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
-        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
-        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
-      },
-      "monthlyCny": 119
-    },
-    {
-      "id": "estimate:minimax-m-plan-explore-cn-annual:minimax-m4",
-      "planId": "minimax_m_plan_explore_cn_annual",
-      "upstreamPlanIds": [
-        "minimax_m_plan_explore_cn_annual"
-      ],
-      "name": "MiniMax M Plan Explore (CN Annual)",
-      "model": "minimax-m4",
-      "monthlyUsd": 14.63,
-      "confidence": "low",
-      "sampleDate": "2026-12-04",
-      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
-      "calibration": {
-        "meter": "m4-raw-week",
-        "weeklyTokens": 69000000,
-        "planRatio": 1
-      },
-      "rates": {
-        "cache": 0.05,
-        "input": 0.8,
-        "output": 3.1
-      },
-      "sources": [
-        {
-          "label": "Explore weekly report",
-          "url": "https://linux.do/t/topic/3298656"
-        },
-        {
-          "label": "M Plan FAQ",
-          "url": "https://platform.minimax.cn/docs/m-plan/faq"
-        },
-        {
-          "label": "M Plan CN",
-          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
-        },
-        {
-          "label": "Scale CNY pricing",
-          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
-        }
-      ],
-      "note": {
-        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
-        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
-        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
-      },
-      "monthlyCny": 99.16666666666667
-    },
-    {
-      "id": "estimate:minimax-m-plan-build-cn:minimax-m4",
-      "planId": "minimax_m_plan_build_cn",
-      "upstreamPlanIds": [
-        "minimax_m_plan_build_cn"
-      ],
-      "name": "MiniMax M Plan Build (CN)",
-      "model": "minimax-m4",
-      "monthlyUsd": 69.19,
-      "confidence": "low",
-      "sampleDate": "2026-12-04",
-      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
-      "calibration": {
-        "meter": "m4-raw-week",
-        "weeklyTokens": 69000000,
-        "planRatio": 4
-      },
-      "rates": {
-        "cache": 0.05,
-        "input": 0.8,
-        "output": 3.1
-      },
-      "sources": [
-        {
-          "label": "Explore weekly report",
-          "url": "https://linux.do/t/topic/3298656"
-        },
-        {
-          "label": "M Plan FAQ",
-          "url": "https://platform.minimax.cn/docs/m-plan/faq"
-        },
-        {
-          "label": "M Plan CN",
-          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
-        },
-        {
-          "label": "Scale CNY pricing",
-          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
-        }
-      ],
-      "note": {
-        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
-        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
-        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
-      },
-      "monthlyCny": 469
-    },
-    {
-      "id": "estimate:minimax-m-plan-build-cn-annual:minimax-m4",
-      "planId": "minimax_m_plan_build_cn_annual",
-      "upstreamPlanIds": [
-        "minimax_m_plan_build_cn_annual"
-      ],
-      "name": "MiniMax M Plan Build (CN Annual)",
-      "model": "minimax-m4",
-      "monthlyUsd": 57.66,
-      "confidence": "low",
-      "sampleDate": "2026-12-04",
-      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
-      "calibration": {
-        "meter": "m4-raw-week",
-        "weeklyTokens": 69000000,
-        "planRatio": 4
-      },
-      "rates": {
-        "cache": 0.05,
-        "input": 0.8,
-        "output": 3.1
-      },
-      "sources": [
-        {
-          "label": "Explore weekly report",
-          "url": "https://linux.do/t/topic/3298656"
-        },
-        {
-          "label": "M Plan FAQ",
-          "url": "https://platform.minimax.cn/docs/m-plan/faq"
-        },
-        {
-          "label": "M Plan CN",
-          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
-        },
-        {
-          "label": "Scale CNY pricing",
-          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
-        }
-      ],
-      "note": {
-        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
-        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
-        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
-      },
-      "monthlyCny": 390.83333333333337
-    },
-    {
-      "id": "estimate:minimax-m-plan-scale-cn:minimax-m4",
-      "planId": "minimax_m_plan_scale_cn",
-      "upstreamPlanIds": [
-        "minimax_m_plan_scale_cn"
-      ],
-      "name": "MiniMax M Plan Scale (CN)",
-      "model": "minimax-m4",
-      "monthlyUsd": 191.63,
-      "confidence": "low",
-      "sampleDate": "2026-12-04",
-      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
-      "calibration": {
-        "meter": "m4-raw-week",
-        "weeklyTokens": 69000000,
-        "planRatio": 11
-      },
-      "rates": {
-        "cache": 0.05,
-        "input": 0.8,
-        "output": 3.1
-      },
-      "sources": [
-        {
-          "label": "Explore weekly report",
-          "url": "https://linux.do/t/topic/3298656"
-        },
-        {
-          "label": "M Plan FAQ",
-          "url": "https://platform.minimax.cn/docs/m-plan/faq"
-        },
-        {
-          "label": "M Plan CN",
-          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
-        },
-        {
-          "label": "Scale CNY pricing",
-          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
-        }
-      ],
-      "note": {
-        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
-        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
-        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
-      },
-      "monthlyCny": 1299
-    },
-    {
-      "id": "estimate:minimax-m-plan-scale-cn-annual:minimax-m4",
-      "planId": "minimax_m_plan_scale_cn_annual",
-      "upstreamPlanIds": [
-        "minimax_m_plan_scale_cn_annual"
-      ],
-      "name": "MiniMax M Plan Scale (CN Annual)",
-      "model": "minimax-m4",
-      "monthlyUsd": 159.69,
-      "confidence": "low",
-      "sampleDate": "2026-12-04",
-      "sampleFrom": "M Plan Explore (CN Annual) · MiniMax M4",
-      "calibration": {
-        "meter": "m4-raw-week",
-        "weeklyTokens": 69000000,
-        "planRatio": 11
-      },
-      "rates": {
-        "cache": 0.05,
-        "input": 0.8,
-        "output": 3.1
-      },
-      "sources": [
-        {
-          "label": "Explore weekly report",
-          "url": "https://linux.do/t/topic/3298656"
-        },
-        {
-          "label": "M Plan FAQ",
-          "url": "https://platform.minimax.cn/docs/m-plan/faq"
-        },
-        {
-          "label": "M Plan CN",
-          "url": "https://www.minimax.cn/m-plan?tab=individual__monthly"
-        },
-        {
-          "label": "Scale CNY pricing",
-          "url": "https://www.taocanleida.com/p/minimax-m-plan-scale/"
-        }
-      ],
-      "note": {
-        "zh": "一位年付 Explore 用户报告两份周额度共 154M。扣去此前约 10M 与混用的 6M Flash，余量除以 2 得每周约 69M。无缓存拆分，按相同负载和官方 1∶3∶12∶33 比例推算。未把重置计入常规周额度。",
-        "en": "One annual Explore user reported 154M across two weekly allocations. Removing ~10M earlier use and 6M Flash leaves ~69M/week. No cache split. Assumes similar work at the published 1:3:12:33 ratios. No reset bonus.",
-        "ja": "年払い Explore 1件の報告。週枠2回の154Mから先行分約10Mと Flash 6Mを引き、週約69M。キャッシュ内訳は不明。同負荷で公式比率1対3対12対33を採用。リセット分の加算なし。"
-      },
-      "monthlyCny": 1082.5
     },
     {
       "id": "estimate:chatgpt-business-premium:gpt-6.3-astra",
@@ -3388,59 +2299,6 @@
       }
     },
     {
-      "id": "estimate:claude_pro:claude-opus-5.6",
-      "planId": "claude_pro",
-      "upstreamPlanIds": [
-        "claude_pro"
-      ],
-      "name": "Claude Pro",
-      "model": "claude-opus-5.6",
-      "monthlyUsd": 20,
-      "confidence": "low",
-      "sampleDate": "2026-11-07",
-      "sampleFrom": "Claude Opus 5.5 · Claude Pro",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "claude_pro::claude-opus-5.5",
-        "planRatio": 1
-      },
-      "rates": {
-        "input": 4,
-        "cache": 0.2,
-        "cacheWrite": 5,
-        "output": 20
-      },
-      "freshInputBilling": "cache-write",
-      "sources": [
-        {
-          "label": "Claude paid plans",
-          "url": "https://claude.com/pricing"
-        },
-        {
-          "label": "Claude 5.6 announcement",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-        },
-        {
-          "label": "API rates",
-          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
-        },
-        {
-          "label": "Holiday eligibility",
-          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
-        },
-        {
-          "label": "Claude Opus 5.5 · Claude Pro sample",
-          "url": "https://github.com/Fei2411/real-api-pricing/issues/52"
-        }
-      ],
-      "note": {
-        "en": "Uses the corresponding 5.5 Pro sample and current weekly ratios of 1, 5 and 10 for Pro, Max and Ultra. No verified 5.6 week. Holiday boosts and separate API credit are excluded.",
-        "zh": "沿用同系列 5.5 的 Pro 样本，Pro、Max、Ultra 按当前周额度 1、5、10 倍估算。暂无 5.6 完整周实测，未计节日加量或独立 API 赠金。",
-        "ja": "同系列の 5.5 Pro を基準に Pro、Max、Ultra は週枠の1・5・10倍で推計。5.6 の週間実測は未確認。年末増量や別枠 API クレジットを除外。"
-      }
-    },
-    {
       "id": "estimate:claude_max_estimate:claude-opus-5.6",
       "planId": "claude_max_estimate",
       "upstreamPlanIds": [
@@ -3540,59 +2398,6 @@
         {
           "label": "Claude Opus 5.5 · Claude Pro sample",
           "url": "https://github.com/Fei2411/real-api-pricing/issues/52"
-        }
-      ],
-      "note": {
-        "en": "Uses the corresponding 5.5 Pro sample and current weekly ratios of 1, 5 and 10 for Pro, Max and Ultra. No verified 5.6 week. Holiday boosts and separate API credit are excluded.",
-        "zh": "沿用同系列 5.5 的 Pro 样本，Pro、Max、Ultra 按当前周额度 1、5、10 倍估算。暂无 5.6 完整周实测，未计节日加量或独立 API 赠金。",
-        "ja": "同系列の 5.5 Pro を基準に Pro、Max、Ultra は週枠の1・5・10倍で推計。5.6 の週間実測は未確認。年末増量や別枠 API クレジットを除外。"
-      }
-    },
-    {
-      "id": "estimate:claude_pro:claude-sonnet-5.6",
-      "planId": "claude_pro",
-      "upstreamPlanIds": [
-        "claude_pro"
-      ],
-      "name": "Claude Pro",
-      "model": "claude-sonnet-5.6",
-      "monthlyUsd": 20,
-      "confidence": "low",
-      "sampleDate": "2026-12-08",
-      "sampleFrom": "Claude Sonnet 5.5 · Claude Pro",
-      "calibration": {
-        "meter": "anchor-pool",
-        "anchorMode": "same-token-carry",
-        "anchorPointId": "claude_pro::claude-sonnet-5.5",
-        "planRatio": 1
-      },
-      "rates": {
-        "input": 2,
-        "cache": 0.1,
-        "cacheWrite": 2.5,
-        "output": 10
-      },
-      "freshInputBilling": "cache-write",
-      "sources": [
-        {
-          "label": "Claude paid plans",
-          "url": "https://claude.com/pricing"
-        },
-        {
-          "label": "Claude 5.6 announcement",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-        },
-        {
-          "label": "API rates",
-          "url": "https://platform.claude.com/docs/en/about-claude/pricing"
-        },
-        {
-          "label": "Holiday eligibility",
-          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
-        },
-        {
-          "label": "Claude Sonnet 5.5 · Claude Pro sample",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/claude-pro-sonnet55-maintainer-2026-12-08.json"
         }
       ],
       "note": {
@@ -3708,437 +2513,9 @@
         "zh": "沿用同系列 5.5 的 Pro 样本，Pro、Max、Ultra 按当前周额度 1、5、10 倍估算。暂无 5.6 完整周实测，未计节日加量或独立 API 赠金。",
         "ja": "同系列の 5.5 Pro を基準に Pro、Max、Ultra は週枠の1・5・10倍で推計。5.6 の週間実測は未確認。年末増量や別枠 API クレジットを除外。"
       }
-    },
-    {
-      "id": "estimate:kimi_allegretto_cn:kimi-k3.2-flash",
-      "planId": "kimi_allegretto_cn",
-      "upstreamPlanIds": [
-        "kimi_allegretto_cn"
-      ],
-      "name": "Kimi Allegretto",
-      "model": "kimi-k3.2-flash",
-      "monthlyUsd": 39,
-      "confidence": "medium",
-      "sampleDate": "2026-12-22",
-      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
-      "calibration": {
-        "meter": "kimi-monthly",
-        "input": 0.0032,
-        "cache": 0.000064,
-        "output": 0.0128,
-        "planRatio": 1
-      },
-      "sources": [
-        {
-          "label": "Allegretto monthly coefficients, Dec 22 correction",
-          "url": "https://linux.do/t/topic/3405450"
-        },
-        {
-          "label": "Kimi Code",
-          "url": "https://www.kimi.com/code/docs/en/"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        }
-      ],
-      "note": {
-        "en": "Corrected December 22 sample. Five hours and seven days now represent 8% and 40% of the monthly pool. The monthly pool did not double. Uses the $39 comparison fee for the ¥199 plan.",
-        "zh": "12 月 22 日勘误后，旧 Allegretto 的 5 小时、7 天窗口分别占月池 8%、40%，月总量没有翻倍。国内月费 199 元，沿用站内对比月价 39 美元。",
-        "ja": "12月22日訂正後の旧 Allegretto の5時間・7日枠は月間の8%・40%。月枠の倍増はありません。中国月額199元、比較価格39ドル。"
-      }
-    },
-    {
-      "id": "estimate:kimi_plus_cn:kimi-k3.2-flash",
-      "planId": "kimi_plus_cn",
-      "upstreamPlanIds": [
-        "kimi_plus_cn"
-      ],
-      "name": "Kimi Plus",
-      "model": "kimi-k3.2-flash",
-      "monthlyUsd": 19,
-      "confidence": "low",
-      "sampleDate": "2026-12-22",
-      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
-      "calibration": {
-        "meter": "kimi-monthly",
-        "input": 0.0032,
-        "cache": 0.000064,
-        "output": 0.0128,
-        "planRatio": 0.1
-      },
-      "sources": [
-        {
-          "label": "Allegretto monthly coefficients, Dec 22 correction",
-          "url": "https://linux.do/t/topic/3405450"
-        },
-        {
-          "label": "Kimi Code",
-          "url": "https://www.kimi.com/code/docs/en/"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
-        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
-        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
-      }
-    },
-    {
-      "id": "estimate:kimi_pro_cn:kimi-k3.2-flash",
-      "planId": "kimi_pro_cn",
-      "upstreamPlanIds": [
-        "kimi_pro_cn"
-      ],
-      "name": "Kimi Pro",
-      "model": "kimi-k3.2-flash",
-      "monthlyUsd": 39,
-      "confidence": "low",
-      "sampleDate": "2026-12-22",
-      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
-      "calibration": {
-        "meter": "kimi-monthly",
-        "input": 0.0032,
-        "cache": 0.000064,
-        "output": 0.0128,
-        "planRatio": 0.5
-      },
-      "sources": [
-        {
-          "label": "Allegretto monthly coefficients, Dec 22 correction",
-          "url": "https://linux.do/t/topic/3405450"
-        },
-        {
-          "label": "Kimi Code",
-          "url": "https://www.kimi.com/code/docs/en/"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
-        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
-        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
-      }
-    },
-    {
-      "id": "estimate:kimi_max_cn:kimi-k3.2-flash",
-      "planId": "kimi_max_cn",
-      "upstreamPlanIds": [
-        "kimi_max_cn"
-      ],
-      "name": "Kimi Max",
-      "model": "kimi-k3.2-flash",
-      "monthlyUsd": 99,
-      "confidence": "low",
-      "sampleDate": "2026-12-22",
-      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
-      "calibration": {
-        "meter": "kimi-monthly",
-        "input": 0.0032,
-        "cache": 0.000064,
-        "output": 0.0128,
-        "planRatio": 0.95
-      },
-      "sources": [
-        {
-          "label": "Allegretto monthly coefficients, Dec 22 correction",
-          "url": "https://linux.do/t/topic/3405450"
-        },
-        {
-          "label": "Kimi Code",
-          "url": "https://www.kimi.com/code/docs/en/"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
-        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
-        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
-      }
-    },
-    {
-      "id": "estimate:kimi_ultra_cn:kimi-k3.2-flash",
-      "planId": "kimi_ultra_cn",
-      "upstreamPlanIds": [
-        "kimi_ultra_cn"
-      ],
-      "name": "Kimi Ultra",
-      "model": "kimi-k3.2-flash",
-      "monthlyUsd": 199,
-      "confidence": "low",
-      "sampleDate": "2026-12-22",
-      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
-      "calibration": {
-        "meter": "kimi-monthly",
-        "input": 0.0032,
-        "cache": 0.000064,
-        "output": 0.0128,
-        "planRatio": 1.9
-      },
-      "sources": [
-        {
-          "label": "Allegretto monthly coefficients, Dec 22 correction",
-          "url": "https://linux.do/t/topic/3405450"
-        },
-        {
-          "label": "Kimi Code",
-          "url": "https://www.kimi.com/code/docs/en/"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
-        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
-        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
-      }
-    },
-    {
-      "id": "estimate:kimi_allegro_cn:kimi-k3.2-flash",
-      "planId": "kimi_allegro_cn",
-      "upstreamPlanIds": [
-        "kimi_allegro_cn"
-      ],
-      "name": "Kimi Allegro",
-      "model": "kimi-k3.2-flash",
-      "monthlyUsd": 99,
-      "confidence": "low",
-      "sampleDate": "2026-12-22",
-      "sampleFrom": "Kimi Allegretto · K3.2 Flash",
-      "calibration": {
-        "meter": "kimi-monthly",
-        "input": 0.0032,
-        "cache": 0.000064,
-        "output": 0.0128,
-        "planRatio": 1.9
-      },
-      "sources": [
-        {
-          "label": "Allegretto monthly coefficients, Dec 22 correction",
-          "url": "https://linux.do/t/topic/3405450"
-        },
-        {
-          "label": "Kimi Code",
-          "url": "https://www.kimi.com/code/docs/en/"
-        },
-        {
-          "label": "Kimi membership",
-          "url": "https://www.kimi.com/help/membership/membership-pricing"
-        },
-        {
-          "label": "kimi-allegretto-k31-pro-coefficients-round1-2026-11-29",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-allegretto-k31-pro-coefficients-round1-2026-11-29.json"
-        },
-        {
-          "label": "kimi-v2-plans-round1-2026-10-26",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/kimi-v2-plans-round1-2026-10-26.json"
-        },
-        {
-          "label": "Allegro tests",
-          "url": "https://linux.do/t/topic/3070992"
-        }
-      ],
-      "note": {
-        "en": "Tier estimate based on the site’s K3.1 plan ratios and corrected Allegretto sample. Only the monthly pool is scaled. The measured window shares do not transfer.",
-        "zh": "档位倍率沿用站内 K3.1 保守估算，仅换算 Allegretto 勘误后的月池，不将实测窗口占比套用到其他套餐。",
-        "ja": "K3.1 の保守的なプラン倍率で訂正後の Allegretto 月枠だけを換算。各時間枠の比率は転用していません。"
-      }
     }
   ],
-  "weeklySamples": [
-    {
-      "id": "claude_pro::claude-sonnet-5.5",
-      "expectedDate": "2026-09-22~2026-09-27",
-      "expectedTokens": 6108000000,
-      "start": "2026-12-06",
-      "end": "2026-12-08",
-      "confidence": "medium",
-      "expectedBlend": 0.2095,
-      "cacheWrite": 2.5,
-      "segments": [
-        {
-          "pp": 22,
-          "worthUsd": 44.088429
-        }
-      ],
-      "sources": [
-        {
-          "label": "claude-pro-sonnet55-maintainer-2026-12-08",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/claude-pro-sonnet55-maintainer-2026-12-08.json"
-        }
-      ],
-      "note": {
-        "zh": "Claude Desktop 的周表从 9% 到 31%。929 次 Sonnet 和 1 次 Opus（约 $0.22），实际写入按 1 小时计价，换算用 5 分钟写价。读数误差 ±1 个百分点对应约 36.6–40.1 亿。",
-        "en": "Claude Desktop weekly meter rose from 9% to 31% over 929 Sonnet calls and one Opus call (~$0.22). Observed writes used 1h pricing, normalized writes use 5m. A one-point reading error gives 3.66–4.01B.",
-        "ja": "Claude Desktop の週枠は9%から31%へ。Sonnet 929回と Opus 1回（約$0.22）。実測は1時間書込、換算は5分書込。読み取り誤差±1ポイントで36.6〜40.1億。"
-      }
-    },
-    {
-      "id": "google_ai_pro_us::gemini-4-neon",
-      "expectedDate": "2026-11-20",
-      "expectedTokens": 691000000,
-      "start": "2026-11-20",
-      "end": "2026-12-03",
-      "confidence": "medium",
-      "expectedBlend": 0.495,
-      "segments": [
-        {
-          "pp": 37,
-          "worthUsd": 31.631193
-        },
-        {
-          "pp": 72,
-          "worthUsd": 64.171645
-        }
-      ],
-      "sources": [
-        {
-          "label": "google-ai-pro-neon-community-issue279-2026-12-02",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/google-ai-pro-neon-community-issue279-2026-12-02.json"
-        },
-        {
-          "label": "local-samples-round2-2026-11-20",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/f963d447cbe98df5fc394b27075af8091b17c6c3/data/research/local-samples-round2-2026-11-20.json"
-        }
-      ],
-      "note": {
-        "zh": "两个账号分别用了周额度的 37% 和 72%。合并等价金额与用量，保持本站 90% 缓存读口径。",
-        "en": "Two accounts used 37% and 72% of their weekly meters. Pooled API value and usage retain the 90% cache-read mix.",
-        "ja": "2アカウントの週枠消費率は37%と72%。API相当額と消費率を合算し、キャッシュ読込90%で換算。"
-      }
-    },
-    {
-      "id": "google_ai_ultra_5x_us::gemini-4-neon",
-      "expectedDate": "2026-11-23~2026-11-25",
-      "expectedTokens": 4306000000,
-      "start": "2026-12-05",
-      "end": "2026-12-19",
-      "confidence": "high",
-      "expectedBlend": 0.495,
-      "segments": [
-        {
-          "pp": 100,
-          "worthUsd": 570.501138
-        },
-        {
-          "pp": 100,
-          "worthUsd": 557.310277
-        },
-        {
-          "pp": 52.392972,
-          "worthUsd": 303.947252
-        },
-        {
-          "pp": 100,
-          "worthUsd": 567.471034
-        }
-      ],
-      "sources": [
-        {
-          "label": "local-samples-round8-2026-12-20",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
-        },
-        {
-          "label": "local-samples-round7-2026-12-19",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round7-2026-12-19.json"
-        }
-      ],
-      "note": {
-        "zh": "合并 12 月 5 日调池后两个 Ultra 5x 账号的四段已完成周样本（100%、100%、52.39%、100%，合计 352.39pp，约 $567.33/周），维持本站 90% 缓存读口径。",
-        "en": "Four completed post-Dec-5 weekly segments across two Ultra 5x accounts (100%, 100%, 52.39%, 100%; 352.39pp total, ~$567.33/week) at a 90% cache-read mix.",
-        "ja": "12月5日以降の Ultra 5x 2アカウントにおける完了済み週間記録4件（100%、100%、52.39%、100%、計352.39pp、約 $567.33/週）を集計し、キャッシュ読込90%で換算。"
-      }
-    },
-    {
-      "id": "google_ai_ultra_20x_us::gemini-4-neon",
-      "expectedDate": "2026-11-23~2026-11-25",
-      "expectedTokens": 14155000000,
-      "start": "2026-12-05",
-      "end": "2026-12-19",
-      "confidence": "high",
-      "expectedBlend": 0.495,
-      "segments": [
-        {
-          "pp": 100,
-          "worthUsd": 2244.707304
-        },
-        {
-          "pp": 100,
-          "worthUsd": 2326.35773
-        }
-      ],
-      "sources": [
-        {
-          "label": "local-samples-round8-2026-12-20",
-          "url": "https://github.com/Fei2411/real-api-pricing/blob/7482f23132060473a013a8fa27329b32518549bb/data/research/local-samples-round8-2026-12-20.json"
-        }
-      ],
-      "note": {
-        "zh": "合并 12 月 5 日调池后 Ultra 20x 账号连续两整周 100% 打满记录（合计 200pp，约 $2,285.53/周，为 Ultra 5x 的 4.03 倍），维持本站 90% 缓存读口径。",
-        "en": "Two consecutive post-Dec-5 100% weekly depletions on Ultra 20x (200pp total, ~$2,285.53/week; 4.03× Ultra 5x) at a 90% cache-read mix.",
-        "ja": "12月5日以降の Ultra 20x における2週連続100%消費記録（計200pp、約 $2,285.53/週、Ultra 5x の4.03倍）を集計し、キャッシュ読込90%で換算。"
-      }
-    }
-  ],
+  "weeklySamples": [],
   "factory": {
     "multipliers": {
       "claude-opus-5.5": 1.6,
@@ -4159,7 +2536,9 @@
       "glm-5.4": 0.56,
       "claude-opus-5.6": 1.6,
       "claude-sonnet-5.6": 0.8,
-      "deepseek-v4.1-flash-1214": 0.1
+      "deepseek-v4.1-flash-1214": 0.1,
+      "gemini-3.8-flash": 0.6,
+      "gemini-3.7-flash": 0.6
     },
     "plans": [
       {
@@ -4184,7 +2563,9 @@
           "glm-5.4",
           "claude-opus-5.6",
           "claude-sonnet-5.6",
-          "deepseek-v4.1-flash-1214"
+          "deepseek-v4.1-flash-1214",
+          "gemini-3.8-flash",
+          "gemini-3.7-flash"
         ]
       },
       {
@@ -4210,7 +2591,9 @@
           "glm-5.4",
           "claude-opus-5.6",
           "claude-sonnet-5.6",
-          "deepseek-v4.1-flash-1214"
+          "deepseek-v4.1-flash-1214",
+          "gemini-3.8-flash",
+          "gemini-3.7-flash"
         ]
       },
       {
@@ -4234,7 +2617,9 @@
           "glm-5.4",
           "claude-opus-5.6",
           "claude-sonnet-5.6",
-          "deepseek-v4.1-flash-1214"
+          "deepseek-v4.1-flash-1214",
+          "gemini-3.8-flash",
+          "gemini-3.7-flash"
         ]
       }
     ],

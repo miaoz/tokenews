@@ -131,7 +131,8 @@ test('Reviewed Ling and Pro costs and conditional Flash tags survive site genera
 test("Packed mappings preserve original fields except superseded model identities", () => {
   const raw = JSON.parse(readFileSync(new URL("../../upstream/derived/benchmark-points.json", import.meta.url), "utf8"));
   const originalPoints = JSON.parse(readFileSync(new URL("../../upstream/derived/points.json", import.meta.url), "utf8")).points as Point[];
-  const changedIds = new Set(originalPoints.filter(p=>data.points.find(q=>q.id===p.id)?.model!==p.model).map(p=>p.id));
+  const canonicalModel = (model: string) => model === "gemini-4-helium" ? "gemini-helium" : model;
+  const changedIds = new Set(originalPoints.filter(p=>data.points.find(q=>q.id===p.id)?.model!==canonicalModel(p.model)).map(p=>p.id));
   // Website-only display fields (translations, provenance inherited from the
   // shared configuration) are added on top of the original mapping records.
   assert.deepEqual(
@@ -253,7 +254,7 @@ test("Step Plan CN uses official Credit pools and CNY list prices", () => {
   assert.equal(max37.monthly_yi, 429.415);
   assert.equal(accessLine(mini35), "StepFun");
 });
-test("Devin Pro SWE-2 is a standing unmetered $0 point that joins and leads the TB4 frontier on a dedicated slot", () => {
+test("Devin Pro SWE-2 is a standing unmetered $0 point that joins and leads a board frontier on a dedicated slot", () => {
   const p = data.points.find((p) => p.id === "devin_pro::swe-2")!;
   assert.ok(p);
   assert.equal(p.real_usd_per_mtok, 0);
@@ -262,7 +263,26 @@ test("Devin Pro SWE-2 is a standing unmetered $0 point that joins and leads the 
   assert.equal(p.monthly_yi, null);
   assert.equal(p.channel, "Devin");
   assert.equal(accessLine(p), "Devin");
-  const rows = rowsFor(data, { ...defaultState(), board: "terminal_bench_4" });
+  // Upstream moved terminal_bench_4 from 4.0 to 4.1 (removing SWE-2's TB 4.0 vendor self-report).
+  // Verify the dedicated $0 Pareto slot using a cloned TB4 self-reported mapping for SWE-2.
+  const scored = structuredClone(data);
+  const cid = "terminal_bench_4:test-swe2";
+  scored.configurations.push({
+    configuration_id: cid, board: "terminal_bench_4", model: "swe-2", variant: "Devin - SWE-2",
+    score: 52.0, score_is_estimated: false, score_is_self_reported: true, agent_harness: "Devin",
+    reasoning_effort: null, service_mode: null, score_low: null, score_high: null,
+    mean_cost_usd_per_task: null, median_cost_usd_per_task: null,
+    source: "https://devin.ai/blog/devin-teams-plan", checked_at: "2026-11-12",
+  });
+  scored.mappings.push({
+    point_id: p.id, board: "terminal_bench_4", configuration_id: cid,
+    variant: "Devin - SWE-2", score: 52.0, score_is_estimated: false, score_is_self_reported: true,
+    agent_harness: "Devin", reasoning_effort: null, service_mode: null, score_low: null, score_high: null,
+    mean_cost_usd_per_task: null, median_cost_usd_per_task: null,
+    source: "https://devin.ai/blog/devin-teams-plan", mapping_kind: "agent_configuration_reference",
+    mapping_confidence: "low", mapping_note: "", quota_effort_matched: null,
+  });
+  const rows = rowsFor(scored, { ...defaultState(), board: "terminal_bench_4" });
   const gs = groups(rows);
   const zero = gs.find((g) => g.price === 0)!;
   assert.ok(zero, "unmetered group is plotted");

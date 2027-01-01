@@ -1,0 +1,78 @@
+{
+  "checkedAt": "2027-01-01",
+  "upstreamSync": {
+    "commit": "34940c553279c44061255efadd5c2e70ff21ec3c",
+    "committedAt": "2027-01-01T07:11:15Z",
+    "repository": "https://github.com/Fei2411/real-api-pricing",
+    "conventionsChange": {
+      "geminiTokenMix": {
+        "previous": { "cache": 0.9, "input": 0.095, "output": 0.005 },
+        "current": { "cache": 0.94, "input": 0.055, "output": 0.005 },
+        "evidence": "upstream/data/research/gemini-token-mix-round2-2026-11-27.json"
+      },
+      "geminiHeliumTokenMix": {
+        "current": { "cache": 0.9, "input": 0.095, "output": 0.005 },
+        "evidence": "upstream/data/research/local-samples-round7-2026-12-19.json"
+      }
+    }
+  },
+  "retiredInFavourOfUpstream": {
+    "archivedPointIdsRemoved": [
+      "claude_pro::claude-fable-5.2"
+    ],
+    "weeklySamplesAdoptedUpstream": [
+      "claude_pro::claude-sonnet-5.5",
+      "google_ai_pro_us::gemini-4-neon",
+      "google_ai_ultra_5x_us::gemini-4-neon",
+      "google_ai_ultra_20x_us::gemini-4-neon"
+    ],
+    "estimateEntriesRetired": [
+      "estimate:google-ai-pro:gemini-helium",
+      "estimate:google-ai-ultra-5x:gemini-helium",
+      "estimate:google-ai-ultra-20x:gemini-helium",
+      "estimate:chatgpt-plus:gpt-6.2-astra",
+      "estimate:chatgpt-pro-10x:gpt-6.2-astra",
+      "estimate:chatgpt-pro-20x:gpt-6.2-astra",
+      "estimate:chatgpt-plus:gpt-6.3-astra",
+      "estimate:chatgpt-pro-10x:gpt-6.3-astra",
+      "estimate:chatgpt-pro-20x:gpt-6.3-astra",
+      "estimate:kimi-plus-cn:kimi-k3.1-pro",
+      "estimate:kimi-pro-cn:kimi-k3.1-pro",
+      "estimate:kimi-max-cn:kimi-k3.1-pro",
+      "estimate:kimi-ultra-cn:kimi-k3.1-pro",
+      "estimate:kimi-allegro-cn:kimi-k3.1-pro",
+      "estimate:kimi_allegretto_cn:kimi-k3.2-flash",
+      "estimate:kimi_plus_cn:kimi-k3.2-flash",
+      "estimate:kimi_pro_cn:kimi-k3.2-flash",
+      "estimate:kimi_max_cn:kimi-k3.2-flash",
+      "estimate:kimi_ultra_cn:kimi-k3.2-flash",
+      "estimate:kimi_allegro_cn:kimi-k3.2-flash",
+      "estimate:claude_pro:claude-opus-5.6",
+      "estimate:claude_pro:claude-sonnet-5.6",
+      "estimate:minimax-m-plan-go-cn:minimax-m4",
+      "estimate:minimax-m-plan-go-cn-annual:minimax-m4",
+      "estimate:minimax-m-plan-explore-cn:minimax-m4",
+      "estimate:minimax-m-plan-explore-cn-annual:minimax-m4",
+      "estimate:minimax-m-plan-build-cn:minimax-m4",
+      "estimate:minimax-m-plan-build-cn-annual:minimax-m4",
+      "estimate:minimax-m-plan-scale-cn:minimax-m4",
+      "estimate:minimax-m-plan-scale-cn-annual:minimax-m4"
+    ],
+    "notes": "Upstream commit 34940c553279 adopted direct maintainer/community measurements for Gemini Helium (aliased from upstream gemini-4-helium to canonical gemini-helium under its 90% geminiHelium workload), GPT-6.2/6.3 Astra on ChatGPT Plus/Pro 10x/Pro 20x, Claude Pro Opus/Sonnet 5.6, Kimi K3.1 Pro & K3.2 Flash across all CN plans, and MiniMax M Plan daytime/nighttime M4 tiers, and removed the superseded claude_pro::claude-fable-5.2 point. Remaining Google AI Hydrogen/Carbon estimates now inherit the updated 94%/5.5%/0.5% Gemini workload mix from their upstream Neon anchors."
+  },
+  "factoryMultiplierPromoExpiration": {
+    "checkedAt": "2027-01-01",
+    "source": "https://docs.factory.com/models.md",
+    "models": [
+      "gemini-3.8-flash",
+      "gemini-3.7-flash"
+    ],
+    "previousMultiplier": 0.3,
+    "currentMultiplier": 0.6,
+    "archivedUpstreamPoints": [
+      "droid_max::gemini-3.8-flash",
+      "droid_max::gemini-3.7-flash"
+    ],
+    "notes": "Factory removed the † promotional 0.3× multiplier for Gemini 3.8 Flash and Gemini 3.7 Flash on 2027-01-01 (coinciding with Google's 2× API price increase) and restored 0.6×. Archived the expired upstream 0.3× Droid Max points (134.72×10⁸ tokens/mo) and added 0.6× Factory multiplier estimates across Droid Pro, Droid Plus, and Droid Max (67.36×10⁸ tokens/mo on Max)."
+  }
+}

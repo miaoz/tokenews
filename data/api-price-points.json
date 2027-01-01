@@ -445,6 +445,24 @@
         "min": 0,
         "max": 4000000
       }
+    },
+    {
+      "model": "grok-5-beta",
+      "variant": "beta-short",
+      "inputBilling": "input-only",
+      "context": {
+        "min": 0,
+        "max": 255999
+      }
+    },
+    {
+      "model": "grok-5-beta",
+      "variant": "beta-long",
+      "inputBilling": "input-only",
+      "context": {
+        "min": 256000,
+        "max": 576000
+      }
     }
   ]
 }

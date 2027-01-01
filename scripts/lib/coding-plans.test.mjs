@@ -114,7 +114,7 @@ test('Checkpoint upgrades remove stale mappings while preserving unrelated and o
   const originalMappings=read('upstream/derived/benchmark-points.json');
   const source={...base,configurations:history,mappings:originalMappings};
   const merged=mergeCodingPlans(source,manifest);
-  const changed=new Set(['opencode_go::deepseek-v4.1-flash','command_code_goat::deepseek-v4.1-flash','command_code_goat::deepseek-v4.1-flash-fast']);
+  const changed=new Set(['opencode_go::deepseek-v4.1-flash','opencode_go::hy4-flash','command_code_goat::deepseek-v4.1-flash','command_code_goat::deepseek-v4.1-flash-fast']);
   for(const entry of manifest.retiredUpstream)changed.add(entry.id);
   assert.ok(originalMappings.some(m=>changed.has(m.point_id)));
   assert.ok(!merged.mappings.some(m=>changed.has(m.point_id)));

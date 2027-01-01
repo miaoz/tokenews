@@ -89,7 +89,7 @@ export type PriceComparison = {
   ratio: number | null;
   reason: "comparable" | "unmetered" | "workload" | "raw" | "invalid";
 };
-const NORMALIZED_WORKLOADS = new Set(["standard", "anthropic", "lowCache", "gemini", "cacheWrite"]);
+const NORMALIZED_WORKLOADS = new Set(["standard", "anthropic", "lowCache", "gemini", "geminiHelium", "cacheWrite"]);
 
 /** Compare recorded token costs only when both use the same known workload.
  * Two `measured` records may describe different token mixes, even on one plan.

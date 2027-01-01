@@ -1682,12 +1682,12 @@
       "source": "https://commandcode.ai/docs/plans/pro",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2,
-        "output": 10,
-        "cache": 0.1
+        "input": 4,
+        "output": 20,
+        "cache": 0.2
       },
       "monthlyCreditsUsd": 20,
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2027-01-01",
       "id": "command_code_pro::gemini-4-argon",
       "identityNote": {
         "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
@@ -2484,12 +2484,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2,
-        "output": 10,
-        "cache": 0.1
+        "input": 4,
+        "output": 20,
+        "cache": 0.2
       },
       "monthlyCreditsUsd": 100,
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2027-01-01",
       "id": "command_code_max_10::gemini-4-argon",
       "identityNote": {
         "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
@@ -3035,12 +3035,12 @@
       "source": "https://commandcode.ai/docs/plans/max",
       "identitySource": "https://commandcode.ai/changelog",
       "rates": {
-        "input": 2,
-        "output": 10,
-        "cache": 0.1
+        "input": 4,
+        "output": 20,
+        "cache": 0.2
       },
       "monthlyCreditsUsd": 200,
-      "checkedAt": "2026-11-04",
+      "checkedAt": "2027-01-01",
       "id": "command_code_max_20::gemini-4-argon",
       "identityNote": {
         "en": "The official release notes and current plan table confirm this named version; benchmark scores remain model references.",
@@ -4348,38 +4348,40 @@
       "plan": "opencode_go_plus",
       "model": "hy4",
       "endpoint": "hy4",
-      "source": "https://opencode.ai/v2/docs/console/go/",
+      "source": "https://opencode.ai/docs/console/go",
       "identitySource": "https://opencode.ai/inference/go/v1/models",
       "rates": {
         "input": 0.834,
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 240,
-      "checkedAt": "2026-11-22",
+      "monthlyCreditsUsd": 60,
+      "checkedAt": "2027-01-01",
       "id": "opencode_go_plus::hy4",
       "identityNote": {
-        "en": "Official OpenCode Go models API lists non-preview hy4 at $240/month on Go Plus ($0.834/$2.501/$0.042).",
-        "zh": "OpenCode Go 官方 models API 列出正式版 hy4 在 Go Plus 月额度 $240（$0.834/$2.501/$0.042）。"
+        "en": "Official OpenCode Go models API lists non-preview hy4 at $60/month on Go Plus ($0.834/$2.501/$0.042).",
+        "zh": "OpenCode Go 官方 models API 列出正式版 hy4 在 Go Plus 月额度 $60（$0.834/$2.501/$0.042）。",
+        "ja": "OpenCode Go 公式モデル API では正式版 hy4 の Go Plus 月間上限は $60（$0.834/$2.501/$0.042）です。"
       }
     },
     {
       "plan": "opencode_go_teams",
       "model": "hy4",
       "endpoint": "hy4",
-      "source": "https://opencode.ai/v2/docs/console/go/",
+      "source": "https://opencode.ai/docs/console/go",
       "identitySource": "https://opencode.ai/inference/go/v1/models",
       "rates": {
         "input": 0.834,
         "output": 2.501,
         "cache": 0.042
       },
-      "monthlyCreditsUsd": 65,
-      "checkedAt": "2026-11-22",
+      "monthlyCreditsUsd": 20,
+      "checkedAt": "2027-01-01",
       "id": "opencode_go_teams::hy4",
       "identityNote": {
-        "en": "Official OpenCode Go models API lists non-preview hy4 at $65/month per member on Go Teams.",
-        "zh": "OpenCode Go 官方 models API 列出正式版 hy4 在 Go Teams 每成员月额度 $65。"
+        "en": "Official OpenCode Go models API lists non-preview hy4 at $20/month per member on Go Teams.",
+        "zh": "OpenCode Go 官方 models API 列出正式版 hy4 在 Go Teams 每成员月额度 $20。",
+        "ja": "OpenCode Go 公式モデル API では正式版 hy4 の Go Teams 月間上限はメンバーあたり $20 です。"
       }
     },
     {
@@ -4886,7 +4888,10 @@
       "identityNote": {
         "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
         "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
-      }
+      },
+      "replaces": [
+        "opencode_go::glm-5.4"
+      ]
     },
     {
       "plan": "opencode_go_plus",
@@ -4943,7 +4948,10 @@
       "identityNote": {
         "en": "Official OpenCode Go models API and landing page list this model with matching monthly credits and three-part rates.",
         "zh": "OpenCode Go 官方 models API 与落地页同步列出该模型及对应月额度与三段费率。"
-      }
+      },
+      "replaces": [
+        "opencode_go::minimax-m4"
+      ]
     },
     {
       "plan": "opencode_go_plus",
@@ -5025,7 +5033,10 @@
         "en": "The plan table now explicitly lists a $1.25 cache write. The existing estimate already uses this rate.",
         "zh": "最新价表已明确缓存写入为每百万 1.25 美元，原有用量已按此价格折算。",
         "ja": "表に100万あたりキャッシュ書込1.25ドルと明記。従来の推計と同額。"
-      }
+      },
+      "replaces": [
+        "command_code_goat::ergo-1.0"
+      ]
     },
     {
       "plan": "command_code_pro",
@@ -5110,7 +5121,10 @@
       "identityNote": {
         "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
         "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
-      }
+      },
+      "replaces": [
+        "command_code_goat::glm-5.4"
+      ]
     },
     {
       "plan": "command_code_pro",
@@ -5205,7 +5219,10 @@
       "identityNote": {
         "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
         "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
-      }
+      },
+      "replaces": [
+        "command_code_goat::inkling-2-small"
+      ]
     },
     {
       "plan": "command_code_pro",
@@ -5300,7 +5317,10 @@
       "identityNote": {
         "en": "Command Code pricing-limits table and plan page confirm this model, rates, and monthly allowance.",
         "zh": "Command Code 定价限额表与套餐页核对确认该型号、费率及月信用额度。"
-      }
+      },
+      "replaces": [
+        "command_code_goat::minimax-m4"
+      ]
     },
     {
       "plan": "command_code_pro",
@@ -6906,12 +6926,12 @@
         "output": 7.5,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 40,
+      "monthlyCreditsUsd": 20,
       "replaces": [
         "command_code_goat::gemini-3.8-flash"
       ],
       "id": "command_code_goat::gemini-3.8-flash",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "command_code_goat",
@@ -7360,13 +7380,13 @@
         "cache": 0.15,
         "cacheWrite": 0.08334
       },
-      "monthlyCreditsUsd": 40,
+      "monthlyCreditsUsd": 20,
       "freshInputBilling": "cache-write",
       "replaces": [
         "command_code_goat::gemini-3.7-flash"
       ],
       "id": "command_code_goat::gemini-3.7-flash",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "command_code_goat",
@@ -7665,9 +7685,9 @@
         "output": 7.5,
         "cache": 0.15
       },
-      "monthlyCreditsUsd": 50,
+      "monthlyCreditsUsd": 30,
       "id": "command_code_pro::gemini-3.8-flash",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "command_code_pro",
@@ -8001,13 +8021,13 @@
         "ja": "基本料金と単一モデルの上限で計算。長文の割増料金と MOAT の追加購入分は除外。"
       },
       "rates": {
-        "input": 2,
-        "output": 10,
-        "cache": 0.1
+        "input": 4,
+        "output": 20,
+        "cache": 0.2
       },
       "monthlyCreditsUsd": 30,
       "id": "command_code_pro::gemini-4-carbon",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "command_code_pro",
@@ -8268,10 +8288,10 @@
         "cache": 0.15,
         "cacheWrite": 0.08334
       },
-      "monthlyCreditsUsd": 50,
+      "monthlyCreditsUsd": 30,
       "freshInputBilling": "cache-write",
       "id": "command_code_pro::gemini-3.7-flash",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "command_code_pro",
@@ -8571,46 +8591,6 @@
       },
       "monthlyCreditsUsd": 300,
       "id": "command_code_max_20::kimi-k2.7-code-highspeed",
-      "checkedAt": "2026-12-16"
-    },
-    {
-      "plan": "command_code_max_10",
-      "model": "kimi-k2.6",
-      "endpoint": "moonshotai/Kimi-K2.6",
-      "source": "https://commandcode.ai/docs/plans/max",
-      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
-      "identityNote": {
-        "en": "The plan's base rate and single-model cap apply here. Long-context surcharges and separate MOAT purchases are excluded.",
-        "zh": "按套餐基础费率及单模型上限折算，不含长上下文加价或 MOAT 另购用量。",
-        "ja": "基本料金と単一モデルの上限で計算。長文の割増料金と MOAT の追加購入分は除外。"
-      },
-      "rates": {
-        "input": 0.95,
-        "output": 4,
-        "cache": 0.16
-      },
-      "monthlyCreditsUsd": 150,
-      "id": "command_code_max_10::kimi-k2.6",
-      "checkedAt": "2026-12-16"
-    },
-    {
-      "plan": "command_code_max_20",
-      "model": "kimi-k2.6",
-      "endpoint": "moonshotai/Kimi-K2.6",
-      "source": "https://commandcode.ai/docs/plans/max",
-      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
-      "identityNote": {
-        "en": "The plan's base rate and single-model cap apply here. Long-context surcharges and separate MOAT purchases are excluded.",
-        "zh": "按套餐基础费率及单模型上限折算，不含长上下文加价或 MOAT 另购用量。",
-        "ja": "基本料金と単一モデルの上限で計算。長文の割増料金と MOAT の追加購入分は除外。"
-      },
-      "rates": {
-        "input": 0.95,
-        "output": 4,
-        "cache": 0.16
-      },
-      "monthlyCreditsUsd": 300,
-      "id": "command_code_max_20::kimi-k2.6",
       "checkedAt": "2026-12-16"
     },
     {
@@ -10309,13 +10289,13 @@
         "ja": "基本料金と単一モデルの上限で計算。長文の割増料金と MOAT の追加購入分は除外。"
       },
       "rates": {
-        "input": 2,
-        "output": 10,
-        "cache": 0.1
+        "input": 4,
+        "output": 20,
+        "cache": 0.2
       },
       "monthlyCreditsUsd": 150,
       "id": "command_code_max_10::gemini-4-carbon",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "command_code_max_20",
@@ -10329,13 +10309,13 @@
         "ja": "基本料金と単一モデルの上限で計算。長文の割増料金と MOAT の追加購入分は除外。"
       },
       "rates": {
-        "input": 2,
-        "output": 10,
-        "cache": 0.1
+        "input": 4,
+        "output": 20,
+        "cache": 0.2
       },
       "monthlyCreditsUsd": 300,
       "id": "command_code_max_20::gemini-4-carbon",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "command_code_max_10",
@@ -11352,15 +11332,15 @@
       },
       "freshInputBilling": "cache-write",
       "identityNote": {
-        "en": "Go catalog monthly allowance. All context bands share it. Timed writes use the shortest published cache duration.",
-        "zh": "按 Go 官方目录月额度计算，上下文分档共用额度。有多档缓存写入时按最短时长计价。",
-        "ja": "Go 公開月枠を使用。入力長別の料金は同じ枠を消費。時間別の書込料金は最短時間を採用。"
+        "en": "OpenCode flags regional restrictions for GPT-6 Luna. Go catalog monthly allowance; all context bands share it. Timed writes use the shortest published cache duration.",
+        "zh": "OpenCode 已将 GPT-6 Luna 标记为有地区限制。按 Go 官方目录月额度计算，上下文分档共用额度；有多档缓存写入时按最短时长计价。",
+        "ja": "OpenCode では GPT-6 Luna に地域制限があります。Go 公開月枠を使用し、入力長別の料金は同じ枠を消費します。時間別の書込料金は最短時間を採用。"
       },
       "replaces": [
         "opencode_go::gpt-6-luna"
       ],
       "id": "opencode_go::gpt-6-luna",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "opencode_go",
@@ -11382,12 +11362,12 @@
       },
       "freshInputBilling": "cache-write",
       "identityNote": {
-        "en": "Go catalog monthly allowance. All context bands share it. Timed writes use the shortest published cache duration.",
-        "zh": "按 Go 官方目录月额度计算，上下文分档共用额度。有多档缓存写入时按最短时长计价。",
-        "ja": "Go 公開月枠を使用。入力長別の料金は同じ枠を消費。時間別の書込料金は最短時間を採用。"
+        "en": "OpenCode flags regional restrictions for GPT-6 Luna. Go catalog monthly allowance; all context bands share it. Timed writes use the shortest published cache duration.",
+        "zh": "OpenCode 已将 GPT-6 Luna 标记为有地区限制。按 Go 官方目录月额度计算，上下文分档共用额度；有多档缓存写入时按最短时长计价。",
+        "ja": "OpenCode では GPT-6 Luna に地域制限があります。Go 公開月枠を使用し、入力長別の料金は同じ枠を消費します。時間別の書込料金は最短時間を採用。"
       },
       "id": "opencode_go::gpt-6-luna::long-context",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "opencode_go_plus",
@@ -11409,12 +11389,12 @@
       },
       "freshInputBilling": "cache-write",
       "identityNote": {
-        "en": "Go catalog monthly allowance. All context bands share it. Timed writes use the shortest published cache duration.",
-        "zh": "按 Go 官方目录月额度计算，上下文分档共用额度。有多档缓存写入时按最短时长计价。",
-        "ja": "Go 公開月枠を使用。入力長別の料金は同じ枠を消費。時間別の書込料金は最短時間を採用。"
+        "en": "OpenCode flags regional restrictions for GPT-6 Luna. Go catalog monthly allowance; all context bands share it. Timed writes use the shortest published cache duration.",
+        "zh": "OpenCode 已将 GPT-6 Luna 标记为有地区限制。按 Go 官方目录月额度计算，上下文分档共用额度；有多档缓存写入时按最短时长计价。",
+        "ja": "OpenCode では GPT-6 Luna に地域制限があります。Go 公開月枠を使用し、入力長別の料金は同じ枠を消費します。時間別の書込料金は最短時間を採用。"
       },
       "id": "opencode_go_plus::gpt-6-luna",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "opencode_go_plus",
@@ -11436,12 +11416,12 @@
       },
       "freshInputBilling": "cache-write",
       "identityNote": {
-        "en": "Go catalog monthly allowance. All context bands share it. Timed writes use the shortest published cache duration.",
-        "zh": "按 Go 官方目录月额度计算，上下文分档共用额度。有多档缓存写入时按最短时长计价。",
-        "ja": "Go 公開月枠を使用。入力長別の料金は同じ枠を消費。時間別の書込料金は最短時間を採用。"
+        "en": "OpenCode flags regional restrictions for GPT-6 Luna. Go catalog monthly allowance; all context bands share it. Timed writes use the shortest published cache duration.",
+        "zh": "OpenCode 已将 GPT-6 Luna 标记为有地区限制。按 Go 官方目录月额度计算，上下文分档共用额度；有多档缓存写入时按最短时长计价。",
+        "ja": "OpenCode では GPT-6 Luna に地域制限があります。Go 公開月枠を使用し、入力長別の料金は同じ枠を消費します。時間別の書込料金は最短時間を採用。"
       },
       "id": "opencode_go_plus::gpt-6-luna::long-context",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "opencode_go_teams",
@@ -11463,12 +11443,12 @@
       },
       "freshInputBilling": "cache-write",
       "identityNote": {
-        "en": "Go catalog monthly allowance. All context bands share it. Timed writes use the shortest published cache duration.",
-        "zh": "按 Go 官方目录月额度计算，上下文分档共用额度。有多档缓存写入时按最短时长计价。",
-        "ja": "Go 公開月枠を使用。入力長別の料金は同じ枠を消費。時間別の書込料金は最短時間を採用。"
+        "en": "OpenCode flags regional restrictions for GPT-6 Luna. Go catalog monthly allowance; all context bands share it. Timed writes use the shortest published cache duration.",
+        "zh": "OpenCode 已将 GPT-6 Luna 标记为有地区限制。按 Go 官方目录月额度计算，上下文分档共用额度；有多档缓存写入时按最短时长计价。",
+        "ja": "OpenCode では GPT-6 Luna に地域制限があります。Go 公開月枠を使用し、入力長別の料金は同じ枠を消費します。時間別の書込料金は最短時間を採用。"
       },
       "id": "opencode_go_teams::gpt-6-luna",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "opencode_go_teams",
@@ -11490,12 +11470,12 @@
       },
       "freshInputBilling": "cache-write",
       "identityNote": {
-        "en": "Go catalog monthly allowance. All context bands share it. Timed writes use the shortest published cache duration.",
-        "zh": "按 Go 官方目录月额度计算，上下文分档共用额度。有多档缓存写入时按最短时长计价。",
-        "ja": "Go 公開月枠を使用。入力長別の料金は同じ枠を消費。時間別の書込料金は最短時間を採用。"
+        "en": "OpenCode flags regional restrictions for GPT-6 Luna. Go catalog monthly allowance; all context bands share it. Timed writes use the shortest published cache duration.",
+        "zh": "OpenCode 已将 GPT-6 Luna 标记为有地区限制。按 Go 官方目录月额度计算，上下文分档共用额度；有多档缓存写入时按最短时长计价。",
+        "ja": "OpenCode では GPT-6 Luna に地域制限があります。Go 公開月枠を使用し、入力長別の料金は同じ枠を消費します。時間別の書込料金は最短時間を採用。"
       },
       "id": "opencode_go_teams::gpt-6-luna::long-context",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "opencode_go",
@@ -12055,7 +12035,7 @@
       "endpoint": "hy4",
       "source": "https://opencode.ai/docs/console/go",
       "identitySource": "https://opencode.ai/inference/go/v1/models",
-      "monthlyCreditsUsd": 60,
+      "monthlyCreditsUsd": 15,
       "rates": {
         "input": 0.834,
         "cache": 0.042,
@@ -12070,7 +12050,7 @@
         "opencode_go::hy4"
       ],
       "id": "opencode_go::hy4",
-      "checkedAt": "2026-12-16"
+      "checkedAt": "2027-01-01"
     },
     {
       "plan": "opencode_go",
@@ -13777,159 +13757,6 @@
     },
     {
       "plan": "opencode_go",
-      "model": "glm-5.3",
-      "endpoint": "glm-5.3-fast",
-      "checkedAt": "2026-12-22",
-      "source": "https://opencode.ai/inference/go/v1/models",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
-      "identityNote": {
-        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
-        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
-        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
-      },
-      "rates": {
-        "input": 2.8,
-        "output": 8.8,
-        "cache": 0.52
-      },
-      "monthlyCreditsUsd": 20,
-      "id": "opencode_go::glm-5.3-fast",
-      "scope": {
-        "en": "Fast",
-        "zh": "Fast 加速",
-        "ja": "Fast"
-      }
-    },
-    {
-      "plan": "opencode_go",
-      "model": "kimi-k3.1-pro",
-      "endpoint": "kimi-k3.1-pro-fast",
-      "checkedAt": "2026-12-22",
-      "source": "https://opencode.ai/inference/go/v1/models",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
-      "identityNote": {
-        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
-        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
-        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
-      },
-      "rates": {
-        "input": 4,
-        "output": 20,
-        "cache": 0.4,
-        "cacheWrite": 4
-      },
-      "monthlyCreditsUsd": 20,
-      "id": "opencode_go::kimi-k3.1-pro-fast",
-      "scope": {
-        "en": "Fast",
-        "zh": "Fast 加速",
-        "ja": "Fast"
-      }
-    },
-    {
-      "plan": "opencode_go_plus",
-      "model": "glm-5.3",
-      "endpoint": "glm-5.3-fast",
-      "checkedAt": "2026-12-22",
-      "source": "https://opencode.ai/inference/go/v1/models",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
-      "identityNote": {
-        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
-        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
-        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
-      },
-      "rates": {
-        "input": 2.8,
-        "output": 8.8,
-        "cache": 0.52
-      },
-      "monthlyCreditsUsd": 80,
-      "id": "opencode_go_plus::glm-5.3-fast",
-      "scope": {
-        "en": "Fast",
-        "zh": "Fast 加速",
-        "ja": "Fast"
-      }
-    },
-    {
-      "plan": "opencode_go_plus",
-      "model": "kimi-k3.1-pro",
-      "endpoint": "kimi-k3.1-pro-fast",
-      "checkedAt": "2026-12-22",
-      "source": "https://opencode.ai/inference/go/v1/models",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
-      "identityNote": {
-        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
-        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
-        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
-      },
-      "rates": {
-        "input": 4,
-        "output": 20,
-        "cache": 0.4,
-        "cacheWrite": 4
-      },
-      "monthlyCreditsUsd": 80,
-      "id": "opencode_go_plus::kimi-k3.1-pro-fast",
-      "scope": {
-        "en": "Fast",
-        "zh": "Fast 加速",
-        "ja": "Fast"
-      }
-    },
-    {
-      "plan": "opencode_go_teams",
-      "model": "glm-5.3",
-      "endpoint": "glm-5.3-fast",
-      "checkedAt": "2026-12-22",
-      "source": "https://opencode.ai/inference/go/v1/models",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
-      "identityNote": {
-        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
-        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
-        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
-      },
-      "rates": {
-        "input": 2.8,
-        "output": 8.8,
-        "cache": 0.52
-      },
-      "monthlyCreditsUsd": 25,
-      "id": "opencode_go_teams::glm-5.3-fast",
-      "scope": {
-        "en": "Fast",
-        "zh": "Fast 加速",
-        "ja": "Fast"
-      }
-    },
-    {
-      "plan": "opencode_go_teams",
-      "model": "kimi-k3.1-pro",
-      "endpoint": "kimi-k3.1-pro-fast",
-      "checkedAt": "2026-12-22",
-      "source": "https://opencode.ai/inference/go/v1/models",
-      "identitySource": "https://opencode.ai/inference/go/v1/models",
-      "identityNote": {
-        "en": "OpenCode lists the same canonical model for Fast and standard. Scores describe the base model. This Fast endpoint has its own rates and cap.",
-        "zh": "OpenCode 目录中 Fast 与标准端点指向相同模型。成绩仅供基础模型参考，Fast 费率和限额单列。",
-        "ja": "Fast と標準版のモデル ID は同一。評価は基本モデルの参考値で、Fast の単価と枠は別に表示。"
-      },
-      "rates": {
-        "input": 4,
-        "output": 20,
-        "cache": 0.4,
-        "cacheWrite": 4
-      },
-      "monthlyCreditsUsd": 25,
-      "id": "opencode_go_teams::kimi-k3.1-pro-fast",
-      "scope": {
-        "en": "Fast",
-        "zh": "Fast 加速",
-        "ja": "Fast"
-      }
-    },
-    {
-      "plan": "opencode_go",
       "model": "kimi-k3.2-flash",
       "endpoint": "kimi-k3.2-flash",
       "checkedAt": "2026-12-22",
@@ -13993,7 +13820,7 @@
       "plan": "opencode_go",
       "model": "subq-savant-1.4",
       "endpoint": "subq-savant-1.4",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-01",
       "source": "https://opencode.ai/inference/go/v1/models",
       "identitySource": "https://x.com/opencode/status/2135888736705753373",
       "identityNote": {
@@ -14006,14 +13833,14 @@
         "output": 0.5,
         "cache": 0.01
       },
-      "monthlyCreditsUsd": 30
+      "monthlyCreditsUsd": 60
     },
     {
       "id": "opencode_go_plus::subq-savant-1.4",
       "plan": "opencode_go_plus",
       "model": "subq-savant-1.4",
       "endpoint": "subq-savant-1.4",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-01",
       "source": "https://opencode.ai/inference/go/v1/models",
       "identitySource": "https://x.com/opencode/status/2135888736705753373",
       "identityNote": {
@@ -14026,14 +13853,14 @@
         "output": 0.5,
         "cache": 0.01
       },
-      "monthlyCreditsUsd": 120
+      "monthlyCreditsUsd": 240
     },
     {
       "id": "opencode_go_teams::subq-savant-1.4",
       "plan": "opencode_go_teams",
       "model": "subq-savant-1.4",
       "endpoint": "subq-savant-1.4",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-01",
       "source": "https://opencode.ai/inference/go/v1/models",
       "identitySource": "https://x.com/opencode/status/2135888736705753373",
       "identityNote": {
@@ -14046,14 +13873,14 @@
         "output": 0.5,
         "cache": 0.01
       },
-      "monthlyCreditsUsd": 35
+      "monthlyCreditsUsd": 65
     },
     {
       "id": "opencode_go::subq-savant-1.5",
       "plan": "opencode_go",
       "model": "subq-savant-1.5",
       "endpoint": "subq-savant-1.5",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-01",
       "source": "https://opencode.ai/inference/go/v1/models",
       "identitySource": "https://x.com/opencode/status/2135888736705753373",
       "identityNote": {
@@ -14066,14 +13893,14 @@
         "output": 0.5,
         "cache": 0.01
       },
-      "monthlyCreditsUsd": 30
+      "monthlyCreditsUsd": 60
     },
     {
       "id": "opencode_go_plus::subq-savant-1.5",
       "plan": "opencode_go_plus",
       "model": "subq-savant-1.5",
       "endpoint": "subq-savant-1.5",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-01",
       "source": "https://opencode.ai/inference/go/v1/models",
       "identitySource": "https://x.com/opencode/status/2135888736705753373",
       "identityNote": {
@@ -14086,14 +13913,14 @@
         "output": 0.5,
         "cache": 0.01
       },
-      "monthlyCreditsUsd": 120
+      "monthlyCreditsUsd": 240
     },
     {
       "id": "opencode_go_teams::subq-savant-1.5",
       "plan": "opencode_go_teams",
       "model": "subq-savant-1.5",
       "endpoint": "subq-savant-1.5",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-01",
       "source": "https://opencode.ai/inference/go/v1/models",
       "identitySource": "https://x.com/opencode/status/2135888736705753373",
       "identityNote": {
@@ -14106,7 +13933,7 @@
         "output": 0.5,
         "cache": 0.01
       },
-      "monthlyCreditsUsd": 35
+      "monthlyCreditsUsd": 65
     },
     {
       "id": "command_code_go::hy4.1-flash",
@@ -14540,6 +14367,191 @@
         "output": 0.63
       },
       "monthlyCreditsUsd": 1000
+    },
+    {
+      "id": "command_code_go::kimi-k3.2-flash",
+      "plan": "command_code_go",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "moonshotai/Kimi-K3.2-Flash",
+      "checkedAt": "2027-01-01",
+      "source": "https://commandcode.ai/docs/plans/go",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID moonshotai/Kimi-K3.2-Flash matches the Command Code Go plan table.",
+        "zh": "按 CLI 型号 moonshotai/Kimi-K3.2-Flash 与 Command Code Go 套餐价表核对。",
+        "ja": "CLI モデル ID moonshotai/Kimi-K3.2-Flash と Command Code Go プラン表を照合。"
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006,
+        "cacheWrite": 0.3
+      },
+      "monthlyCreditsUsd": 6
+    },
+    {
+      "id": "command_code_goat::kimi-k3.2-flash",
+      "plan": "command_code_goat",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "moonshotai/Kimi-K3.2-Flash",
+      "checkedAt": "2027-01-01",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID moonshotai/Kimi-K3.2-Flash matches the Command Code GOAT plan table. Monthly credits are the single-model ceiling.",
+        "zh": "按 CLI 型号 moonshotai/Kimi-K3.2-Flash 与 Command Code GOAT 套餐价表核对。月额度为单独使用该模型的上限。",
+        "ja": "CLI モデル ID moonshotai/Kimi-K3.2-Flash と Command Code GOAT プラン表を照合。月枠はこのモデル単独利用時の上限です。"
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006,
+        "cacheWrite": 0.3
+      },
+      "monthlyCreditsUsd": 15
+    },
+    {
+      "id": "command_code_pro::kimi-k3.2-flash",
+      "plan": "command_code_pro",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "moonshotai/Kimi-K3.2-Flash",
+      "checkedAt": "2027-01-01",
+      "source": "https://commandcode.ai/docs/plans/pro",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID moonshotai/Kimi-K3.2-Flash matches the Command Code Pro plan table. Monthly credits are the single-model ceiling.",
+        "zh": "按 CLI 型号 moonshotai/Kimi-K3.2-Flash 与 Command Code Pro 套餐价表核对。月额度为单独使用该模型的上限。",
+        "ja": "CLI モデル ID moonshotai/Kimi-K3.2-Flash と Command Code Pro プラン表を照合。月枠はこのモデル単独利用時の上限です。"
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006,
+        "cacheWrite": 0.3
+      },
+      "monthlyCreditsUsd": 25
+    },
+    {
+      "id": "command_code_max_10::kimi-k3.2-flash",
+      "plan": "command_code_max_10",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "moonshotai/Kimi-K3.2-Flash",
+      "checkedAt": "2027-01-01",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID moonshotai/Kimi-K3.2-Flash matches the Command Code Max 10× plan table.",
+        "zh": "按 CLI 型号 moonshotai/Kimi-K3.2-Flash 与 Command Code Max 10× 套餐价表核对。",
+        "ja": "CLI モデル ID moonshotai/Kimi-K3.2-Flash と Command Code Max 10× プラン表を照合。"
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006,
+        "cacheWrite": 0.3
+      },
+      "monthlyCreditsUsd": 150
+    },
+    {
+      "id": "command_code_max_20::kimi-k3.2-flash",
+      "plan": "command_code_max_20",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "moonshotai/Kimi-K3.2-Flash",
+      "checkedAt": "2027-01-01",
+      "source": "https://commandcode.ai/docs/plans/max",
+      "identitySource": "https://commandcode.ai/docs/reference/cli/models",
+      "identityNote": {
+        "en": "CLI model ID moonshotai/Kimi-K3.2-Flash matches the Command Code Max 20× plan table.",
+        "zh": "按 CLI 型号 moonshotai/Kimi-K3.2-Flash 与 Command Code Max 20× 套餐价表核对。",
+        "ja": "CLI モデル ID moonshotai/Kimi-K3.2-Flash と Command Code Max 20× プラン表を照合。"
+      },
+      "rates": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006,
+        "cacheWrite": 0.3
+      },
+      "monthlyCreditsUsd": 300
+    },
+    {
+      "id": "ollama_pro_credits::kimi-k3.2-flash",
+      "plan": "ollama_pro_credits",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "kimi-k3.2-flash",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/kimi-k3.2-flash",
+      "checkedAt": "2027-01-01",
+      "rates": {
+        "input": 0.3,
+        "cache": 0.006,
+        "output": 1.2
+      },
+      "monthlyCreditsUsd": 60,
+      "identityNote": {
+        "en": "Ollama lists Kimi K3.2 Flash at standard cloud rates ($0.30/$0.006/$1.20). This calculation assigns the shared monthly credits to this model alone.",
+        "zh": "Ollama 云端列出 Kimi K3.2 Flash 标准费率（$0.30/$0.006/$1.20），假定共享月额度全部用于该模型。",
+        "ja": "Ollama Cloud の通常料金（$0.30/$0.006/$1.20）で月間共有枠をこのモデルだけに使った場合。"
+      }
+    },
+    {
+      "id": "ollama_pro_credits_annual::kimi-k3.2-flash",
+      "plan": "ollama_pro_credits_annual",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "kimi-k3.2-flash",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/kimi-k3.2-flash",
+      "checkedAt": "2027-01-01",
+      "rates": {
+        "input": 0.3,
+        "cache": 0.006,
+        "output": 1.2
+      },
+      "monthlyCreditsUsd": 60,
+      "identityNote": {
+        "en": "Ollama lists Kimi K3.2 Flash at standard cloud rates ($0.30/$0.006/$1.20). This calculation assigns the shared monthly credits to this model alone.",
+        "zh": "Ollama 云端列出 Kimi K3.2 Flash 标准费率（$0.30/$0.006/$1.20），假定共享月额度全部用于该模型。",
+        "ja": "Ollama Cloud の通常料金（$0.30/$0.006/$1.20）で月間共有枠をこのモデルだけに使った場合。"
+      }
+    },
+    {
+      "id": "ollama_max_credits::kimi-k3.2-flash",
+      "plan": "ollama_max_credits",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "kimi-k3.2-flash",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/kimi-k3.2-flash",
+      "checkedAt": "2027-01-01",
+      "rates": {
+        "input": 0.3,
+        "cache": 0.006,
+        "output": 1.2
+      },
+      "monthlyCreditsUsd": 300,
+      "identityNote": {
+        "en": "Ollama lists Kimi K3.2 Flash at standard cloud rates ($0.30/$0.006/$1.20). This calculation assigns the shared monthly credits to this model alone.",
+        "zh": "Ollama 云端列出 Kimi K3.2 Flash 标准费率（$0.30/$0.006/$1.20），假定共享月额度全部用于该模型。",
+        "ja": "Ollama Cloud の通常料金（$0.30/$0.006/$1.20）で月間共有枠をこのモデルだけに使った場合。"
+      }
+    },
+    {
+      "id": "ollama_team_credits::kimi-k3.2-flash",
+      "plan": "ollama_team_credits",
+      "model": "kimi-k3.2-flash",
+      "endpoint": "kimi-k3.2-flash",
+      "source": "https://ollama.com/pricing",
+      "identitySource": "https://ollama.com/library/kimi-k3.2-flash",
+      "checkedAt": "2027-01-01",
+      "rates": {
+        "input": 0.3,
+        "cache": 0.006,
+        "output": 1.2
+      },
+      "monthlyCreditsUsd": 1000,
+      "identityNote": {
+        "en": "Ollama lists Kimi K3.2 Flash at standard cloud rates ($0.30/$0.006/$1.20). This calculation assigns the shared monthly credits to this model alone.",
+        "zh": "Ollama 云端列出 Kimi K3.2 Flash 标准费率（$0.30/$0.006/$1.20），假定共享月额度全部用于该模型。",
+        "ja": "Ollama Cloud の通常料金（$0.30/$0.006/$1.20）で月間共有枠をこのモデルだけに使った場合。"
+      }
     }
   ],
   "legacyPlanIds": [
@@ -15539,6 +15551,49 @@
         "zh": "OpenCode API 的标准、Fast 和 Ultra Fast 三个端点均已切换至 1214 版本。付费 Go 的额度单列。",
         "ja": "OpenCode API の標準・Fast・Ultra Fast はいずれも 1214 版です。Go の利用枠は別に掲載しています。"
       }
+    },
+    {
+      "channel": "Cursor",
+      "models": [
+        "grok-5-beta"
+      ],
+      "status": "available",
+      "checkedAt": "2027-01-01",
+      "source": "https://cursor.com/docs/models-and-pricing",
+      "note": {
+        "en": "Grok Build (Cursor) lists Grok 5 Beta ($1/$0.10/$3) and Grok 5 Beta 576k ($2/$0.20/$6) with 50% promotional beta rates for accounts with limited beta access. Shared weekly pools under The X Subscription do not publish a fixed dollar credit denominator.",
+        "zh": "Grok Build（Cursor）已收录 Grok 5 Beta（$1/$0.10/$3）及 576k 长上下文档（$2/$0.20/$6），含 Beta 五折优惠且仅限具备 Beta 权限的账号；The X Subscription 共享周池未公布固定美元额度，不换算为月 token 点。",
+        "ja": "Grok Build（Cursor）は限定ベータ対象アカウント向けに Grok 5 Beta（$1/$0.10/$3）および 576k 区分（$2/$0.20/$6、ベータ50%割引込み）を掲載していますが、共有週次プールの固定ドル枠は未公表のためプロットしません。"
+      }
+    },
+    {
+      "channel": "Command Code",
+      "models": [
+        "subq-snap-1.3"
+      ],
+      "status": "available",
+      "checkedAt": "2027-01-01",
+      "source": "https://commandcode.ai/docs/plans/goat",
+      "note": {
+        "en": "Command Code added SubQ Snap 1.3 as a headless (cmd -p) and API decision model ($0.02 input / $0.00 output / $0.02 cache read). Decision models are excluded from standard chat token quota plots.",
+        "zh": "Command Code 已上线 SubQ Snap 1.3 决策模型，仅限无头模式（cmd -p）与 API 调用（输入 $0.02 / 输出免费 / 缓存读 $0.02）。决策模型不纳入常规聊天 token 额度图表。",
+        "ja": "Command Code は SubQ Snap 1.3 をヘッドレス（cmd -p）および API 専用の決定モデルとして追加しました（入力 $0.02 / 出力無料 / キャッシュ読込 $0.02）。決定モデルは通常のチャットトークン上限プロット対象外です。"
+      }
+    },
+    {
+      "channel": "Factory",
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3.7-flash"
+      ],
+      "status": "available",
+      "checkedAt": "2027-01-01",
+      "source": "https://docs.factory.com/models.md",
+      "note": {
+        "en": "Factory ended the 0.3× promotional multiplier (†) on 2027-01-01 and restored 0.6× for Gemini 3.8 Flash and Gemini 3.7 Flash (default high). Subscription estimates updated to 0.6× across Droid Pro, Plus, and Max.",
+        "zh": "Factory 于 2027-01-01 结束 0.3× 促销倍率（†），Gemini 3.8 Flash 与 Gemini 3.7 Flash 恢复为 0.6×（默认 High）。Droid Pro/Plus/Max 估算已更新为 0.6×。",
+        "ja": "Factory は 2027-01-01 に 0.3倍のプロモーション倍率（†）を終了し、Gemini 3.8 Flash と Gemini 3.7 Flash を 0.6倍（標準 High）へ戻しました。Droid Pro/Plus/Max の推計を 0.6倍に更新済みです。"
+      }
     }
   ],
   "evidenceFiles": [
@@ -15560,19 +15615,13 @@
     "evidence-2026-12-19.json",
     "evidence-2026-12-22.json",
     "evidence-2026-12-24.json",
-    "evidence-2026-12-27.json"
+    "evidence-2026-12-27.json",
+    "evidence-2027-01-01.json"
   ],
   "retiredUpstream": [
     {
       "id": "opencode_go::muse-spark-1.3-contributor",
       "model": "muse-spark-1.3-contributor",
-      "expectedDate": "2026-09-30",
-      "checkedAt": "2026-12-16",
-      "source": "https://opencode.ai/inference/go/v1/models"
-    },
-    {
-      "id": "opencode_go::hy4-preview",
-      "model": "hy4-preview",
       "expectedDate": "2026-09-30",
       "checkedAt": "2026-12-16",
       "source": "https://opencode.ai/inference/go/v1/models"
@@ -15594,13 +15643,6 @@
     {
       "id": "opencode_go::muse-spark-1.2-contributor",
       "model": "muse-spark-1.2-contributor",
-      "expectedDate": "2026-09-30",
-      "checkedAt": "2026-12-16",
-      "source": "https://opencode.ai/inference/go/v1/models"
-    },
-    {
-      "id": "opencode_go::hy3",
-      "model": "hy3",
       "expectedDate": "2026-09-30",
       "checkedAt": "2026-12-16",
       "source": "https://opencode.ai/inference/go/v1/models"
@@ -15631,6 +15673,13 @@
       "model": "muse-spark-1.2-contributor",
       "expectedDate": "2026-09-30",
       "checkedAt": "2026-12-16",
+      "source": "https://commandcode.ai/docs/reference/cli/models"
+    },
+    {
+      "id": "command_code_goat::kimi-k2.6",
+      "model": "kimi-k2.6",
+      "expectedDate": "2026-09-30",
+      "checkedAt": "2027-01-01",
       "source": "https://commandcode.ai/docs/reference/cli/models"
     }
   ]

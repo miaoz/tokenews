@@ -8,9 +8,16 @@
       "url": "https://artificialanalysis.ai/leaderboards/models"
     },
     {
+      "board": "aa_omniscience",
+      "adapter": "aa-omniscience",
+      "baselineVersion": "1.1",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "auditOnly": true
+    },
+    {
       "board": "terminal_bench_4",
       "adapter": "terminal",
-      "baselineVersion": "4.0",
+      "baselineVersion": "4.1",
       "url": "https://www.tbench.ai/"
     },
     {
@@ -18,6 +25,20 @@
       "adapter": "aa-terminal",
       "baselineVersion": "4.1",
       "url": "https://artificialanalysis.ai/leaderboards/models"
+    },
+    {
+      "board": "aa_frontiercode_2",
+      "adapter": "aa-frontiercode",
+      "baselineVersion": "2.0",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "auditOnly": true
+    },
+    {
+      "board": "frontier_cs_2",
+      "adapter": "frontier-cs",
+      "baselineVersion": null,
+      "url": "https://frontier-cs.org/",
+      "auditOnly": true
     },
     {
       "board": "arena_code",
@@ -40,12 +61,6 @@
       "url": "https://artificialanalysis.ai/agents/coding-agents"
     },
     {
-      "board": "open_design_arena",
-      "adapter": "design",
-      "baselineVersion": null,
-      "url": "https://open-design.ai/zh/llm-arena-for-design/"
-    },
-    {
       "board": "deepswe_1_1",
       "adapter": "deepswe",
       "baselineVersion": "1.1",
@@ -57,9 +72,16 @@
   "aliases": {
     "MiMo 2.6 Flash": "mimo-v2.6-flash",
     "Hunyuan H4 Preview": "hy4-preview",
-    "GLM-5.3 Flash-X": "glm-5.3-flashx"
+    "GLM-5.3 Flash-X": "glm-5.3-flashx",
+    "Muse Wonder 1.0": "muse-wonder"
   },
   "publicationOnly": [
+    {
+      "board": "open_design_arena",
+      "adapter": "design",
+      "baselineVersion": null,
+      "url": "https://open-design.ai/zh/llm-arena-for-design/"
+    },
     {
       "board": "vals_vibe_code",
       "adapter": "vals",

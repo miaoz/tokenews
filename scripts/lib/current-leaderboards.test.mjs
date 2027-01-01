@@ -156,7 +156,7 @@ test('reused AA release slugs require exact reviewed release names and never cro
  assert.equal(rows[0].model,'ling-3.1-flash');assert.equal(rows[1].model,'ling-3.1-flash-1019');
  assert.equal(rows[2].model,null);assert.equal(rows[2].exclusion,'identity-review-required');
  const current=snapshot.sources.find(s=>s.board==='aa_terminal_bench_4');
- assert.equal(current.rows.find(r=>r.label==='Ling 3.2 Flash').model,'ling-3.2-flash');
+ assert.equal(current.rows.find(r=>r.label==='Ling 3.3 Flash').model,'ling-3.3-flash');
  const oldLing=current.rows.find(r=>r.label==='Ling 3.1 Flash');
  if(oldLing)assert.equal(oldLing.model,'ling-3.1-flash');
 });

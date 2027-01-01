@@ -63,9 +63,17 @@ test("The explicit default wins over a cheaper tier, cache prices are exact, and
 
 test("Uncovered models retain upstream references, and genuinely missing models stay missing", () => {
   const without = { ...data, apiPrices: undefined };
-  assert.equal(apiPriceReference(without, "gpt-6-astra"), null);
+  assert.equal(apiPriceReference(without, "claude-fable-5.1"), null);
   assert.equal(apiPriceReference(data, "claude-opus-4.8")!.origin, "upstream");
   assert.equal(apiPriceReference(data, "not-a-model"), null);
+  const flash2026 = apiPriceReference(data, "gemini-3.8-flash", "2026-12-31")!;
+  const flash2027 = apiPriceReference(data, "gemini-3.8-flash", "2027-01-01")!;
+  assert.equal(flash2026.variant.rates.input, 0.75);
+  assert.equal(flash2027.variant.rates.input, 1.5);
+  assert.equal(flash2027.variant.rates.output, 7.5);
+  const grok5 = apiPriceReference(data, "grok-5-beta", "2027-01-01")!;
+  assert.equal(grok5.origin, "maintained");
+  assert.deepEqual(grok5.variant.rates, { input: 1, cachedInput: 0.1, output: 3 });
   for (const pair of COMPARISON_PAIRS) for (const model of pair)
     assert.ok(apiPriceReference(data, model), `${model} in a curated comparison needs an API reference`);
 });

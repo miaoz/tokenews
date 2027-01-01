@@ -20418,5 +20418,684 @@
     "reviewedAt": "2026-12-27T13:36:08.620Z",
     "reason": "OpenCode confirmed all three DeepSeek V4.1 Flash API speed tiers use checkpoint 1214.",
     "category": "identity"
+  },
+  {
+    "id": "7cbea55b026556f3f2098c7143434c0fe74a90aa2b0cdfee4a6366b79f642c77",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "OpenCode Go catalog now flags limited_regions=true for GPT-6 Luna while keeping rates and $15/$60/$20 monthly caps unchanged. Updated all six GPT-6 Luna plan notes.",
+    "category": "access"
+  },
+  {
+    "id": "525876b6356d9353bbf851d0f1908786553dd961064c7cb40c7c46216102132f",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "262043061828277c423f1323a16b71fc43cd83d62f58c5c769608074abbc239f",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "7f0b13e107ce4850740348c1a423fad49a9232bb7adf11852db58b1fc7b48d7e",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "30145dde3be342158561bcb626fe553c82111bae574831fe547e3bc0e2231d09",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Updated older-models list on plan page reflecting the removal of Kimi K2.6; no rate or cap change for the remaining listed older models.",
+    "category": "removed"
+  },
+  {
+    "id": "3d766b0158dc356e817758dab2f05fc5635b5025983952b618436fa88456bf4d",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code removed moonshotai/Kimi-K2.6 from Go, GOAT, Pro, Max, and the CLI models catalog. Removed Max entries and added upstream command_code_goat::kimi-k2.6 to retiredUpstream.",
+    "category": "removed"
+  },
+  {
+    "id": "e8fd1a77546c0f79c67b2936455f77b92821baab4f4f1c4bfed17967641857ba",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "1be1b42589588e47d1bf9fd9b7a22efdf3edd1d0c4c5b83b1716b4003843efe1",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "3947307b04d18c495eb0c5b133beaa017bcb34d5e61f3f89669715724a37c493",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "8456a5085dc9a3bfac44d07dab4f28332222e8d6a1d7f36417142436960af5ad",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "5f7125f0b9b1da04388fe8d9a395c74c3a23fb87b969f64f31459ef9d01e51fc",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code confirmed Gemini 3.8 Flash boosted monthly credits ($40 GOAT / $50 Pro) ended through Dec 31st, reverting to $20 GOAT / $30 Pro on 2027-01-01. Updated GOAT and Pro entries.",
+    "category": "limits"
+  },
+  {
+    "id": "451d308c6d99f12542ca7a389179474f35db01261de60fb0d6e651952d780a7d",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Updated new-open-models note reflecting Kimi K3.2 Flash starting at $15 on GOAT / $25 on Pro. Already captured in the new Kimi K3.2 Flash plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "e2cb3136135a307c36d7601039d3f98fcb462e9f8b73d6b619eb22a8d9e4eb14",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "3f8c92a8cdf6b137ab6c8706dcd29075e2b9488d64cd1a87353f06289afe748e",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "0aeeaa9df767c6d79d7ed762515250cd5b59beccc5fe417608beaf7328d509bc",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code confirmed Gemini 3.7 Flash boosted monthly credits ($40 GOAT / $50 Pro) ended through Dec 31st, reverting to $20 GOAT / $30 Pro on 2027-01-01. Updated GOAT and Pro entries.",
+    "category": "limits"
+  },
+  {
+    "id": "24231c27d5401d446f91656caf36af37b6d75bf7212bdd259262d2b5221d01da",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Updated older-models list on plan page reflecting the removal of Kimi K2.6; no rate or cap change for the remaining listed older models.",
+    "category": "removed"
+  },
+  {
+    "id": "834bd428993051fd7cb527900dbe2a9f967da7105928142a1b61137ecac8a7e3",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code removed moonshotai/Kimi-K2.6 from Go, GOAT, Pro, Max, and the CLI models catalog. Removed Max entries and added upstream command_code_goat::kimi-k2.6 to retiredUpstream.",
+    "category": "removed"
+  },
+  {
+    "id": "51ec0403823d8b39ecf5e7aa3a7197bf612f90e287172a9358a33c231ee8d62b",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "6dbe1ba4527ff0422f5707f0d92c4c8b6c4a7be6798916fc16b4e08500b40f32",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "6fb07dcdac438ca419b4d7511d3d920e5076e43f0925033e94c22e969c7421ef",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "53cae81ba07ee9c35969e4d819fc7340b24c1614dfa04e2d9f518a1712540fcd",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "f2aafeb215cf1ccfe0bbbcac9a5aeb490ca705552bc13aceec58c4a5a0851a0c",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code confirmed Gemini 3.8 Flash boosted monthly credits ($40 GOAT / $50 Pro) ended through Dec 31st, reverting to $20 GOAT / $30 Pro on 2027-01-01. Updated GOAT and Pro entries.",
+    "category": "limits"
+  },
+  {
+    "id": "406896bfd4aa32e41d43cbc0705055e1473c15839812d96fad79def6b4521dd0",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Updated new-open-models note reflecting Kimi K3.2 Flash starting at $15 on GOAT / $25 on Pro. Already captured in the new Kimi K3.2 Flash plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "4c95b3b75127205fd37a4ea1855ba17f44ea85f034ccc162990188b38994cabb",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "9f617a59d33d85a23405c892a44fe633202a9d3d8d2e8adb1cabb37f7d6e0297",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "6c0ddd1b950d582a5183a6836a8fb38712a105563c4d026949f48882bd141743",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code confirmed Gemini 3.7 Flash boosted monthly credits ($40 GOAT / $50 Pro) ended through Dec 31st, reverting to $20 GOAT / $30 Pro on 2027-01-01. Updated GOAT and Pro entries.",
+    "category": "limits"
+  },
+  {
+    "id": "be551308031fbb414af76b8e1235d781a8227a536ff3b66e08202f068167ab40",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Updated older-models list on plan page reflecting the removal of Kimi K2.6; no rate or cap change for the remaining listed older models.",
+    "category": "removed"
+  },
+  {
+    "id": "6a5027b319276cd7ca154845a8945d04ea0b0411697072a479406c9bf4454a62",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code removed moonshotai/Kimi-K2.6 from Go, GOAT, Pro, Max, and the CLI models catalog. Removed Max entries and added upstream command_code_goat::kimi-k2.6 to retiredUpstream.",
+    "category": "removed"
+  },
+  {
+    "id": "78baf235775e736523bfdb932a71e7795c969499c9248a6b6e7d8fd92423c3ba",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "57765c4a469d207d640844b76e945b5bbce9784b1bca8aea0506df18b339c5e5",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "86c8b0386ec36d2daf1e305a4d6ab12896a5d134579e54a2ec8e4b859ed76f00",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "47aa0fe7b8d0885181372554e725487abd47af82549d44754e322c532e61eeae",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "1e9b8792598c89b78eec68bdcbe01c5c30cc6b2f4fecad8ba7039f1cc7a10898",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code removed moonshotai/Kimi-K2.6 from Go, GOAT, Pro, Max, and the CLI models catalog. Removed Max entries and added upstream command_code_goat::kimi-k2.6 to retiredUpstream.",
+    "category": "removed"
+  },
+  {
+    "id": "6d46645da23f45a5ed6b2f6e8f9245e3d633ca2ddd3939f06a1a6759b35f1a01",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code removed moonshotai/Kimi-K2.6 from Go, GOAT, Pro, Max, and the CLI models catalog. Removed Max entries and added upstream command_code_goat::kimi-k2.6 to retiredUpstream.",
+    "category": "removed"
+  },
+  {
+    "id": "f01a13994d472aeeec682d2e6a2dd98f1dcbac701b60118018f1c760035282a4",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code added moonshotai/Kimi-K3.2-Flash across Go ($6), GOAT ($15), Pro ($25), Max 10× ($150), and Max 20× ($300) at $0.30/$1.20/$0.006/$0.30 cache write. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "122073dd81fb28fef92537b06bb0c65ee8c94f7c4f165ce70f0ade4f33415367",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code removed moonshotai/Kimi-K2.6 from Go, GOAT, Pro, Max, and the CLI models catalog. Removed Max entries and added upstream command_code_goat::kimi-k2.6 to retiredUpstream.",
+    "category": "removed"
+  },
+  {
+    "id": "41b07140431358ad1c91b20cb43a71d49949ebb4aa7fc2548ff536f29ec28f0b",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Pricing & Limits overview added Kimi K3.2 Flash ($0.30/$1.20/$0.006/$0.30). Covered by the five new Command Code plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "0065f0ec3f46fb3a6c6d993b9c8edeafe80dc5c53f299e42cf9eaa04fbb17a06",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Pricing & Limits overview text churn accompanying the Dec 28–30 Kimi K3.2 Flash addition, Kimi K2.6 removal, reverted Ultrafast promo, and Gemini 4 Carbon/Argon rate update; all concrete model/plan changes are verified and resolved on their plan pages.",
+    "category": "revised"
+  },
+  {
+    "id": "3159742a92598618a58e138743856db49cdb82dbea8207b08a7397cd67e11a43",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Pricing & Limits overview text churn accompanying the Dec 28–30 Kimi K3.2 Flash addition, Kimi K2.6 removal, reverted Ultrafast promo, and Gemini 4 Carbon/Argon rate update; all concrete model/plan changes are verified and resolved on their plan pages.",
+    "category": "revised"
+  },
+  {
+    "id": "f9e8846ff541715855907c45838f5b61956c050b04dfcfd463a02dfea4ac668b",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "OpenCode Go doubled SubQ Savant 1.4 monthly limits ($30→$60 Go, $120→$240 Go Plus, $35→$65 Go Teams). Verified against live catalog and official X announcement; updated all three plan tiers.",
+    "category": "limits"
+  },
+  {
+    "id": "dbf19e116cf5aaebf2810530851c4941c205ecec81d335c639d32ae44d211050",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "OpenCode Go doubled SubQ Savant 1.5 monthly limits ($30→$60 Go, $120→$240 Go Plus, $35→$65 Go Teams). Verified against live catalog and official X announcement; updated all three plan tiers.",
+    "category": "limits"
+  },
+  {
+    "id": "82248c5a246a385c04987b5a8db9484c037fe8deecc7026b658837de308a1ced",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "29068da6f1b9133aa11527cf8441013b0eee28ea1391e9facc5b88bb265ea9e8",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "5d2a462c050b9c84df3f14767bafd643075197282b2c08885c43792ef1d02fe6",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "7c1199372dfca5493ae94d003cf4e7d911926f7576b9b1d3a45ee8345c1ac2f2",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "20575c8a274bbedb67c4112dc91096722b5bb1b1e97693f52d6cf996fbaa8fe8",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "ff9030540e2718f29b7089ed487695040c6ec92bf42534ed53f8320823a5f21a",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "da06caa9503e7c43509347179b7bc27934106baa3d348d7fc7c34f09ea9e0830",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "7e51a68f5ec9ee86ab7d8fa41d3d3fb75b61cfbf49acd1b70ee73ef8a9c4c1b0",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code temporarily displayed $0.375/$1.50/$0.0075 on 2026-12-28 and reverted to $1.20/$4.80/$0.024 on 2026-12-29 (confirmed live 2027-01-01; the 60% discount applies to MOAT API, not subscription plans). Existing maintained rates remain accurate.",
+    "category": "revised"
+  },
+  {
+    "id": "54ae4d4ee31eae5bd0c5b0c0c2f6b344902a014aa78d08047aeb67de88f52b47",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Pricing & Limits overview text churn accompanying the Dec 28–30 Kimi K3.2 Flash addition, Kimi K2.6 removal, reverted Ultrafast promo, and Gemini 4 Carbon/Argon rate update; all concrete model/plan changes are verified and resolved on their plan pages.",
+    "category": "revised"
+  },
+  {
+    "id": "f623534a24fb889e94630058e19bde183f4750a13362c9c62815913aeac10472",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Pricing & Limits overview text churn accompanying the Dec 28–30 Kimi K3.2 Flash addition, Kimi K2.6 removal, reverted Ultrafast promo, and Gemini 4 Carbon/Argon rate update; all concrete model/plan changes are verified and resolved on their plan pages.",
+    "category": "revised"
+  },
+  {
+    "id": "a82f65daabd845fd18725b87afc91fd27add20996a74c8393ee3bdd7dafc2805",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Official @opencode post (2026-12-28) confirmed SubQ Savant 1.4 and 1.5 usage limits doubled in OpenCode Go. Updated all six plan entries.",
+    "category": "limits"
+  },
+  {
+    "id": "6c4dfbb22af9858f5ce0123c7ecb3067a66206aaf2e184a5b5d1887431912aef",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Official @CommandCodeAI post (2026-12-29) announced Kimi K3.2 Flash live in Command Code. Added all five plan entries.",
+    "category": "access"
+  },
+  {
+    "id": "bfa2e7a270c04010f0b2528b2ed7a98dc28cd24d2065114e0d2cfb515b2d5e8e",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "OpenCode PR #75744 graduates the subagent_join client feature flag to default. No pricing, model, or quota change.",
+    "category": "non-billing"
+  },
+  {
+    "id": "647109afa2086d1260d76c70a9372130a22f81cddc26fc62a6c2cef9bae08ea4",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Carbon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "d74b992f1ede22d813122d698cf3723d4a701bc7585f9ac02975ead105ff5bc6",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Argon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "1f9d22b6118ca9d03a0b44ee11e0fae1afc765dd5fce5a87c405def6fc0781a4",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Carbon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "5392bd9ef5a04e35928f3daf53bf7f3ba25a601d477b87938e2e601c828b07dd",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Argon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "e2fe34f386c51e1d82964f39b9412a743ecd309ff59078b4000973c77958b58e",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Carbon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "6d32bb707638f3b634c9460e5c50f7c3aa348d76cbc2510d4912f92757ea9087",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Argon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "701b7d9a2e20422e37f7b387ef51bb4fe7608eb93be2245bfd0fd14518ae5656",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Carbon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "3446918cebda3a911ccbea27d3e08e04e3271e805852ba6b86352ffd7e0da05f",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Argon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "8a5d7937afd0f43069a500efdf80930617c3165491c2a2252c5570897c303e42",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Carbon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "9c6557bc195894eea0d0a22dc28a33e74e9e853cfd26eb8be4dd4c4cd06a2efb",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code doubled Gemini 4 Argon billing rates from $2/$10/$0.10 to $4/$20/$0.20 on Pro and Max (confirmed live 2027-01-01). Updated Pro, Max 10×, and Max 20× entries.",
+    "category": "pricing"
+  },
+  {
+    "id": "73a9dc10408e625b87cb777f9cf25bb8c55f74bf2819b117a1ab107e1452a199",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Pricing & Limits overview text churn accompanying the Dec 28–30 Kimi K3.2 Flash addition, Kimi K2.6 removal, reverted Ultrafast promo, and Gemini 4 Carbon/Argon rate update; all concrete model/plan changes are verified and resolved on their plan pages.",
+    "category": "revised"
+  },
+  {
+    "id": "1f5e45935cb50880fbaab6d7b9a7bb47c1dff82abf7d1036e3680972cfb9f088",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code published web_search tool pricing ($0.01 per completed search billed from credits on top of model token usage, itemized on Studio Usage). Tool fees are separate from token rates; recorded in evidence-2027-01-01.json.",
+    "category": "pricing"
+  },
+  {
+    "id": "d8477e7b69890c476d479a234ad67eb40753d6770e27f38b9887a035eda63add",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code published web_search tool pricing ($0.01 per completed search billed from credits on top of model token usage, itemized on Studio Usage). Tool fees are separate from token rates; recorded in evidence-2027-01-01.json.",
+    "category": "pricing"
+  },
+  {
+    "id": "ad9c5090754203d7724b19062b477dbe34c4932cee8f4c1d2e27fe0ef5d3e04e",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Command Code published web_search tool pricing ($0.01 per completed search billed from credits on top of model token usage, itemized on Studio Usage). Tool fees are separate from token rates; recorded in evidence-2027-01-01.json.",
+    "category": "pricing"
+  },
+  {
+    "id": "f27b63c7dd2dac984622806156acf09836070e84d4e0077241a492f6fda4fc92",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Promotional demo post noting Crux Alpha remains free for a few more days (until 00:00 UTC Jan 5, up to 1,000 req/day). Temporary stealth preview has no guaranteed monthly quota.",
+    "category": "non-billing"
+  },
+  {
+    "id": "23a892fb294fe9d07fd3fe65a74d3149b301ab45c0c9db9b6601331c6de097b7",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Official @CommandCodeAI post (2026-12-29) announced SubQ Snap 1.3 decision model availability ($0.02/$0.00/$0.02 headless/API only). Recorded as an unplotted decision-model availability review.",
+    "category": "access"
+  },
+  {
+    "id": "939437181deddd2d04bb687159f7d39e3904339ee6fbb16ab02cd4e3016fb663",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "OpenCode Go reduced Hy4 monthly limits ($60→$15 Go, $240→$60 Go Plus, $65→$20 Go Teams). Verified against live /inference/go/v1/models catalog; updated all three plan tiers.",
+    "category": "limits"
+  },
+  {
+    "id": "b37a78ae0b7f12bacb74cdebd0a82be0c77b08dacc6a9c379b9082ed6d795b5a",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "OpenCode Go removed GLM-5.3 Fast from the active catalog on 2026-12-31. Removed all three Go/Go Plus/Go Teams Fast entries from current.json.",
+    "category": "removed"
+  },
+  {
+    "id": "e2e886a375e8cf91e1960622977ccb0d5d2f77f7f0f676db4ff3629fa27fe0fd",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "OpenCode Go removed Kimi K3.1 Pro Fast from the active catalog on 2026-12-31. Removed all three Go/Go Plus/Go Teams Fast entries from current.json.",
+    "category": "removed"
+  },
+  {
+    "id": "fb7cd16ad893a912cdc89efdb6a56abcb2198a232b3509e65a0402bd395d3aed",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Devin Dec 28–30 release notes cover Streamer mode, Devin Review line history and settings UI, Red Teaming repo limits, and unified Notifications. No model pricing or ACU/quota changes.",
+    "category": "non-billing"
+  },
+  {
+    "id": "290f04f943aa763d558cf9b8189a426b26c28de43edeb0a259839c8314ee154e",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Devin Dec 28–30 release notes cover Streamer mode, Devin Review line history and settings UI, Red Teaming repo limits, and unified Notifications. No model pricing or ACU/quota changes.",
+    "category": "non-billing"
+  },
+  {
+    "id": "b72e6a93f773b3e56999410b15adc4c17df4804fc89bd2f1eafe6f1f6aa733b5",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Alibaba legacy Coding Plan doc text update; Pro tier remains ¥200/month with unchanged request limits (6,000/5h, 45,000/week, 90,000/month) and exact supported model list.",
+    "category": "non-billing"
+  },
+  {
+    "id": "db92f4d3dd746421dd6bba224042a45e0509999198cb45f706e45c8158caa400",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Alibaba Token Plan Personal added qwen-image-3.5, an image-generation model outside text-token coding plan comparison tables. Text model list and credit tiers are unchanged.",
+    "category": "non-billing"
+  },
+  {
+    "id": "2ef1c5d4be6bf0aef88771d1de70f2a7b7bed7bf495948356f71f6a02bffe89a",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Year-end opinion post about DeepSeek Flash; contains no rate, model ID, or allowance change.",
+    "category": "non-billing"
+  },
+  {
+    "id": "decd67881b60a4b01f58dbd75c00c868b45623c0ee96fb3d3d336a0323a2453f",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Official @CommandCodeAI post announces 60% off DeepSeek V4.1 Flash 1214 Ultrafast on MOAT API specifically; Command Code subscription plan tables remain at $1.20/$4.80/$0.024.",
+    "category": "non-billing"
+  },
+  {
+    "id": "c3cf32a4abc87488c693924124538e27e201216d9992570bc37dda29260e87b5",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Jev 1.16 50% promotional discount ended on 2027-01-01 (multiplier 2× restores regular $0.042/MTok input, free output). Decision models remain excluded from token quota plots.",
+    "category": "pricing"
+  },
+  {
+    "id": "2736ee0b3c8b353a365173603bdcb99ae4c4d95c5519ea62b9c672f808974957",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "OpenCode Go docs replaced the Jev 1.16 (50% off) row with the regular $0.042/MTok input row effective 2027-01-01. Decision model remains unplotted.",
+    "category": "pricing"
+  },
+  {
+    "id": "1297169e6b582eb1eb8524ab40b320d108a445de7436472322600d73ece682f3",
+    "status": "dismissed",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Routine monthly DeepSeek ZDR agreement renewal notice on OpenCode Go docs; no rate, model ID, or monthly allowance change.",
+    "category": "non-billing"
+  },
+  {
+    "id": "2eaadbb2b2dfde998f513ab1cfb6d2eeff1d005bdb54c324fe39149cfede677e",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "OpenCode Go docs replaced the Jev 1.16 (50% off) row with the regular $0.042/MTok input row effective 2027-01-01. Decision model remains unplotted.",
+    "category": "pricing"
+  },
+  {
+    "id": "3e74890db329af8debd346d3d9d2f2b0f57419514b33fbbd945b5f6d4b509ebd",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Ollama Cloud added kimi-k3.2-flash at $0.30 input / $0.006 cache read / $1.20 output (verified on ollama.com/pricing and ollama.com/library/kimi-k3.2-flash). Added all four Ollama credit-pool plans (Pro Monthly, Pro Annual, Max, Team).",
+    "category": "access"
+  },
+  {
+    "id": "604ab90e25d90bedf856f8afc533f6b74d3ae79880ea31be30cf333827718962",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Cursor/Grok Build added Grok 5 Beta ($1/$0.10/$3) and Grok 5 Beta 576k ($2/$0.20/$6) with 50% promotional beta pricing for accounts with limited beta access. Added grok-5-beta to models catalog, xai.json API prices, and Cursor availability reviews without inventing a subscription dollar pool.",
+    "category": "access"
+  },
+  {
+    "id": "fcd1073199dc728c89574d2d9ca8f9aaa6c43f4a97b70a4b23c432b928216c26",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Cursor/Grok Build added Grok 5 Beta ($1/$0.10/$3) and Grok 5 Beta 576k ($2/$0.20/$6) with 50% promotional beta pricing for accounts with limited beta access. Added grok-5-beta to models catalog, xai.json API prices, and Cursor availability reviews without inventing a subscription dollar pool.",
+    "category": "access"
+  },
+  {
+    "id": "0549b530c97ebcbf858c2f5cd064c958bff3fb09f3fbc94edda2e2ee5f10800a",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Cursor/Grok Build added Grok 5 Beta ($1/$0.10/$3) and Grok 5 Beta 576k ($2/$0.20/$6) with 50% promotional beta pricing for accounts with limited beta access. Added grok-5-beta to models catalog, xai.json API prices, and Cursor availability reviews without inventing a subscription dollar pool.",
+    "category": "access"
+  },
+  {
+    "id": "d979ad8d3d3bd5fa2e3106301e98983a00994cbb2b4b1b43eaea1fdeb2bf7cb2",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Cursor/Grok Build added Grok 5 Beta ($1/$0.10/$3) and Grok 5 Beta 576k ($2/$0.20/$6) with 50% promotional beta pricing for accounts with limited beta access. Added grok-5-beta to models catalog, xai.json API prices, and Cursor availability reviews without inventing a subscription dollar pool.",
+    "category": "access"
+  },
+  {
+    "id": "42dc09032d727729e3cd21eecccfec05289c10264ad3243077732df1b92a2948",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Cursor/Grok Build added Grok 5 Beta ($1/$0.10/$3) and Grok 5 Beta 576k ($2/$0.20/$6) with 50% promotional beta pricing for accounts with limited beta access. Added grok-5-beta to models catalog, xai.json API prices, and Cursor availability reviews without inventing a subscription dollar pool.",
+    "category": "access"
+  },
+  {
+    "id": "f513818fd8212841ccb6231f9910d97403691adeb22b4f5d0d461172d26ddc34",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Cursor/Grok Build added Grok 5 Beta ($1/$0.10/$3) and Grok 5 Beta 576k ($2/$0.20/$6) with 50% promotional beta pricing for accounts with limited beta access. Added grok-5-beta to models catalog, xai.json API prices, and Cursor availability reviews without inventing a subscription dollar pool.",
+    "category": "access"
+  },
+  {
+    "id": "3d26f5e413a632b01e1ff1badf7490cc7ce24a2a075bfadc928d3392c6dc47d1",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Cursor/Grok Build added Grok 5 Beta ($1/$0.10/$3) and Grok 5 Beta 576k ($2/$0.20/$6) with 50% promotional beta pricing for accounts with limited beta access. Added grok-5-beta to models catalog, xai.json API prices, and Cursor availability reviews without inventing a subscription dollar pool.",
+    "category": "access"
+  },
+  {
+    "id": "eefa333b7b063b6ffc223fb57b4530aa52956141a44a205f68b0f1273ea2a750",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Cursor/Grok Build added Grok 5 Beta ($1/$0.10/$3) and Grok 5 Beta 576k ($2/$0.20/$6) with 50% promotional beta pricing for accounts with limited beta access. Added grok-5-beta to models catalog, xai.json API prices, and Cursor availability reviews without inventing a subscription dollar pool.",
+    "category": "access"
+  },
+  {
+    "id": "c89974819eb6a530a11539971cf9d09c85ad94ff293f392882b82de344ff8569",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:05:00.000Z",
+    "reason": "Cursor/Grok Build doubled Gemini 3.8 Flash rates from $0.75/$0.075/$3.75 to $1.50/$0.15/$7.50 on 2027-01-01, matching Google's scheduled API price doubling. Recorded in evidence; Cursor's new shared weekly pool has no published dollar denominator.",
+    "category": "pricing"
+  },
+  {
+    "id": "4992b4fac45aee401a2b453a08cb838aca356e06526fdcfd22135784ab0731fa",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:15:00.000Z",
+    "reason": "Factory ended the 0.3× promotional multiplier (†) for Gemini 3.8 Flash on 2027-01-01 and restored 0.6× (matching Google API 2× pricing change). Archived upstream 0.3× droid_max::gemini-3.8-flash and added 0.6× Factory estimates across Droid Pro, Plus, and Max.",
+    "category": "pricing"
+  },
+  {
+    "id": "e1ce29b38dfed7021050c782beb4bcbfcd675d8067fcba66d1f64e36da2131a1",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:15:00.000Z",
+    "reason": "Factory ended the 0.3× promotional multiplier (†) for Gemini 3.7 Flash on 2027-01-01 and restored 0.6×. Archived upstream 0.3× droid_max::gemini-3.7-flash and added 0.6× Factory estimates across Droid Pro, Plus, and Max.",
+    "category": "pricing"
+  },
+  {
+    "id": "baee5f0d2c0dd99f756c9a8aeb846079c699d2fcf351a8fe9aae97c72b9f6062",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:15:00.000Z",
+    "reason": "Factory removed the † promotional 0.3× row for Gemini 3.8 Flash on 2027-01-01, replacing it with the regular 0.6× multiplier.",
+    "category": "pricing"
+  },
+  {
+    "id": "c7ecfd0f7e581f40f06bdd26f359c65dfe1300024cc4bbddf11d19d70ca1446b",
+    "status": "accepted",
+    "reviewedAt": "2027-01-01T11:15:00.000Z",
+    "reason": "Factory removed the † promotional 0.3× row for Gemini 3.7 Flash on 2027-01-01, replacing it with the regular 0.6× multiplier.",
+    "category": "pricing"
   }
 ]

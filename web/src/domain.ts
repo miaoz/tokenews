@@ -742,12 +742,21 @@ export function workloadLine(
     );
   }
   if (p.workload === "gemini") {
-    const m = conventions.geminiTokenMix ?? { cache: 0.9, input: 0.095, output: 0.005 };
+    const m = conventions.geminiTokenMix ?? { cache: 0.94, input: 0.055, output: 0.005 };
     return tr(
       lang,
       `Gemini workload: ${pct(m.cache)} cache reads / ${pct(m.input)} input / ${pct(m.output)} output`,
       `Gemini 负载：缓存读 ${pct(m.cache)} / 输入 ${pct(m.input)} / 输出 ${pct(m.output)}`,
       `Gemini 負荷：キャッシュ読込 ${pct(m.cache)} / 入力 ${pct(m.input)} / 出力 ${pct(m.output)}`,
+    );
+  }
+  if (p.workload === "geminiHelium") {
+    const m = conventions.geminiHeliumTokenMix ?? { cache: 0.9, input: 0.095, output: 0.005 };
+    return tr(
+      lang,
+      `Gemini Helium workload: ${pct(m.cache)} cache reads / ${pct(m.input)} input / ${pct(m.output)} output`,
+      `Gemini Helium 负载：缓存读 ${pct(m.cache)} / 输入 ${pct(m.input)} / 输出 ${pct(m.output)}`,
+      `Gemini Helium 負荷：キャッシュ読込 ${pct(m.cache)} / 入力 ${pct(m.input)} / 出力 ${pct(m.output)}`,
     );
   }
   if (p.workload === "anthropic") {
@@ -981,6 +990,7 @@ export function displayPlan(plan: string, lang: string): string {
       忙时: "ピーク",
       " 日间": "（昼間）",
       " 夜间0.8×": "（夜間 0.8×）",
+      " 夜间": "（夜間）",
       "促销至 ": "キャンペーン期間 ",
       "导入价至 ": "導入価格期間 ",
       "Off-peak": "オフピーク",
@@ -1008,6 +1018,7 @@ export function displayPlan(plan: string, lang: string): string {
     忙时: "Peak",
     " 日间": " (Day)",
     " 夜间0.8×": " (Night 0.8x)",
+    " 夜间": " (Night)",
     "促销至 ": "promo until ",
     "导入价至 ": "introductory price until ",
   };

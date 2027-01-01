@@ -224,6 +224,7 @@ const planName = (p, lang) => {
     if (p.plan_en) {
       return p.plan_en
         .replaceAll(" (Night 0.8x)", "（夜間 0.8×）")
+        .replaceAll(" (Night)", "（夜間）")
         .replaceAll(" (Day)", "（昼間）")
         .replaceAll("(CN)", "(中国版)")
         .replace(/\bOff-peak\b/gi, "オフピーク")
@@ -245,6 +246,7 @@ const planName = (p, lang) => {
     忙时: "Peak",
     " 日间": " (Day)",
     " 夜间0.8×": " (Night 0.8x)",
+    " 夜间": " (Night)",
     "促销至 ": "promo until ",
     "导入价至 ": "introductory price until ",
   };
@@ -1081,10 +1083,12 @@ function modelPage(m, lang) {
         ? zh
           ? [
               `${m.name}（${vName}）在本站收录的 ${m.free.length} 个渠道中不计额度（真实单价约 $0/百万 token）。在 Tokenews 查看对应套餐使用条件、官方 API 标价${m.listBlended != null ? `（参考负载 ${usd(m.listBlended)}/百万 token）` : ""}${topBench ? `以及 ${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等 ${m.benchmarks.length} 个独立榜单成绩` : "与独立榜单成绩"}，所有记录均附采样日期、置信度说明与可追溯原始来源。`,
+              `${m.name}（${vName}）在本站收录的 ${m.free.length} 个渠道中不计额度（真实单价约 $0/百万 token）。在 Tokenews 查看对应订阅套餐的月费、适用范围、官方政策与使用条件${m.listBlended != null ? `、官方 API 标价（参考负载 ${usd(m.listBlended)}/百万 token）` : ""}${topBench ? `以及 ${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）等 ${m.benchmarks.length} 个独立榜单成绩` : "，以及官方 API 标价与独立榜单覆盖情况"}，并对比同厂商其他模型的真实单价与月度可用额度，所有记录均附采样日期、置信度分级与可追溯原始来源。`,
             ]
           : ja
             ? [
                 `${m.name}（${vName}）は収録 ${m.free.length} チャネルで上限なし（実質単価 約$0/100万トークン）。Tokenews で対象プランの利用条件、公式 API 定価${m.listBlended != null ? `（比較負荷 ${usd(m.listBlended)}/MTok）` : ""}${topBench ? `、${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）など ${m.benchmarks.length} 件の独立ベンチマーク成績` : "と独立ベンチマーク成績"}、サンプル日・出典を確認できます。`,
+                `${m.name}（${vName}）は収録 ${m.free.length} チャネルで上限なし（実質単価 約$0/100万トークン）。Tokenews で対象サブスクプランの月額料金、利用条件、適用範囲、公式 API 定価${m.listBlended != null ? `（比較負荷 ${usd(m.listBlended)}/MTok）` : ""}${topBench ? `、${boardName(topBench.board, lang)}（${fmt(topBench.best.score, lang, 2)}）など ${m.benchmarks.length} 件の独立ベンチマーク成績` : "や独立ベンチマーク収録状況"}、サンプル日・信頼度・一次出典を確認し、他モデルの実質単価と比較できます。`,
               ]
             : [
                 `${m.name} by ${vName} is unmetered (≈$0/MTok) across ${plural(m.free.length, "tracked channel")}. View plan terms, official API list prices, benchmarks and sources on Tokenews.`,

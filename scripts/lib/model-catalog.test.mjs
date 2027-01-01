@@ -53,6 +53,18 @@ test('upstream sync additions still join the catalog; local identity takes prece
   assert.equal(data.models[0].name, 'New Model');
   assert.equal(data.models[1].maker, 'Google');
 });
+test('reviewed upstream model ID aliases map cleanly onto canonical local catalog IDs', () => {
+  const heliumCatalog = { version: 1, models: [{id:'gemini-helium', name:'Gemini Helium', maker:'Google', source:'https://ai.google.dev/gemini-api/docs/models', checkedAt:'2026-12-19'}] };
+  const input = { ...upstream, points: [{id:'google_ai_pro_us::gemini-4-helium', plan:'Google AI Pro', model:'gemini-4-helium', model_display:'Gemini 4 Helium', vendor:'Google'}], configurations: [{configuration_id:'cfg:1', model:'gemini-4-helium', score:50}] };
+  const merged = mergeCatalog(input, heliumCatalog, {version:1, records:[]});
+  assert.equal(merged.models.length, 1);
+  assert.equal(merged.models[0].id, 'gemini-helium');
+  assert.equal(merged.points[0].model, 'gemini-helium');
+  assert.equal(merged.points[0].model_display, 'Gemini Helium');
+  assert.equal(merged.points[0].id, 'google_ai_pro_us::gemini-4-helium');
+  assert.equal(merged.configurations[0].model, 'gemini-helium');
+  assert.equal(input.points[0].model, 'gemini-4-helium');
+});
 test('parser refuses changed versions, wrong model identity, missing score and ambiguous versions', () => {
   for(const bad of [html.replaceAll('5.0.1','6.0'), html.replaceAll('New Model','Other Model'), html.replace('scores 60','scores unavailable'), html+' Artificial Analysis Intelligence Index v4.3'])
     assert.throws(() => parseLeaderboard(bad,target,'2026-11-04'));

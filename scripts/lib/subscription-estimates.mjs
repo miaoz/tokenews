@@ -37,7 +37,7 @@ export function mergeSubscriptionEstimates(data, manifest) {
         !s.sources?.length || s.sources.some(a=>!https(a.url)||!text(a.label))) fail(`invalid weekly sample: ${s.id}`);
     const gem = data.conventions.geminiTokenMix;
     const rates = p.list_price;
-    const blend = p.workload==='gemini' && gem?.cache===.9 && gem.input===.095 && gem.output===.005
+    const blend = p.workload==='gemini' && gem?.cache===.94 && gem.input===.055 && gem.output===.005
       ? gem.cache*rates.cached + gem.input*rates.input + gem.output*rates.output
       : p.workload==='anthropic' && positive(s.cacheWrite)
         ? mix.cache*rates.cached + mix.cacheWrite*s.cacheWrite + mix.output*rates.output : null;
@@ -58,7 +58,8 @@ export function mergeSubscriptionEstimates(data, manifest) {
     archives.push(p);
     data = {...data,points:data.points.map(a=>a===p ? row : a)};
   }
-  const pairs = new Set(data.points.map(p=>`${p.plan_id ?? p.id.split('::')[0]}::${p.model}`));
+  const activePoints = data.points.filter(p=>!archiveIds.has(p.id));
+  const pairs = new Set(activePoints.map(p=>`${p.plan_id ?? p.id.split('::')[0]}::${p.model}`));
   const added = [];
   for (const e of [...manifest.entries,...factoryEstimates(data,manifest.factory,fail)]) {
     const c=e.calibration, rates=e.rates, model=models.get(e.model);
@@ -68,7 +69,7 @@ export function mergeSubscriptionEstimates(data, manifest) {
         !['low','medium'].includes(e.confidence) || !date(e.sampleDate) || e.sampleDate > manifest.checkedAt || !bilingual(e.note) ||
         !Array.isArray(e.upstreamPlanIds) || !e.upstreamPlanIds.length || e.upstreamPlanIds.some(p=>!text(p) || p !== p.trim()) || new Set(e.upstreamPlanIds).size !== e.upstreamPlanIds.length ||
         !Array.isArray(e.sources) || !e.sources.length || e.sources.some(s=>!text(s.label)||!https(s.url))) fail(`invalid entry provenance: ${e.id}`);
-    if (data.points.some(p=>p.model===e.model && (e.upstreamPlanIds.includes(p.plan_id) || e.upstreamPlanIds.includes(p.id.split('::')[0])))) fail(`upstream plan sample requires review: ${e.id}`);
+    if (activePoints.some(p=>p.model===e.model && (e.upstreamPlanIds.includes(p.plan_id) || e.upstreamPlanIds.includes(p.id.split('::')[0])))) fail(`upstream plan sample requires review: ${e.id}`);
     const pair=`${e.planId}::${e.model}`;
     if (ids.has(e.id) || (data.supersededPoints ?? []).some(p=>p.id===e.id) || pairs.has(pair)) fail(`point or plan/model collision: ${e.id}`);
     ids.add(e.id); pairs.add(pair);
@@ -142,7 +143,7 @@ export function mergeSubscriptionEstimates(data, manifest) {
       const lowMix = workloadMix === 'lowCache' ? data.conventions?.lowCacheTokenMix : null;
       if (workloadMix === 'lowCache' && (lowMix?.cache !== .85 || lowMix.input !== .145 || lowMix.output !== .005)) fail('normalization conventions changed');
       const gemMix = workloadMix === 'gemini' ? data.conventions?.geminiTokenMix : null;
-      if (workloadMix === 'gemini' && (gemMix?.cache !== .9 || gemMix.input !== .095 || gemMix.output !== .005)) fail('normalization conventions changed');
+      if (workloadMix === 'gemini' && (gemMix?.cache !== .94 || gemMix.input !== .055 || gemMix.output !== .005)) fail('normalization conventions changed');
       const mixSpec = workloadMix === 'lowCache' ? lowMix : workloadMix === 'gemini' ? gemMix : std;
       if (e.confidence !== 'low' || !text(c.anchorPointId) || !positive(c.planRatio) || !['worth-ratio','same-token-carry'].includes(c.anchorMode)) fail(`invalid calibration: ${e.id}`);
       const allowedCal = c.anchorMode === 'worth-ratio'
@@ -161,9 +162,9 @@ export function mergeSubscriptionEstimates(data, manifest) {
       if (usesWrite ? !positive(rates.cacheWrite) : rates.cacheWrite !== undefined) fail(`cacheWrite mismatch: ${e.id}`);
       blend = mixSpec.cache * rates.cache + mixSpec.input * (usesWrite ? rates.cacheWrite : rates.input) + mixSpec.output * rates.output;
       if (!positive(blend)) fail(`non-positive target blend: ${e.id}`);
-      const mixEn = workloadMix === 'lowCache' ? '85%/14.5%/0.5% low-cache mix' : workloadMix === 'gemini' ? '90%/9.5%/0.5% Gemini workload mix' : '97%/2.5%/0.5% standard mix';
-      const mixZh = workloadMix === 'lowCache' ? '85%/14.5%/0.5% 低缓存负载' : workloadMix === 'gemini' ? '90%/9.5%/0.5% Gemini 负载' : '97%/2.5%/0.5% 标准负载';
-      const mixJa = workloadMix === 'lowCache' ? '85%/14.5%/0.5% 低キャッシュ負荷' : workloadMix === 'gemini' ? '90%/9.5%/0.5% Gemini 負荷' : '97%/2.5%/0.5% 標準負荷';
+      const mixEn = workloadMix === 'lowCache' ? '85%/14.5%/0.5% low-cache mix' : workloadMix === 'gemini' ? '94%/5.5%/0.5% Gemini workload mix' : '97%/2.5%/0.5% standard mix';
+      const mixZh = workloadMix === 'lowCache' ? '85%/14.5%/0.5% 低缓存负载' : workloadMix === 'gemini' ? '94%/5.5%/0.5% Gemini 负载' : '97%/2.5%/0.5% 标准负载';
+      const mixJa = workloadMix === 'lowCache' ? '85%/14.5%/0.5% 低キャッシュ負荷' : workloadMix === 'gemini' ? '94%/5.5%/0.5% Gemini 負荷' : '97%/2.5%/0.5% 標準負荷';
       if (c.anchorMode === 'worth-ratio') {
         const ar = c.anchorRates;
         if (!ar || !nonNeg(ar.cache) || !nonNeg(ar.input) || !nonNeg(ar.output) || Object.keys(ar).some(k=>!['cache','input','output'].includes(k))) fail(`anchor rates need review: ${e.id}`);
@@ -181,9 +182,9 @@ export function mergeSubscriptionEstimates(data, manifest) {
         worth = monthlyMt * blend;
         price = e.monthlyUsd / monthlyMt;
         const writeMinutes=model.maker==='Anthropic'?5:30;
-        const carryMixEn = workloadMix === 'lowCache' ? '85% cache reads, 14.5% fresh input, 0.5% output' : workloadMix === 'gemini' ? '90% cache reads, 9.5% fresh input, 0.5% output' : `97% cache reads, 2.5% ${usesWrite ? writeMinutes+'m cache writes' : 'fresh input'}, 0.5% output`;
-        const carryMixZh = workloadMix === 'lowCache' ? '85% 缓存读、14.5% 新输入、0.5% 输出' : workloadMix === 'gemini' ? '90% 缓存读、9.5% 新输入、0.5% 输出' : `97% 缓存读、2.5% ${usesWrite ? writeMinutes+' 分钟缓存写' : '新输入'}、0.5% 输出`;
-        const carryMixJa = workloadMix === 'lowCache' ? 'キャッシュ読込 85%・通常入力 14.5%・出力 0.5%' : workloadMix === 'gemini' ? 'キャッシュ読込 90%・通常入力 9.5%・出力 0.5%' : `キャッシュ読込 97%・${usesWrite ? writeMinutes+'分キャッシュ書込' : '通常入力'} 2.5%・出力 0.5%`;
+        const carryMixEn = workloadMix === 'lowCache' ? '85% cache reads, 14.5% fresh input, 0.5% output' : workloadMix === 'gemini' ? '94% cache reads, 5.5% fresh input, 0.5% output' : `97% cache reads, 2.5% ${usesWrite ? writeMinutes+'m cache writes' : 'fresh input'}, 0.5% output`;
+        const carryMixZh = workloadMix === 'lowCache' ? '85% 缓存读、14.5% 新输入、0.5% 输出' : workloadMix === 'gemini' ? '94% 缓存读、5.5% 新输入、0.5% 输出' : `97% 缓存读、2.5% ${usesWrite ? writeMinutes+' 分钟缓存写' : '新输入'}、0.5% 输出`;
+        const carryMixJa = workloadMix === 'lowCache' ? 'キャッシュ読込 85%・通常入力 14.5%・出力 0.5%' : workloadMix === 'gemini' ? 'キャッシュ読込 94%・通常入力 5.5%・出力 0.5%' : `キャッシュ読込 97%・${usesWrite ? writeMinutes+'分キャッシュ書込' : '通常入力'} 2.5%・出力 0.5%`;
         en = `Conservative token-carry quota estimate (not directly measured for this model or guaranteed). Carries over ${c.anchorPointId} (${(anchor.monthly_tokens/1e8).toFixed(2)}×10⁸ tokens/mo × plan ratio ${c.planRatio}) without assuming any extra allowance from API price cuts. Reference mix: ${carryMixEn} ($${blend.toFixed(5)}/MTok). ${e.note.en}`;
         zh = `保守沿用 token 量估算额度（非本模型直接实测，亦非官方保证）。沿用同系列锚点 ${c.anchorPointId}（月 ${(anchor.monthly_tokens/1e8).toFixed(2)} 亿 tokens × 套餐倍率 ${c.planRatio}），不额外计入降价红利。参考负载：${carryMixZh}（$${blend.toFixed(5)}/MTok）。${e.note.zh}`;
         ja = `トークン数の引き継ぎに基づく保守的な上限推計（本モデルの直接実測値でも公式保証でもありません）。基準点 ${c.anchorPointId}（月 ${(anchor.monthly_tokens/1e8).toFixed(2)} 億トークン × プラン倍率 ${c.planRatio}）をそのまま引き継ぎ、API 値下げによる増加分は仮定しません。参考負荷：${carryMixJa}（$${blend.toFixed(5)}/MTok）。${e.note.ja ?? e.note.en}`;
@@ -215,7 +216,7 @@ export function mergeSubscriptionEstimates(data, manifest) {
       if (!rates || !nonNeg(rates.cache) || !nonNeg(rates.input) || !nonNeg(rates.output) || Object.keys(rates).some(k=>!['cache','input','output'].includes(k))) fail(`rates need review: ${e.id}`);
       const std = data.conventions?.standardTokenMix, low = data.conventions?.lowCacheTokenMix, gem = data.conventions?.geminiTokenMix;
       if (c.workloadMix === 'lowCache' ? (low?.cache !== .85 || low.input !== .145 || low.output !== .005)
-        : c.workloadMix === 'gemini' ? (gem?.cache !== .9 || gem.input !== .095 || gem.output !== .005)
+        : c.workloadMix === 'gemini' ? (gem?.cache !== .94 || gem.input !== .055 || gem.output !== .005)
         : (std?.cache !== .97 || std.input !== .025 || std.output !== .005)) fail('normalization conventions changed');
       const mixSpec = c.workloadMix === 'lowCache' ? low : c.workloadMix === 'gemini' ? gem : std;
       blend = mixSpec.cache * rates.cache + mixSpec.input * rates.input + mixSpec.output * rates.output;
@@ -223,9 +224,9 @@ export function mergeSubscriptionEstimates(data, manifest) {
       worth = c.weeklyWorthUsd * c.monthWeeks;
       const monthlyMt = worth / blend;
       tokens = monthlyMt * 1e6; price = e.monthlyUsd / monthlyMt; workload = c.workloadMix;
-      const mixEn = c.workloadMix === 'lowCache' ? '85%/14.5%/0.5% low-cache mix' : c.workloadMix === 'gemini' ? '90%/9.5%/0.5% Gemini workload mix' : '97%/2.5%/0.5% standard mix';
-      const mixZh = c.workloadMix === 'lowCache' ? '85%/14.5%/0.5% 低缓存负载' : c.workloadMix === 'gemini' ? '90%/9.5%/0.5% Gemini 负载' : '97%/2.5%/0.5% 标准负载';
-      const mixJa = c.workloadMix === 'lowCache' ? '85%/14.5%/0.5% 低キャッシュ負荷' : c.workloadMix === 'gemini' ? '90%/9.5%/0.5% Gemini 負荷' : '97%/2.5%/0.5% 標準負荷';
+      const mixEn = c.workloadMix === 'lowCache' ? '85%/14.5%/0.5% low-cache mix' : c.workloadMix === 'gemini' ? '94%/5.5%/0.5% Gemini workload mix' : '97%/2.5%/0.5% standard mix';
+      const mixZh = c.workloadMix === 'lowCache' ? '85%/14.5%/0.5% 低缓存负载' : c.workloadMix === 'gemini' ? '94%/5.5%/0.5% Gemini 负载' : '97%/2.5%/0.5% 标准负载';
+      const mixJa = c.workloadMix === 'lowCache' ? '85%/14.5%/0.5% 低キャッシュ負荷' : c.workloadMix === 'gemini' ? '94%/5.5%/0.5% Gemini 負荷' : '97%/2.5%/0.5% 標準負荷';
       en = `Sample-based weekly quota estimate, not an official or guaranteed allowance. Monthly normalized tokens = weekly API worth $${c.weeklyWorthUsd} × ${c.monthWeeks} weeks / $${blend.toFixed(5)}/MTok × 1,000,000 under the ${mixEn}. ${e.note.en}`;
       zh = `基于周度实测样本的推算额度，不是官方或保证额度。月标准 token = 周 API 等价 $${c.weeklyWorthUsd} × ${c.monthWeeks} 周 ÷ $${blend.toFixed(5)}/MTok × 1,000,000（${mixZh}）。${e.note.zh}`;
       ja = `週間実測サンプルに基づく推計上限であり、公式または保証された利用枠ではありません。月間標準換算トークン数 = 週間 API 相当額 $${c.weeklyWorthUsd} × ${c.monthWeeks} 週 ÷ $${blend.toFixed(5)}/MTok × 1,000,000（${mixJa}）。${e.note.ja ?? e.note.en}`;

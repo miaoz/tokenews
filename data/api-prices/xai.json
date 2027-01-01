@@ -4,6 +4,158 @@
   "unit": "per_million_tokens",
   "models": [
     {
+      "id": "grok-5-beta",
+      "source": "https://docs.x.ai/developers/pricing",
+      "additionalSources": [
+        "https://docs.x.ai/developers/models/grok-5-beta",
+        "https://docs.x.ai/developers/advanced-api-usage/regions"
+      ],
+      "checkedAt": "2027-01-01",
+      "defaultVariant": "beta-short",
+      "variants": [
+        {
+          "id": "beta-short",
+          "label": {
+            "en": "xAI API · global · beta 50% off · <256K input",
+            "zh": "xAI API · 全球 · Beta 五折 · <256K 输入",
+            "ja": "xAI API・グローバル・ベータ50%割引・256K未満"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "beta",
+          "context": {
+            "min": 0,
+            "max": 255999
+          },
+          "rates": {
+            "input": 1,
+            "cachedInput": 0.1,
+            "output": 3
+          },
+          "notes": {
+            "en": "Promotional 50% beta discount off the $2/$0.20/$6 list price. API access is limited to selected enterprise teams during the beta.",
+            "zh": "Beta 期间享目录价（$2/$0.20/$6）五折优惠；API 访问仅限受邀企业团队。",
+            "ja": "ベータ期間中は定価（$2/$0.20/$6）から50%割引。API 利用は選ばれたエンタープライズチームに限定されています。"
+          }
+        },
+        {
+          "id": "beta-long",
+          "label": {
+            "en": "xAI API · global · beta 50% off · ≥256K input",
+            "zh": "xAI API · 全球 · Beta 五折 · ≥256K 输入",
+            "ja": "xAI API・グローバル・ベータ50%割引・256K以上"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "beta",
+          "context": {
+            "min": 256000,
+            "max": 576000
+          },
+          "rates": {
+            "input": 2,
+            "cachedInput": 0.2,
+            "output": 6
+          },
+          "notes": {
+            "en": "Prompts ≥256K tokens bill long-context rates for all tokens in the request. Promotional 50% beta discount off the $4/$0.40/$12 list price.",
+            "zh": "单次请求输入 ≥256K tokens 时整单按长上下文费率计费；此为目录价（$4/$0.40/$12）的 Beta 五折价。",
+            "ja": "入力256Kトークン以上ではリクエスト全体に長コンテキスト単価が適用されます。定価（$4/$0.40/$12）の50%割引です。"
+          }
+        },
+        {
+          "id": "list-short",
+          "label": {
+            "en": "xAI API · global · published list · <256K input",
+            "zh": "xAI API · 全球 · 常规标价 · <256K 输入",
+            "ja": "xAI API・グローバル・公式定価・256K未満"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": 255999
+          },
+          "rates": {
+            "input": 2,
+            "cachedInput": 0.2,
+            "output": 6
+          }
+        },
+        {
+          "id": "list-long",
+          "label": {
+            "en": "xAI API · global · published list · ≥256K input",
+            "zh": "xAI API · 全球 · 常规标价 · ≥256K 输入",
+            "ja": "xAI API・グローバル・公式定価・256K以上"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 256000,
+            "max": 576000
+          },
+          "rates": {
+            "input": 4,
+            "cachedInput": 0.4,
+            "output": 12
+          },
+          "notes": {
+            "en": "Prompts ≥256K tokens bill long-context rates for all tokens in the request.",
+            "zh": "单次请求输入 ≥256K tokens 时，整次请求均按长上下文费率计费。",
+            "ja": "入力256Kトークン以上ではリクエスト全体に長コンテキスト単価が適用されます。"
+          }
+        },
+        {
+          "id": "us-beta-short",
+          "label": {
+            "en": "xAI API · US regional · beta 50% off · <256K input",
+            "zh": "xAI API · 美国区域 · Beta 五折 · <256K 输入",
+            "ja": "xAI API・米国リージョン・ベータ50%割引・256K未満"
+          },
+          "currency": "USD",
+          "region": "US",
+          "serviceTier": "beta",
+          "context": {
+            "min": 0,
+            "max": 255999
+          },
+          "rates": {
+            "input": 1.1,
+            "cachedInput": 0.11,
+            "output": 3.3
+          }
+        },
+        {
+          "id": "us-beta-long",
+          "label": {
+            "en": "xAI API · US regional · beta 50% off · ≥256K input",
+            "zh": "xAI API · 美国区域 · Beta 五折 · ≥256K 输入",
+            "ja": "xAI API・米国リージョン・ベータ50%割引・256K以上"
+          },
+          "currency": "USD",
+          "region": "US",
+          "serviceTier": "beta",
+          "context": {
+            "min": 256000,
+            "max": 576000
+          },
+          "rates": {
+            "input": 2.2,
+            "cachedInput": 0.22,
+            "output": 6.6
+          }
+        }
+      ],
+      "notes": {
+        "en": "Released December 31, 2026 (API ID: grok-5-beta; 576K context window). API access is limited to selected enterprise teams during the beta, with 50% promotional beta pricing ($1/$0.10/$3 short, $2/$0.20/$6 long vs $2/$0.20/$6 and $4/$0.40/$12 list). Prompts ≥256K trigger 2× long-context rates for the full request; US regional endpoint adds 10%. No separate cache-write fee published; server-side tools cost extra.",
+        "zh": "2026 年 12 月 31 日发布（API ID：grok-5-beta，576K 上下文窗口）。Beta 期间仅限受邀企业团队接入，享目录价五折优惠（短上下文 $1/$0.10/$3、长上下文 $2/$0.20/$6；目录价 $2/$0.20/$6 与 $4/$0.40/$12）。输入 ≥256K 全单按 2 倍长上下文计费；美国区域端点加收 10%。未另收缓存写入费；服务端工具调用另计。",
+        "ja": "2026年12月31日公開（API ID: grok-5-beta、576K コンテキスト）。ベータ期間中は一部のエンタープライズチーム限定で、定価の50%割引（256K未満 $1/$0.10/$3、256K以上 $2/$0.20/$6、定価は $2/$0.20/$6 および $4/$0.40/$12）が適用されます。256K以上はリクエスト全体が2倍、米国リージョンは10%加算。キャッシュ書き込み料の別途記載なし、サーバー側ツールは別料金。"
+      }
+    },
+    {
       "id": "grok-4.7",
       "source": "https://docs.x.ai/developers/pricing",
       "additionalSources": [

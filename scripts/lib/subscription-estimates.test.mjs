@@ -156,7 +156,7 @@ test('direct-weekly supports channel, promoUntil, exact math and upstream coexis
 
 test('anchor-pool and direct-weekly support gemini workloadMix and enforce anchor workload matching',()=>{
  const d={
-  conventions:{monthWeeks:4,anthropicTokenMix:{cache:.97,cacheWrite:.025,output:.005},standardTokenMix:{cache:.97,input:.025,output:.005},lowCacheTokenMix:{cache:.85,input:.145,output:.005},geminiTokenMix:{cache:.9,input:.095,output:.005}},
+  conventions:{monthWeeks:4,anthropicTokenMix:{cache:.97,cacheWrite:.025,output:.005},standardTokenMix:{cache:.97,input:.025,output:.005},lowCacheTokenMix:{cache:.85,input:.145,output:.005},geminiTokenMix:{cache:.94,input:.055,output:.005}},
   models:[
    {id:'gemini-4-neon',name:'Gemini 4 Neon',maker:'Google'},
    {id:'gemini-4-hydrogen',name:'Gemini 4 Hydrogen',maker:'Google'},
@@ -179,11 +179,11 @@ test('anchor-pool and direct-weekly support gemini workloadMix and enforce ancho
  const h=res.points.find(p=>p.id==='estimate:pro:hydrogen');
  const c=res.points.find(p=>p.id==='estimate:devin-max:carbon');
  assert.equal(h.workload,'gemini');
- assert.ok(Math.abs(h.list_blended_usd_per_mtok-.2475)<1e-12);
- assert.ok(Math.abs(h.monthly_yi-(6.91*.495/.2475))<1e-9);
- assert.match(h.note_en,/90%\/9\.5%\/0\.5% Gemini workload mix/);
+ assert.ok(Math.abs(h.list_blended_usd_per_mtok-.1905)<1e-12);
+ assert.ok(Math.abs(h.monthly_yi-(6.91*.381/.1905))<1e-9);
+ assert.match(h.note_en,/94%\/5\.5%\/0\.5% Gemini workload mix/);
  assert.equal(c.workload,'gemini');
- assert.ok(Math.abs(c.list_blended_usd_per_mtok-.66)<1e-12);
+ assert.ok(Math.abs(c.list_blended_usd_per_mtok-.508)<1e-12);
  const badAnchor=clone(m);badAnchor.entries[0].calibration.anchorPointId='google_ai_pro_us::gemini-3.6-flash';
  assert.throws(()=>mergeSubscriptionEstimates(d,badAnchor),/anchor workload mismatch/);
 });
@@ -193,9 +193,9 @@ test('weekly usage is pooled by consumed points, keeps chart IDs and archives th
  const row={id,model:'neon',plan_id:'plan',billing:'subscription',price_usd:20,monthly_tokens:100e6,
    data_date:'2026-11-01',workload:'gemini',list_price:{cached:.15,input:3,output:15}};
  const d={...data,points:[row],mappings:[{point_id:id}],supersededPoints:[],
-   conventions:{...data.conventions,geminiTokenMix:{cache:.9,input:.095,output:.005}}};
+   conventions:{...data.conventions,geminiTokenMix:{cache:.94,input:.055,output:.005}}};
  const review={id,expectedTokens:100e6,expectedDate:row.data_date,start:'2026-11-01',end:'2026-11-11',
-   confidence:'medium',expectedBlend:.495,segments:[{pp:25,worthUsd:20},{pp:100,worthUsd:90}],
+   confidence:'medium',expectedBlend:.381,segments:[{pp:25,worthUsd:20},{pp:100,worthUsd:90}],
    sources:[{label:'log',url:'https://example.com/log'}],note:{zh:'周表',en:'Weekly meter'}};
  const m={...manifest,archivedPointIds:[],entries:[],weeklySamples:[review]};
  const result=mergeSubscriptionEstimates(d,m);
@@ -203,10 +203,25 @@ test('weekly usage is pooled by consumed points, keeps chart IDs and archives th
  assert.deepEqual(result.mappings,d.mappings);
  assert.equal(result.points[0].data_date_kind,'sample');
  assert.equal(result.points[0].id,id);
- assert.ok(Math.abs(result.points[0].monthly_tokens-110/1.25*4/.495*1e6)<1e-5);
+ assert.ok(Math.abs(result.points[0].monthly_tokens-110/1.25*4/.381*1e6)<1e-5);
  assert.equal(row.monthly_tokens,100e6);
- for(const change of [{expectedTokens:1},{expectedDate:'2026-10-01'},{expectedBlend:.381},
+ for(const change of [{expectedTokens:1},{expectedDate:'2026-10-01'},{expectedBlend:.495},
    {segments:[{pp:101,worthUsd:90}]},{sources:[]},{end:'2026-12-01'}]){
    assert.throws(()=>mergeSubscriptionEstimates(d,{...m,weeklySamples:[{...review,...change}]}),/review required/);
  }
+});
+
+test('explicitly archiving an expired promo point allows a replacement estimate while guarding upstream updates',()=>{
+ const expired={id:'droid_max::gemini-3.8-flash',plan_id:'droid_max',plan:'Droid Max',channel:'Factory',model:'gemini-3.8-flash',data_date:'2026-09-29',monthly_tokens:13472e6,real_usd_per_mtok:.014845606};
+ const anchor={id:'droid_max::claude-opus-5.5',plan_id:'droid_max',plan:'Droid Max',label:'Claude Opus 5.5 · Droid Max',channel:'Factory',model:'claude-opus-5.5',data_date:'2026-10-03',data_date_kind:'sample',price_usd:200,monthly_tokens:2526e6,workload:'anthropic'};
+ const d={...data,models:[{id:'claude-opus-5.5',name:'Claude Opus 5.5',maker:'Anthropic'},{id:'gemini-3.8-flash',name:'Gemini 3.8 Flash',maker:'Google'}],points:[anchor,expired],mappings:[],supersededPoints:[]};
+ const m={version:1,checkedAt:'2027-01-01',evidenceFiles:['evidence-2027-01-01.json'],archivedPointIds:[{id:expired.id,model:'gemini-3.8-flash',latestSampleDate:'2026-09-29',expectedMonthlyTokens:13472e6,expectedPriceUsdPerMillion:.014845606,reason:{en:'0.3x promo ended',zh:'0.3倍促销结束'}}],entries:[],factory:{multipliers:{'claude-opus-5.5':1.6,'gemini-3.8-flash':0.6},plans:[{planId:'droid_max',name:'Droid Max',monthlyUsd:200,models:['gemini-3.8-flash']}],sources:[{label:'Factory models',url:'https://docs.factory.com/models.md'}],note:{en:'0.6x',zh:'0.6倍',ja:'0.6倍'},plusNote:{en:'Plus',zh:'Plus',ja:'Plus'}}};
+ const res=mergeSubscriptionEstimates(d,m);
+ const rep=res.points.find(p=>p.id==='estimate:droid_max:gemini-3.8-flash');
+ assert.ok(rep);
+ assert.equal(rep.monthly_tokens,6736e6);
+ assert.equal(res.supersededPoints.length,1);
+ assert.equal(res.supersededPoints[0].id,expired.id);
+ const updatedUpstream=clone(d);updatedUpstream.points[1].monthly_tokens=6736e6;
+ assert.throws(()=>mergeSubscriptionEstimates(updatedUpstream,m),/archive identity\/date changed/);
 });

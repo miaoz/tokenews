@@ -239,3 +239,27 @@ test('AA agent 2.1 quarantines rows with model: null and display.model without i
  assert.equal(audited.rows[0].model,null);
  assert.equal(audited.rows[0].status,'identity-review');
 });
+
+test('AA Omniscience and FrontierCode 2.0 parse versions and scores from modern AA payload',()=>{
+ const p=modernAA();
+ p.initialModels[0].omniscience=-12.5;
+ p.initialModels[0].scores['frontiercode-2-0']=.4912;
+ p.evaluations={generalEvaluations:[
+  {href:'/evaluations/omniscience',deprecated:false,name:'AA-Omniscience v1.1: Knowledge and Hallucination Benchmark'},
+ ]};
+ const omni=parseModernAA(p,'aa-omniscience');
+ assert.equal(omni.version,'1.1');assert.equal(omni.rows[0].score,-12.5);
+ const fc=parseModernAA(p,'aa-frontiercode');
+ assert.equal(fc.version,'2.0');assert.ok(Math.abs(fc.rows[0].score-49.12)<1e-12);
+});
+
+test('FrontierCS 2 parses static JS data literals without executing scripts',async()=>{
+ const dataJs='UPDATED="December 20, 2026",MODELS=[{id:"astra63",name:"GPT-6.3 Astra",short:"GPT-6.3 Astra",h:"Codex CLI",lab:"OpenAI"},{id:"step",name:"Step 5 Preview",short:"Step 5 Preview",h:"Step Code",lab:"StepFun"}],ECI={astra63:[68.1,59.2,79.2,48],step:[12.9,-.2,27.3,48]},COST={astra63:[19.1206,48],step:[.4186,48]};';
+ const html='<script defer src="/assets/js/fcs2-data.js?v=123"></script>';
+ const parsed=await fetchAuditSource({adapter:'frontier-cs',board:'frontier_cs_2',url:'https://frontier-cs.org/'},async url=>url.endsWith('.js?v=123')?dataJs:html);
+ assert.equal(parsed.version,null);assert.equal(parsed.sourceUpdatedAt,'2026-12-20');
+ assert.equal(parsed.rows.length,2);
+ assert.equal(parsed.rows[0].sourceId,'astra63');assert.equal(parsed.rows[0].score,68.1);assert.equal(parsed.rows[0].meanCost,19.1206);
+ assert.equal(parsed.rows[1].scoreLow,-0.2);assert.equal(parsed.rows[1].meanCost,0.4186);
+ await assert.rejects(()=>fetchAuditSource({adapter:'frontier-cs',board:'frontier_cs_2',url:'https://frontier-cs.org/'},async()=>'<script src="https://evil.example/assets/js/fcs2-data.js"></script>'),/cross-origin/);
+});

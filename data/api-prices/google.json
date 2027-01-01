@@ -6,14 +6,15 @@
     {
       "id": "gemini-3.6-flash",
       "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checkedAt": "2026-10-19",
+      "checkedAt": "2027-01-01",
       "defaultVariant": "standard",
       "variants": [
         {
-          "id": "standard",
+          "id": "standard-2026",
           "label": {
             "en": "Paid · standard · through 2026-12-31",
-            "zh": "付费标准档 · 至 2026-12-31"
+            "zh": "付费标准档 · 至 2026-12-31",
+            "ja": "有料・標準・2026-12-31 まで"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -26,13 +27,36 @@
             "input": 0.75,
             "cachedInput": 0.075,
             "output": 3.75
-          }
+          },
+          "validUntil": "2026-12-31"
         },
         {
-          "id": "batch",
+          "id": "standard",
+          "label": {
+            "en": "Paid · standard · from 2027-01-01",
+            "zh": "付费标准档 · 自 2027-01-01",
+            "ja": "有料・標準・2027-01-01 から"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 1.5,
+            "cachedInput": 0.15,
+            "output": 7.5
+          },
+          "validFrom": "2027-01-01"
+        },
+        {
+          "id": "batch-2026",
           "label": {
             "en": "Paid · Batch · through 2026-12-31",
-            "zh": "付费 Batch · 至 2026-12-31"
+            "zh": "付费 Batch · 至 2026-12-31",
+            "ja": "有料・バッチ・2026-12-31 まで"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -45,13 +69,36 @@
             "input": 0.375,
             "cachedInput": 0.0375,
             "output": 1.875
-          }
+          },
+          "validUntil": "2026-12-31"
         },
         {
-          "id": "flex",
+          "id": "batch",
+          "label": {
+            "en": "Paid · Batch · from 2027-01-01",
+            "zh": "付费 Batch · 自 2027-01-01",
+            "ja": "有料・バッチ・2027-01-01 から"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "batch",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.75,
+            "cachedInput": 0.075,
+            "output": 3.75
+          },
+          "validFrom": "2027-01-01"
+        },
+        {
+          "id": "flex-2026",
           "label": {
             "en": "Paid · Flex · through 2026-12-31",
-            "zh": "付费 Flex · 至 2026-12-31"
+            "zh": "付费 Flex · 至 2026-12-31",
+            "ja": "有料・フレックス・2026-12-31 まで"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -64,13 +111,36 @@
             "input": 0.375,
             "cachedInput": 0.0375,
             "output": 1.875
-          }
+          },
+          "validUntil": "2026-12-31"
         },
         {
-          "id": "priority",
+          "id": "flex",
+          "label": {
+            "en": "Paid · Flex · from 2027-01-01",
+            "zh": "付费 Flex · 自 2027-01-01",
+            "ja": "有料・フレックス・2027-01-01 から"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "flex",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.75,
+            "cachedInput": 0.075,
+            "output": 3.75
+          },
+          "validFrom": "2027-01-01"
+        },
+        {
+          "id": "priority-2026",
           "label": {
             "en": "Paid · Priority · through 2026-12-31",
-            "zh": "付费 Priority · 至 2026-12-31"
+            "zh": "付费 Priority · 至 2026-12-31",
+            "ja": "有料・優先・2026-12-31 まで"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -83,25 +153,49 @@
             "input": 1.35,
             "cachedInput": 0.135,
             "output": 6.75
-          }
+          },
+          "validUntil": "2026-12-31"
+        },
+        {
+          "id": "priority",
+          "label": {
+            "en": "Paid · Priority · from 2027-01-01",
+            "zh": "付费 Priority · 自 2027-01-01",
+            "ja": "有料・優先・2027-01-01 から"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "priority",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 2.7,
+            "cachedInput": 0.27,
+            "output": 13.5
+          },
+          "validFrom": "2027-01-01"
         }
       ],
       "notes": {
-        "en": "Paid Gemini Developer API rates through 2026-12-31; input/cache/output double from 2027-01-01. Output includes thinking tokens. Explicit cache storage is an additional $0.50 per million tokens per hour ($1.00 from 2027-01-01). Grounding tools cost extra; free-tier limits are excluded.",
-        "zh": "Gemini Developer API 付费档价格截至 2026-12-31；2027-01-01 起输入／缓存／输出价均翻倍。输出含思考 tokens。显式缓存存储另收 $0.50／百万 tokens／小时（2027-01-01 起 $1.00）。联网工具另计；未纳入免费档额度。"
+        "en": "Paid Gemini Developer API rates doubled on 2027-01-01 ($1.50/$0.15/$7.50 Standard; prior 2026 rates were $0.75/$0.075/$3.75 through 2026-12-31). Output includes thinking tokens. Explicit cache storage is $1.00 per million tokens per hour starting 2027-01-01 ($0.50 through 2026-12-31). Grounding tools cost extra; free-tier limits are excluded.",
+        "zh": "Gemini Developer API 付费档价格自 2027-01-01 起翻倍（标准档 $1.50/$0.15/$7.50；截至 2026-12-31 为 $0.75/$0.075/$3.75）。输出含思考 tokens。显式缓存存储自 2027-01-01 起另收 $1.00／百万 tokens／小时（此前 $0.50）。联网工具另计；未纳入免费档额度。",
+        "ja": "Gemini Developer API の有料料金は 2027-01-01 から 2 倍になりました（標準 $1.50/$0.15/$7.50、2026-12-31 までは $0.75/$0.075/$3.75）。出力には思考トークンを含みます。明示的キャッシュ保存は 2027-01-01 から 100 万トークンあたり毎時 $1.00（それ以前は $0.50）。グラウンディングは別料金、無料枠は対象外です。"
       }
     },
     {
       "id": "gemini-3.8-flash",
       "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checkedAt": "2026-10-19",
+      "checkedAt": "2027-01-01",
       "defaultVariant": "standard",
       "variants": [
         {
-          "id": "standard",
+          "id": "standard-2026",
           "label": {
             "en": "Paid · standard · through 2026-12-31",
-            "zh": "付费标准档 · 至 2026-12-31"
+            "zh": "付费标准档 · 至 2026-12-31",
+            "ja": "有料・標準・2026-12-31 まで"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -114,13 +208,36 @@
             "input": 0.75,
             "cachedInput": 0.075,
             "output": 3.75
-          }
+          },
+          "validUntil": "2026-12-31"
         },
         {
-          "id": "batch",
+          "id": "standard",
+          "label": {
+            "en": "Paid · standard · from 2027-01-01",
+            "zh": "付费标准档 · 自 2027-01-01",
+            "ja": "有料・標準・2027-01-01 から"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 1.5,
+            "cachedInput": 0.15,
+            "output": 7.5
+          },
+          "validFrom": "2027-01-01"
+        },
+        {
+          "id": "batch-2026",
           "label": {
             "en": "Paid · Batch · through 2026-12-31",
-            "zh": "付费 Batch · 至 2026-12-31"
+            "zh": "付费 Batch · 至 2026-12-31",
+            "ja": "有料・バッチ・2026-12-31 まで"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -133,13 +250,36 @@
             "input": 0.375,
             "cachedInput": 0.0375,
             "output": 1.875
-          }
+          },
+          "validUntil": "2026-12-31"
         },
         {
-          "id": "flex",
+          "id": "batch",
+          "label": {
+            "en": "Paid · Batch · from 2027-01-01",
+            "zh": "付费 Batch · 自 2027-01-01",
+            "ja": "有料・バッチ・2027-01-01 から"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "batch",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.75,
+            "cachedInput": 0.075,
+            "output": 3.75
+          },
+          "validFrom": "2027-01-01"
+        },
+        {
+          "id": "flex-2026",
           "label": {
             "en": "Paid · Flex · through 2026-12-31",
-            "zh": "付费 Flex · 至 2026-12-31"
+            "zh": "付费 Flex · 至 2026-12-31",
+            "ja": "有料・フレックス・2026-12-31 まで"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -152,13 +292,36 @@
             "input": 0.375,
             "cachedInput": 0.0375,
             "output": 1.875
-          }
+          },
+          "validUntil": "2026-12-31"
         },
         {
-          "id": "priority",
+          "id": "flex",
+          "label": {
+            "en": "Paid · Flex · from 2027-01-01",
+            "zh": "付费 Flex · 自 2027-01-01",
+            "ja": "有料・フレックス・2027-01-01 から"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "flex",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.75,
+            "cachedInput": 0.075,
+            "output": 3.75
+          },
+          "validFrom": "2027-01-01"
+        },
+        {
+          "id": "priority-2026",
           "label": {
             "en": "Paid · Priority · through 2026-12-31",
-            "zh": "付费 Priority · 至 2026-12-31"
+            "zh": "付费 Priority · 至 2026-12-31",
+            "ja": "有料・優先・2026-12-31 まで"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -171,25 +334,49 @@
             "input": 1.35,
             "cachedInput": 0.135,
             "output": 6.75
-          }
+          },
+          "validUntil": "2026-12-31"
+        },
+        {
+          "id": "priority",
+          "label": {
+            "en": "Paid · Priority · from 2027-01-01",
+            "zh": "付费 Priority · 自 2027-01-01",
+            "ja": "有料・優先・2027-01-01 から"
+          },
+          "currency": "USD",
+          "region": "Gemini Developer API",
+          "serviceTier": "priority",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 2.7,
+            "cachedInput": 0.27,
+            "output": 13.5
+          },
+          "validFrom": "2027-01-01"
         }
       ],
       "notes": {
-        "en": "Paid Gemini Developer API rates through 2026-12-31; input/cache/output double from 2027-01-01. Output includes thinking tokens. Explicit cache storage is an additional $0.50 per million tokens per hour ($1.00 from 2027-01-01). Grounding tools cost extra; free-tier limits are excluded.",
-        "zh": "Gemini Developer API 付费档价格截至 2026-12-31；2027-01-01 起输入／缓存／输出价均翻倍。输出含思考 tokens。显式缓存存储另收 $0.50／百万 tokens／小时（2027-01-01 起 $1.00）。联网工具另计；未纳入免费档额度。"
+        "en": "Paid Gemini Developer API rates doubled on 2027-01-01 ($1.50/$0.15/$7.50 Standard; prior 2026 rates were $0.75/$0.075/$3.75 through 2026-12-31). Output includes thinking tokens. Explicit cache storage is $1.00 per million tokens per hour starting 2027-01-01 ($0.50 through 2026-12-31). Grounding tools cost extra; free-tier limits are excluded.",
+        "zh": "Gemini Developer API 付费档价格自 2027-01-01 起翻倍（标准档 $1.50/$0.15/$7.50；截至 2026-12-31 为 $0.75/$0.075/$3.75）。输出含思考 tokens。显式缓存存储自 2027-01-01 起另收 $1.00／百万 tokens／小时（此前 $0.50）。联网工具另计；未纳入免费档额度。",
+        "ja": "Gemini Developer API の有料料金は 2027-01-01 から 2 倍になりました（標準 $1.50/$0.15/$7.50、2026-12-31 までは $0.75/$0.075/$3.75）。出力には思考トークンを含みます。明示的キャッシュ保存は 2027-01-01 から 100 万トークンあたり毎時 $1.00（それ以前は $0.50）。グラウンディングは別料金、無料枠は対象外です。"
       }
     },
     {
       "id": "gemini-4-argon",
       "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checkedAt": "2026-10-19",
+      "checkedAt": "2027-01-01",
       "defaultVariant": "standard",
       "variants": [
         {
           "id": "standard",
           "label": {
-            "en": "Paid · standard · through 2026-11-30",
-            "zh": "付费标准档 · 至 2026-11-30"
+            "en": "Paid · standard · historical through 2026-11-30 (deprecated)",
+            "zh": "付费标准档 · 历史价至 2026-11-30（已弃用）",
+            "ja": "有料・標準・2026-11-30 までの履歴料金（非推奨）"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -207,8 +394,8 @@
         {
           "id": "batch",
           "label": {
-            "en": "Paid · Batch · through 2026-11-30",
-            "zh": "付费 Batch · 至 2026-11-30"
+            "en": "Paid · Batch · historical through 2026-11-30 (deprecated)",
+            "zh": "付费 Batch · 历史价至 2026-11-30（已弃用）"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -226,8 +413,8 @@
         {
           "id": "flex",
           "label": {
-            "en": "Paid · Flex · through 2026-11-30",
-            "zh": "付费 Flex · 至 2026-11-30"
+            "en": "Paid · Flex · historical through 2026-11-30 (deprecated)",
+            "zh": "付费 Flex · 历史价至 2026-11-30（已弃用）"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -245,8 +432,8 @@
         {
           "id": "priority",
           "label": {
-            "en": "Paid · Priority · through 2026-11-30",
-            "zh": "付费 Priority · 至 2026-11-30"
+            "en": "Paid · Priority · historical through 2026-11-30 (deprecated)",
+            "zh": "付费 Priority · 历史价至 2026-11-30（已弃用）"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -263,24 +450,30 @@
         }
       ],
       "notes": {
-        "en": "Introductory rates through 2026-11-30; input/cache/output double from 2026-12-01. Output includes thinking tokens. Only implicit caching is supported; no explicit cache storage. Grounding costs extra.",
-        "zh": "引入价截至 2026-11-30；2026-12-01 起输入／缓存／输出价均翻倍。输出含思考 tokens。仅支持隐式缓存，不支持显式缓存存储。联网工具另计。"
+        "en": "Deprecated on the Gemini Developer API: effective 2026-12-15, requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Carbon rates ($4/$0.20/$20), and new projects cannot call it. Historical Argon introductory rates through 2026-11-30 are preserved here without attributing Carbon's rates to Argon.",
+        "zh": "已在 Gemini Developer API 弃用：自 2026-12-15 起，存量项目调用 gemini-4-argon 自动路由至 gemini-4-carbon 并按 Carbon 费率（$4/$0.20/$20）计费，新项目不可调用。此处保留 Argon 至 2026-11-30 的历史引入价，不将 Carbon 费率归于 Argon。",
+        "ja": "Gemini Developer API では非推奨となりました。2026-12-15 以降、既存プロジェクトからの gemini-4-argon リクエストは自動的に gemini-4-carbon へ転送され Carbon 料金（$4/$0.20/$20）が適用され、新規プロジェクトからは呼び出せません。Carbon の料金を Argon に流用せず、2026-11-30 までの履歴導入料金のみ保持しています。"
       },
       "additionalSources": [
-        "https://ai.google.dev/gemini-api/docs/latest-model"
+        "https://ai.google.dev/gemini-api/docs/latest-model",
+        "https://ai.google.dev/gemini-api/docs/deprecations"
       ]
     },
     {
       "id": "gemini-4-argon-contributor",
       "source": "https://ai.google.dev/gemini-api/docs/pricing",
-      "checkedAt": "2026-10-19",
+      "additionalSources": [
+        "https://ai.google.dev/gemini-api/docs/deprecations"
+      ],
+      "checkedAt": "2027-01-01",
       "defaultVariant": "contributor",
       "variants": [
         {
           "id": "contributor",
           "label": {
-            "en": "Contributor preview · through 2026-11-30",
-            "zh": "Contributor 邀请预览 · 至 2026-11-30"
+            "en": "Contributor preview · historical through 2026-11-30 (deprecated)",
+            "zh": "Contributor 邀请预览 · 历史价至 2026-11-30（已弃用）",
+            "ja": "Contributor プレビュー・2026-11-30 までの履歴料金（非推奨）"
           },
           "currency": "USD",
           "region": "Gemini Developer API",
@@ -301,8 +494,8 @@
         }
       ],
       "notes": {
-        "en": "This catalog ID distinguishes Gemini 4 Argon's Contributor billing tier, not separate model weights. Introductory rates through 2026-11-30; input/cache/output double from 2026-12-01. Output includes thinking tokens. Only implicit caching is supported; no explicit cache storage. Grounding costs extra.",
-        "zh": "本站此 ID 用于区分 Gemini 4 Argon 的 Contributor 计费档，不代表独立的模型权重。引入价截至 2026-11-30；2026-12-01 起输入／缓存／输出价均翻倍。输出含思考 tokens。仅支持隐式缓存，不支持显式缓存存储。联网工具另计。"
+        "en": "This catalog ID distinguishes Gemini 4 Argon's Contributor billing tier, not separate model weights. Gemini 4 Argon was deprecated on the Gemini Developer API on 2026-12-15 (existing requests route to gemini-4-carbon). Historical introductory rates through 2026-11-30 are preserved.",
+        "zh": "本站此 ID 用于区分 Gemini 4 Argon 的 Contributor 计费档，不代表独立的模型权重。Gemini 4 Argon 已于 2026-12-15 在 Gemini Developer API 弃用（存量请求自动路由至 gemini-4-carbon），此处保留至 2026-11-30 的历史引入价。"
       }
     },
     {

@@ -20,12 +20,31 @@ export function validateCatalog(catalog) {
   return catalog;
 }
 
+const UPSTREAM_MODEL_ALIASES = {
+  'gemini-4-helium': 'gemini-helium',
+};
+
 export function mergeCatalog(data, catalog, snapshots, current = { sources: [] }) {
   validateCatalog(catalog);
   const models = new Map(catalog.models.map(m => [m.id, { ...m }]));
+  const aliasOf = id => UPSTREAM_MODEL_ALIASES[id] ?? id;
+  const points = data.points.map(p => {
+    const canonical = aliasOf(p.model);
+    if (canonical === p.model) return p;
+    const local = models.get(canonical);
+    return {
+      ...p,
+      model: canonical,
+      ...(local ? { model_display: local.name, label: `${local.name} · ${p.plan}` } : {}),
+    };
+  });
+  const baseConfigs = data.configurations.map(c => {
+    const canonical = aliasOf(c.model);
+    return canonical === c.model ? c : { ...c, model: canonical };
+  });
   // Retain compatibility with newly synced upstream models without making
   // local catalog entries depend on a price point's continued existence.
-  for (const p of data.points) if (!models.has(p.model)) {
+  for (const p of points) if (!models.has(p.model)) {
     const tag = p.plan_gen ? ` (${p.plan_gen})` : '';
     models.set(p.model, { id: p.model, name: tag && p.model_display.endsWith(tag) ? p.model_display.slice(0, -tag.length) : p.model_display,
       maker: p.vendor === 'Muse' ? 'Meta' : p.model.startsWith('nemotron') ? 'NVIDIA' : p.vendor === 'other' ? 'Other' : p.vendor,
@@ -70,9 +89,9 @@ export function mergeCatalog(data, catalog, snapshots, current = { sources: [] }
       service_mode: null, score_low: null, score_high: null, source: r.source, checked_at: r.checkedAt,
       archive_url: '/data/leaderboard-snapshots.json', record_note_en: r.note?.en, record_note_zh: r.note?.zh });
   }
-  return { ...data, models: [...models.values()], catalogUpdatedAt: [...models.values()].map(m => m.checkedAt).sort().at(-1),
+  return { ...data, points, models: [...models.values()], catalogUpdatedAt: [...models.values()].map(m => m.checkedAt).sort().at(-1),
     leaderboardUpdatedAt: snapshots.records.map(r => r.checkedAt).sort().at(-1) ?? null,
-    boards, configurations: [...data.configurations, ...configs.values()] };
+    boards, configurations: [...baseConfigs, ...configs.values()] };
 }
 
 export async function loadCatalog(root) {

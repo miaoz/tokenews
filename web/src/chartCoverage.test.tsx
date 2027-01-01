@@ -170,9 +170,10 @@ test("GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Neon publish review
   assert.ok(!data.points.some(p => p.id === "estimate:devin-max:gemini-4-carbon"), "Devin Max Carbon estimate is retired in favour of upstream measurement");
   const devinCarbon = data.points.find(p => p.id === "devin_max::gemini-4-carbon");
   assert.ok(devinCarbon && devinCarbon.channel === "Devin" && !devinCarbon.quota_is_estimated && devinCarbon.confidence === "medium" && devinCarbon.workload === "gemini");
-  assert.ok(data.points.some(p => p.id === "estimate:chatgpt-pro-20x:gpt-6.2-astra"));
+  assert.ok(!data.points.some(p => p.id === "estimate:chatgpt-pro-20x:gpt-6.2-astra"), "GPT-6.2 Astra Pro 20x estimate retired in favour of upstream measurement");
+  assert.ok(data.points.some(p => p.id === "chatgpt_pro_20x::gpt-6.2-astra" && !p.quota_is_estimated));
   assert.ok(data.points.some(p => p.id === "estimate:chatgpt-plus:gpt-6.2-sol"));
-  for (const model of ["qwen4-max", "hy4", "hy4-flash", "inkling-2-mini", "longcat-2.5", "glm-5.4", "minimax-m4", "ergo-1.0", "step-5", "subq-savant-1.4"]) {
+  for (const model of ["qwen4-max", "hy4", "hy4-flash", "inkling-2-mini", "longcat-2.5", "glm-5.4", "minimax-m4", "ergo-1.0", "step-5", "subq-savant-1.4", "grok-5-beta"]) {
     assert.ok(data.points.some(p => p.model === model), `coverage includes ${model}`);
   }
   assert.ok(data.points.some(p => p.channel === "OpenDesign"), "includes OpenDesign channel points");
@@ -190,34 +191,38 @@ test("Helium and Mistral plans distinguish published credits from Factory projec
   const heliumSubs = data.points
     .filter(p => p.model === "gemini-helium" && p.billing === "subscription")
     .sort((a, b) => a.real_usd_per_mtok - b.real_usd_per_mtok);
-  for (const id of ["estimate:google-ai-pro:gemini-helium", "estimate:google-ai-ultra-5x:gemini-helium", "estimate:google-ai-ultra-20x:gemini-helium"]) {
+  for (const id of ["google_ai_pro_us::gemini-4-helium", "google_ai_ultra_5x_us::gemini-4-helium", "google_ai_ultra_20x_us::gemini-4-helium"]) {
     const p = heliumSubs.find(x => x.id === id);
-    assert.ok(p && p.channel === "Google" && p.quota_is_estimated && p.workload === "gemini", id);
+    assert.ok(p && p.channel === "Google" && !p.quota_is_estimated && p.workload === "geminiHelium", id);
   }
-  assert.equal(heliumSubs[0].id, "estimate:google-ai-ultra-20x:gemini-helium");
+  assert.ok(!heliumSubs.some(x => x.id.startsWith("estimate:google-ai-")), "Google AI Helium estimates retired in favour of upstream measurements");
+  assert.equal(heliumSubs[0].id, "google_ai_ultra_20x_us::gemini-4-helium");
   assert.ok(heliumSubs[0].real_usd_per_mtok < heliumSubs.find(p => p.id === "estimate:droid_max:gemini-helium")!.real_usd_per_mtok);
 });
 
-test("December quota records separate direct samples, plan proxies, raw usage and official caps",()=>{
+test("December/January quota records separate direct samples, plan proxies, raw usage and official caps",()=>{
   const point=(id:string)=>data.points.find(p=>p.id===id)!;
   const sonnet=point("claude_pro::claude-sonnet-5.5");
   assert.equal(sonnet.data_date_kind,"sample");
   assert.equal(sonnet.monthly_yi?.toFixed(2),"38.26");
   const neon=point("google_ai_pro_us::gemini-4-neon");
-  assert.equal(neon.monthly_yi?.toFixed(2),"7.10");
+  assert.equal(neon.monthly_yi?.toFixed(2),"9.23");
   assert.ok(Math.abs(point("estimate:google-ai-pro:gemini-4-hydrogen").monthly_tokens!-2*neon.monthly_tokens!)<1);
   const astra=data.points.filter(p=>p.model==="gpt-6.3-astra" && p.billing==="subscription" && ["OpenAI","Factory"].includes(p.channel));
   assert.equal(astra.length,9);
-  assert.ok(astra.every(p=>p.data_date_kind==="derived" && p.confidence==="low" && p.quota_is_estimated));
-  const plus=point("estimate:chatgpt-plus:gpt-6.3-astra");
-  assert.ok(Math.abs(plus.monthly_tokens!-120*4/.838*1e6)<1e-5);
-  assert.equal(plus.workload,"cacheWrite");
+  const upstreamAstra=astra.filter(p=>!p.quota_is_estimated);
+  const estimatedAstra=astra.filter(p=>p.quota_is_estimated);
+  assert.equal(upstreamAstra.length,3);
+  assert.equal(estimatedAstra.length,6);
+  const plus=point("chatgpt_plus::gpt-6.3-astra");
+  assert.equal(plus.workload,"standard");
+  assert.equal(plus.confidence,"high");
   assert.equal(point("estimate:droid_plus:gpt-6.3-astra").monthly_tokens,537.5e6);
-  const m4=point("estimate:minimax-m-plan-explore-cn-annual:minimax-m4");
-  assert.equal(m4.monthly_tokens,276e6);
-  assert.equal(m4.workload,"measured");
-  assert.equal(m4.list_blended_usd_per_mtok,null);
-  assert.ok(m4.quota_is_estimated);
+  const m4Day=point("minimax_m_plan_explore_cn_annual_day::minimax-m4");
+  const m4Night=point("minimax_m_plan_explore_cn_annual_night::minimax-m4");
+  assert.ok(m4Day && m4Night && !m4Day.quota_is_estimated && !m4Night.quota_is_estimated);
+  assert.equal(m4Day.workload,"standard");
+  assert.ok(!data.points.some(p=>p.id==="estimate:minimax-m-plan-explore-cn-annual:minimax-m4"),"M4 Explore annual estimate retired in favour of upstream day/night rows");
   assert.ok(!data.points.some(p=>p.plan_id==="kimi_plus_cn" && p.model==="kimi-k3.1-pro-highspeed"));
   for (const [id,credit] of Object.entries({opencode_go:15,opencode_go_plus:60,opencode_go_teams:20})) {
     const step=point(id+"::step-5");
@@ -226,24 +231,31 @@ test("December quota records separate direct samples, plan proxies, raw usage an
   }
 });
 
-test("December 22 separates quota fractions, weekly reports and Fast endpoint caps",()=>{
+test("January 2027 updates reflect upstream Kimi measurements, Command Code/Ollama additions, Factory 0.6x and retired Fast endpoints",()=>{
   const point=(id:string)=>data.points.find(p=>p.id===id)!;
-  const kimi=point("estimate:kimi_allegretto_cn:kimi-k3.2-flash");
-  assert.ok(Math.abs(kimi.monthly_tokens!/1e6-4852.5)<0.1);
-  assert.equal(kimi.list_price,null);
-  assert.equal(kimi.confidence,"medium");
-  assert.equal(point("estimate:kimi_plus_cn:kimi-k3.2-flash").confidence,"low");
+  const kimi=point("kimi_allegretto_cn::kimi-k3.2-flash");
+  assert.ok(kimi && !kimi.quota_is_estimated && kimi.confidence==="high");
+  assert.ok(!data.points.some(p=>p.id==="estimate:kimi_allegretto_cn:kimi-k3.2-flash"));
+  assert.ok(point("command_code_pro::kimi-k3.2-flash"));
+  assert.ok(point("ollama_pro_credits::kimi-k3.2-flash"));
   for (const seat of ["standard","premium"]) {
     const team=point("estimate:chatgpt-business-"+seat+":gpt-6.3-astra");
     assert.ok(Math.abs(team.monthly_tokens!-105*4/.838*1e6)<1);
   }
-  for(const [plan,cap] of Object.entries({opencode_go:20,opencode_go_plus:80,opencode_go_teams:25})) {
+  for(const plan of ["opencode_go","opencode_go_plus","opencode_go_teams"]) {
     for(const model of ["kimi-k3.1-pro","glm-5.3"]) {
-      const fast=point(plan+"::"+model+"-fast");
-      assert.equal(fast.model,model);
-      assert.ok(Math.abs(fast.monthly_tokens!*fast.list_blended_usd_per_mtok!/1e6-cap)<1e-6);
+      assert.ok(!data.points.some(p=>p.id===plan+"::"+model+"-fast"), `${plan}::${model}-fast removed on 2026-12-31`);
     }
   }
+  // OpenCode Go doubled SubQ Savant 1.4/1.5 ($60/$240/$65) and lowered Hy4 ($15/$60/$20).
+  const savant=point("opencode_go::subq-savant-1.5");
+  assert.ok(Math.abs(savant.monthly_tokens!*savant.list_blended_usd_per_mtok!/1e6-60)<1e-6);
+  const hy4=point("opencode_go::hy4");
+  assert.ok(Math.abs(hy4.monthly_tokens!*hy4.list_blended_usd_per_mtok!/1e6-15)<1e-6);
+  // Factory ended the 0.3x promo on 2027-01-01 and restored 0.6x for Gemini 3.8/3.7 Flash.
+  assert.ok(!data.points.some(p=>p.id==="droid_max::gemini-3.8-flash"));
+  assert.equal(point("estimate:droid_max:gemini-3.8-flash").monthly_tokens,6736e6);
+  assert.equal(point("estimate:droid_max:gemini-3.7-flash").monthly_tokens,6736e6);
 });
 
 test("Vals comparisons preserve three ProgramBench metrics and measured token counts in every locale",async()=>{
