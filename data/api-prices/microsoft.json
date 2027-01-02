@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "provider": "Microsoft",
+  "unit": "per_million_tokens",
+  "models": [
+    {
+      "id": "mai-code-2-flash",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27MAI%20Models%27",
+      "additionalSources": [
+        "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+        "https://docs.github.com/en/copilot/reference/ai-models/supported-models"
+      ],
+      "checkedAt": "2027-01-02",
+      "defaultVariant": "global-standard",
+      "variants": [
+        {
+          "id": "global-standard",
+          "label": {
+            "en": "Global Standard",
+            "zh": "全球标准档",
+            "ja": "グローバル標準"
+          },
+          "currency": "USD",
+          "region": "global",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.05,
+            "cachedInput": 0.005,
+            "output": 0.25
+          },
+          "notes": {
+            "en": "Verified from official Azure Retail Prices API (`MAI-Code-2-Flash Inp/Cd Inp/Opt glbl 1M Tokens`). Recheck on 2027-05-17 alongside GitHub Copilot's promotional period.",
+            "zh": "核自微软官方 Azure Retail Prices API（`MAI-Code-2-Flash Inp/Cd Inp/Opt glbl 1M Tokens`）。建议于 2027-05-17 与 GitHub Copilot 促销截止日同步复核。",
+            "ja": "公式 Azure Retail Prices API（`MAI-Code-2-Flash Inp/Cd Inp/Opt glbl 1M Tokens`）で確認。GitHub Copilot のキャンペーン終了日（2027-05-17）にあわせて再確認推奨。"
+          }
+        },
+        {
+          "id": "us-gov",
+          "label": {
+            "en": "US Government",
+            "zh": "美国政府云",
+            "ja": "米国政府クラウド"
+          },
+          "currency": "USD",
+          "region": "us",
+          "serviceTier": "standard",
+          "context": {
+            "min": 0,
+            "max": null
+          },
+          "rates": {
+            "input": 0.06875,
+            "cachedInput": 0.006875,
+            "output": 0.34375
+          }
+        }
+      ],
+      "notes": {
+        "en": "MAI Code 2 Flash has direct Azure Retail Prices API pay-as-you-go meters. MAI Code 2 and MAI Code 2.1 have no direct Azure PAYG meters as of 2027-01-02 and are intentionally omitted here.",
+        "zh": "MAI Code 2 Flash 在 Azure Retail Prices API 提供官方按量计费项；截至 2027-01-02，MAI Code 2 与 MAI Code 2.1 暂无直接 Azure 按量表，不将 GitHub Copilot 订阅积分费率混入 API 参考价。",
+        "ja": "MAI Code 2 Flash は Azure Retail Prices API に直接の従量課金メーターがあります。2027-01-02 時点で MAI Code 2 / 2.1 には直接メーターがないため本ファイルには含めていません。"
+      }
+    }
+  ]
+}

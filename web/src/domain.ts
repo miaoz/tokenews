@@ -974,7 +974,7 @@ export const accessLine = (p: Point) =>
 export function displayPlan(plan: string, lang: string): string {
   if (plan.startsWith("GLM "))
     plan = plan.replaceAll("老客", "v2").replaceAll("新客", "v3");
-  if (lang === "zh") return plan.replace(/\bOff-peak\b/gi, '非高峰时段').replace(/\bPeak\b/g, '高峰时段');
+  if (lang === "zh") return plan.replace(/\bOff-peak\b/gi, '非高峰时段').replace(/\bPeak\b/g, '高峰时段').replace(/\bMidpoint\b/g, '中间值');
   if (lang === "ja") {
     const wordsJa: Record<string, string> = {
       "Kimi 会员 199": "Kimi Allegretto",
@@ -996,6 +996,7 @@ export function displayPlan(plan: string, lang: string): string {
       "Off-peak": "オフピーク",
       "off-peak": "オフピーク",
       Peak: "ピーク",
+      Midpoint: "中間値",
     };
     return Object.entries(wordsJa).reduce(
       (s, [from, to]) => s.replaceAll(from, to),

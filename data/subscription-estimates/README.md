@@ -1,5 +1,7 @@
 # Reviewed subscription quota estimates
 
+> **Update standard & runbook:** See [`docs/subscription-update-standard.md`](../../docs/subscription-update-standard.md) for the authoritative rules governing Factory multiplier audits, `anchor-pool` / `direct-weekly` / `weeklySamples` calibration, `archivedPointIds` / `upstreamPlanIds` guards, and ongoing refresh cadence.
+
 This layer supplements upstream without editing it. `current.json` is the reviewed
 manifest; `evidence-*.json` records source observations, calculations, assumptions
 and rejected alternatives. `scripts/lib/subscription-estimates.mjs` validates the

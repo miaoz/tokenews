@@ -225,3 +225,25 @@ test('explicitly archiving an expired promo point allows a replacement estimate 
  const updatedUpstream=clone(d);updatedUpstream.points[1].monthly_tokens=6736e6;
  assert.throws(()=>mergeSubscriptionEstimates(updatedUpstream,m),/archive identity\/date changed/);
 });
+
+test('anchor-pool supports geminiHelium workloadMix and enforces anchor workload parity',()=>{
+ const anchor={id:'google_ai_pro::gemini-helium',plan_id:'google_ai_pro',plan:'Google AI Pro',label:'Gemini Helium · Google AI Pro',channel:'Google',model:'gemini-helium',vendor:'Google',billing:'subscription',data_date:'2026-12-19',data_date_kind:'sample',price_usd:19.99,monthly_tokens:1500e6,workload:'geminiHelium',list_blended_usd_per_mtok:.59};
+ const d={...data,conventions:{...data.conventions,standardTokenMix:{cache:.97,input:.025,output:.005},geminiHeliumTokenMix:{cache:.90,input:.095,output:.005}},models:[{id:'gemini-helium',name:'Gemini Helium',maker:'Google'}],points:[anchor],mappings:[],supersededPoints:[]};
+ const entry={
+   id:'estimate:google_ai_pro_annual:gemini-helium',planId:'google_ai_pro_annual',upstreamPlanIds:['google_ai_pro_annual'],
+   name:'Google AI Pro Annual',channel:'Google',model:'gemini-helium',monthlyUsd:16.67,confidence:'low',
+   sampleDate:'2026-12-19',sampleFrom:'Google AI Pro · gemini-helium',
+   calibration:{meter:'anchor-pool',anchorPointId:anchor.id,planRatio:1,anchorMode:'same-token-carry',workloadMix:'geminiHelium'},
+   rates:{cache:.25,input:2.5,output:15},
+   sources:[{label:'Google AI plans',url:'https://one.google.com/about/google-ai-plans/'}],
+   note:{en:'Annual billing carry.',zh:'年付同池沿用。',ja:'年払い同プール踏襲。'},
+ };
+ const res=mergeSubscriptionEstimates(d,{version:1,checkedAt:'2027-01-02',evidenceFiles:['evidence-2027-01-02.json'],archivedPointIds:[],entries:[entry]});
+ const added=res.points.find(p=>p.id===entry.id);
+ assert.ok(added);
+ assert.equal(added.workload,'geminiHelium');
+ assert.equal(added.monthly_tokens,1500e6);
+ assert.ok(Math.abs(added.real_usd_per_mtok-16.67/1500)<1e-9);
+ const wrongAnchor=clone(d);wrongAnchor.points[0].workload='gemini';
+ assert.throws(()=>mergeSubscriptionEstimates(wrongAnchor,{version:1,checkedAt:'2027-01-02',evidenceFiles:['evidence-2027-01-02.json'],archivedPointIds:[],entries:[entry]}),/anchor workload mismatch/);
+});

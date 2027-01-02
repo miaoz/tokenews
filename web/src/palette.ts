@@ -9,6 +9,13 @@ export const channelColors: Record<string, string> = {
   Mistral: '#FA520F',
   'Thinking Machines': '#6366F1',
   Subquadratic: '#D97706',
+  'GitHub Copilot': '#3B82F6',
+  TRAE: '#00C853',
+  Vercel: '#52525B',
+  DevPass: '#FF3DE8',
+  NanoGPT: '#2EE59D',
+  Kilo: '#987E16',
+  Synthetic: '#F9A88B',
 };
 export const FALLBACK_COLOR = palette.fallback;
 export const FRONTIER_COLOR = palette.frontier;

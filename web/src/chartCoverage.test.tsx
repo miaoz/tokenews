@@ -20,9 +20,12 @@ test("Carbon and Fable are plotted; Fable keeps explicit estimate and default-fa
   assert.deepEqual(unplottedSearch(data, { ...state, find: "Fable 5.2" }, rows), []);
   const fable = rows.filter(r=>r.point.model==='claude-fable-5.2');
   const fableSubs = fable.filter(r=>r.point.billing==='subscription');
-  assert.equal(fableSubs.length,8);
+  assert.equal(fableSubs.length,18);
   assert.deepEqual(fableSubs.filter(r=>r.point.channel==='Command Code').map(r=>r.point.plan_id).sort(),
     ['command_code_max_10','command_code_max_20']);
+  assert.ok(fableSubs.some(r=>r.point.channel==='GitHub Copilot'));
+  assert.ok(fableSubs.some(r=>r.point.channel==='DevPass'));
+  assert.ok(fableSubs.some(r=>r.point.channel==='Kilo'));
   const factory = fableSubs.filter(r=>r.point.channel==="Factory");
   assert.equal(factory.length,3);
   assert.ok(factory.every(r=>r.point.quota_is_estimated && r.point.confidence==="low"));
@@ -180,7 +183,7 @@ test("GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol and Gemini 4 Neon publish review
 });
 
 test("Helium and Mistral plans distinguish published credits from Factory projections", () => {
-  for (const [model, plans] of [["gemini-helium", 4], ["mistral-5-flash", 5], ["mistral-5-nano", 5]] as const) {
+  for (const [model, plans] of [["gemini-helium", 15], ["mistral-5-flash", 5], ["mistral-5-nano", 5]] as const) {
     const points = data.points.filter(p => p.model === model && p.billing === "subscription");
     assert.equal(points.filter(p => p.price_origin === "maintained-plan").length, plans);
     assert.equal(points.some(p => p.plan_id === "command_code_go"), model !== "gemini-helium");
@@ -273,4 +276,36 @@ test("Vals comparisons preserve three ProgramBench metrics and measured token co
     assert.ok(!html.includes("NaN")&&!html.includes("Infinity"));
     assert.equal((html.match(/<tr>/g)??[]).length,configs.length+1);
   }
+});
+
+test("January 2, 2027 subscription expansion covers Copilot, TRAE, GLM V3, Tencent, Vercel, DevPass, Kilo, NanoGPT, Synthetic, Factory audit and first-party annual/global estimates", () => {
+  const point = (id: string) => data.points.find(p => p.id === id);
+  // New channels present with accurate plan boundaries
+  for (const ch of ["GitHub Copilot", "TRAE", "Tencent", "Vercel", "DevPass", "Kilo", "NanoGPT", "Synthetic"]) {
+    assert.ok(data.points.some(p => p.channel === ch && p.billing === "subscription"), `missing channel ${ch}`);
+  }
+  assert.ok(point("github_copilot_pro::claude-sonnet-5.6"));
+  assert.ok(!point("github_copilot_pro::claude-opus-5.6"));
+  assert.ok(point("github_copilot_pro_plus::gpt-5.4-nano"));
+  assert.ok(!point("github_copilot_max::gpt-5.4-nano"));
+  assert.ok(point("github_copilot_pro::mai-code-2-flash"));
+  assert.ok(data.apiPrices?.models?.["mai-code-2-flash"], "Microsoft Azure PAYG reference present for mai-code-2-flash");
+  assert.ok(!data.apiPrices?.models?.["mai-code-2"], "mai-code-2 has no direct Azure PAYG SKU");
+  // GLM V3 CN & Global with v3 plan_gen, while V2 legacy remains untouched
+  const glm54 = point("glm_coding_pro_cn_new_peak::glm-5.4");
+  assert.ok(glm54 && glm54.plan_gen === "v3" && glm54.currency === "CNY" && glm54.original_price === 538);
+  assert.ok(data.points.some(p => p.plan_id === "glm_coding_pro_cn_old_peak" && p.plan_gen === "v2"));
+  // NanoGPT Pro token-budget semantics (non-dollar pool -> no list blend)
+  const nano = point("nanogpt_pro::glm-5.3");
+  assert.ok(nano && nano.list_blended_usd_per_mtok === null && Math.abs((nano.monthly_tokens ?? 0) - 240e6 / 0.995) < 1e3);
+  // Factory expired 1.6x gpt-5.6-sol archived and replaced by 2x estimate
+  assert.ok(!point("droid_max::gpt-5.6-sol"));
+  assert.ok(point("estimate:droid_max:gpt-5.6-sol"));
+  // First-party annual/global estimates including geminiHelium workload parity
+  const gAnnualHelium = point("estimate:google_ai_pro_annual:gemini-helium");
+  assert.ok(gAnnualHelium && gAnnualHelium.workload === "geminiHelium" && gAnnualHelium.price_usd === 16.67);
+  assert.ok(point("estimate:claude_pro_annual:claude-sonnet-5.6"));
+  assert.ok(data.points.some(p => p.plan_id?.startsWith("minimax_m_plan_") && p.plan_id?.includes("global")));
+  assert.ok(data.points.some(p => p.plan_id?.startsWith("stepfun_") && p.plan_id?.includes("global")));
+  assert.ok(data.points.some(p => p.plan_id?.includes("mimo") && p.plan_id?.includes("annual")));
 });

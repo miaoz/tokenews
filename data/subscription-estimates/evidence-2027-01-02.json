@@ -1,0 +1,1005 @@
+{
+  "checkedAt": "2027-01-02",
+  "factoryAudit": {
+    "sourceUrl": "https://docs.factory.com/models.md",
+    "archivedExpiredPromo": [
+      {
+        "id": "droid_max::gpt-5.6-sol",
+        "model": "gpt-5.6-sol",
+        "latestSampleDate": "2026-09-29",
+        "expectedMonthlyTokens": 2526000000,
+        "expectedPriceUsdPerMillion": 0.079176564,
+        "reason": {
+          "en": "Factory ended the 1.6× promotional multiplier for GPT-5.6 Sol after 2026-11-22 and restored 2× on docs.factory.com/models.md (verified 2027-01-02); superseded by the 2× Factory estimate across Pro, Plus, and Max.",
+          "zh": "Factory 已于 2026-11-22 后结束 GPT-5.6 Sol 的 1.6× 促销倍率并恢复为 2×（2027-01-02 核验 docs.factory.com/models.md）；由 Pro/Plus/Max 的 2× Factory 倍率估算替代。",
+          "ja": "Factory は 2026-11-22 後に GPT-5.6 Sol の 1.6倍プロモーション倍率を終了し 2倍へ戻したため（2027-01-02 docs.factory.com/models.md 確認）、Pro/Plus/Max の 2倍推計へ置き換えました。"
+        }
+      }
+    ],
+    "addedMultipliersCount": 40,
+    "heldBack": [
+      {
+        "rawId": "mistral-large-4",
+        "model": "mistral-large-4",
+        "multiplier": 0.544,
+        "status": "version-unverified",
+        "reason": "Upstream Terminal-Bench 4 score (runDate 2026-10-06) evaluated an earlier preview build; Oct 29 OSS release weights remain unverified against that score."
+      },
+      {
+        "rawId": "nemotron-3.5-super",
+        "model": null,
+        "multiplier": 0.08,
+        "status": "not-in-catalog",
+        "reason": "Not in data/models.json (only nemotron-3.5-super-vl exists; do not silently alias text checkpoint to VL ID)."
+      },
+      {
+        "rawId": "claude-opus-5-5-fast",
+        "model": null,
+        "multiplier": 3.2,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json; excluded from base checkpoint inheritance."
+      },
+      {
+        "rawId": "claude-opus-5-fast",
+        "model": null,
+        "multiplier": 4,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-6.3-astra-fast",
+        "model": null,
+        "multiplier": 6.4,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-6.2-astra-fast",
+        "model": null,
+        "multiplier": 6.4,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-6.2-astra-ultrafast",
+        "model": null,
+        "multiplier": 9.6,
+        "status": "speed-variant-excluded",
+        "reason": "Ultra Fast variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-6.2-sol-fast",
+        "model": null,
+        "multiplier": 1.6,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-6.2-sol-ultrafast",
+        "model": null,
+        "multiplier": 2.4,
+        "status": "speed-variant-excluded",
+        "reason": "Ultra Fast variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-6.1-sol-ultrafast",
+        "model": null,
+        "multiplier": 4.8,
+        "status": "speed-variant-excluded",
+        "reason": "Ultra Fast variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-6-sol-fast",
+        "model": null,
+        "multiplier": 1.6,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-5.6-sol-fast",
+        "model": null,
+        "multiplier": 4,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-6-luna-fast",
+        "model": null,
+        "multiplier": 0.08,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-5.5-fast",
+        "model": null,
+        "multiplier": 5,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-5.4-fast",
+        "model": null,
+        "multiplier": 2,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-5.4-mini-fast",
+        "model": null,
+        "multiplier": 0.6,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      },
+      {
+        "rawId": "gpt-5.3-codex-fast",
+        "model": null,
+        "multiplier": 1.4,
+        "status": "speed-variant-excluded",
+        "reason": "Fast mode variant not in data/models.json."
+      }
+    ],
+    "deprecatedExcluded": [
+      {
+        "rawId": "claude-opus-4-8-fast",
+        "multiplier": 4
+      },
+      {
+        "rawId": "claude-sonnet-4-5-20250929",
+        "multiplier": 1.2
+      },
+      {
+        "rawId": "gemini-3.6-flash",
+        "multiplier": 0.6
+      },
+      {
+        "rawId": "gemini-3-flash-preview",
+        "multiplier": 0.2
+      },
+      {
+        "rawId": "inkling",
+        "multiplier": 0.4
+      },
+      {
+        "rawId": "mistral-medium-3.5",
+        "multiplier": 0.6
+      },
+      {
+        "rawId": "glm-5.2-fast",
+        "multiplier": 0.84
+      },
+      {
+        "rawId": "nemotron-3-ultra",
+        "multiplier": 0.24
+      },
+      {
+        "rawId": "deepseek-v4.1-flash",
+        "multiplier": 0.12
+      },
+      {
+        "rawId": "deepseek-v4-flash-0731",
+        "multiplier": 0.176
+      },
+      {
+        "rawId": "deepseek-v4-pro",
+        "multiplier": 0.528
+      },
+      {
+        "rawId": "muse-spark-1.2",
+        "multiplier": 0.5
+      },
+      {
+        "rawId": "minimax-m2.7",
+        "multiplier": 0.12
+      }
+    ]
+  },
+  "estimateAdditions": {
+    "summary": {
+      "readyCount": 99,
+      "byProvider": {
+        "Anthropic_ClaudeProAnnual": 5,
+        "Google_AIProAnnual": 4,
+        "MiniMax_GlobalMPlan": 30,
+        "Xiaomi_MiMoAnnualAndUltraspeed": 24,
+        "StepFun_GlobalMonthlyAndAnnual": 36
+      },
+      "optionalCnAnnualCount": 33,
+      "pendingAdapterSupportCount": 1,
+      "pendingPrimaryVerificationCount": 15
+    },
+    "adoptedCount": 133,
+    "heldPendingNonCnIpVerification": {
+      "kimiGlobalAnnualUsd": {
+        "blockedBy": "kimi.com/membership/pricing geo-served CNY (¥468/¥948/¥1,908/¥6,708/¥13,428) on our local IP. Global USD annual pricing ($180/$372/$948/$1,908 = $15/$31/$79/$159/mo vs $19/$39/$99/$199 monthly) is consistently reported by secondary trackers (ki-ai.chat, costgoat.com) and matches CN's ~20% annual discount, but per Tokenews integrity rules requires a 1-shot non-CN IP verification on kimi.com before adoption.",
+        "entries": [
+          {
+            "id": "estimate:kimi_plus_global_annual:kimi-k3.2-flash",
+            "planId": "kimi_plus_global_annual",
+            "upstreamPlanIds": [
+              "kimi_plus_global_annual",
+              "kimi_plus_annual"
+            ],
+            "name": "Kimi Plus Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.2-flash",
+            "monthlyUsd": 15,
+            "confidence": "low",
+            "sampleDate": "2026-12-26",
+            "sampleFrom": "Kimi Plus · kimi-k3.2-flash",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_plus_cn::kimi-k3.2-flash",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.006,
+              "input": 0.3,
+              "output": 1.2
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Plus Global Annual reported as $180/yr ($15/mo vs $19/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Plus 国际版年付为 $180/年（折合月均 $15，对比月付 $19，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Plus グローバル年額 $180/年（月額換算 $15、月額 $19 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_plus_global_annual:kimi-k3.1-pro",
+            "planId": "kimi_plus_global_annual",
+            "upstreamPlanIds": [
+              "kimi_plus_global_annual",
+              "kimi_plus_annual"
+            ],
+            "name": "Kimi Plus Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.1-pro",
+            "monthlyUsd": 15,
+            "confidence": "low",
+            "sampleDate": "2026-11-28",
+            "sampleFrom": "Kimi Plus · kimi-k3.1-pro",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_plus_cn::kimi-k3.1-pro",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.2,
+              "input": 2,
+              "output": 10
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Plus Global Annual reported as $180/yr ($15/mo vs $19/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Plus 国际版年付为 $180/年（折合月均 $15，对比月付 $19，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Plus グローバル年額 $180/年（月額換算 $15、月額 $19 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_plus_global_annual:kimi-k3",
+            "planId": "kimi_plus_global_annual",
+            "upstreamPlanIds": [
+              "kimi_plus_global_annual",
+              "kimi_plus_annual"
+            ],
+            "name": "Kimi Plus Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3",
+            "monthlyUsd": 15,
+            "confidence": "low",
+            "sampleDate": "2026-11-02",
+            "sampleFrom": "Kimi Plus · kimi-k3",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_plus_cn::kimi-k3",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.3,
+              "input": 3,
+              "output": 15
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Plus Global Annual reported as $180/yr ($15/mo vs $19/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Plus 国际版年付为 $180/年（折合月均 $15，对比月付 $19，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Plus グローバル年額 $180/年（月額換算 $15、月額 $19 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_pro_global_annual:kimi-k3.2-flash",
+            "planId": "kimi_pro_global_annual",
+            "upstreamPlanIds": [
+              "kimi_pro_global_annual",
+              "kimi_pro_annual"
+            ],
+            "name": "Kimi Pro Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.2-flash",
+            "monthlyUsd": 31,
+            "confidence": "low",
+            "sampleDate": "2026-12-26",
+            "sampleFrom": "Kimi Pro · kimi-k3.2-flash",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_pro_cn::kimi-k3.2-flash",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.006,
+              "input": 0.3,
+              "output": 1.2
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Pro Global Annual reported as $372/yr ($31/mo vs $39/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Pro 国际版年付为 $372/年（折合月均 $31，对比月付 $39，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Pro グローバル年額 $372/年（月額換算 $31、月額 $39 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_pro_global_annual:kimi-k3.1-pro",
+            "planId": "kimi_pro_global_annual",
+            "upstreamPlanIds": [
+              "kimi_pro_global_annual",
+              "kimi_pro_annual"
+            ],
+            "name": "Kimi Pro Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.1-pro",
+            "monthlyUsd": 31,
+            "confidence": "low",
+            "sampleDate": "2026-11-28",
+            "sampleFrom": "Kimi Pro · kimi-k3.1-pro",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_pro_cn::kimi-k3.1-pro",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.2,
+              "input": 2,
+              "output": 10
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Pro Global Annual reported as $372/yr ($31/mo vs $39/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Pro 国际版年付为 $372/年（折合月均 $31，对比月付 $39，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Pro グローバル年額 $372/年（月額換算 $31、月額 $39 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_pro_global_annual:kimi-k3",
+            "planId": "kimi_pro_global_annual",
+            "upstreamPlanIds": [
+              "kimi_pro_global_annual",
+              "kimi_pro_annual"
+            ],
+            "name": "Kimi Pro Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3",
+            "monthlyUsd": 31,
+            "confidence": "low",
+            "sampleDate": "2026-11-02",
+            "sampleFrom": "Kimi Pro · kimi-k3",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_pro_cn::kimi-k3",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.3,
+              "input": 3,
+              "output": 15
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Pro Global Annual reported as $372/yr ($31/mo vs $39/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Pro 国际版年付为 $372/年（折合月均 $31，对比月付 $39，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Pro グローバル年額 $372/年（月額換算 $31、月額 $39 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_pro_global_annual:kimi-k3.1-pro-highspeed",
+            "planId": "kimi_pro_global_annual",
+            "upstreamPlanIds": [
+              "kimi_pro_global_annual",
+              "kimi_pro_annual"
+            ],
+            "name": "Kimi Pro Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.1-pro-highspeed",
+            "monthlyUsd": 31,
+            "confidence": "low",
+            "sampleDate": "2026-11-14",
+            "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro-highspeed",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro-highspeed",
+              "planRatio": 0.5
+            },
+            "rates": {
+              "cache": 0.2,
+              "input": 4,
+              "output": 20
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Pro Global Annual ($372/yr = $31/mo reported in secondary trackers). Carries the 0.5× Allegretto ratio once USD annual price is confirmed directly on kimi.com.",
+              "zh": "待非中国大陆 IP 复核：Kimi Pro 国际版年付（第三方报道 $372/年 = 月均 $31）。海外 IP 核实美元年价后沿用 Allegretto 0.5× 比例。",
+              "ja": "中国外IPでの直接確認待ち：Kimi Pro グローバル年額（二次情報 $372/年＝月 $31）。公式確認後に Allegretto 比 0.5倍を適用。"
+            }
+          },
+          {
+            "id": "estimate:kimi_max_global_annual:kimi-k3.2-flash",
+            "planId": "kimi_max_global_annual",
+            "upstreamPlanIds": [
+              "kimi_max_global_annual",
+              "kimi_max_annual"
+            ],
+            "name": "Kimi Max Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.2-flash",
+            "monthlyUsd": 79,
+            "confidence": "low",
+            "sampleDate": "2026-12-26",
+            "sampleFrom": "Kimi Max · kimi-k3.2-flash",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_max_cn::kimi-k3.2-flash",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.006,
+              "input": 0.3,
+              "output": 1.2
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Max Global Annual reported as $948/yr ($79/mo vs $99/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Max 国际版年付为 $948/年（折合月均 $79，对比月付 $99，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Max グローバル年額 $948/年（月額換算 $79、月額 $99 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_max_global_annual:kimi-k3.1-pro",
+            "planId": "kimi_max_global_annual",
+            "upstreamPlanIds": [
+              "kimi_max_global_annual",
+              "kimi_max_annual"
+            ],
+            "name": "Kimi Max Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.1-pro",
+            "monthlyUsd": 79,
+            "confidence": "low",
+            "sampleDate": "2026-11-28",
+            "sampleFrom": "Kimi Max · kimi-k3.1-pro",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_max_cn::kimi-k3.1-pro",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.2,
+              "input": 2,
+              "output": 10
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Max Global Annual reported as $948/yr ($79/mo vs $99/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Max 国际版年付为 $948/年（折合月均 $79，对比月付 $99，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Max グローバル年額 $948/年（月額換算 $79、月額 $99 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_max_global_annual:kimi-k3",
+            "planId": "kimi_max_global_annual",
+            "upstreamPlanIds": [
+              "kimi_max_global_annual",
+              "kimi_max_annual"
+            ],
+            "name": "Kimi Max Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3",
+            "monthlyUsd": 79,
+            "confidence": "low",
+            "sampleDate": "2026-11-02",
+            "sampleFrom": "Kimi Max · kimi-k3",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_max_cn::kimi-k3",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.3,
+              "input": 3,
+              "output": 15
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Max Global Annual reported as $948/yr ($79/mo vs $99/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Max 国际版年付为 $948/年（折合月均 $79，对比月付 $99，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Max グローバル年額 $948/年（月額換算 $79、月額 $99 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_max_global_annual:kimi-k3.1-pro-highspeed",
+            "planId": "kimi_max_global_annual",
+            "upstreamPlanIds": [
+              "kimi_max_global_annual",
+              "kimi_max_annual"
+            ],
+            "name": "Kimi Max Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.1-pro-highspeed",
+            "monthlyUsd": 79,
+            "confidence": "low",
+            "sampleDate": "2026-11-14",
+            "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro-highspeed",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro-highspeed",
+              "planRatio": 0.95
+            },
+            "rates": {
+              "cache": 0.2,
+              "input": 4,
+              "output": 20
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Max Global Annual ($948/yr = $79/mo reported in secondary trackers). Carries the 0.95× Allegretto ratio once USD annual price is confirmed directly on kimi.com.",
+              "zh": "待非中国大陆 IP 复核：Kimi Max 国际版年付（第三方报道 $948/年 = 月均 $79）。海外 IP 核实美元年价后沿用 Allegretto 0.95× 比例。",
+              "ja": "中国外IPでの直接確認待ち：Kimi Max グローバル年額（二次情報 $948/年＝月 $79）。公式確認後に Allegretto 比 0.95倍を適用。"
+            }
+          },
+          {
+            "id": "estimate:kimi_ultra_global_annual:kimi-k3.2-flash",
+            "planId": "kimi_ultra_global_annual",
+            "upstreamPlanIds": [
+              "kimi_ultra_global_annual",
+              "kimi_ultra_annual"
+            ],
+            "name": "Kimi Ultra Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.2-flash",
+            "monthlyUsd": 159,
+            "confidence": "low",
+            "sampleDate": "2026-12-26",
+            "sampleFrom": "Kimi Ultra · kimi-k3.2-flash",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_ultra_cn::kimi-k3.2-flash",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.006,
+              "input": 0.3,
+              "output": 1.2
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Ultra Global Annual reported as $1908/yr ($159/mo vs $199/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Ultra 国际版年付为 $1908/年（折合月均 $159，对比月付 $199，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Ultra グローバル年額 $1908/年（月額換算 $159、月額 $199 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_ultra_global_annual:kimi-k3.1-pro",
+            "planId": "kimi_ultra_global_annual",
+            "upstreamPlanIds": [
+              "kimi_ultra_global_annual",
+              "kimi_ultra_annual"
+            ],
+            "name": "Kimi Ultra Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.1-pro",
+            "monthlyUsd": 159,
+            "confidence": "low",
+            "sampleDate": "2026-11-28",
+            "sampleFrom": "Kimi Ultra · kimi-k3.1-pro",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_ultra_cn::kimi-k3.1-pro",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.2,
+              "input": 2,
+              "output": 10
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Ultra Global Annual reported as $1908/yr ($159/mo vs $199/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Ultra 国际版年付为 $1908/年（折合月均 $159，对比月付 $199，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Ultra グローバル年額 $1908/年（月額換算 $159、月額 $199 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_ultra_global_annual:kimi-k3",
+            "planId": "kimi_ultra_global_annual",
+            "upstreamPlanIds": [
+              "kimi_ultra_global_annual",
+              "kimi_ultra_annual"
+            ],
+            "name": "Kimi Ultra Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3",
+            "monthlyUsd": 159,
+            "confidence": "low",
+            "sampleDate": "2026-11-02",
+            "sampleFrom": "Kimi Ultra · kimi-k3",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_ultra_cn::kimi-k3",
+              "planRatio": 1
+            },
+            "rates": {
+              "cache": 0.3,
+              "input": 3,
+              "output": 15
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Ultra Global Annual reported as $1908/yr ($159/mo vs $199/mo monthly, ~20% annual discount matching CN) in secondary trackers; local IP geo-served CNY on kimi.com/membership/pricing. Confirm USD annual billing directly on a non-CN IP before publishing.",
+              "zh": "待非中国大陆 IP 复核：第三方追踪显示 Kimi Ultra 国际版年付为 $1908/年（折合月均 $159，对比月付 $199，约 8 折，与国内站一致）；本机访问 kimi.com/membership/pricing 被定向展示人民币价，发布前需在海外 IP 直接确认美元年付价格。",
+              "ja": "中国外IPでの直接確認待ち：二次情報では Kimi Ultra グローバル年額 $1908/年（月額換算 $159、月額 $199 比約20%割引）と報告されていますが、ローカルIPでは CNY 表示となるため公開前に海外IPで USD 年額を直接確認してください。"
+            }
+          },
+          {
+            "id": "estimate:kimi_ultra_global_annual:kimi-k3.1-pro-highspeed",
+            "planId": "kimi_ultra_global_annual",
+            "upstreamPlanIds": [
+              "kimi_ultra_global_annual",
+              "kimi_ultra_annual"
+            ],
+            "name": "Kimi Ultra Global Annual",
+            "channel": "Kimi",
+            "model": "kimi-k3.1-pro-highspeed",
+            "monthlyUsd": 159,
+            "confidence": "low",
+            "sampleDate": "2026-11-14",
+            "sampleFrom": "Kimi Allegretto · kimi-k3.1-pro-highspeed",
+            "calibration": {
+              "meter": "anchor-pool",
+              "anchorMode": "same-token-carry",
+              "anchorPointId": "kimi_allegretto_cn::kimi-k3.1-pro-highspeed",
+              "planRatio": 1.9
+            },
+            "rates": {
+              "cache": 0.2,
+              "input": 4,
+              "output": 20
+            },
+            "sources": [
+              {
+                "label": "Kimi Membership Pricing (official help)",
+                "url": "https://www.kimi.com/en/help/membership/membership-pricing"
+              },
+              {
+                "label": "Kimi Membership Update Rules",
+                "url": "https://www.kimi.com/en/help/membership/membership-update-rules"
+              },
+              {
+                "label": "Kimi Code Membership docs",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html"
+              },
+              {
+                "label": "Kimi Membership Pricing page (CNY rendered on local IP)",
+                "url": "https://www.kimi.com/membership/pricing"
+              }
+            ],
+            "note": {
+              "en": "PENDING NON-CN IP CHECK: Kimi Ultra Global Annual ($1908/yr = $159/mo reported in secondary trackers). Carries the 1.9× Allegretto ratio once USD annual price is confirmed directly on kimi.com.",
+              "zh": "待非中国大陆 IP 复核：Kimi Ultra 国际版年付（第三方报道 $1908/年 = 月均 $159）。海外 IP 核实美元年价后沿用 Allegretto 1.9× 比例。",
+              "ja": "中国外IPでの直接確認待ち：Kimi Ultra グローバル年額（二次情報 $1908/年＝月 $159）。公式確認後に Allegretto 比 1.9倍を適用。"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "primarySourcesChecked": [
+    "https://docs.factory.com/models.md",
+    "https://docs.factory.com/pricing/individuals.md",
+    "https://platform.minimax.io/docs/m-plan/intro",
+    "https://platform.minimax.io/docs/m-plan/faq",
+    "https://platform.minimax.io/docs/m-plan/off-peak-offer",
+    "https://platform.minimax.io/docs/pricing/overview",
+    "https://www.minimax.io/public/api/openplatform/charge/combo/products?biz_line=2&cycle_type=1&resource_package_type=7",
+    "https://www.minimax.io/public/api/openplatform/charge/combo/products?biz_line=2&cycle_type=3&resource_package_type=7",
+    "https://mimo.mi.com/docs/en-US/price/token-plan.md",
+    "https://mimo.mi.com/docs/zh-CN/price/token-plan.md",
+    "https://mimo.mi.com/docs/en-US/price/model-pricing.md",
+    "https://platform.stepfun.ai/docs/en/step-plan/overview.md",
+    "https://platform.stepfun.ai/docs/en/step-plan/flash-plus-pricing-update.md",
+    "https://platform.stepfun.ai/docs/en/guides/pricing/details.md",
+    "https://platform.stepfun.com/docs/zh/step-plan/pricing.md",
+    "https://claude.com/pricing",
+    "https://one.google.com/about/google-ai-plans/",
+    "https://gemini.google/subscriptions/",
+    "https://antigravity.google/docs/plans/",
+    "https://www.kimi.com/en/help/membership/membership-pricing",
+    "https://www.kimi.com/en/help/membership/membership-update-rules",
+    "https://www.kimi.com/code/docs/en/kimi-code/membership.html",
+    "https://www.kimi.com/code/docs/en/kimi-code/models.html",
+    "https://www.kimi.com/membership/pricing",
+    "https://learn.chatgpt.com/docs/pricing.md",
+    "https://mistral.ai/pricing/",
+    "https://mistral.ai/products/vibe/",
+    "https://docs.grok.com/x-subscription/pricing.md",
+    "https://docs.grok.com/build/agents-window/models-and-pricing",
+    "https://docs.grok.com/models/grok-5-beta.md",
+    "https://docs.subq.ai/using-the-api/plans/",
+    "https://docs.subq.ai/using-the-api/models/",
+    "https://docs.devin.ai/desktop/models",
+    "https://docs.devin.ai/admin/billing/self-serve.md",
+    "https://docs.devin.ai/release-notes/overview.md",
+    "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
+    "https://help.aliyun.com/zh/model-studio/coding-plan",
+    "https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview",
+    "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+    "https://commandcode.ai/docs/plans/go",
+    "https://commandcode.ai/docs/plans/goat",
+    "https://commandcode.ai/docs/plans/pro",
+    "https://commandcode.ai/docs/plans/max",
+    "https://commandcode.ai/docs/resources/pricing-limits",
+    "https://commandcode.ai/docs/models/fugu-ultra",
+    "https://commandcode.ai/docs/models/gemini-3-1-flash-lite",
+    "https://commandcode.ai/docs/models/mistral-large-4",
+    "https://github.com/Fei2411/real-api-pricing/pull/345",
+    "https://github.com/Fei2411/real-api-pricing/pull/365"
+  ]
+}

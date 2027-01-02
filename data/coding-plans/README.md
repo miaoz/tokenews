@@ -1,5 +1,7 @@
 # Independently reviewed coding plans
 
+> **Update standard & runbook:** See [`docs/subscription-update-standard.md`](../../docs/subscription-update-standard.md) for the authoritative billing-archetype taxonomy (fixed USD pools, Base+Flex credits, multi-currency `pool: "credits"`, `pool: "token-budget"`, and unverified `reviews[]`), refresh cadence, watch-source onboarding rules, and the 10-step new channel checklist.
+
 `current.json` supplements the upstream snapshot with reviewed plan/model
 combinations. The November 4 announcement audit covers the seven existing
 subscription channels that distribute third-party models: OpenCode, Command

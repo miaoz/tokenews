@@ -3,14 +3,14 @@ import {parse} from 'parse5';
 
 export const digest = value => createHash('sha256').update(typeof value === 'string' ? value : JSON.stringify(value)).digest('hex');
 const tidy = s => s.replace(/\s+/g,' ').trim();
-const skip = new Set(['script','style','noscript','nav','footer','svg']);
-const text = n => skip.has(n.tagName) ? '' : n.nodeName === '#text' ? n.value : (n.childNodes??[]).map(text).join(' ');
-const descendants = (n, tag) => (n.childNodes??[]).flatMap(c=>[...(c.tagName===tag?[c]:[]),...descendants(c,tag)]);
+const skip = new Set(['script','style','noscript','nav','footer']);
 const attr = (n,key) => n?.attrs?.find(a=>a.name===key)?.value;
+const text = n => skip.has(n.tagName) ? '' : n.tagName === 'svg' ? (attr(n,'aria-label') ?? '') : n.nodeName === '#text' ? n.value : (n.childNodes??[]).map(text).join(' ');
+const descendants = (n, tag) => (n.childNodes??[]).flatMap(c=>[...(c.tagName===tag?[c]:[]),...descendants(c,tag)]);
 const blockTags = new Set(['p','li','article','ul','ol','table','div','section','blockquote','pre']);
 const hasBlockChild = n => (n.childNodes??[]).some(c=>blockTags.has(c.tagName)||hasBlockChild(c));
 const terms = /model|pricing|credits?|quota|allowance|usage|tokens?|subscription|available|launch|introduc|released|updated|plan\b|free\b|discount|upgrad|checkpoint|权重|模型|额度|套餐|限额|价格|上线|优惠|计费/i;
-const families = /\b(?:DeepSeek|Gemini|Kimi|MiniMax|GPT|Claude|GLM|Qwen|MiMo|Muse|Nemotron|Beam|Ling|Ornith|Crouton|Grok|Step|Mistral|SWE|Jev|Clef|Laguna|Glyph)(?![A-Za-z_])[\w .:/-]{0,65}/gi;
+const families = /\b(?:DeepSeek|Gemini|Kimi|MiniMax|GPT|Claude|GLM|Qwen|MiMo|Muse|Nemotron|Beam|Ling|Ornith|Crouton|Grok|Step|Mistral|SWE|Jev|Clef|Laguna|Glyph|MAI-Code|Ergo|Fugu|SubQ|Hy4|Hunyuan|LongCat|Inkling|Devstral|Ernie|Doubao)(?![A-Za-z_])[\w .:/-]{0,65}/gi;
 const columnName = value => tidy(value).replace(/[↕↑↓]/g,'').trim().toLowerCase();
 // Compare named facts, not column positions or optional presentation metadata.
 export function tableFacts(row, source) {

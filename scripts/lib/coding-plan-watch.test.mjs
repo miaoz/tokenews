@@ -181,3 +181,15 @@ test('Model names require word boundaries, including official social posts',()=>
   const post={url:`https://x.com/official/status/${id}`,author_url:'https://x.com/official',html:'<p>A failing hook is answered promptly.</p>'};
   const p=observePost(social,JSON.stringify(post),id);assert.deepEqual(p.models,[]);assert.equal(p.relevant,false);
 });
+
+test('SVG aria-label values inside table cells are preserved so eligibility matrix flips trigger events',()=>{
+  const s={...source,required:['Model','Pro','Pro+'],minRecords:1};
+  const page=proState=>`<h2>Plan availability</h2><table><tr><th>Model</th><th>Pro</th><th>Pro+</th></tr><tr><td>Claude Opus 5.6</td><td><svg aria-label="${proState}"><path d="M0 0"/></svg></td><td><svg aria-label="Included"><path d="M0 0"/></svg></td></tr></table>`;
+  const a=reconcileWatch({version:1,sources:[s]},empty,[{id:s.id,observation:observePage(s,page('Not included'),now)}],[],manifest,now);
+  assert.deepEqual(a.state.sources[s.id].snapshot.records.find(r=>r.type==='table-row').cells,['Claude Opus 5.6','Not included','Included']);
+  const b=reconcileWatch({version:1,sources:[s]},a.state,[{id:s.id,observation:observePage(s,page('Included'),now)}],[],manifest,now);
+  assert.equal(b.report.newEvents,1);
+  assert.equal(b.report.pending[0].kind,'terms-changed');
+  assert.deepEqual(b.report.pending[0].before.cells,['Claude Opus 5.6','Not included','Included']);
+  assert.deepEqual(b.report.pending[0].after.cells,['Claude Opus 5.6','Included','Included']);
+});

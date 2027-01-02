@@ -1,0 +1,2194 @@
+{
+  "checkedAt": "2027-01-02",
+  "summary": "Comprehensive subscription plan expansion covering GitHub Copilot AI Credits, TRAE, Zhipu/Z.ai GLM Coding Plan V3 (CN+Global, GLM-5.4 & Flash 2x promo), Tencent TokenHub Token Plan, Vercel Token Pass, DevPass, Kilo Pass, NanoGPT Pro, synthetic.new, IDE & CN cloud reviews, and 3 overnight Factory watch event resolutions.",
+  "copilotAndIdes": {
+    "checkedAt": "2027-01-02",
+    "githubCopilot": {
+      "sources": {
+        "plans": "https://docs.github.com/en/copilot/get-started/plans",
+        "indBilling": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+        "orgBilling": "https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing",
+        "modelsPricing": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+        "supportedModels": "https://docs.github.com/en/copilot/reference/ai-models/supported-models",
+        "modelComparison": "https://docs.github.com/en/copilot/reference/ai-models/model-comparison"
+      },
+      "creditUnitUsd": 0.01,
+      "resetSchedule": "00:00:00 UTC on the 1st of each calendar month; unused credits do not roll over",
+      "plansVerified": {
+        "free": {
+          "monthlyUsd": 0,
+          "credits": "undisclosed allowance",
+          "models": "Auto model selection only; 2,000 completions/mo",
+          "plotted": false
+        },
+        "student": {
+          "monthlyUsd": 0,
+          "credits": "undisclosed allowance",
+          "models": "Auto model selection only; unlimited completions",
+          "plotted": false
+        },
+        "pro": {
+          "monthlyUsd": 10,
+          "baseCredits": 1000,
+          "flexCredits": 500,
+          "totalCredits": 1500,
+          "totalUsd": 15,
+          "activeMonthlyModels": 15
+        },
+        "proPlus": {
+          "monthlyUsd": 39,
+          "baseCredits": 3900,
+          "flexCredits": 3100,
+          "totalCredits": 7000,
+          "totalUsd": 70,
+          "activeMonthlyModels": 29
+        },
+        "max": {
+          "monthlyUsd": 100,
+          "baseCredits": 10000,
+          "flexCredits": 10000,
+          "totalCredits": 20000,
+          "totalUsd": 200,
+          "activeMonthlyModels": 28,
+          "note": "GPT-5.4 nano footnote says Pro+ only despite Max checkmark"
+        },
+        "business": {
+          "monthlyUsd": 19,
+          "creditsPerSeat": 1900,
+          "totalUsdPerSeat": 19,
+          "pooledAt": "org/enterprise billing entity",
+          "activeMonthlyModels": 28
+        },
+        "enterprise": {
+          "monthlyUsd": 39,
+          "creditsPerSeat": 3900,
+          "totalUsdPerSeat": 39,
+          "pooledAt": "enterprise billing entity",
+          "activeMonthlyModels": 28
+        },
+        "copilotAccess": {
+          "seatFee": "$0 with GitHub Enterprise Cloud / $10 Standalone",
+          "includedCredits": 0,
+          "billing": "metered from first use ($0.01/credit)",
+          "plotted": false,
+          "trackedIn": "reviews (extra-usage)"
+        }
+      },
+      "proIneligibleModelsExcludedFromPro": [
+        "gpt-5.4-nano",
+        "gpt-5.6-sol",
+        "gpt-6-astra",
+        "gpt-6-sol",
+        "gpt-6.1-sol",
+        "gpt-6.2-astra",
+        "gpt-6.2-sol",
+        "gpt-6.3-astra",
+        "claude-opus-5.5",
+        "claude-opus-5.6",
+        "claude-fable-5.1",
+        "claude-fable-5.2",
+        "gemini-4-carbon",
+        "gemini-4-neon"
+      ],
+      "retiredAnnualOnlyModelsExcludedFromMonthlyEntries": [
+        {
+          "id": "claude-haiku-4.5-20251001",
+          "retiredDate": "2026-12-14",
+          "eligibility": "Legacy annual Pro & Pro+ request-billing only"
+        },
+        {
+          "id": "claude-opus-4.8",
+          "retiredDate": "2026-11-16",
+          "eligibility": "Legacy annual Pro+ request-billing only"
+        },
+        {
+          "id": "claude-sonnet-4.6",
+          "retiredDate": "2026-09-01",
+          "eligibility": "Legacy annual Pro & Pro+ request-billing only"
+        },
+        {
+          "name": "Claude Sonnet 4",
+          "retiredDate": "2026-05-01",
+          "eligibility": "Absent from supported-models and data/models.json; still listed in legacy pricing table"
+        }
+      ],
+      "nonTextExcluded": [
+        {
+          "name": "GPT Image 2.5 Flare",
+          "status": "Public preview",
+          "reason": "Image generation model with no text output price ($5 text in / $1.25 cached / $8 img in / $30 img out)"
+        }
+      ],
+      "cacheWriteAudit": "GitHub explicitly publishes distinct Cache write = 1.25x Input for 10 OpenAI models (GPT-5.6 Luna/Sol, GPT-6 Astra/Luna/Sol, GPT-6.1 Sol/Terra, GPT-6.2 Astra/Sol, GPT-6.3 Astra) and all Anthropic models. GPT-5.3-Codex, GPT-5.4 nano, Google (Gemini), Microsoft (MAI), xAI (Grok), and Moonshot (Kimi) have no Cache write column/cost -> freshInputBilling omitted.",
+      "autoModeDiscountNote": "Paid individual plans receive a 10% discount on model costs only while using Auto model selection in Copilot Chat or Copilot cloud agent; not applied to fixed-model points.",
+      "apiPriceRecommendation": {
+        "file": "data/api-prices/microsoft.json",
+        "recommendation": "CREATE for `mai-code-2-flash` ONLY; DO NOT copy GitHub Copilot credit rates for `mai-code-2`.",
+        "verifiedEvidence": {
+          "mai-code-2-flash": {
+            "status": "officially-published-payg-api",
+            "source": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27MAI%20Models%27",
+            "meters": [
+              {
+                "skuName": "MAI-Code-2-Flash Inp glbl",
+                "meterName": "MAI-Code-2-Flash Inp glbl 1M Tokens",
+                "retailPrice": 0.05,
+                "unit": "1M",
+                "currency": "USD",
+                "region": "global-commercial"
+              },
+              {
+                "skuName": "MAI-Code-2-Flash Cd Inp glbl",
+                "meterName": "MAI-Code-2-Flash Cd Inp glbl 1M Tokens",
+                "retailPrice": 0.005,
+                "unit": "1M",
+                "currency": "USD",
+                "region": "global-commercial"
+              },
+              {
+                "skuName": "MAI-Code-2-Flash Opt glbl",
+                "meterName": "MAI-Code-2-Flash Opt glbl 1M Tokens",
+                "retailPrice": 0.25,
+                "unit": "1M",
+                "currency": "USD",
+                "region": "global-commercial"
+              }
+            ],
+            "usGovRates": {
+              "input": 0.06875,
+              "cachedInput": 0.006875,
+              "output": 0.34375
+            },
+            "recheckDate": "2027-05-17",
+            "note": "Matches GitHub Copilot promotional rate ($0.05/$0.005/$0.25). Recheck Azure Retail Prices API on 2027-05-17 when GitHub Copilot's 50% promo ends."
+          },
+          "mai-code-2": {
+            "status": "no-direct-azure-payg-meter-found",
+            "checkedSources": [
+              "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27MAI%20Models%27 (all 92 unique SKUs checked: only Code 1.1 Flash and MAI-Code-2-Flash exist, no MAI-Code-2 or MAI-Code-2.1)",
+              "https://azure.microsoft.com/en-us/pricing/details/microsoft-foundry/",
+              "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+            ],
+            "rule": "Per data/api-prices/README.md, coding-client subscription credit rates (GitHub Copilot $0.50/$0.025/$2.50 promo; $1.00/$0.05/$5.00 post-2027-05-16) must NOT be copied into independent API reference prices without an official Microsoft direct/Foundry API rate table."
+          }
+        }
+      }
+    },
+    "ideSubscriptions": {
+      "trae": {
+        "decision": "ADOPTED into plans + entries",
+        "sources": {
+          "pricing": "https://www.trae.ai/pricing",
+          "plansBilling": "https://docs.trae.ai/ide/new-plans-and-billing?_lang=en",
+          "models": "https://docs.trae.ai/ide/models?_lang=en",
+          "onDemand": "https://docs.trae.ai/ide/on-demand-usage?_lang=en"
+        },
+        "verifiedPlans": {
+          "free": "$0/mo, Auto mode only, limited usage (excluded)",
+          "lite": "$8/mo ($80/yr ≈ $6.70/mo), $8/mo Dollar Usage — restricted to 12 emerging markets (TH, ID, VN, PH, IN, PK, TR, MY, BR, CO, PE, NG); excluded from global plans",
+          "pro": "$20/mo ($200/yr = $16.67/mo), $20/mo Dollar Usage",
+          "proPlus": "$60/mo ($600/yr = $50/mo), $60/mo Dollar Usage",
+          "ultra": "$200/mo ($2,000/yr = $166.67/mo), $200/mo Dollar Usage",
+          "existingSubscriberPriceProtection": "Legacy Pro ($10/mo), Pro+ ($30/mo), Ultra ($100/mo) and 50%-off annual upgrade offers apply only to pre-existing subscribers and are excluded from standing public plans."
+        },
+        "excludedTraeModels": [
+          {
+            "name": "Seed-2.1-Turbo",
+            "reason": "Not in data/models.json AND ambiguous Cache write `$0.0083` (< $0.50 input; likely storage/hour fee rather than 1M-token fresh input replacement)"
+          },
+          {
+            "name": "Gemini-3-Flash-Preview",
+            "reason": "data/models.json has GA `gemini-3-flash`, not `-preview`; avoided conflating preview with GA"
+          },
+          {
+            "name": "Gemini-2.5-Flash",
+            "reason": "Not in data/models.json (historical generation)"
+          },
+          {
+            "name": "Kimi-K2-0905",
+            "reason": "Not in data/models.json (historical generation)"
+          }
+        ]
+      },
+      "amp": {
+        "decision": "REVIEW ONLY (status: quota-unverified)",
+        "sources": [
+          "https://ampcode.com/pricing",
+          "https://ampcode.com/docs/pricing",
+          "https://ampcode.com/models",
+          "https://ampcode.com/models/anthropic/claude-opus-5-5"
+        ],
+        "summary": "Megawatt $20 ($20 credits + 45k orb min), Megawatt 50 $50 ($50 + 112.5k), Megawatt 100 $100 ($100 + 225k), Gigawatt $200 ($200 + 480k). 0% markup over provider API prices (1:1 passthrough), but ampcode.com/models only publishes a composite thread Price index (375k uncached in / 8.6M cached in / 25k out) rather than per-1M-token rate tables, and Orb overages/tools draw from the same pool."
+      },
+      "warp": {
+        "decision": "REVIEW ONLY (status: quota-unverified)",
+        "sources": [
+          "https://www.warp.dev/pricing",
+          "https://docs.warp.dev/agents/inference/model-choice/",
+          "https://docs.warp.dev/support-and-community/plans-and-billing/usage-and-billing/",
+          "https://docs.warp.dev/support-and-community/plans-and-billing/plans-and-funding/"
+        ],
+        "summary": "Warp Agent: Build $20/mo ($18/mo annual) -> $20 usage; Max $200/mo ($180/mo annual) -> $200 usage; Business $50/seat/mo ($45 annual) -> $20/seat usage. Warp Factories: Start $0 + usage ($3.50/agent-hr), Scale $250/mo/team ($150 shared usage + $3.00/agent-hr). States Warp-provided inference uses providers' public API rates (plus Fireworks-hosted open models) without publishing a per-model token rate card, and cloud runs deduct compute + platform agent hours from the same usage balance."
+      },
+      "kiro": {
+        "decision": "REVIEW ONLY (status: quota-unverified)",
+        "sources": [
+          "https://kiro.dev/pricing/",
+          "https://kiro.dev/docs/billing/",
+          "https://kiro.dev/docs/models/"
+        ],
+        "summary": "Free $0 (50 cr), Pro $20 (1,000 cr), Pro+ $40 (2,000 cr), Pro Max $100 (5,000 cr), Power $200 (10,000 cr), Teams credit pooling $20/seat (500 cr/seat; add-on $0.04/cr). Publishes only relative multipliers vs Auto (1.0x) and states a credit is a prompt work unit with no published token conversion."
+      },
+      "jetbrainsAi": {
+        "decision": "REVIEW ONLY (status: quota-unverified)",
+        "sources": [
+          "https://www.jetbrains.com/store/ai/?section=personal&billing=yearly",
+          "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+          "https://www.jetbrains.com/help/air/air-in-ides-overview.html",
+          "https://www.jetbrains.com/help/air/ai-providers-jetbrains-ai.html.md",
+          "https://www.jetbrains.com/help/air/plans-and-pricing.html.md"
+        ],
+        "summary": "1 AI credit = $1 USD. Individual: AI Free $0 (3/30d), AI Pro $10/mo or $100/yr (10/30d), AI Ultimate $30/mo or $300/yr (35/30d, +5 bonus). Organizations: AI Pro $20/mo (20), AI Ultimate $60/mo (70), AI Enterprise $60/mo (undisclosed); JetBrains Air Business adds $20/seat/mo governance fee. Official Air docs confirm per-model USD input/output/cached token prices appear only inside the authenticated Air Governance Providers console, not on public web pages."
+      },
+      "augment": {
+        "decision": "REVIEW ONLY (status: quota-unverified)",
+        "sources": [
+          "https://www.augmentcode.com/pricing",
+          "https://docs.augmentcode.com/models/available-models",
+          "https://docs.augmentcode.com/models/token-based-pricing"
+        ],
+        "summary": "Standard $20/mo ($20 usage, up to 50 seats), Business $100/mo ($100 usage, up to 50 seats). Deducts provider public API list price + flat 40% LLM service fee + Cosmos sandbox compute ($0.19/hr billed in 5-min increments) with no published per-model token rate card."
+      }
+    },
+    "watchVerification": {
+      "github-copilot-models-pricing": {
+        "passed": true,
+        "retrieval": "http",
+        "totalRecords": 84,
+        "tableRows": 50,
+        "bodySha256": "2e24899a2dac79bdf8c2829e513e5895311ed965fbdf713914a3139270426b5a"
+      },
+      "github-copilot-plans": {
+        "passed": true,
+        "retrieval": "http",
+        "totalRecords": 164,
+        "tableRows": 111,
+        "bodySha256": "0691383c0a231fc91e94370edd26fc1c60cef523f0e6567ea572f30a76f2a527"
+      },
+      "github-copilot-individual-billing": {
+        "passed": true,
+        "retrieval": "http",
+        "totalRecords": 59,
+        "tableRows": 11,
+        "bodySha256": "3d4b92b84630dcbc0a3c54e173c6cf3307dee341a95d15205840bd2a663401bf"
+      },
+      "github-copilot-org-billing": {
+        "passed": true,
+        "retrieval": "http",
+        "totalRecords": 47,
+        "tableRows": 10,
+        "bodySha256": "d5260bf17cf72ec7cba9e6c52cc0c5b8fb72262232f8429aae968a7a23b4acde"
+      },
+      "github-copilot-supported-models": {
+        "passed": true,
+        "retrieval": "http (note: SVG checkmark cells require adapter fix)",
+        "totalRecords": 284,
+        "tableRows": 216,
+        "bodySha256": "cea89d3d0d7a023b7b9cd18907cb16e3af3431b5131697523a530ec5251a5600"
+      },
+      "trae-plans-billing": {
+        "passed": true,
+        "retrieval": "playwright-browser",
+        "totalRecords": 82,
+        "tableRows": 24,
+        "bodySha256": "0fcb06f61c862eb2222c6dd2299d0d46ca247aad8cfd0602bf0e22bed9c2f02d"
+      },
+      "trae-models-pricing": {
+        "passed": true,
+        "retrieval": "playwright-browser",
+        "totalRecords": 125,
+        "tableRows": 86,
+        "bodySha256": "811248b30c26ab745b8fb0ca23a3b757df630b2825e7e2cac4e27b57a7f9af3a"
+      },
+      "amp-pricing": {
+        "passed": true,
+        "retrieval": "http",
+        "totalRecords": 64,
+        "tableRows": 38,
+        "bodySha256": "9b8fe91ab22e2a0a45bc6c3bcbbdb1c72c2d333b87bbd21be306fd7abcb1c62d"
+      },
+      "warp-pricing": {
+        "passed": true,
+        "retrieval": "http",
+        "totalRecords": 224,
+        "tableRows": 132,
+        "bodySha256": "d11bf9df0d71dab904d7d1f57eda5c80d414984c81319f8b6db4333cb9dc205d"
+      },
+      "kiro-models": {
+        "passed": true,
+        "retrieval": "http",
+        "totalRecords": 123,
+        "tableRows": 77,
+        "bodySha256": "bb9223b7ee88ac76538fcb97f4475fc2de8f880e32eb0c2bee5bf340f91562be"
+      },
+      "kiro-billing": {
+        "passed": true,
+        "retrieval": "http",
+        "totalRecords": 43,
+        "tableRows": 9,
+        "bodySha256": "7cfc9c8370c6559753cd48d7821a07a3d43cfa96c26c5c2ada415b139461f665"
+      },
+      "jetbrains-ai-licensing": {
+        "passed": true,
+        "retrieval": "http",
+        "totalRecords": 108,
+        "tableRows": 17,
+        "bodySha256": "53c895923609150aaf6e3daf63e302fe4ad660ee1504110d8afdd702d9dc85f9"
+      }
+    },
+    "sanityMath": {
+      "github_copilot_pro::claude-sonnet-5.6": {
+        "price_usd": 10,
+        "d": 0.6667,
+        "list_blended_usd_per_mtok": 0.2095,
+        "monthly_yi": 0.716,
+        "real_usd_per_mtok": 0.139667
+      },
+      "github_copilot_pro::gpt-6.1-terra": {
+        "price_usd": 10,
+        "d": 0.6667,
+        "list_blended_usd_per_mtok": 0.10475,
+        "monthly_yi": 1.432,
+        "real_usd_per_mtok": 0.069833
+      },
+      "github_copilot_pro::mai-code-2": {
+        "price_usd": 10,
+        "d": 0.6667,
+        "list_blended_usd_per_mtok": 0.04925,
+        "monthly_yi": 3.046,
+        "real_usd_per_mtok": 0.032833
+      },
+      "github_copilot_pro::mai-code-2-flash": {
+        "price_usd": 10,
+        "d": 0.6667,
+        "list_blended_usd_per_mtok": 0.00735,
+        "monthly_yi": 20.408,
+        "real_usd_per_mtok": 0.0049
+      },
+      "github_copilot_pro_plus::claude-opus-5.6": {
+        "price_usd": 39,
+        "d": 0.5571,
+        "list_blended_usd_per_mtok": 0.419,
+        "monthly_yi": 1.671,
+        "real_usd_per_mtok": 0.233443
+      },
+      "github_copilot_pro_plus::gpt-6.3-astra": {
+        "price_usd": 39,
+        "d": 0.5571,
+        "list_blended_usd_per_mtok": 0.838,
+        "monthly_yi": 0.835,
+        "real_usd_per_mtok": 0.466886
+      },
+      "github_copilot_pro_plus::claude-fable-5.2": {
+        "price_usd": 39,
+        "d": 0.5571,
+        "list_blended_usd_per_mtok": 0.644,
+        "monthly_yi": 1.087,
+        "real_usd_per_mtok": 0.3588
+      },
+      "github_copilot_pro_plus::gemini-4-carbon": {
+        "price_usd": 39,
+        "d": 0.5571,
+        "list_blended_usd_per_mtok": 0.394,
+        "monthly_yi": 1.777,
+        "real_usd_per_mtok": 0.219514
+      },
+      "github_copilot_max::claude-opus-5.6": {
+        "price_usd": 100,
+        "d": 0.5,
+        "list_blended_usd_per_mtok": 0.419,
+        "monthly_yi": 4.773,
+        "real_usd_per_mtok": 0.2095
+      },
+      "github_copilot_max::gpt-6.3-astra": {
+        "price_usd": 100,
+        "d": 0.5,
+        "list_blended_usd_per_mtok": 0.838,
+        "monthly_yi": 2.387,
+        "real_usd_per_mtok": 0.419
+      },
+      "github_copilot_max::mai-code-2": {
+        "price_usd": 100,
+        "d": 0.5,
+        "list_blended_usd_per_mtok": 0.04925,
+        "monthly_yi": 40.609,
+        "real_usd_per_mtok": 0.024625
+      },
+      "github_copilot_business::claude-opus-5.6": {
+        "price_usd": 19,
+        "d": 1,
+        "list_blended_usd_per_mtok": 0.419,
+        "monthly_yi": 0.453,
+        "real_usd_per_mtok": 0.419
+      },
+      "github_copilot_enterprise::claude-opus-5.6": {
+        "price_usd": 39,
+        "d": 1,
+        "list_blended_usd_per_mtok": 0.419,
+        "monthly_yi": 0.931,
+        "real_usd_per_mtok": 0.419
+      },
+      "trae_pro::gpt-6.2-sol": {
+        "price_usd": 20,
+        "d": 1,
+        "list_blended_usd_per_mtok": 0.2095,
+        "monthly_yi": 0.955,
+        "real_usd_per_mtok": 0.2095
+      },
+      "trae_pro_annual::gpt-6.2-sol": {
+        "price_usd": 16.67,
+        "d": 0.8335,
+        "list_blended_usd_per_mtok": 0.2095,
+        "monthly_yi": 0.955,
+        "real_usd_per_mtok": 0.174618
+      },
+      "trae_ultra_annual::gpt-6.2-astra": {
+        "price_usd": 166.67,
+        "d": 0.8333,
+        "list_blended_usd_per_mtok": 0.838,
+        "monthly_yi": 2.387,
+        "real_usd_per_mtok": 0.698347
+      },
+      "trae_ultra_annual::gemini-4-neon": {
+        "price_usd": 166.67,
+        "d": 0.8333,
+        "list_blended_usd_per_mtok": 0.2955,
+        "monthly_yi": 6.768,
+        "real_usd_per_mtok": 0.246255
+      }
+    }
+  },
+  "zhipuAndOpenDesign": {
+    "conventionsUsed": {
+      "usdPerCny": 6.7787,
+      "monthWeeks": 4,
+      "standardTokenMix": {
+        "cache": 0.97,
+        "input": 0.025,
+        "output": 0.005
+      }
+    },
+    "zhipuGlmCodingPlan": {
+      "verifiedLiveAt": "2027-01-02",
+      "sources": {
+        "bigmodelOverview": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+        "bigmodelOverviewMd": "https://docs.bigmodel.cn/cn/coding-plan/overview.md",
+        "bigmodelTeam": "https://docs.bigmodel.cn/cn/coding-plan/team",
+        "bigmodelUsageRevision": "https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision",
+        "bigmodelLatestModel": "https://docs.bigmodel.cn/cn/coding-plan/latest-model",
+        "bigmodelApiPricing": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+        "bigmodelPricingPage": "https://bigmodel.cn/glm-coding",
+        "bigmodelPricingBundle": "https://static.bigmodel.cn/wd-paas-front/js/2498.b2e79599.js",
+        "bigmodelTeamPricingApi": "https://bigmodel.cn/api/biz/campaign/partner/enterprise/pricing",
+        "zaiOverview": "https://docs.z.ai/devpack/overview",
+        "zaiOverviewMd": "https://docs.z.ai/devpack/overview.md",
+        "zaiTeam": "https://docs.z.ai/devpack/teamplan",
+        "zaiUsageRevision": "https://docs.z.ai/devpack/notice/usage-revision",
+        "zaiLatestModel": "https://docs.z.ai/devpack/latest-model",
+        "zaiApiPricing": "https://docs.z.ai/guides/overview/pricing",
+        "zaiSubscribePage": "https://z.ai/subscribe",
+        "zaiSubscribeBundle": "https://static.bigmodel.cn/z-ai-website/_next/static/chunks/1zw60retk2xg5.js",
+        "zaiTeamPricingApi": "https://api.z.ai/api/biz/overseas/team/subscribe/product/public_pricing"
+      },
+      "verifiedStandingPrices": {
+        "bigmodelCnV3Personal": {
+          "currency": "CNY",
+          "lite": {
+            "monthly": 118,
+            "quarterlyTotal": 283.2,
+            "quarterlyPerMo": 94.4,
+            "yearlyTotal": 991.2,
+            "yearlyPerMo": 82.6,
+            "credits5h": 2000,
+            "creditsWeek": 10000
+          },
+          "pro": {
+            "monthly": 538,
+            "quarterlyTotal": 1291.2,
+            "quarterlyPerMo": 430.4,
+            "yearlyTotal": 4519.2,
+            "yearlyPerMo": 376.6,
+            "credits5h": 12000,
+            "creditsWeek": 60000
+          },
+          "max": {
+            "monthly": 1078,
+            "quarterlyTotal": 2587.2,
+            "quarterlyPerMo": 862.4,
+            "yearlyTotal": 9055.2,
+            "yearlyPerMo": 754.6,
+            "credits5h": 28000,
+            "creditsWeek": 140000
+          }
+        },
+        "bigmodelCnV3TeamPerSeat": {
+          "currency": "CNY",
+          "minSeats": 2,
+          "standard": {
+            "monthly": 598,
+            "yearlyFirst": 7176,
+            "yearlyRenew": 6458.4,
+            "yearlyRenewPerMo": 538.2,
+            "credits5h": 15000,
+            "creditsWeek": 66000
+          },
+          "premium": {
+            "monthly": 1198,
+            "yearlyFirst": 14376,
+            "yearlyRenew": 12938.4,
+            "yearlyRenewPerMo": 1078.2,
+            "credits5h": 35000,
+            "creditsWeek": 155000
+          }
+        },
+        "bigmodelCnLegacyV2Discontinued": {
+          "currency": "CNY",
+          "note": "Grandfathered renewals only (discontinued 2026-07-30). Uses prompt windows, not V3 credits.",
+          "lite": {
+            "monthly": 49,
+            "quarterlyPerMo": 44.1,
+            "yearlyPerMo": 39.2,
+            "prompts5h": 80,
+            "promptsWeek": 400
+          },
+          "pro": {
+            "monthly": 149,
+            "quarterlyPerMo": 134.1,
+            "yearlyPerMo": 119.2,
+            "prompts5h": 400,
+            "promptsWeek": 2000
+          },
+          "max": {
+            "monthly": 469,
+            "quarterlyPerMo": 422.1,
+            "yearlyPerMo": 375.2,
+            "prompts5h": 1600,
+            "promptsWeek": 8000
+          }
+        },
+        "zaiGlobalV3Personal": {
+          "currency": "USD",
+          "note": "Confirmed live from z.ai/subscribe production bundle 1zw60retk2xg5.js (V3 standing monthly is $18/$80/$168 — note Pro rose from V2 $72 to $80 and Max from V2 $160 to $168!). Quarterly is -20%, Yearly is -30%.",
+          "lite": {
+            "monthly": 18,
+            "quarterlyTotal": 43.2,
+            "quarterlyPerMo": 14.4,
+            "yearlyTotal": 151.2,
+            "yearlyPerMo": 12.6,
+            "credits5h": 2000,
+            "creditsWeek": 10000
+          },
+          "pro": {
+            "monthly": 80,
+            "quarterlyTotal": 192,
+            "quarterlyPerMo": 64,
+            "yearlyTotal": 672,
+            "yearlyPerMo": 56,
+            "credits5h": 12000,
+            "creditsWeek": 60000
+          },
+          "max": {
+            "monthly": 168,
+            "quarterlyTotal": 403.2,
+            "quarterlyPerMo": 134.4,
+            "yearlyTotal": 1411.2,
+            "yearlyPerMo": 117.6,
+            "credits5h": 28000,
+            "creditsWeek": 140000
+          }
+        },
+        "zaiGlobalV3TeamPerSeat": {
+          "currency": "USD",
+          "minSeats": 2,
+          "standard": {
+            "monthly": 88,
+            "yearlyFirst": 1056,
+            "yearlyRenew": 950.4,
+            "yearlyRenewPerMo": 79.2,
+            "credits5h": 15000,
+            "creditsWeek": 66000
+          },
+          "premium": {
+            "monthly": 188,
+            "yearlyFirst": 2256,
+            "yearlyRenew": 2030.4,
+            "yearlyRenewPerMo": 169.2,
+            "credits5h": 35000,
+            "creditsWeek": 155000
+          }
+        }
+      },
+      "creditRules": {
+        "formula": "credits = (inputTokens * inputMult + cachedInputTokens * cachedMult + outputTokens * outputMult) / 10000",
+        "peakWindow": "Monday to Friday, 14:00–18:00 UTC+8 (1.0× credit consumption)",
+        "offPeakDiscount": "All other hours including weekends all day: 0.5× credit consumption (2.0× token quota)",
+        "multipliersPer10kTokens": {
+          "glm-5.4": {
+            "input": 4.6,
+            "cachedInput": 1.1,
+            "output": 16
+          },
+          "glm-5.3": {
+            "input": 6.9,
+            "cachedInput": 1.7,
+            "output": 24
+          },
+          "glm-5.3-flash-standing": {
+            "input": 2.3,
+            "cachedInput": 0.56,
+            "output": 8
+          },
+          "glm-5.3-flash-promo": {
+            "input": 1.15,
+            "cachedInput": 0.28,
+            "output": 4,
+            "start": "2026-11-24",
+            "end": "2027-01-31"
+          }
+        },
+        "mcpToolsPerCall": {
+          "webSearch": 1.2,
+          "webReader": 1.2,
+          "zread": 1.2
+        },
+        "addOnCreditsPacks": [
+          {
+            "size": "10k",
+            "credits": 10000,
+            "validityMonths": 2,
+            "maxPerCalendarMonth": 3
+          },
+          {
+            "size": "30k",
+            "credits": 30000,
+            "validityMonths": 2,
+            "maxPerCalendarMonth": 3
+          },
+          {
+            "size": "70k",
+            "credits": 70000,
+            "validityMonths": 2,
+            "maxPerCalendarMonth": 3
+          }
+        ]
+      },
+      "apiListPricesVerified": {
+        "zaiGlobalUsdPerMtok": {
+          "glm-5.4": {
+            "input": 1.4,
+            "cache": 0.26,
+            "output": 4.4,
+            "blended97": 0.3092
+          },
+          "glm-5.3": {
+            "input": 1.4,
+            "cache": 0.26,
+            "output": 4.4,
+            "blended97": 0.3092
+          },
+          "glm-5.3-flash": {
+            "input": 0.15,
+            "cache": 0.03,
+            "output": 0.5,
+            "blended97": 0.03535
+          },
+          "glm-5.3-flashx": {
+            "input": 0.37,
+            "cache": 0.075,
+            "output": 1.25,
+            "blended97": 0.08825
+          }
+        },
+        "bigmodelCnCnyPerMtok": {
+          "glm-5.4": {
+            "input": 8,
+            "cache": 2,
+            "output": 28,
+            "blended97Cny": 2.28
+          },
+          "glm-5.3": {
+            "input": 8,
+            "cache": 2,
+            "output": 28,
+            "blended97Cny": 2.28
+          },
+          "glm-5.3-flash": {
+            "input": 0.8,
+            "cache": 0.23,
+            "output": 2.8,
+            "blended97Cny": 0.2571
+          },
+          "glm-5.3-flashx": {
+            "input": 2,
+            "cache": 0.57,
+            "output": 7,
+            "blended97Cny": 0.6379
+          }
+        }
+      },
+      "zaiReferenceTableVerification": [
+        {
+          "cacheHitRate": "95%",
+          "model": "glm-5.4",
+          "publishedYiPerWeek": {
+            "lite": "0.72~1.46",
+            "pro": "4.4~8.70",
+            "max": "10.14~20.28"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "0.74~1.48",
+            "pro": "4.45~8.90",
+            "max": "10.38~20.76"
+          },
+          "note": "Published GLM-5.4 reference table equals exactly 1.50× of GLM-5.3 reference rows (since input/output multipliers 4.6/16 are exactly 1/1.5 of 6.9/24); exact credit formula with cached=1.1 yields +2.6% more tokens (~1.538× of GLM-5.3 at 97% cache)."
+        },
+        {
+          "cacheHitRate": "95%",
+          "model": "glm-5.3",
+          "publishedYiPerWeek": {
+            "lite": "0.48~0.97",
+            "pro": "2.90~5.80",
+            "max": "6.76~13.52"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "0.48~0.97",
+            "pro": "2.90~5.80",
+            "max": "6.76~13.53"
+          },
+          "note": "Exact match to 0.01亿/week against Z.ai/BigModel published reference table at output=0.5%, cache=hitRate*(1-output), input=(1-hitRate)*(1-output)."
+        },
+        {
+          "cacheHitRate": "95%",
+          "model": "glm-5.3-flash-standing",
+          "publishedYiPerWeek": {
+            "lite": "1.46~2.92",
+            "pro": "8.77~17.55",
+            "max": "20.47~40.95"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "1.46~2.92",
+            "pro": "8.77~17.55",
+            "max": "20.47~40.95"
+          },
+          "note": "Exact match to 0.01亿/week against Z.ai/BigModel published reference table at output=0.5%, cache=hitRate*(1-output), input=(1-hitRate)*(1-output)."
+        },
+        {
+          "cacheHitRate": "95%",
+          "model": "glm-5.3-flash-promo",
+          "publishedYiPerWeek": {
+            "lite": "2.92~5.84",
+            "pro": "17.54~35.10",
+            "max": "40.94~81.90"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "2.92~5.85",
+            "pro": "17.55~35.10",
+            "max": "40.95~81.90"
+          },
+          "note": "Exact match to 0.01亿/week against Z.ai/BigModel published reference table at output=0.5%, cache=hitRate*(1-output), input=(1-hitRate)*(1-output)."
+        },
+        {
+          "cacheHitRate": "96%",
+          "model": "glm-5.4",
+          "publishedYiPerWeek": {
+            "lite": "0.75~1.49",
+            "pro": "4.46~8.93",
+            "max": "10.41~20.81"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "0.76~1.52",
+            "pro": "4.57~9.13",
+            "max": "10.66~21.31"
+          },
+          "note": "Published GLM-5.4 reference table equals exactly 1.50× of GLM-5.3 reference rows (since input/output multipliers 4.6/16 are exactly 1/1.5 of 6.9/24); exact credit formula with cached=1.1 yields +2.6% more tokens (~1.538× of GLM-5.3 at 97% cache)."
+        },
+        {
+          "cacheHitRate": "96%",
+          "model": "glm-5.3",
+          "publishedYiPerWeek": {
+            "lite": "0.50~0.99",
+            "pro": "2.97~5.95",
+            "max": "6.94~13.87"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "0.50~0.99",
+            "pro": "2.97~5.95",
+            "max": "6.94~13.87"
+          },
+          "note": "Exact match to 0.01亿/week against Z.ai/BigModel published reference table at output=0.5%, cache=hitRate*(1-output), input=(1-hitRate)*(1-output)."
+        },
+        {
+          "cacheHitRate": "96%",
+          "model": "glm-5.3-flash-standing",
+          "publishedYiPerWeek": {
+            "lite": "1.50~3.00",
+            "pro": "9.00~18.01",
+            "max": "21.01~42.02"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "1.50~3.00",
+            "pro": "9.00~18.01",
+            "max": "21.01~42.01"
+          },
+          "note": "Exact match to 0.01亿/week against Z.ai/BigModel published reference table at output=0.5%, cache=hitRate*(1-output), input=(1-hitRate)*(1-output)."
+        },
+        {
+          "cacheHitRate": "96%",
+          "model": "glm-5.3-flash-promo",
+          "publishedYiPerWeek": {
+            "lite": "3.00~6.00",
+            "pro": "18.00~36.02",
+            "max": "42.02~84.04"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "3.00~6.00",
+            "pro": "18.01~36.01",
+            "max": "42.01~84.03"
+          },
+          "note": "Exact match to 0.01亿/week against Z.ai/BigModel published reference table at output=0.5%, cache=hitRate*(1-output), input=(1-hitRate)*(1-output)."
+        },
+        {
+          "cacheHitRate": "98%",
+          "model": "glm-5.4",
+          "publishedYiPerWeek": {
+            "lite": "0.78~1.56",
+            "pro": "4.7~9.41",
+            "max": "10.97~21.95"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "0.80~1.61",
+            "pro": "4.82~9.65",
+            "max": "11.25~22.51"
+          },
+          "note": "Published GLM-5.4 reference table equals exactly 1.50× of GLM-5.3 reference rows (since input/output multipliers 4.6/16 are exactly 1/1.5 of 6.9/24); exact credit formula with cached=1.1 yields +2.6% more tokens (~1.538× of GLM-5.3 at 97% cache)."
+        },
+        {
+          "cacheHitRate": "98%",
+          "model": "glm-5.3",
+          "publishedYiPerWeek": {
+            "lite": "0.52~1.04",
+            "pro": "3.13~6.27",
+            "max": "7.31~14.63"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "0.52~1.04",
+            "pro": "3.13~6.27",
+            "max": "7.31~14.62"
+          },
+          "note": "Exact match to 0.01亿/week against Z.ai/BigModel published reference table at output=0.5%, cache=hitRate*(1-output), input=(1-hitRate)*(1-output)."
+        },
+        {
+          "cacheHitRate": "98%",
+          "model": "glm-5.3-flash-standing",
+          "publishedYiPerWeek": {
+            "lite": "1.58~3.17",
+            "pro": "9.50~19.00",
+            "max": "22.17~44.33"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "1.58~3.17",
+            "pro": "9.50~18.99",
+            "max": "22.16~44.32"
+          },
+          "note": "Exact match to 0.01亿/week against Z.ai/BigModel published reference table at output=0.5%, cache=hitRate*(1-output), input=(1-hitRate)*(1-output)."
+        },
+        {
+          "cacheHitRate": "98%",
+          "model": "glm-5.3-flash-promo",
+          "publishedYiPerWeek": {
+            "lite": "3.16~6.34",
+            "pro": "19.00~38.00",
+            "max": "44.34~88.66"
+          },
+          "exactFormulaAt0_5PctOutputYiPerWeek": {
+            "lite": "3.17~6.33",
+            "pro": "18.99~37.99",
+            "max": "44.32~88.63"
+          },
+          "note": "Exact match to 0.01亿/week against Z.ai/BigModel published reference table at output=0.5%, cache=hitRate*(1-output), input=(1-hitRate)*(1-output)."
+        }
+      ],
+      "upstreamParityChecks": [
+        {
+          "id": "glm_coding_lite_cn_new_peak::glm-5.3",
+          "model": "glm-5.3",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 2.06,
+          "ourStandingMonthlyYi": 2.0603,
+          "ourActiveMonthlyYi": 2.0603,
+          "upstreamRealUsdPerMtok": 0.084502269,
+          "ourStandingRealUsdPerMtok": 0.084491495,
+          "ourActiveRealUsdPerMtok": 0.084491495,
+          "standingYiDiffPct": 0.0146,
+          "standingPriceDiffPct": 0.0127,
+          "action": "REPLACE_OPTIONAL_UNCHANGED_MATH"
+        },
+        {
+          "id": "glm_coding_lite_cn_new_mid::glm-5.3",
+          "model": "glm-5.3",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 3.09,
+          "ourStandingMonthlyYi": 3.0904,
+          "ourActiveMonthlyYi": 3.0904,
+          "upstreamRealUsdPerMtok": 0.056334846,
+          "ourStandingRealUsdPerMtok": 0.056327664,
+          "ourActiveRealUsdPerMtok": 0.056327664,
+          "standingYiDiffPct": 0.0129,
+          "standingPriceDiffPct": 0.0127,
+          "action": "REPLACE_OPTIONAL_UNCHANGED_MATH"
+        },
+        {
+          "id": "glm_coding_lite_cn_new_offpeak::glm-5.3",
+          "model": "glm-5.3",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 4.12,
+          "ourStandingMonthlyYi": 4.1205,
+          "ourActiveMonthlyYi": 4.1205,
+          "upstreamRealUsdPerMtok": 0.042251135,
+          "ourStandingRealUsdPerMtok": 0.042245748,
+          "ourActiveRealUsdPerMtok": 0.042245748,
+          "standingYiDiffPct": 0.0121,
+          "standingPriceDiffPct": 0.0127,
+          "action": "REPLACE_OPTIONAL_UNCHANGED_MATH"
+        },
+        {
+          "id": "glm_coding_lite_cn_new_peak::glm-5.3-flash",
+          "model": "glm-5.3-flash",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 6.24,
+          "ourStandingMonthlyYi": 6.2432,
+          "ourActiveMonthlyYi": 12.4863,
+          "upstreamRealUsdPerMtok": 0.027896583,
+          "ourStandingRealUsdPerMtok": 0.027882411,
+          "ourActiveRealUsdPerMtok": 0.013941206,
+          "standingYiDiffPct": 0.0513,
+          "standingPriceDiffPct": 0.0508,
+          "action": "REPLACE_MANDATORY_PROMO_ACTIVE"
+        },
+        {
+          "id": "glm_coding_lite_cn_new_mid::glm-5.3-flash",
+          "model": "glm-5.3-flash",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 9.36,
+          "ourStandingMonthlyYi": 9.3648,
+          "ourActiveMonthlyYi": 18.7295,
+          "upstreamRealUsdPerMtok": 0.018597722,
+          "ourStandingRealUsdPerMtok": 0.018588274,
+          "ourActiveRealUsdPerMtok": 0.009294137,
+          "standingYiDiffPct": 0.0513,
+          "standingPriceDiffPct": 0.0508,
+          "action": "REPLACE_MANDATORY_PROMO_ACTIVE"
+        },
+        {
+          "id": "glm_coding_lite_cn_new_offpeak::glm-5.3-flash",
+          "model": "glm-5.3-flash",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 12.49,
+          "ourStandingMonthlyYi": 12.4863,
+          "ourActiveMonthlyYi": 24.9727,
+          "upstreamRealUsdPerMtok": 0.013937124,
+          "ourStandingRealUsdPerMtok": 0.013941206,
+          "ourActiveRealUsdPerMtok": 0.006970603,
+          "standingYiDiffPct": 0.0296,
+          "standingPriceDiffPct": 0.0293,
+          "action": "REPLACE_MANDATORY_PROMO_ACTIVE"
+        },
+        {
+          "id": "glm_coding_pro_cn_new_peak::glm-5.3",
+          "model": "glm-5.3",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 12.36,
+          "ourStandingMonthlyYi": 12.3616,
+          "ourActiveMonthlyYi": 12.3616,
+          "upstreamRealUsdPerMtok": 0.064212177,
+          "ourStandingRealUsdPerMtok": 0.064203989,
+          "ourActiveRealUsdPerMtok": 0.064203989,
+          "standingYiDiffPct": 0.0129,
+          "standingPriceDiffPct": 0.0128,
+          "action": "REPLACE_OPTIONAL_UNCHANGED_MATH"
+        },
+        {
+          "id": "glm_coding_pro_cn_new_mid::glm-5.3",
+          "model": "glm-5.3",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 18.54,
+          "ourStandingMonthlyYi": 18.5424,
+          "ourActiveMonthlyYi": 18.5424,
+          "upstreamRealUsdPerMtok": 0.042808118,
+          "ourStandingRealUsdPerMtok": 0.04280266,
+          "ourActiveRealUsdPerMtok": 0.04280266,
+          "standingYiDiffPct": 0.0129,
+          "standingPriceDiffPct": 0.0127,
+          "action": "REPLACE_OPTIONAL_UNCHANGED_MATH"
+        },
+        {
+          "id": "glm_coding_pro_cn_new_offpeak::glm-5.3",
+          "model": "glm-5.3",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 24.72,
+          "ourStandingMonthlyYi": 24.7232,
+          "ourActiveMonthlyYi": 24.7232,
+          "upstreamRealUsdPerMtok": 0.032106088,
+          "ourStandingRealUsdPerMtok": 0.032101995,
+          "ourActiveRealUsdPerMtok": 0.032101995,
+          "standingYiDiffPct": 0.0129,
+          "standingPriceDiffPct": 0.0127,
+          "action": "REPLACE_OPTIONAL_UNCHANGED_MATH"
+        },
+        {
+          "id": "glm_coding_pro_cn_new_peak::glm-5.3-flash",
+          "model": "glm-5.3-flash",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 37.46,
+          "ourStandingMonthlyYi": 37.459,
+          "ourActiveMonthlyYi": 74.9181,
+          "upstreamRealUsdPerMtok": 0.021186933,
+          "ourStandingRealUsdPerMtok": 0.021187482,
+          "ourActiveRealUsdPerMtok": 0.010593741,
+          "standingYiDiffPct": 0.0027,
+          "standingPriceDiffPct": 0.0026,
+          "action": "REPLACE_MANDATORY_PROMO_ACTIVE"
+        },
+        {
+          "id": "glm_coding_pro_cn_new_mid::glm-5.3-flash",
+          "model": "glm-5.3-flash",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 56.19,
+          "ourStandingMonthlyYi": 56.1885,
+          "ourActiveMonthlyYi": 112.3771,
+          "upstreamRealUsdPerMtok": 0.014124622,
+          "ourStandingRealUsdPerMtok": 0.014124988,
+          "ourActiveRealUsdPerMtok": 0.007062494,
+          "standingYiDiffPct": 0.0027,
+          "standingPriceDiffPct": 0.0026,
+          "action": "REPLACE_MANDATORY_PROMO_ACTIVE"
+        },
+        {
+          "id": "glm_coding_pro_cn_new_offpeak::glm-5.3-flash",
+          "model": "glm-5.3-flash",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 74.92,
+          "ourStandingMonthlyYi": 74.9181,
+          "ourActiveMonthlyYi": 149.8361,
+          "upstreamRealUsdPerMtok": 0.010593466,
+          "ourStandingRealUsdPerMtok": 0.010593741,
+          "ourActiveRealUsdPerMtok": 0.00529687,
+          "standingYiDiffPct": 0.0025,
+          "standingPriceDiffPct": 0.0026,
+          "action": "REPLACE_MANDATORY_PROMO_ACTIVE"
+        },
+        {
+          "id": "glm_coding_max_cn_new_peak::glm-5.3",
+          "model": "glm-5.3",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 28.84,
+          "ourStandingMonthlyYi": 28.8437,
+          "ourActiveMonthlyYi": 28.8437,
+          "upstreamRealUsdPerMtok": 0.055141311,
+          "ourStandingRealUsdPerMtok": 0.055134281,
+          "ourActiveRealUsdPerMtok": 0.055134281,
+          "standingYiDiffPct": 0.0128,
+          "standingPriceDiffPct": 0.0127,
+          "action": "REPLACE_OPTIONAL_UNCHANGED_MATH"
+        },
+        {
+          "id": "glm_coding_max_cn_new_mid::glm-5.3",
+          "model": "glm-5.3",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 43.27,
+          "ourStandingMonthlyYi": 43.2655,
+          "ourActiveMonthlyYi": 43.2655,
+          "upstreamRealUsdPerMtok": 0.036752379,
+          "ourStandingRealUsdPerMtok": 0.036756187,
+          "ourActiveRealUsdPerMtok": 0.036756187,
+          "standingYiDiffPct": 0.0104,
+          "standingPriceDiffPct": 0.0104,
+          "action": "REPLACE_OPTIONAL_UNCHANGED_MATH"
+        },
+        {
+          "id": "glm_coding_max_cn_new_offpeak::glm-5.3",
+          "model": "glm-5.3",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 57.69,
+          "ourStandingMonthlyYi": 57.6874,
+          "ourActiveMonthlyYi": 57.6874,
+          "upstreamRealUsdPerMtok": 0.027565877,
+          "ourStandingRealUsdPerMtok": 0.02756714,
+          "ourActiveRealUsdPerMtok": 0.02756714,
+          "standingYiDiffPct": 0.0045,
+          "standingPriceDiffPct": 0.0046,
+          "action": "REPLACE_OPTIONAL_UNCHANGED_MATH"
+        },
+        {
+          "id": "glm_coding_max_cn_new_peak::glm-5.3-flash",
+          "model": "glm-5.3-flash",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 87.4,
+          "ourStandingMonthlyYi": 87.4044,
+          "ourActiveMonthlyYi": 174.8088,
+          "upstreamRealUsdPerMtok": 0.018195371,
+          "ourStandingRealUsdPerMtok": 0.018194455,
+          "ourActiveRealUsdPerMtok": 0.009097227,
+          "standingYiDiffPct": 0.005,
+          "standingPriceDiffPct": 0.005,
+          "action": "REPLACE_MANDATORY_PROMO_ACTIVE"
+        },
+        {
+          "id": "glm_coding_max_cn_new_mid::glm-5.3-flash",
+          "model": "glm-5.3-flash",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 131.11,
+          "ourStandingMonthlyYi": 131.1066,
+          "ourActiveMonthlyYi": 262.2132,
+          "upstreamRealUsdPerMtok": 0.012129322,
+          "ourStandingRealUsdPerMtok": 0.012129636,
+          "ourActiveRealUsdPerMtok": 0.006064818,
+          "standingYiDiffPct": 0.0026,
+          "standingPriceDiffPct": 0.0026,
+          "action": "REPLACE_MANDATORY_PROMO_ACTIVE"
+        },
+        {
+          "id": "glm_coding_max_cn_new_offpeak::glm-5.3-flash",
+          "model": "glm-5.3-flash",
+          "upstreamDate": "2026-09-03",
+          "upstreamMonthlyYi": 174.81,
+          "ourStandingMonthlyYi": 174.8088,
+          "ourActiveMonthlyYi": 349.6176,
+          "upstreamRealUsdPerMtok": 0.009097165,
+          "ourStandingRealUsdPerMtok": 0.009097227,
+          "ourActiveRealUsdPerMtok": 0.004548614,
+          "standingYiDiffPct": 0.0007,
+          "standingPriceDiffPct": 0.0007,
+          "action": "REPLACE_MANDATORY_PROMO_ACTIVE"
+        }
+      ]
+    },
+    "openDesignGo": {
+      "liveRefreshStatus": "BLOCKED_BY_CLOUDFLARE_MANAGED_CHALLENGE",
+      "checkedAt": "2027-01-02",
+      "blockedUrls": [
+        {
+          "url": "https://open-design.ai/pricing/",
+          "httpStatus": 403,
+          "title": "Just a moment...",
+          "challengeType": "Cloudflare Managed Challenge (challenges.cloudflare.com, cType: managed)",
+          "actionTaken": "Stopped immediately per anti-bot/CAPTCHA policy; did not attempt headless bypass or cached/alternate URL workarounds."
+        },
+        {
+          "url": "https://open-design.ai/model-credits/",
+          "httpStatus": 403,
+          "title": "Just a moment...",
+          "challengeType": "Cloudflare Managed Challenge (challenges.cloudflare.com, cType: managed)",
+          "actionTaken": "Stopped immediately per anti-bot/CAPTCHA policy; did not attempt headless bypass or cached/alternate URL workarounds."
+        }
+      ],
+      "secondaryBlocker": "As confirmed in upstream/data/research/opendesign-go-round1-2026-11-23.json, OpenDesign per-model token billing rates (input/output/cacheRead/cacheWrite per 1M tokens) are NOT published on the public pricing page — they are only visible in the logged-in console catalog at https://open-design.ai/cloud/workspace/models (50 models / 59 rows on 2026-11-23; e.g. GLM-5.3 Flash was billed at half vendor list price $0.075/$0.25/$0.015). Therefore even after passing Cloudflare on /pricing/ and /model-credits/, adopting new Coding Plan or Top Model rows requires a fresh authenticated console catalog capture.",
+      "upstreamBaselineAudit2026_11_23": {
+        "sourceFile": "upstream/data/research/opendesign-go-round1-2026-11-23.json",
+        "collectedAt": "2026-11-23",
+        "adoptedUpstreamPointsCount": 11,
+        "poolMathVerified": {
+          "rule": "Card face values ($220/$55/$18 on Go; $290/$660/$1,110 on Plus/Pro/Max) are 0.27× Eco maximum usage equivalents (base / 0.27 floored to $10), NOT base credit pools. Base Coding Plan pools on 2026-11-23 were: Go $60/mo ($15/7d, $5/5h, $0 Top Model), Go Plus $80/mo ($20/7d, $20 Top Model), Go Pro $180/mo ($45/7d, $120 Top Model incl. limited-time 20% bonus), Go Max $300/mo ($75/7d, $300 Top Model incl. limited-time 50% bonus). Effective monthly usage equivalent = min(cardCap, baseMonthly / multiplier).",
+          "tiersRecorded2026_11_23": {
+            "Go": {
+              "regularPriceUsd": 10,
+              "monthlyMaximumCreditsUsd": 220,
+              "topModelCreditsUsd": 0,
+              "codingPlanCreditsUsd": 220,
+              "sevenDayCreditsUsd": 55,
+              "fiveHourCreditsUsd": 18
+            },
+            "Go Plus": {
+              "regularPriceUsd": 20,
+              "monthlyMaximumCreditsUsd": 310,
+              "topModelCreditsUsd": 20,
+              "codingPlanCreditsUsd": 290,
+              "sevenDayCreditsUsd": 74,
+              "fiveHourCreditsUsd": null
+            },
+            "Go Pro": {
+              "regularPriceUsd": 100,
+              "monthlyMaximumCreditsUsd": 780,
+              "topModelCreditsUsd": 120,
+              "codingPlanCreditsUsd": 660,
+              "sevenDayCreditsUsd": 90,
+              "fiveHourCreditsUsd": null
+            },
+            "Go Max": {
+              "regularPriceUsd": 200,
+              "monthlyMaximumCreditsUsd": 1410,
+              "topModelCreditsUsd": 300,
+              "codingPlanCreditsUsd": 1110,
+              "sevenDayCreditsUsd": 150,
+              "fiveHourCreditsUsd": null
+            }
+          },
+          "cardArithmetic2026_11_23": {
+            "Go": {
+              "baseMonthly": 60,
+              "baseWeekly": 15,
+              "base5h": 5,
+              "cardMonthly": 220,
+              "cardWeekly": 55,
+              "card5h": 18
+            },
+            "Go Plus": {
+              "baseMonthly": 80,
+              "baseWeekly": 20,
+              "cardMonthly": 290
+            },
+            "Go Pro": {
+              "baseMonthly": 180,
+              "baseWeekly": 45,
+              "cardMonthly": 660
+            },
+            "Go Max": {
+              "baseMonthly": 300,
+              "baseWeekly": 75,
+              "cardMonthly": 1110
+            },
+            "note": "Each card figure is the base divided by 0.27 and floored to the next $10: 60/0.27=222->220, 80/0.27=296->290, 180/0.27=667->660, 300/0.27=1111->1110. The face values are maximum usage equivalents in Eco, not base credits."
+          },
+          "codingPlanModelsAdopted2026_11_23": [
+            {
+              "id": "opendesign_go::deepseek-v4.1-flash",
+              "model": "deepseek-v4.1-flash",
+              "multiplier": 0.5,
+              "monthlyUsageEquivalentUsd": 120,
+              "monthlyYi": 62.112,
+              "realUsdPerMtok": 0.00160999
+            },
+            {
+              "id": "opendesign_go::deepseek-v4.1-flash-eco",
+              "model": "deepseek-v4.1-flash-eco",
+              "multiplier": 0.27,
+              "monthlyUsageEquivalentUsd": 220,
+              "monthlyYi": 113.872,
+              "realUsdPerMtok": 0.00087818
+            },
+            {
+              "id": "opendesign_go::minimax-m3.1-flash",
+              "model": "minimax-m3.1-flash",
+              "multiplier": 1,
+              "monthlyUsageEquivalentUsd": 60,
+              "monthlyYi": 28.169,
+              "realUsdPerMtok": 0.00355
+            },
+            {
+              "id": "opendesign_go::mimo-v2.6-pro",
+              "model": "mimo-v2.6-pro",
+              "multiplier": 4,
+              "monthlyUsageEquivalentUsd": 15,
+              "monthlyYi": 8.014,
+              "realUsdPerMtok": 0.01247816
+            },
+            {
+              "id": "opendesign_go::mimo-v2.6-flash",
+              "model": "mimo-v2.6-flash",
+              "multiplier": 4,
+              "monthlyUsageEquivalentUsd": 15,
+              "monthlyYi": 19.695,
+              "realUsdPerMtok": 0.00507743
+            },
+            {
+              "id": "opendesign_go::deepseek-v4-pro",
+              "model": "deepseek-v4-pro",
+              "multiplier": 1,
+              "monthlyUsageEquivalentUsd": 60,
+              "monthlyYi": 6.284,
+              "realUsdPerMtok": 0.01591343
+            },
+            {
+              "id": "opendesign_go::deepseek-v4-flash",
+              "model": "deepseek-v4-flash",
+              "multiplier": 1,
+              "monthlyUsageEquivalentUsd": 60,
+              "monthlyYi": 19.243,
+              "realUsdPerMtok": 0.00519669
+            },
+            {
+              "id": "opendesign_go::glm-5.3-flash",
+              "model": "glm-5.3-flash",
+              "multiplier": 1,
+              "monthlyUsageEquivalentUsd": 60,
+              "monthlyYi": 33.946,
+              "realUsdPerMtok": 0.00294586
+            },
+            {
+              "id": "opendesign_go::kimi-k2.7-code",
+              "model": "kimi-k2.7-code",
+              "multiplier": 1,
+              "monthlyUsageEquivalentUsd": 60,
+              "monthlyYi": 2.631,
+              "realUsdPerMtok": 0.03800836
+            },
+            {
+              "id": "opendesign_go::hy4-preview",
+              "model": "hy4-preview",
+              "multiplier": 1,
+              "monthlyUsageEquivalentUsd": 60,
+              "monthlyYi": 8.098,
+              "realUsdPerMtok": 0.01234873
+            },
+            {
+              "id": "opendesign_go::deepseek-v4-flash-vision-exp",
+              "model": "deepseek-v4-flash-vision-exp",
+              "multiplier": 1,
+              "monthlyUsageEquivalentUsd": 60,
+              "monthlyYi": 19.243,
+              "realUsdPerMtok": 0.00519669
+            }
+          ]
+        },
+        "consoleCatalogCount2026_11_23": 59
+      },
+      "whatIsNeededToUnblock": [
+        "User (or visible browser session) opens https://open-design.ai/pricing/ and https://open-design.ai/model-credits/ to complete Cloudflare verification and saves the rendered HTML / tier cards / credit-multiplier table.",
+        "For any newly added Coding Plan models (beyond the 11 verified on 2026-11-23) and Top Models on Go Plus/Pro/Max/Ultra: capture the logged-in console model price table at https://open-design.ai/cloud/workspace/models (input, output, cacheRead, cacheWrite, context tiers) and verify whether Top Model credits apply a multiplier or 1× catalog rates, and whether Go Pro/Max Top Model bonuses (+20%/+50%) are standing or promotional.",
+        "Until then, keep all 11 upstream opendesign_go::* rows untouched and record the OpenDesign review entry documenting the 2027-01-02 Cloudflare/auth block."
+      ]
+    }
+  },
+  "multiModelAndCnCloud": {
+    "checkedAt": "2027-01-02",
+    "fxConvention": {
+      "usdPerCny": 6.7787,
+      "date": "2026-09-04",
+      "source": "upstream/data/conventions.json"
+    },
+    "channels": {
+      "Tencent": {
+        "officialUrls": [
+          "https://cloud.tencent.com/document/product/1823/130060",
+          "https://cloud.tencent.com/document/product/1823/133811",
+          "https://cloud.tencent.com/document/product/1823/140042"
+        ],
+        "urlRedirectNote": "Legacy /document/product/1729/* URLs from PR #320 now redirect 301/302 to /document/product/1823/*.",
+        "docLastUpdated": {
+          "130060": "2026-12-31 16:58:30 CST",
+          "133811": "2026-12-24 21:08:01 CST",
+          "140042": "2026-12-31 16:58:30 CST"
+        },
+        "conversion": "1 CNY = 20 credits across all 4 General tiers (¥39/¥99/¥299/¥599 = 780/1,980/5,980/11,980 credits) and all 4 Hy tiers (¥28/¥78/¥238/¥468 = 560/1,560/4,760/9,360 credits).",
+        "keyChangesSinceDec19": [
+          "Hy3 (hy3 / hy3-preview / hy3-202608) removed from 130060 available models table on 2026-12-31, confirming 2026-12-30 retirement.",
+          "Hy4 flash upgraded in-place to Hy4.1 flash on unchanged Model ID hy4-flash (same standing rate ¥0.50/¥2.00/¥0.02, 88% promo through 2027-01-08 12:00 CST).",
+          "Kimi K3.2 Flash (kimi-k3.2-flash) newly added 2026-12-29 with Activity 5 85% promo (¥1.70/¥6.80/¥0.034; 5m cache write ¥1.70) through 2027-01-08 12:00 CST; 133811 table (last updated 12-24) not yet synced.",
+          "Kimi K2.7 Code explicitly marked for retirement on 2027-01-07.",
+          "All 5 promo activities on 140042 were renewed/extended past Dec 31: Activity 1 (Hy4 50%) runs through 2027-03-31 23:59:59 CST; Activities 2–5 run through 2027-01-08 12:00:00 CST (including DeepSeek-V4-Pro peak 3.5折 = same rate as promo off-peak)."
+        ],
+        "legacyFlatRateModelsExcluded": [
+          "tc-code-latest (Auto: 22.285/19.8/18.687/18.43 credits/MTok flat; promo 11 credits)",
+          "glm-5.2 (same per-tier flat table)",
+          "deepseek-v4-pro-202606 / direct legacy flat"
+        ]
+      },
+      "Vercel": {
+        "officialUrls": [
+          "https://vercel.com/docs/ai-gateway/token-pass",
+          "https://vercel.com/docs/ai-gateway/token-pass/billing",
+          "https://vercel.com/docs/ai-gateway/token-pass/models-and-routing",
+          "https://ai-gateway.vercel.sh/v1/models"
+        ],
+        "docsLastUpdated": "2026-12-17 (page content updated with GLM 5.4 live as of 2027-01-02)",
+        "keyChangesSinceDec19": [
+          "GLM 5.4 (zai/glm-5.4) newly added as a featured Token Pass model: $75 single-model allowance on Token Pass ($5/mo) and $150 on Token Pass Plus ($20/mo).",
+          "Vercel docs List price table lists GLM 5.4 at $1.20 input / $0.22 cached / $4.00 output (whereas /v1/models/zai/glm-5.4/endpoints wafer/zai lists $1.40/$0.26/$4.40; docs explicitly state Token Pass meters against the docs list price table).",
+          "DeepSeek V4.1 Flash (default alias → 1214, plus 1017 and 1214 pins) continues billing 24/7 at flat off-peak $0.15/$0.003/$0.60 with no peak surge (Wafer endpoint JSON lists 2× $0.30/$0.006/$1.20).",
+          "Holiday bundle ($10 first month for Pro + Token Pass, 2026-12-18 to 2027-01-03T23:59-08:00) remains first-month promo only and is excluded from standing prices."
+        ]
+      },
+      "DevPass": {
+        "officialUrls": [
+          "https://devpass.llmgateway.io/",
+          "https://docs.llmgateway.io/devpass",
+          "https://docs.llmgateway.io/learn/model-categories",
+          "https://docs.llmgateway.io/learn/reset-passes",
+          "https://docs.llmgateway.io/developers/devpass-usage",
+          "https://devpass.llmgateway.io/models",
+          "https://api.llmgateway.io/v1/models"
+        ],
+        "urlChangesSinceDec19": [
+          "https://docs.llmgateway.io/devpass/model-categories now returns 404; moved to https://docs.llmgateway.io/learn/model-categories."
+        ],
+        "tiersVerified": [
+          {
+            "id": "devpass_lite",
+            "priceUsd": 29,
+            "poolUsd": 58,
+            "dailyShare": 0.08,
+            "weeklyPremiumShare": 0.1,
+            "premium4WkUsd": 23.2,
+            "rolloverCapUsd": 29,
+            "includedResetPasses": 0,
+            "extraPassUsd": 5
+          },
+          {
+            "id": "devpass_pro",
+            "priceUsd": 79,
+            "poolUsd": 158,
+            "dailyShare": 0.09,
+            "weeklyPremiumShare": 0.12,
+            "premium4WkUsd": 75.84,
+            "rolloverCapUsd": 79,
+            "includedResetPasses": 0,
+            "extraPassUsd": 15
+          },
+          {
+            "id": "devpass_max",
+            "priceUsd": 179,
+            "poolUsd": 358,
+            "dailyShare": 0.1,
+            "weeklyPremiumShare": 0.15,
+            "premium4WkUsd": 214.8,
+            "rolloverCapUsd": 179,
+            "includedResetPasses": 2,
+            "extraPassUsd": 45
+          }
+        ],
+        "keyChangesSinceDec19": [
+          "API catalog grew from 378 to 420 models (1,362 models/variants on devpass.llmgateway.io/models).",
+          "Newly available frontier models verified live with exact premium booleans: claude-opus-5-6 (premium=true), claude-sonnet-5-6 (premium=false), gpt-6.3-astra (premium=true), gemini-helium (premium=false), kimi-k3 (premium=true), kimi-k3.2-flash (premium=false), hy4.1-flash (premium=false).",
+          "OpenAI GPT-6.2/6.3 providers on api.llmgateway.io explicitly publish 1.25× input_cache_write ($10 / $2.50), matching Tokenews current.json freshInputBilling: \"cache-write\" convention."
+        ]
+      },
+      "Kilo": {
+        "officialUrls": [
+          "https://kilo.ai/pricing",
+          "https://kilo.ai/pricing/kilo-pass",
+          "https://kilo.ai/docs/gateway/usage-and-billing",
+          "https://kilo.ai/docs/getting-started/adding-credits",
+          "https://api.kilo.ai/api/gateway/models"
+        ],
+        "urlChangesSinceDec19": [
+          "https://kilo.ai/kilo-pass now returns 404; moved to https://kilo.ai/pricing/kilo-pass."
+        ],
+        "feeAndMarkupVerified": "0% markup on provider rates; currently 0% payment-processing fee ($1 paid = $1 usage); no daily/weekly/monthly rate limits on paid models.",
+        "bonusScheduleVerified": {
+          "month1": "+10% (1.1x)",
+          "month2Welcome": "+50% (1.5x)",
+          "steadyStateMonth8Plus": "+40% (1.4x; card headline $26.60/$68.60/$278.60)",
+          "annual": "+50% every month (1.5x; e.g., Pro $588/yr)"
+        },
+        "keyChangesSinceDec19": [
+          "Live gateway catalog grew from 477 to 485 models.",
+          "Added newly launched frontier models: anthropic/claude-opus-5.6, anthropic/claude-sonnet-5.6, openai/gpt-6.3-astra, google/gemini-helium, moonshotai/kimi-k3.2-flash, tencent/hy4.1-flash ($0.056/$0.2248/$0.0024)."
+        ]
+      },
+      "NanoGPT": {
+        "officialUrls": [
+          "https://nano-gpt.com/subscription",
+          "https://nano-gpt.com/api/subscription/v1/models"
+        ],
+        "verifiedViaLiveBundle": "Next.js chunk 0t16t-k67yp0z.js (module 4845346 getSubscriptionIncludedInputTokenMultiplier + 8722868 + 8300796) and 1cam1g-bw88cl.js (textPricingSnapshot: 647 text models, 284 included in Pro); API returns 281 models.",
+        "rulesVerified": {
+          "priceUsd": 12,
+          "weeklyInputTokens": 60000000,
+          "cachedInputCountsInFull": true,
+          "outputFree": true,
+          "reset": "Every Monday 00:00 UTC",
+          "monthWeeks": 4
+        },
+        "exact20DoubleRateModelsLive": [
+          "tencent/hy4",
+          "moonshotai/kimi-k2.7-code",
+          "minimax/minimax-m4",
+          "minimax/minimax-latest",
+          "z-ai/glm-5",
+          "z-ai/glm-5:thinking",
+          "z-ai/glm-5.1",
+          "z-ai/glm-5.1:thinking",
+          "z-ai/glm-5.2",
+          "z-ai/glm-5.2:thinking",
+          "z-ai/glm-5.4",
+          "z-ai/glm-5.4:thinking",
+          "z-ai/glm-latest",
+          "amazon/ergo-1.0",
+          "deepseek/deepseek-v4-pro-0813",
+          "deepseek/deepseek-v4-pro-0813:thinking",
+          "deepseek/deepseek-v4-pro-20260423",
+          "deepseek/deepseek-v4-pro-20260423:thinking",
+          "deepseek/deepseek-latest",
+          "yetalabs/kimi-k3.1-pro-abliterated"
+        ],
+        "keyChangesSinceDec19": [
+          "Confirmed exact 20 double-rate (2×) models unchanged on 2027-01-02 (date-gated DeepSeek-V4-Pro rule active since 2026-08-16T16:00Z).",
+          "Newly included 1× models verified live in subscription API & textPricingSnapshot: tencent/hy4.1-flash, moonshotai/kimi-k3.2-flash, qwen/qwen4-35b-a3b."
+        ]
+      },
+      "Synthetic": {
+        "officialUrls": [
+          "https://synthetic.new/pricing",
+          "https://synthetic.new/rate-limits",
+          "https://synthetic.new/pricing/models"
+        ],
+        "verifiedViaLiveBundle": "Next.js chunk 27vl90asnknff.js verbatim: function r(e){return Math.round(700*e/30)} weeklyCreditQuotaCents=r(monthlyPrice); rate-limits RSC: weeklyTickPercent=0.02, weeklyTicksToFull=50, weeklyTickIntervalMinutes=201.6.",
+        "tiersVerified": [
+          {
+            "id": "synthetic_go",
+            "priceUsd": 9,
+            "weeklyUsd": 2.1,
+            "pool4WeekUsd": 8.4,
+            "resets": false,
+            "fast": false,
+            "infinite": false
+          },
+          {
+            "id": "synthetic_standard",
+            "priceUsd": 30,
+            "weeklyUsd": 7,
+            "pool4WeekUsd": 28,
+            "resets": true,
+            "fast": false,
+            "infinite": false
+          },
+          {
+            "id": "synthetic_big",
+            "priceUsd": 90,
+            "weeklyUsd": 21,
+            "pool4WeekUsd": 84,
+            "resets": true,
+            "fast": true,
+            "infiniteConcurrency": 1
+          },
+          {
+            "id": "synthetic_bigger",
+            "priceUsd": 300,
+            "weeklyUsd": 70,
+            "pool4WeekUsd": 280,
+            "resets": true,
+            "fast": true,
+            "infiniteConcurrency": 5
+          }
+        ],
+        "all9LiveModelsVerified": "All 9 models and discounted/usage rates unchanged from Dec 19; gpt-oss-120b and inkling-2-mini are already in data/models.json, and glm-4.7-flash added to newModels."
+      },
+      "Baidu": {
+        "officialUrls": [
+          "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
+          "https://cloud.baidu.com/doc/qianfan/s/ymq8wwch2",
+          "https://cloud.baidu.com/doc/qianfan/s/Fmrexuejc",
+          "https://cloud.baidu.com/doc/qianfan/s/imlg0beiu",
+          "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html"
+        ],
+        "docLastUpdated": {
+          "personal": "2026-12-22",
+          "enterprise": "2026-12-08",
+          "codingPlan": "2026-11-07"
+        },
+        "personalTiersStanding": [
+          {
+            "name": "Mini",
+            "priceCny": 9.9,
+            "flatTokens": 10000000,
+            "credits": 1400,
+            "promoFirstMonthCny": 4.9,
+            "promoMiniEnded": "2026-12-31"
+          },
+          {
+            "name": "Lite",
+            "priceCny": 39,
+            "flatTokens": 42000000,
+            "credits": 11500,
+            "promoFirstMonthCny": 19.9,
+            "promoUntil": "2027-01-14"
+          },
+          {
+            "name": "Standard",
+            "priceCny": 100,
+            "flatTokens": null,
+            "credits": 22000,
+            "promoFirstMonthCny": 49.9,
+            "promoUntil": "2027-01-14"
+          },
+          {
+            "name": "Pro",
+            "priceCny": 200,
+            "flatTokens": 230000000,
+            "credits": 45000,
+            "promoFirstMonthCny": 99.9,
+            "promoUntil": "2027-01-14"
+          },
+          {
+            "name": "Max",
+            "priceCny": 600,
+            "flatTokens": 700000000,
+            "credits": 165000,
+            "promoFirstMonthCny": 299.9,
+            "promoUntil": "2027-01-14"
+          }
+        ],
+        "publishedVsMissing": {
+          "published": "Personal standing CNY fees, flat total token pools (Token制 for GLM-5.3, GLM-5.3-Flash, retiring DeepSeek-V4-Pro only: ¥0.857–¥0.990/MTok = $0.126–$0.146/MTok regardless of cache), Personal credit pools (积分制), 1 illustrative DeepSeek-V4-Pro example (~853 in / ~10,240 cached / ~427 out per credit), and Enterprise approximate (\"约\") per-model table (incompatible credit units).",
+          "missing": "No official fixed per-model credit deduction table for Personal Credit mode (which covers ERNIE-5.5-Flash-Preview, ERNIE-Light-DT-1.0, DeepSeek-V4.1-Flash-1017, Unlimited-OCR-2); deduction explicitly described as dynamically dependent on model, token type, thinking mode, and tool calls."
+        }
+      },
+      "Volcengine": {
+        "officialUrls": [
+          "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-plan-overview",
+          "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-afp-credits-billing-rules",
+          "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-model-discount",
+          "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-universal-promotion",
+          "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-enterprise-shared-package-guide",
+          "https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-plan-overview"
+        ],
+        "docLastUpdated": {
+          "overview": "2026-12-30"
+        },
+        "agentPlanPersonalTiers": [
+          {
+            "name": "Small",
+            "priceCny": 40,
+            "promo2MoCny": 9.9,
+            "promoUntil": "2027-03-31",
+            "afp5h": 2000,
+            "afpWeekly": 7000,
+            "afpMonthly": 20000
+          },
+          {
+            "name": "Medium",
+            "priceCny": 200,
+            "promo2MoCny": 49.9,
+            "promoUntil": "2027-03-31",
+            "afp5h": 10000,
+            "afpWeekly": 35000,
+            "afpMonthly": 100000
+          },
+          {
+            "name": "Large",
+            "priceCny": 500,
+            "afp5h": 25000,
+            "afpWeekly": 87500,
+            "afpMonthly": 250000
+          },
+          {
+            "name": "Max",
+            "priceCny": 1000,
+            "afp5h": 50000,
+            "afpWeekly": 175000,
+            "afpMonthly": 500000
+          }
+        ],
+        "agentPlanPersonalAfpPer10kTokens": {
+          "doubao-seed-2.0-mini": {
+            "standing": 0.25
+          },
+          "doubao-seed-2.1-lite": {
+            "standing": 0.5
+          },
+          "glm-5.3-flash": {
+            "standing": 0.5
+          },
+          "kimi-k3.2-flash": {
+            "standing": 1,
+            "promo": 0.75,
+            "promoUntil": "2027-01-05"
+          },
+          "doubao-seed-2.2-turbo": {
+            "standing": 2
+          },
+          "coze-2.2-turbo": {
+            "standing": 2
+          },
+          "doubao-seed-evolving": {
+            "standing": 2
+          },
+          "minimax-m4": {
+            "standing": 2,
+            "promoExpired": {
+              "rate": 1.6,
+              "endedAt": "2026-12-21",
+              "note": "afp-credits-billing-rules.md still carries stale 1.6 label, but model-discount.md confirms end date 2026-12-21 23:59:59."
+            }
+          },
+          "deepseek-v4.1-flash-economy": {
+            "standing": 2,
+            "longTermPromo": 0.6
+          },
+          "deepseek-v4.1-flash-1214": {
+            "standing": 2.5,
+            "promo": 0.75,
+            "promoUntil": "2027-01-31",
+            "longTermPromo": 1.25
+          },
+          "doubao-seed-2.1-pro": {
+            "standing": 2.5
+          },
+          "glm-5.4": {
+            "standing": 4.5,
+            "promo": 3.6,
+            "promoUntil": "2027-01-31"
+          },
+          "glm-5.3": {
+            "standing": 4.5,
+            "retiring": true
+          },
+          "deepseek-v4-pro": {
+            "standing": 5.5
+          },
+          "kimi-k3.1-pro": {
+            "standing": 7,
+            "promo": 3.5,
+            "promoUntil": "2027-01-31"
+          },
+          "kimi-k2.8-preview": {
+            "standing": 8,
+            "longTermPromo": 4.8,
+            "retiring": true
+          }
+        },
+        "enterpriseTeamSharedPackNote": "Team 共享包 (¥5,000/mo = 2,500,000 AFP = 500 AFP/CNY) publishes 3-way cache-differentiated AFP coefficients (input / cache-hit / output per 10K tokens, e.g., glm-5.4 40/10/140 = ¥8/¥2/¥28, deepseek-v4.1-flash-1214 10/0.2/40 = ¥2/¥0.04/¥8, kimi-k3.1-pro 65/6.5/340 = ¥13/¥1.3/¥68), which equals 1:1 CN API list price with no subscription discount.",
+        "publishedVsMissing": {
+          "published": "Exact Coding Plan request-based model list; exact Agent Plan Personal monthly/weekly/5h AFP caps and flat per-10K-token input=output AFP coefficients + active/expired promo dates; exact Enterprise Team Shared Pack 3-way AFP table.",
+          "missing": "Coding Plan publishes no per-token quota. Agent Plan Personal AFP formula (input*c + output*c)/10,000 does not explicitly document whether cached input tokens are billed at 1× c or discounted/excluded (only Enterprise Shared Pack indirectly notes seat plans do not differentiate cache hits vs misses). Held as quota-unverified pending explicit confirmation of Personal cache-read billing."
+        }
+      }
+    },
+    "watchVerification": [
+      {
+        "id": "baidu-qianfan-token-plan",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 144,
+        "tableRows": 37,
+        "bodySha256": "a921951daabb2136"
+      },
+      {
+        "id": "devpass-docs",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 27,
+        "tableRows": 3,
+        "bodySha256": "dfeaeee8e719ee06"
+      },
+      {
+        "id": "devpass-model-categories",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 29,
+        "tableRows": 8,
+        "bodySha256": "5e868a0c5172a567"
+      },
+      {
+        "id": "devpass-reset-passes",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 21,
+        "tableRows": 3,
+        "bodySha256": "f1acb8d2807cd341"
+      },
+      {
+        "id": "kilo-pass-pricing",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 51,
+        "tableRows": 0,
+        "bodySha256": "5a53e7f04e14fba3"
+      },
+      {
+        "id": "kilo-usage-billing",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 45,
+        "tableRows": 9,
+        "bodySha256": "8c5da507e1b31f05"
+      },
+      {
+        "id": "nanogpt-subscription",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 22,
+        "tableRows": 0,
+        "bodySha256": "96370af0ef6a5812"
+      },
+      {
+        "id": "synthetic-models",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 12,
+        "tableRows": 9,
+        "bodySha256": "31c4d4a562a8dd7e"
+      },
+      {
+        "id": "synthetic-pricing",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 30,
+        "tableRows": 10,
+        "bodySha256": "16e091f13148e995"
+      },
+      {
+        "id": "synthetic-rate-limits",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 22,
+        "tableRows": 0,
+        "bodySha256": "58b9baafaa951633"
+      },
+      {
+        "id": "tencent-tokenhub-overview",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 86,
+        "tableRows": 51,
+        "bodySha256": "269ed3dcfd3e1d5b"
+      },
+      {
+        "id": "tencent-tokenhub-promos",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 78,
+        "tableRows": 57,
+        "bodySha256": "7b3f4dcb362ff5ad"
+      },
+      {
+        "id": "tencent-tokenhub-rates",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 82,
+        "tableRows": 51,
+        "bodySha256": "32d76e5256b83d77"
+      },
+      {
+        "id": "vercel-token-pass-billing",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 47,
+        "tableRows": 11,
+        "bodySha256": "03165b6acc53db58"
+      },
+      {
+        "id": "vercel-token-pass-overview",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 98,
+        "tableRows": 37,
+        "bodySha256": "7301b8953e08491a"
+      },
+      {
+        "id": "vercel-token-pass-routing",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 93,
+        "tableRows": 17,
+        "bodySha256": "503d992913d2fb8f"
+      },
+      {
+        "id": "volcengine-ark-agent-afp",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 187,
+        "tableRows": 145,
+        "bodySha256": "39b8017b2a0a8f1d"
+      },
+      {
+        "id": "volcengine-ark-agent-discounts",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 42,
+        "tableRows": 30,
+        "bodySha256": "e70c75077c169e55"
+      },
+      {
+        "id": "volcengine-ark-agent-overview",
+        "status": "PASS",
+        "retrieval": "http",
+        "totalRecords": 173,
+        "tableRows": 97,
+        "bodySha256": "8d317da1f2ca1083"
+      }
+    ]
+  },
+  "firstPartyAndWatch": {
+    "overnightWatchEvents": [
+      {
+        "id": "dd3f4534d8fb4c87488458e9ca7fb26a44dba9be8f468a58f863f674a333cc3a",
+        "sourceId": "factory-models",
+        "url": "https://docs.factory.com/models.md",
+        "detectedAt": "2027-01-02T06:49:43.163Z",
+        "hash": "4d5a3f93a6ed80486be35a22642a46095f5bf6afd886caebd5863e0f7b79ac81",
+        "matchedLine": 103,
+        "matchedText": "Factory provides the inference for these models on paid plans, so you do not need an account or an API key with a model provider.",
+        "resolution": "dismissed"
+      },
+      {
+        "id": "188ac7d4c4fb614863dcf4b893d30f8d4bb983693b14326785080a94276605de",
+        "sourceId": "factory-plans",
+        "url": "https://docs.factory.com/pricing/individuals.md",
+        "detectedAt": "2027-01-02T06:49:43.163Z",
+        "hash": "a6c07e730902c228760ae3b9c9541ef1fa77ad633fe6d25dc8e92a37782337c9",
+        "matchedLine": 20,
+        "matchedText": "- **Droid Core:** open-weight models you can keep using at no extra cost after Standard Usage runs out. They have their own Rate Limits.",
+        "resolution": "accepted"
+      },
+      {
+        "id": "ea1079358fb4e855c0a8148bc2c10600e40fd8ad1da13f01d6f926c50a2dd6ae",
+        "sourceId": "factory-plans",
+        "url": "https://docs.factory.com/pricing/individuals.md",
+        "detectedAt": "2027-01-02T06:49:43.163Z",
+        "hash": "d4241ceb702919901b64a85910ff8eae1cd448c917e2b558991ec5ed650b44fc",
+        "matchedLine": 56,
+        "matchedText": "No. A Core model uses Standard Usage first, like any other model. When Standard Usage runs out, it moves to a separate Droid Core allowance with its own Rate Limits, at no extra cost. If that runs out too and Extra Usage is on, it spends your Extra Usage credits.",
+        "resolution": "accepted"
+      }
+    ],
+    "watchResolutions": [
+      {
+        "id": "dd3f4534d8fb4c87488458e9ca7fb26a44dba9be8f468a58f863f674a333cc3a",
+        "status": "dismissed",
+        "reviewedAt": "2027-01-02T12:00:00.000Z",
+        "reason": "Reviewed 2027-01-02 docs.factory.com/models.md line 103 under 'Droid Core (Open Models)': Factory added an explanatory note that it provides inference for Droid Core open models on paid plans with no provider account or API key required. Zero model rows, IDs, or multipliers changed."
+      },
+      {
+        "id": "188ac7d4c4fb614863dcf4b893d30f8d4bb983693b14326785080a94276605de",
+        "status": "accepted",
+        "reviewedAt": "2027-01-02T12:00:00.000Z",
+        "reason": "Reviewed 2027-01-02 docs.factory.com/pricing/individuals.md line 20: Factory replaced older promotional wording with a standing policy description that Droid Core open-weight models remain usable at no extra cost after Standard Usage runs out, subject to separate Rate Limits. No absolute Droid Core token pool is published; Standard Usage multipliers remain unchanged and the clarification is recorded in coding-plan reviews."
+      },
+      {
+        "id": "ea1079358fb4e855c0a8148bc2c10600e40fd8ad1da13f01d6f926c50a2dd6ae",
+        "status": "accepted",
+        "reviewedAt": "2027-01-02T12:00:00.000Z",
+        "reason": "Reviewed 2027-01-02 docs.factory.com/pricing/individuals.md line 56 FAQ ('Does enabling Droid Core cost extra?'): confirms Droid Core models draw from Standard Usage first at their published multipliers before switching to a separate unquantified Droid Core allowance and then Extra Usage. This validates keeping Droid Core models on the Standard Usage multiplier table without inflating estimates for overflow."
+      }
+    ],
+    "commandCodeAudit": {
+      "commandCodeGoatPr345Audit": {
+        "upstreamPr": "https://github.com/Fei2411/real-api-pricing/pull/345",
+        "title": "Data: fix Command Code GOAT $100 allowance rows (70 credits = $100 usage)",
+        "author": "drewbitt",
+        "state": "OPEN (not merged as of 2027-01-02)",
+        "finding": "Confirmed 0.70000 credits/$ on GOAT deepseek-v4.1-flash (70 credits = $100 usage), removing upstream's erroneous min($70, allowance) cap on deepseek-v4.1-flash, glm-5.3-flash, ling-3.1-flash, and ling-3.1-flash-1019.",
+        "tokenewsCurrentStatus": "ALREADY_CORRECT — data/coding-plans/current.json ALREADY models command_code_goat as pool:'proportional' (no $70 shared cap) with monthlyCreditsUsd: 100 on all 5 corresponding entries (deepseek-v4.1-flash peak/off-peak, glm-5.3-flash, ling-3.1-flash, ling-3.1-flash-1019). Zero price/token math changes needed.",
+        "liveVerifiedUrls": [
+          "https://commandcode.ai/docs/plans/goat",
+          "https://commandcode.ai/docs/resources/pricing-limits"
+        ],
+        "preventiveMergeGuardRecommendation": {
+          "why": "mergeCodingPlans throws 'Newer upstream quota needs review' if upstream merges PR #345 with data_date > Tokenews entry checkedAt (currently 2026-11-04 for ling-3.1-flash-1019, 2026-11-15 for ling-3.1-flash & glm-5.3-flash, 2026-12-22 for deepseek-v4.1-flash).",
+          "recommendedAction": "Optionally refresh checkedAt to '2027-01-02' on those 5 command_code_goat entries (re-verified live on 2027-01-02) so future upstream syncs after PR #345 merges do not trip the date guard.",
+          "affectedEntryIds": [
+            "command_code_goat::deepseek-v4.1-flash",
+            "command_code_goat::deepseek-v4.1-flash::off-peak",
+            "command_code_goat::glm-5.3-flash",
+            "command_code_goat::ling-3.1-flash",
+            "command_code_goat::ling-3.1-flash-1019"
+          ]
+        }
+      },
+      "upstreamPr365Audit": {
+        "upstreamPr": "https://github.com/Fei2411/real-api-pricing/pull/365",
+        "title": "Data: update Claude Pro rows from clean maintainer 2x panel sample",
+        "author": "Fei2411",
+        "state": "OPEN (not merged as of 2027-01-02)",
+        "scope": "Updates ONLY claude_pro::claude-opus-5.6 from 30.46亿/mo (low, 1:1 derived from Opus 5.5) to 26.99亿/mo (medium, clean maintainer 2x panel sample $565.37/wk ÷ 2 = $282.68/wk normal 1x quota). All other Claude Pro/Max/Ultra/Team rows remain unchanged.",
+        "recommendation": "WAIT_FOR_UPSTREAM — PR is unmerged and relies on private local Claude Code logs + screenshots inside the upstream PR. Do not fork locally; once merged and synced via npm run sync, claude_pro::claude-opus-5.6 (and our anchored claude_pro_annual::claude-opus-5.6) will inherit 26.99亿/mo automatically."
+      },
+      "commandCodeNewModelsPendingCatalog": [
+        {
+          "endpoint": "sakana/fugu-ultra",
+          "catalogActionRequired": {
+            "id": "fugu-ultra",
+            "name": "Fugu Ultra",
+            "maker": "Sakana AI",
+            "status": "MISSING_FROM_DATA_MODELS_JSON",
+            "caveat": "Official Command Code model page describes Fugu Ultra (released 2026-06-23, 1M context) as 'multi-agent orchestration across frontier models'; currently has 0 upstream AA/TB benchmark configurations so it will not appear on Pareto boards until scored."
+          },
+          "livePricing": {
+            "input": 5,
+            "output": 30,
+            "cache": 0.5,
+            "contextTokens": 1000000,
+            "releaseDate": "2026-06-23"
+          },
+          "tierAvailability": {
+            "go": false,
+            "goat": false,
+            "pro": false,
+            "max_10": 100,
+            "max_20": 200
+          },
+          "entries": [
+            {
+              "plan": "command_code_max_10",
+              "model": "fugu-ultra",
+              "endpoint": "sakana/fugu-ultra",
+              "checkedAt": "2027-01-02",
+              "source": "https://commandcode.ai/docs/plans/max",
+              "identitySource": "https://commandcode.ai/docs/models/fugu-ultra",
+              "identityNote": {
+                "en": "Official Command Code Max table and model doc list sakana/fugu-ultra (1M context, released 2026-06-23, multi-agent orchestration across frontier models) on Max 10× ($100 cap) and Max 20× ($200 cap) only.",
+                "zh": "Command Code Max 官方套餐表与模型页明确列出 sakana/fugu-ultra（1M 上下文，2026-06-23 发布，跨前沿模型多智能体编排），仅限 Max 10×（$100 上限）与 Max 20×（$200 上限）。",
+                "ja": "Command Code Max 公式表およびモデルページに sakana/fugu-ultra（1M コンテキスト、2026-06-23 公開、フロンティアモデル横断マルチエージェント）が Max 10×（$100 上限）・Max 20×（$200 上限）限定で掲載されています。"
+              },
+              "rates": {
+                "input": 5,
+                "output": 30,
+                "cache": 0.5
+              },
+              "monthlyCreditsUsd": 100,
+              "id": "command_code_max_10::fugu-ultra"
+            },
+            {
+              "plan": "command_code_max_20",
+              "model": "fugu-ultra",
+              "endpoint": "sakana/fugu-ultra",
+              "checkedAt": "2027-01-02",
+              "source": "https://commandcode.ai/docs/plans/max",
+              "identitySource": "https://commandcode.ai/docs/models/fugu-ultra",
+              "identityNote": {
+                "en": "Official Command Code Max table and model doc list sakana/fugu-ultra (1M context, released 2026-06-23, multi-agent orchestration across frontier models) on Max 10× ($100 cap) and Max 20× ($200 cap) only.",
+                "zh": "Command Code Max 官方套餐表与模型页明确列出 sakana/fugu-ultra（1M 上下文，2026-06-23 发布，跨前沿模型多智能体编排），仅限 Max 10×（$100 上限）与 Max 20×（$200 上限）。",
+                "ja": "Command Code Max 公式表およびモデルページに sakana/fugu-ultra（1M コンテキスト、2026-06-23 公開、フロンティアモデル横断マルチエージェント）が Max 10×（$100 上限）・Max 20×（$200 上限）限定で掲載されています。"
+              },
+              "rates": {
+                "input": 5,
+                "output": 30,
+                "cache": 0.5
+              },
+              "monthlyCreditsUsd": 200,
+              "id": "command_code_max_20::fugu-ultra"
+            }
+          ]
+        },
+        {
+          "endpoint": "google/gemini-3.1-flash-lite",
+          "catalogActionRequired": {
+            "id": "gemini-3.1-flash-lite",
+            "name": "Gemini 3.1 Flash-Lite",
+            "maker": "Google",
+            "status": "MISSING_FROM_DATA_MODELS_JSON (catalog has gemini-3.1-flash-lite-preview only)",
+            "caveat": "Do NOT silently alias google/gemini-3.1-flash-lite (released 2026-03-03 per Command Code docs) to gemini-3.1-flash-lite-preview without confirming GA vs preview checkpoint identity. Currently 0 upstream benchmark configs."
+          },
+          "livePricing": {
+            "input": 0.25,
+            "output": 1.5,
+            "cache": 0.03,
+            "contextTokens": 1000000,
+            "releaseDate": "2026-03-03"
+          },
+          "tierAvailability": {
+            "go": false,
+            "goat": false,
+            "pro": 20,
+            "max_10": 100,
+            "max_20": 200
+          },
+          "entries": [
+            {
+              "plan": "command_code_pro",
+              "model": "gemini-3.1-flash-lite",
+              "endpoint": "google/gemini-3.1-flash-lite",
+              "checkedAt": "2027-01-02",
+              "source": "https://commandcode.ai/docs/plans/pro",
+              "identitySource": "https://commandcode.ai/docs/models/gemini-3-1-flash-lite",
+              "identityNote": {
+                "en": "Official Command Code Pro/Max tables and model page list google/gemini-3.1-flash-lite (1M context, released 2026-03-03) on Pro ($20), Max 10× ($100), and Max 20× ($200); unavailable on Go and GOAT.",
+                "zh": "Command Code Pro/Max 官方套餐表与模型页列出 google/gemini-3.1-flash-lite（1M 上下文，2026-03-03 发布），适用于 Pro（$20）、Max 10×（$100）和 Max 20×（$200）；Go 与 GOAT 不可用。",
+                "ja": "Command Code Pro/Max 公式表とモデルページに google/gemini-3.1-flash-lite（1M コンテキスト、2026-03-03 公開）が Pro（$20）・Max 10×（$100）・Max 20×（$200）向けとして掲載されています（Go/GOAT 非対応）。"
+              },
+              "rates": {
+                "input": 0.25,
+                "output": 1.5,
+                "cache": 0.03
+              },
+              "monthlyCreditsUsd": 20,
+              "id": "command_code_pro::gemini-3.1-flash-lite"
+            },
+            {
+              "plan": "command_code_max_10",
+              "model": "gemini-3.1-flash-lite",
+              "endpoint": "google/gemini-3.1-flash-lite",
+              "checkedAt": "2027-01-02",
+              "source": "https://commandcode.ai/docs/plans/max",
+              "identitySource": "https://commandcode.ai/docs/models/gemini-3-1-flash-lite",
+              "identityNote": {
+                "en": "Official Command Code Pro/Max tables and model page list google/gemini-3.1-flash-lite (1M context, released 2026-03-03) on Pro ($20), Max 10× ($100), and Max 20× ($200); unavailable on Go and GOAT.",
+                "zh": "Command Code Pro/Max 官方套餐表与模型页列出 google/gemini-3.1-flash-lite（1M 上下文，2026-03-03 发布），适用于 Pro（$20）、Max 10×（$100）和 Max 20×（$200）；Go 与 GOAT 不可用。",
+                "ja": "Command Code Pro/Max 公式表とモデルページに google/gemini-3.1-flash-lite（1M コンテキスト、2026-03-03 公開）が Pro（$20）・Max 10×（$100）・Max 20×（$200）向けとして掲載されています（Go/GOAT 非対応）。"
+              },
+              "rates": {
+                "input": 0.25,
+                "output": 1.5,
+                "cache": 0.03
+              },
+              "monthlyCreditsUsd": 100,
+              "id": "command_code_max_10::gemini-3.1-flash-lite"
+            },
+            {
+              "plan": "command_code_max_20",
+              "model": "gemini-3.1-flash-lite",
+              "endpoint": "google/gemini-3.1-flash-lite",
+              "checkedAt": "2027-01-02",
+              "source": "https://commandcode.ai/docs/plans/max",
+              "identitySource": "https://commandcode.ai/docs/models/gemini-3-1-flash-lite",
+              "identityNote": {
+                "en": "Official Command Code Pro/Max tables and model page list google/gemini-3.1-flash-lite (1M context, released 2026-03-03) on Pro ($20), Max 10× ($100), and Max 20× ($200); unavailable on Go and GOAT.",
+                "zh": "Command Code Pro/Max 官方套餐表与模型页列出 google/gemini-3.1-flash-lite（1M 上下文，2026-03-03 发布），适用于 Pro（$20）、Max 10×（$100）和 Max 20×（$200）；Go 与 GOAT 不可用。",
+                "ja": "Command Code Pro/Max 公式表とモデルページに google/gemini-3.1-flash-lite（1M コンテキスト、2026-03-03 公開）が Pro（$20）・Max 10×（$100）・Max 20×（$200）向けとして掲載されています（Go/GOAT 非対応）。"
+              },
+              "rates": {
+                "input": 0.25,
+                "output": 1.5,
+                "cache": 0.03
+              },
+              "monthlyCreditsUsd": 200,
+              "id": "command_code_max_20::gemini-3.1-flash-lite"
+            }
+          ]
+        }
+      ],
+      "commandCodeMistralLarge4Decision": {
+        "endpoint": "mistral/mistral-large-4",
+        "decision": "HOLD_BACK_VERSION_UNVERIFIED",
+        "livePricing": {
+          "input": 1.36,
+          "output": 4.18,
+          "cache": 0.14,
+          "contextTokens": 524000,
+          "releaseDate": "2026-10-29"
+        },
+        "tierAvailability": {
+          "go": 6,
+          "goat": 20,
+          "pro": 30,
+          "max_10": 150,
+          "max_20": 300
+        },
+        "reason": "Upstream Terminal-Bench 4 score has runDate 2026-10-06 (earlier preview build) whereas Command Code serves the 2026-10-29 OSS release. Refresh coding-plans review [0] instead of plotting."
+      }
+    },
+    "extraCrossCuttingObservations": [
+      {
+        "channel": "Google",
+        "finding": "https://antigravity.google/docs/plans/ now lists Gemini Carbon as available on Paid Google AI Pro (not Ultra-only). Existing note on estimate:google-ai-ultra-20x:gemini-4-carbon in data/subscription-estimates/current.json still describes Carbon as Ultra-only and should be updated when convenient.",
+        "verifiedAt": "2027-01-02"
+      },
+      {
+        "channel": "Kimi",
+        "finding": "https://www.kimi.com/code/docs/en/kimi-code/models.html announces that Kimi K2.8 Preview and K2.7 Code Highspeed retire on 2027-01-12 20:00 UTC+8. Kimi Code also removed weekly limits on both legacy and new plans (rolling 5h limit retained).",
+        "verifiedAt": "2027-01-02"
+      },
+      {
+        "channel": "Anthropic",
+        "finding": "https://claude.com/pricing also offers Claude Team Annual ($20/seat Standard vs $25 monthly; $100/seat Premium vs $125 monthly). Upstream currently tracks Claude Team monthly ($25/$125); noted for completeness if coordinator wants Team Annual added later.",
+        "verifiedAt": "2027-01-02"
+      },
+      {
+        "channel": "Alibaba",
+        "finding": "Alibaba Cloud Model Studio Token Plan 50% new-user promo ($3 Lite / $5 Essential Global; ¥19.5 / ¥39.5 CN) expired 2027-01-01 00:00 UTC+8.",
+        "verifiedAt": "2027-01-02"
+      }
+    ]
+  }
+}

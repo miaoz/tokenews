@@ -193,7 +193,7 @@ test('GOAT base Ling uses its reviewed $100 allowance without inheriting the 101
  const id='command_code_goat::ling-3.1-flash';
  const p=result.points.find(p=>p.id===id);
  assert.equal(p.model,'ling-3.1-flash');
- assert.equal(p.data_date,'2026-11-15');
+ assert.equal(p.data_date,'2027-01-02');
  assert.ok(Math.abs(p.monthly_tokens-100/.0702*1e6)<1e-6);
  assert.ok(Math.abs(p.real_usd_per_mtok-.00702)<1e-12);
  assert.deepEqual(p.single_model_window_usd,{fiveHour:20,weekly:50});
@@ -288,4 +288,123 @@ test('Reviewed plan rates preserve annual billing, shared windows and cache-writ
     assert.deepEqual(active.supersededPoints.find(p=>p.id===id),base.points.find(p=>p.id===id));
   }
   assert.ok(!active.points.some(p=>['crux-alpha','flint-1.1','iceman-contributor-free','swe-2.1'].includes(p.model)));
+});
+
+test('Credits pool with CNY currency, promo rollover and token-budget pool calculate exact quotas and fail closed',()=>{
+  const synthBase={
+    conventions:{monthWeeks:4,usdPerCny:6.7787,standardTokenMix:{cache:.97,input:.025,output:.005},updatedAt:'2027-01-02'},
+    models:[
+      {id:'glm-5.4',name:'GLM-5.4',maker:'Zhipu'},
+      {id:'glm-5.3-flash',name:'GLM-5.3 Flash',maker:'Zhipu'},
+      {id:'deepseek-v4.1-flash-1214',name:'DeepSeek V4.1 Flash',maker:'DeepSeek'},
+    ],
+    points:[],mappings:[],configurations:[],
+  };
+  const synthManifest={
+    version:1,checkedAt:'2027-01-02',evidenceFiles:['evidence-2027-01-02.json'],
+    plans:[
+      {
+        id:'glm_cn_v3',channel:'Zhipu',name:'GLM Coding Lite (CN V3)',nameEn:'GLM Coding Lite (CN V3)',
+        currency:'CNY',monthlyLocalPrice:118,pool:'credits',weeklyCredits:10000,creditRateBasisTokens:10000,
+        creditUnit:{en:'credits',zh:'积分',ja:'クレジット'},
+        source:'https://docs.bigmodel.cn/cn/coding-plan/overview',
+        note:{en:'Weekly 10,000 credits.',zh:'每周 10,000 积分。',ja:'週 10,000 クレジット。'},
+      },
+      {
+        id:'nanogpt_pro',channel:'NanoGPT',name:'NanoGPT Pro',nameEn:'NanoGPT Pro',
+        monthlyUsd:12,pool:'token-budget',weeklyInputTokens:60e6,
+        tokenWeights:{cache:1,input:1,output:0},
+        source:'https://docs.nano-gpt.com/api-reference/subscription',
+        note:{en:'60M input tokens/wk; output free.',zh:'每周 60M 输入 token，输出免费。',ja:'週 60M 入力トークン、出力無料。'},
+      },
+    ],
+    entries:[
+      {
+        plan:'glm_cn_v3',model:'glm-5.4',endpoint:'glm-5.4',checkedAt:'2027-01-02',
+        source:'https://docs.bigmodel.cn/cn/coding-plan/overview',
+        identitySource:'https://docs.bigmodel.cn/cn/coding-plan/overview',
+        identityNote:{en:'GLM-5.4.',zh:'GLM-5.4。',ja:'GLM-5.4。'},
+        creditRates:{cache:1.1,input:4.6,output:16},
+        listRatesUsd:{cache:.26,input:1.4,output:4.4},
+      },
+      {
+        plan:'glm_cn_v3',model:'glm-5.3-flash',endpoint:'glm-5.3-flash',checkedAt:'2027-01-02',
+        source:'https://docs.bigmodel.cn/cn/coding-plan/overview',
+        identitySource:'https://docs.bigmodel.cn/cn/coding-plan/overview',
+        identityNote:{en:'GLM-5.3 Flash.',zh:'GLM-5.3 Flash。',ja:'GLM-5.3 Flash。'},
+        creditRates:{cache:.28,input:1.15,output:4},
+        promoUntil:'2027-01-31',
+        postPromoCreditRates:{cache:.56,input:2.3,output:8},
+        postPromoScope:{en:'Regular rate',zh:'常规费率',ja:'通常レート'},
+        scope:{en:'2x promo',zh:'2倍优惠',ja:'2倍プロモ'},
+        listRatesUsd:{cache:.1,input:.5,output:1.5},
+      },
+      {
+        plan:'nanogpt_pro',model:'deepseek-v4.1-flash-1214',endpoint:'deepseek/deepseek-v4.1-flash',checkedAt:'2027-01-02',
+        source:'https://docs.nano-gpt.com/api-reference/subscription',
+        identitySource:'https://docs.nano-gpt.com/api-reference/subscription',
+        identityNote:{en:'2x multiplier.',zh:'2倍倍率。',ja:'2倍倍率。'},
+        tokenMultiplier:2,
+      },
+    ],
+    reviews:[],
+  };
+  const during=mergeCodingPlans(synthBase,synthManifest,{asOf:'2027-01-02'});
+  const g54=during.points.find(p=>p.id==='glm_cn_v3::glm-5.4');
+  assert.equal(g54.currency,'CNY');
+  assert.equal(g54.original_price,118);
+  assert.equal(g54.price_usd,Number((118/6.7787).toFixed(2)));
+  const expBlendCr=.97*1.1+.025*4.6+.005*16;
+  const expTokens=(40000/expBlendCr)*10000;
+  assert.ok(Math.abs(g54.monthly_tokens-expTokens)<1e-3);
+  assert.ok(Math.abs(g54.real_usd_per_mtok-(118/6.7787)*1e6/expTokens)<1e-9);
+  assert.ok(Math.abs(g54.list_blended_usd_per_mtok-(.97*.26+.025*1.4+.005*4.4))<1e-9);
+  assert.ok(g54.d>0&&g54.d<1);
+
+  const flashDuring=during.points.find(p=>p.id==='glm_cn_v3::glm-5.3-flash');
+  const after=mergeCodingPlans(synthBase,synthManifest,{asOf:'2027-02-01'});
+  const flashAfter=after.points.find(p=>p.id==='glm_cn_v3::glm-5.3-flash');
+  assert.ok(Math.abs(flashDuring.monthly_tokens-2*flashAfter.monthly_tokens)<1e-3);
+
+  const nano=during.points.find(p=>p.id==='nanogpt_pro::deepseek-v4.1-flash-1214');
+  assert.ok(Math.abs(nano.monthly_tokens-(60e6*4)/(2*.995))<1e-3);
+  assert.equal(nano.list_blended_usd_per_mtok,null);
+  assert.equal(nano.d,null);
+
+  // Fail closed when both weeklyCredits and monthlyCredits are set or CNY lacks monthlyLocalPrice
+  const badCredits=structuredClone(synthManifest);
+  badCredits.plans[0].monthlyCredits=40000;
+  assert.throws(()=>mergeCodingPlans(synthBase,badCredits,{asOf:'2027-01-02'}),/weeklyCredits or monthlyCredits/);
+  const badCny=structuredClone(synthManifest);
+  delete badCny.plans[0].monthlyLocalPrice;
+  assert.throws(()=>mergeCodingPlans(synthBase,badCny,{asOf:'2027-01-02'}),/Invalid CNY coding plan price/);
+  const badTb=structuredClone(synthManifest);
+  badTb.entries[2].tokenMultiplier=0;
+  assert.throws(()=>mergeCodingPlans(synthBase,badTb,{asOf:'2027-01-02'}),/Invalid token-budget parameters/);
+});
+
+test('2027-01-02 expansion integrates Copilot, TRAE, GLM V3, Tencent, Vercel, DevPass, Kilo, NanoGPT, Synthetic',()=>{
+  const active=mergeCodingPlans(base,manifest,{asOf:'2027-01-02'});
+  const find=id=>active.points.find(p=>p.id===id);
+  // GitHub Copilot plan matrix & MAI promo expiry
+  assert.ok(find('github_copilot_pro::claude-sonnet-5.6'));
+  assert.ok(!find('github_copilot_pro::claude-opus-5.6'),'Copilot Pro excludes Opus 5.6');
+  assert.ok(find('github_copilot_pro_plus::gpt-5.4-nano'));
+  assert.ok(!find('github_copilot_max::gpt-5.4-nano'),'Footnote restricts gpt-5.4-nano to Pro+');
+  const maiNow=find('github_copilot_pro::mai-code-2-flash');
+  const maiAfter=mergeCodingPlans(base,manifest,{asOf:'2027-05-17'}).points.find(p=>p.id==='github_copilot_pro::mai-code-2-flash');
+  assert.ok(maiNow&&maiAfter&&Math.abs(maiNow.monthly_tokens-2*maiAfter.monthly_tokens)<1e-2);
+  // GLM V3 CN & V2 legacy untouched
+  assert.ok(find('glm_coding_pro_cn_new_peak::glm-5.4'));
+  assert.ok(active.points.some(p=>p.plan_id==='glm_coding_pro_cn_old_peak'),'GLM V2 legacy rows stay untouched');
+  // New channels present
+  for(const id of [
+    'trae_pro::gpt-6.1-sol',
+    'tencent_token_general_pro::hy4.1-flash',
+    'vercel_token_pass::glm-5.4',
+    'devpass_lite::claude-opus-5.6',
+    'kilo_pass_starter::claude-sonnet-5.6',
+    'nanogpt_pro::glm-5.3',
+    'synthetic_go::glm-5.3',
+  ]) assert.ok(find(id),`missing 2027-01-02 point: ${id}`);
 });

@@ -156,6 +156,13 @@ const PROVIDER_URLS = {
   Baseten: "https://www.baseten.co",
   "Thinking Machines": "https://thinkingmachines.ai",
   OpenDesign: "https://open-design.ai",
+  "GitHub Copilot": "https://github.com/features/copilot",
+  TRAE: "https://www.trae.ai",
+  Vercel: "https://vercel.com/ai-gateway",
+  DevPass: "https://llmgateway.io/devpass",
+  Kilo: "https://kilo.ai",
+  NanoGPT: "https://nano-gpt.com",
+  Synthetic: "https://synthetic.new",
 };
 
 // ---------------------------------------------------------------------------
@@ -229,6 +236,7 @@ const planName = (p, lang) => {
         .replaceAll("(CN)", "(中国版)")
         .replace(/\bOff-peak\b/gi, "オフピーク")
         .replace(/\bPeak\b/g, "ピーク")
+        .replace(/\bMidpoint\b/g, "中間値")
         .replaceAll("promo until ", "キャンペーン期間 ")
         .replaceAll("introductory price until ", "導入価格期間 ");
     }
@@ -593,7 +601,7 @@ const hostOf = (url) => {
   }
 };
 const makerLink = (v, lang) => link(U.maker(v, lang), makerLabel(v, lang));
-const providerLink = (name, lang) => link(providerPagePath(name, lang), name);
+const providerLink = (name, lang) => (providers.has(name) ? link(providerPagePath(name, lang), name) : esc(name));
 const modelLink = (m, lang) => link(U.model(m, lang), m.name);
 const compareName = (c) => `${c.a.name} vs ${c.b.name}`;
 const compareLink = (c, lang) => link(U.compare(c, lang), compareName(c));

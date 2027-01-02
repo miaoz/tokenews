@@ -7,7 +7,10 @@
       "kind": "tables",
       "format": "opencode-models",
       "url": "https://opencode.ai/inference/go/v1/models",
-      "required": ["monthly_usage", "canonical_id"],
+      "required": [
+        "monthly_usage",
+        "canonical_id"
+      ],
       "minRecords": 28
     },
     {
@@ -229,7 +232,7 @@
       "id": "cursor-pricing",
       "channel": "Cursor",
       "kind": "tables",
-      "url": "https://cursor.com/docs/models-and-pricing",
+      "url": "https://docs.grok.com/build/agents-window/models-and-pricing",
       "required": [
         "Models",
         "Pricing"
@@ -305,6 +308,905 @@
       "account": "CommandCodeAI",
       "discoveryUrl": "https://teapawt.net/CommandCodeAI",
       "note": "Mirror discovers post IDs only; accept content only after official X oEmbed author and URL verification. Retrieval failures remain visible."
+    },
+    {
+      "id": "github-copilot-models-pricing",
+      "channel": "GitHub Copilot",
+      "kind": "tables",
+      "url": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+      "required": [
+        "Models and pricing",
+        "AI credit",
+        "Cached input"
+      ],
+      "minRecords": 40,
+      "requiredTables": [
+        {
+          "heading": "OpenAI",
+          "columns": [
+            "Model",
+            "Input",
+            "Cached input",
+            "Cache write",
+            "Output"
+          ],
+          "minRecords": 18
+        },
+        {
+          "heading": "Anthropic",
+          "columns": [
+            "Model",
+            "Input",
+            "Cached input",
+            "Cache write",
+            "Output"
+          ],
+          "minRecords": 10
+        },
+        {
+          "heading": "Google",
+          "columns": [
+            "Model",
+            "Input",
+            "Cached input",
+            "Output"
+          ],
+          "minRecords": 3
+        },
+        {
+          "heading": "Microsoft",
+          "columns": [
+            "Model",
+            "Input",
+            "Cached input",
+            "Output"
+          ],
+          "minRecords": 2
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-plans",
+      "channel": "GitHub Copilot",
+      "kind": "tables",
+      "url": "https://docs.github.com/en/copilot/get-started/plans",
+      "required": [
+        "Plans for GitHub Copilot",
+        "Base credits",
+        "Flex allotment"
+      ],
+      "minRecords": 15,
+      "requiredTables": [
+        {
+          "heading": "GitHub AI Credits allowance by plan",
+          "columns": [
+            "Plan",
+            "Price per month",
+            "Base credits",
+            "Flex allotment",
+            "Total monthly AI credits"
+          ],
+          "minRecords": 3
+        },
+        {
+          "heading": "GitHub AI Credits allowance by plan",
+          "columns": [
+            "Plan",
+            "Price per granted seat per month",
+            "GitHub AI Credits per user per month"
+          ],
+          "minRecords": 2
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-individual-billing",
+      "channel": "GitHub Copilot",
+      "kind": "tables",
+      "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+      "required": [
+        "Usage-based billing for individuals",
+        "Base credits",
+        "Flex allotment"
+      ],
+      "minRecords": 10,
+      "requiredTables": [
+        {
+          "heading": "GitHub AI Credits allowance by plan",
+          "columns": [
+            "Plan",
+            "Price per month",
+            "Base credits",
+            "Flex allotment",
+            "Total monthly AI credits"
+          ],
+          "minRecords": 3
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-org-billing",
+      "channel": "GitHub Copilot",
+      "kind": "tables",
+      "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing",
+      "required": [
+        "Usage-based billing for organizations and enterprises",
+        "Copilot Business",
+        "Copilot Enterprise"
+      ],
+      "minRecords": 8,
+      "requiredTables": [
+        {
+          "heading": "Allowances and monthly reset",
+          "columns": [
+            "Plan",
+            "Total AI credits per user per month"
+          ],
+          "minRecords": 2
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-supported-models",
+      "channel": "GitHub Copilot",
+      "kind": "tables",
+      "url": "https://docs.github.com/en/copilot/reference/ai-models/supported-models",
+      "required": [
+        "Supported AI models in GitHub Copilot",
+        "Supported AI models per Copilot plan",
+        "Model retirement history"
+      ],
+      "minRecords": 100,
+      "requiredTables": [
+        {
+          "heading": "Supported AI models in Copilot",
+          "columns": [
+            "Model name",
+            "Provider",
+            "Release status"
+          ],
+          "minRecords": 25
+        },
+        {
+          "heading": "Supported AI models per Copilot plan",
+          "columns": [
+            "Available models",
+            "Copilot Pro",
+            "Copilot Pro+",
+            "Copilot Max",
+            "Copilot Business",
+            "Copilot Enterprise"
+          ],
+          "minRecords": 25
+        }
+      ]
+    },
+    {
+      "id": "trae-plans-billing",
+      "channel": "TRAE",
+      "kind": "tables",
+      "url": "https://docs.trae.ai/ide/new-plans-and-billing?_lang=en",
+      "required": [
+        "Plans & billing",
+        "Dollar Usage",
+        "$20/month",
+        "$60/month",
+        "$200/month"
+      ],
+      "minRecords": 15
+    },
+    {
+      "id": "trae-models-pricing",
+      "channel": "TRAE",
+      "kind": "tables",
+      "url": "https://docs.trae.ai/ide/models?_lang=en",
+      "required": [
+        "Model list and pricing",
+        "Non-U.S. regions",
+        "Cache read",
+        "GPT-6.2-Astra"
+      ],
+      "minRecords": 40
+    },
+    {
+      "id": "amp-pricing",
+      "channel": "Amp",
+      "kind": "tables",
+      "url": "https://ampcode.com/pricing",
+      "required": [
+        "Megawatt",
+        "Gigawatt",
+        "Amp credits"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "warp-pricing",
+      "channel": "Warp",
+      "kind": "tables",
+      "url": "https://www.warp.dev/pricing",
+      "required": [
+        "Build",
+        "Max",
+        "Business",
+        "Included monthly usage"
+      ],
+      "minRecords": 15
+    },
+    {
+      "id": "kiro-models",
+      "channel": "Kiro",
+      "kind": "tables",
+      "url": "https://kiro.dev/docs/models/",
+      "required": [
+        "Quick comparison",
+        "Auto",
+        "1.0x"
+      ],
+      "minRecords": 25
+    },
+    {
+      "id": "kiro-billing",
+      "channel": "Kiro",
+      "kind": "tables",
+      "url": "https://kiro.dev/docs/billing/",
+      "required": [
+        "Tier comparison",
+        "Pro",
+        "Power"
+      ],
+      "minRecords": 5
+    },
+    {
+      "id": "jetbrains-ai-licensing",
+      "channel": "JetBrains AI",
+      "kind": "tables",
+      "url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+      "required": [
+        "AI Pro",
+        "AI Ultimate",
+        "AI credits"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "bigmodel-coding-overview",
+      "channel": "Zhipu",
+      "kind": "tables",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+      "required": [
+        "GLM-5.4",
+        "10,000",
+        "60,000",
+        "140,000",
+        "抵扣系数"
+      ],
+      "minRecords": 15,
+      "requiredTables": [
+        {
+          "heading": "积分额度",
+          "columns": [
+            "套餐类型",
+            "5 小时积分",
+            "每周积分"
+          ],
+          "minRecords": 3
+        },
+        {
+          "heading": "积分抵扣计算方式",
+          "columns": [
+            "产品类型",
+            "产品名称",
+            "Input 抵扣系数",
+            "Cached Input 抵扣系数",
+            "Output 抵扣系数"
+          ],
+          "minRecords": 3
+        },
+        {
+          "heading": "可用额度参考",
+          "columns": [
+            "缓存命中率",
+            "模型",
+            "Lite（亿 Tokens/周）",
+            "Pro（亿 Tokens/周）",
+            "Max（亿 Tokens/周）"
+          ],
+          "minRecords": 9
+        }
+      ]
+    },
+    {
+      "id": "bigmodel-coding-team",
+      "channel": "Zhipu",
+      "kind": "tables",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/team",
+      "required": [
+        "GLM-5.4",
+        "66,000",
+        "155,000",
+        "团队标准版"
+      ],
+      "minRecords": 14,
+      "requiredTables": [
+        {
+          "heading": "积分额度",
+          "columns": [
+            "套餐类型",
+            "5 小时积分",
+            "每周积分"
+          ],
+          "minRecords": 2
+        },
+        {
+          "heading": "积分抵扣计算方式",
+          "columns": [
+            "产品类型",
+            "产品名称",
+            "Input 抵扣系数",
+            "Cached Input 抵扣系数",
+            "Output 抵扣系数"
+          ],
+          "minRecords": 3
+        }
+      ]
+    },
+    {
+      "id": "zai-devpack-overview",
+      "channel": "Zhipu",
+      "kind": "tables",
+      "url": "https://docs.z.ai/devpack/overview",
+      "required": [
+        "GLM-5.4",
+        "10,000",
+        "60,000",
+        "140,000",
+        "Input Multiplier"
+      ],
+      "minRecords": 15,
+      "requiredTables": [
+        {
+          "heading": "Usage Credit Allowance",
+          "columns": [
+            "Plan Type",
+            "5-Hour Credits",
+            "Weekly Credits"
+          ],
+          "minRecords": 3
+        },
+        {
+          "heading": "Credit Calculation",
+          "columns": [
+            "Product Type",
+            "Product",
+            "Input Multiplier",
+            "Cached Input Multiplier",
+            "Output Multiplier"
+          ],
+          "minRecords": 3
+        },
+        {
+          "heading": "Estimated Token Allowance",
+          "columns": [
+            "Cache Hit Rate",
+            "Model",
+            "Lite (M Tokens/week)",
+            "Pro (M Tokens/week)",
+            "Max (M Tokens/week)"
+          ],
+          "minRecords": 9
+        }
+      ]
+    },
+    {
+      "id": "zai-devpack-team",
+      "channel": "Zhipu",
+      "kind": "tables",
+      "url": "https://docs.z.ai/devpack/teamplan",
+      "required": [
+        "GLM-5.4",
+        "66,000",
+        "155,000",
+        "Standard Seat"
+      ],
+      "minRecords": 14,
+      "requiredTables": [
+        {
+          "heading": "Usage Credit Allowance",
+          "columns": [
+            "Plan Type",
+            "5-Hour Credits",
+            "Weekly Credits"
+          ],
+          "minRecords": 2
+        },
+        {
+          "heading": "Credit Calculation",
+          "columns": [
+            "Product Type",
+            "Product",
+            "Input Multiplier",
+            "Cached Input Multiplier",
+            "Output Multiplier"
+          ],
+          "minRecords": 3
+        }
+      ]
+    },
+    {
+      "id": "zai-api-pricing",
+      "channel": "Zhipu",
+      "kind": "tables",
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "required": [
+        "GLM-5.4",
+        "Cached Input",
+        "Output"
+      ],
+      "minRecords": 20,
+      "requiredTables": [
+        {
+          "heading": "Latest Models",
+          "columns": [
+            "Model",
+            "Input",
+            "Cached Input",
+            "Output"
+          ],
+          "minRecords": 4
+        }
+      ]
+    },
+    {
+      "id": "bigmodel-api-pricing",
+      "channel": "Zhipu",
+      "kind": "tables",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "required": [
+        "GLM-5.4",
+        "缓存命中",
+        "输入单价"
+      ],
+      "minRecords": 40,
+      "requiredTables": [
+        {
+          "heading": "最新模型",
+          "columns": [
+            "模型名称",
+            "输入单价（元/百万 Tokens）",
+            "输出单价（元/百万 Tokens）",
+            "缓存命中（元/百万 Tokens）"
+          ],
+          "minRecords": 4
+        }
+      ]
+    },
+    {
+      "id": "tencent-tokenhub-overview",
+      "channel": "Tencent",
+      "kind": "tables",
+      "url": "https://cloud.tencent.com/document/product/1823/130060",
+      "required": [
+        "Token Plan",
+        "积分",
+        "Hy4"
+      ],
+      "minRecords": 20
+    },
+    {
+      "id": "tencent-tokenhub-rates",
+      "channel": "Tencent",
+      "kind": "tables",
+      "url": "https://cloud.tencent.com/document/product/1823/133811",
+      "required": [
+        "积分",
+        "刊例价",
+        "20 积分"
+      ],
+      "minRecords": 25
+    },
+    {
+      "id": "tencent-tokenhub-promos",
+      "channel": "Tencent",
+      "kind": "tables",
+      "url": "https://cloud.tencent.com/document/product/1823/140042",
+      "required": [
+        "限时优惠",
+        "进行中的活动"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "vercel-token-pass-overview",
+      "channel": "Vercel",
+      "kind": "tables",
+      "url": "https://vercel.com/docs/ai-gateway/token-pass",
+      "required": [
+        "Token Pass",
+        "List price",
+        "Featured models"
+      ],
+      "minRecords": 20,
+      "requiredTables": [
+        {
+          "heading": "Plans and multipliers",
+          "columns": [
+            "Model",
+            "Token Pass ($5/month)",
+            "Token Pass Plus ($20/month)"
+          ],
+          "minRecords": 5
+        },
+        {
+          "heading": "List price",
+          "columns": [
+            "Model",
+            "Input",
+            "Cached input",
+            "Output"
+          ],
+          "minRecords": 7
+        }
+      ]
+    },
+    {
+      "id": "vercel-token-pass-billing",
+      "channel": "Vercel",
+      "kind": "tables",
+      "url": "https://vercel.com/docs/ai-gateway/token-pass/billing",
+      "required": [
+        "Token Pass",
+        "5-hour window"
+      ],
+      "minRecords": 8
+    },
+    {
+      "id": "vercel-token-pass-routing",
+      "channel": "Vercel",
+      "kind": "tables",
+      "url": "https://vercel.com/docs/ai-gateway/token-pass/models-and-routing",
+      "required": [
+        "Featured models",
+        "token-pass"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "devpass-docs",
+      "channel": "DevPass",
+      "kind": "tables",
+      "url": "https://docs.llmgateway.io/devpass",
+      "required": [
+        "DevPass",
+        "Included usage",
+        "Weekly premium share"
+      ],
+      "minRecords": 3,
+      "requiredTables": [
+        {
+          "heading": "Pick a plan",
+          "columns": [
+            "Plan",
+            "Price per month",
+            "Included usage",
+            "Daily share",
+            "Weekly premium share"
+          ],
+          "minRecords": 3
+        }
+      ]
+    },
+    {
+      "id": "devpass-model-categories",
+      "channel": "DevPass",
+      "kind": "tables",
+      "url": "https://docs.llmgateway.io/learn/model-categories",
+      "required": [
+        "Premium",
+        "fair-use",
+        "10%"
+      ],
+      "minRecords": 3
+    },
+    {
+      "id": "devpass-reset-passes",
+      "channel": "DevPass",
+      "kind": "tables",
+      "url": "https://docs.llmgateway.io/learn/reset-passes",
+      "required": [
+        "Reset Passes",
+        "Included"
+      ],
+      "minRecords": 3
+    },
+    {
+      "id": "kilo-pass-pricing",
+      "channel": "Kilo",
+      "kind": "document",
+      "url": "https://kilo.ai/pricing/kilo-pass",
+      "required": [
+        "Kilo Pass",
+        "Starter",
+        "Expert"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "kilo-usage-billing",
+      "channel": "Kilo",
+      "kind": "document",
+      "url": "https://kilo.ai/docs/gateway/usage-and-billing",
+      "required": [
+        "Usage & Billing",
+        "no markup",
+        "payment-processing fee"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "nanogpt-subscription",
+      "channel": "NanoGPT",
+      "kind": "document",
+      "url": "https://nano-gpt.com/subscription",
+      "required": [
+        "NanoGPT",
+        "$12",
+        "Cached input counts in full"
+      ],
+      "minRecords": 5
+    },
+    {
+      "id": "synthetic-models",
+      "channel": "Synthetic",
+      "kind": "tables",
+      "url": "https://synthetic.new/pricing/models",
+      "required": [
+        "Model pricing",
+        "discounted"
+      ],
+      "minRecords": 8,
+      "requiredTables": [
+        {
+          "heading": "Model pricing",
+          "columns": [
+            "Model",
+            "Input / mtok",
+            "Input (cached) / mtok",
+            "Output / mtok"
+          ],
+          "minRecords": 8
+        }
+      ]
+    },
+    {
+      "id": "synthetic-pricing",
+      "channel": "Synthetic",
+      "kind": "tables",
+      "url": "https://synthetic.new/pricing",
+      "required": [
+        "Pricing",
+        "Tokens/mo"
+      ],
+      "minRecords": 8
+    },
+    {
+      "id": "synthetic-rate-limits",
+      "channel": "Synthetic",
+      "kind": "document",
+      "url": "https://synthetic.new/rate-limits",
+      "required": [
+        "Rate limits",
+        "202 minutes"
+      ],
+      "minRecords": 5
+    },
+    {
+      "id": "baidu-qianfan-token-plan",
+      "channel": "Baidu",
+      "kind": "tables",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
+      "required": [
+        "Token Plan 个人版",
+        "积分制",
+        "Token制"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "volcengine-ark-agent-overview",
+      "channel": "Volcengine",
+      "kind": "tables",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-plan-overview.md",
+      "required": [
+        "Agent Plan",
+        "AFP",
+        "Small"
+      ],
+      "minRecords": 20
+    },
+    {
+      "id": "volcengine-ark-agent-afp",
+      "channel": "Volcengine",
+      "kind": "tables",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-afp-credits-billing-rules.md",
+      "required": [
+        "AFP",
+        "输入抵扣系数",
+        "输出抵扣系数"
+      ],
+      "minRecords": 15
+    },
+    {
+      "id": "volcengine-ark-agent-discounts",
+      "channel": "Volcengine",
+      "kind": "tables",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-model-discount.md",
+      "required": [
+        "限时折扣",
+        "进行中的活动"
+      ],
+      "minRecords": 8
+    },
+    {
+      "id": "x-subscription-pricing",
+      "channel": "Cursor",
+      "kind": "tables",
+      "url": "https://docs.grok.com/x-subscription/pricing.md",
+      "required": [
+        "Plus",
+        "Premium",
+        "Super",
+        "Ultra"
+      ],
+      "minRecords": 4
+    },
+    {
+      "id": "alibaba-token-global",
+      "channel": "Alibaba",
+      "kind": "tables",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview",
+      "required": [
+        "Credits",
+        "Token Plan"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "stepfun-global-overview",
+      "channel": "StepFun",
+      "kind": "tables",
+      "url": "https://platform.stepfun.ai/docs/en/step-plan/overview.md",
+      "required": [
+        "Flash Plus",
+        "Flash Pro",
+        "Flash Max"
+      ],
+      "minRecords": 4
+    },
+    {
+      "id": "stepfun-cn-pricing",
+      "channel": "StepFun",
+      "kind": "tables",
+      "url": "https://platform.stepfun.com/docs/zh/step-plan/pricing.md",
+      "required": [
+        "Step Plan",
+        "Plus",
+        "Pro"
+      ],
+      "minRecords": 4
+    },
+    {
+      "id": "mimo-token-plan",
+      "channel": "Xiaomi",
+      "kind": "document",
+      "url": "https://mimo.mi.com/docs/en-US/price/token-plan.md",
+      "required": [
+        "Token Plan",
+        "Credits"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "minimax-global-m-plan-intro",
+      "channel": "MiniMax",
+      "kind": "tables",
+      "url": "https://platform.minimax.io/docs/m-plan/intro",
+      "required": [
+        "M Plan",
+        "Go",
+        "Explore"
+      ],
+      "minRecords": 5
+    },
+    {
+      "id": "minimax-global-m-plan-offpeak",
+      "channel": "MiniMax",
+      "kind": "document",
+      "url": "https://platform.minimax.io/docs/m-plan/off-peak-offer",
+      "required": [
+        "off-peak",
+        "MiniMax"
+      ],
+      "minRecords": 3
+    },
+    {
+      "id": "subq-plans",
+      "channel": "Subquadratic",
+      "kind": "tables",
+      "url": "https://docs.subq.ai/using-the-api/plans/",
+      "required": [
+        "Scout",
+        "Explorer",
+        "Adventurer"
+      ],
+      "minRecords": 4
+    },
+    {
+      "id": "mistral-vibe-pricing",
+      "channel": "Mistral",
+      "kind": "document",
+      "url": "https://mistral.ai/pricing/",
+      "required": [
+        "Vibe",
+        "Pro",
+        "Max"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "chatgpt-pricing",
+      "channel": "OpenAI",
+      "kind": "tables",
+      "url": "https://learn.chatgpt.com/docs/pricing.md",
+      "required": [
+        "Plus",
+        "Go",
+        "Pro"
+      ],
+      "minRecords": 4
+    },
+    {
+      "id": "claude-pricing",
+      "channel": "Anthropic",
+      "kind": "document",
+      "url": "https://claude.com/pricing",
+      "required": [
+        "Pro",
+        "Max"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "google-antigravity-plans",
+      "channel": "Google",
+      "kind": "tables",
+      "url": "https://antigravity.google/docs/plans/",
+      "required": [
+        "Google AI Pro",
+        "Google AI Plus"
+      ],
+      "minRecords": 4
+    },
+    {
+      "id": "kimi-code-membership",
+      "channel": "Kimi",
+      "kind": "document",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html",
+      "required": [
+        "Kimi Code"
+      ],
+      "minRecords": 10
+    },
+    {
+      "id": "devin-self-serve",
+      "channel": "Devin",
+      "kind": "document",
+      "url": "https://docs.devin.ai/admin/billing/self-serve.md",
+      "required": [
+        "Pro",
+        "Max"
+      ],
+      "minRecords": 10
     }
   ]
 }

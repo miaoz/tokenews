@@ -1,5 +1,7 @@
 # 独立维护官方 API 价格
 
+> **订阅与 API 边界规范**：关于官方按量 API 价与订阅套餐计扣表的严格边界（严禁将订阅 credits 费率抄写入原厂 API 参考价），另见 [`docs/subscription-update-standard.md`](../../docs/subscription-update-standard.md)。
+
 这里是 Tokenews 自己维护的当前 API 参考价。与 `upstream/` 的套餐额度、真实成本和历史证据分开存放；上游同步不会覆盖这个目录。维护价格只改 JSON，不用修改生成脚本或页面。
 
 ## 日常维护
