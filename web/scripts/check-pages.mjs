@@ -2,7 +2,7 @@
 // JSON-LD parses, every internal link and #anchor resolves, indexable pages
 // carry their metadata with unique titles and descriptions, and the sitemap
 // lists only pages that exist. Exits non-zero with a list of problems.
-import { readFile, readdir } from "node:fs/promises";
+import { readFile, readdir, stat } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -320,6 +320,16 @@ for (const model of siteData.models ?? []) {
       const graph = JSON.parse(p.html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"];
       if (graph.find(o => o["@type"] === "SoftwareApplication")?.offers) fail(url, "unpriced model publishes fabricated offers");
     }
+  }
+}
+
+// Cloudflare Workers Static Assets enforces a strict 25 MiB per-file limit.
+const MAX_CF_ASSET_BYTES = 25 * 1024 * 1024;
+for (const entry of await readdir(dist, { recursive: true })) {
+  const full = path.join(dist, entry);
+  const info = await stat(full);
+  if (info.isFile() && info.size > MAX_CF_ASSET_BYTES) {
+    fail(entry.split(path.sep).join("/"), `exceeds Cloudflare 25 MiB static asset limit (${(info.size / 1048576).toFixed(2)} MiB)`);
   }
 }
 

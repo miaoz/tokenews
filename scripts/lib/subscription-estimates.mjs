@@ -54,7 +54,7 @@ export function mergeSubscriptionEstimates(data, manifest) {
       list_blended_usd_per_mtok:blend, d:p.price_usd/worth, confidence:s.confidence,
       data_date:s.start+'~'+s.end, data_date_kind:'sample', data_date_from:null,
       source:s.sources[0].url, source_en:s.sources[0].url, evidence:s.sources,
-      note:zh, note_en:en, note_ja:ja, decision_note:zh, decision_note_en:en, decision_note_ja:ja};
+      note:zh, note_en:en, note_ja:ja, decision_note:undefined, decision_note_en:undefined, decision_note_ja:undefined};
     archives.push(p);
     data = {...data,points:data.points.map(a=>a===p ? row : a)};
   }
@@ -246,8 +246,8 @@ export function mergeSubscriptionEstimates(data, manifest) {
       ...local,
       workload,d:blend===null ? null : e.monthlyUsd/worth,unmetered:false,promo_until:e.promoUntil??null,
       data_date:e.sampleDate,data_date_kind:'derived',data_date_from:e.sampleFrom,
-      source:e.sources[0].url,source_en:e.sources[0].url,note:zh,note_en:en,note_ja:ja,decision_note:zh,decision_note_en:en,decision_note_ja:ja,
-      evidence:[...e.sources.map(s=>({...s})),...manifest.evidenceFiles.map(f=>({label:f,url:`/data/evidence/subscription-estimates-${f}`}))]});
+      source:e.sources[0].url,source_en:e.sources[0].url,note:zh,note_en:en,note_ja:ja,
+      evidence:[...e.sources.map(s=>({...s})),...(manifest.evidenceFiles.filter(f=>f.includes(e.sampleDate)).length ? manifest.evidenceFiles.filter(f=>f.includes(e.sampleDate)) : manifest.evidenceFiles.slice(-1)).map(f=>({label:f,url:`/data/evidence/subscription-estimates-${f}`}))]});
   }
   return {...data,points:[...data.points.filter(p=>!archiveIds.has(p.id)),...added],
     mappings:data.mappings.filter(m=>!archiveIds.has(m.point_id)),

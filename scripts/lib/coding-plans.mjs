@@ -168,11 +168,13 @@ export function mergeCodingPlans(data, manifest, {asOf = new Date().toISOString(
       workload:'standard', d:dRatio, confidence:plan.confidence ?? 'medium', tier:'main', unmetered:false,
       promo_until:e.promoUntil ?? null, data_date:e.checkedAt, data_date_kind:'official', source:e.source, source_en:e.source,
       ...(e.promoCondition ? {promo_condition:e.promoCondition} : {}),
-      note:note.zh, note_en:note.en, note_ja:note.ja, decision_note:note.zh, decision_note_en:note.en, decision_note_ja:note.ja,
+      note:note.zh, note_en:note.en, note_ja:note.ja,
       evidence:[{label:'Plan pricing and limits',url:e.source},{label:'Served model identity',url:e.identitySource},
         ...(e.promoSource ? [{label:'Conditional promotion terms',url:e.promoSource}] : []),
         {label:'Reviewed coding plan records',url:'/data/coding-plans.json'},
-        ...manifest.evidenceFiles.map(f=>({label:'Archived official observations',url:`/data/evidence/coding-plans-${f}`}))] });
+        ...(manifest.evidenceFiles.filter(f=>f.includes(e.checkedAt)).length
+          ? manifest.evidenceFiles.filter(f=>f.includes(e.checkedAt))
+          : manifest.evidenceFiles.slice(-1)).map(f=>({label:'Archived official observations',url:`/data/evidence/coding-plans-${f}`}))] });
   }
   // Removed endpoints have no replacement. Archive only the reviewed upstream
   // snapshot and require a new decision if its identity or observation changes.
